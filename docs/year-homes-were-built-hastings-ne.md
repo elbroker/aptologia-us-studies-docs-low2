@@ -1,0 +1,86 @@
+---
+title: "Year Homes Were Built in Hastings, NE: 7.9% Built Since 2010"
+description: "In Hastings, NE, 7.9% of homes were built in 2010 or later. That is 3.6 percentage points below the U.S. share (11.4%). It also stands out on “1939 or"
+---
+
+# Year Homes Were Built in Hastings, NE: 7.9% Built Since 2010
+
+In Hastings, NE, 7.9% of homes were built in 2010 or later. That is 3.6 percentage points below the U.S. share (11.4%). It also stands out on “1939 or…
+
+## Year Homes Were Built in Hastings, NE
+
+In Hastings, NE, 7.9% of homes were built in 2010 or later. That is 3.6 percentage points below the U.S. share (11.4%).
+
+It also stands out on “1939 or earlier”: 22.9%, against 11.7% nationwide.
+
+Hastings has the 35th highest share of 113 Nebraska cities and towns.
+
+## How it compares
+
+Hastings 7.9% Adams County 7.5% Nebraska 11.3% United States 11.4%
+
+## The full picture in Hastings
+
+The dark line marks the U.S. share.
+
+2020 or later 0.8% 2010–2019 7.0% 2000–2009 7.4% 1990–1999 9.1% 1980–1989 5.4% 1970–1979 14.6% 1960–1969 9.7% 1950–1959 13.1% 1940–1949 9.9% 1939 or earlier 22.9% Group Homes Share Nebraska U.S.
+
+2020 or later 92 0.8% 1.8% 2.0%
+
+2010–2019 804 7.0% 9.5% 9.4%
+
+2000–2009 840 7.4% 11.6% 13.6%
+
+1990–1999 1,037 9.1% 10.4% 12.4%
+
+1980–1989 621 5.4% 9.5% 12.9%
+
+1970–1979 1,668 14.6% 14.9% 14.2%
+
+1960–1969 1,104 9.7% 10.3% 9.9%
+
+1950–1959 1,492 13.1% 9.0% 9.5%
+
+1940–1949 1,134 9.9% 4.3% 4.4%
+
+1939 or earlier 2,616 22.9% 18.7% 11.7%
+
+## Where Hastings falls among Nebraska cities and towns
+
+Each bar counts Nebraska cities and towns. The purple bar is where Hastings falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 117 Nebraska cities and towns with 1,000 or more residents, those with a higher median home value tend to have a higher share of homes built since 2010 (correlation 0.73). Hastings's median home value is $184,700. Going by that alone, you would expect its share of homes built since 2010 to be about 7.1%. It is 7.9%, close to what you would expect.
+
+↑ Share of homes built since 2010 (0.0% to 37.1%) Median home value ($82,400 to $393,100) → Each dot is one of the Nebraska cities and towns. The purple dot is Hastings. Two things moving together does not mean one causes the other.
+
+## Hastings's statistical twins
+
+We compared Hastings with 118 other Nebraska cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Holdrege.
+
+City or town Residents Share of homes built since 2010
+
+Hastings 25,008 7.9%
+
+Holdrege 5,546 8.1%
+
+North Platte 22,831 5.2%
+
+Kearney 34,246 15.6%
+
+Wahoo 4,929 6.3%
+
+Stanton 1,702 4.8%
+
+## What else is unusual about Hastings
+
+Measure Hastings Against U.S. cities and towns
+
+Income gap between owners and renters 3.16 times higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/hastings-ne](https://www.aptologia.com/us/studies/year-homes-were-built/hastings-ne)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
