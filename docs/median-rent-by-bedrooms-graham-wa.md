@@ -1,0 +1,108 @@
+---
+title: "Median Rent by Number of Bedrooms in Graham, WA: $2,095"
+description: "The median rent in Graham, WA is $2,095. That is 48% above the U.S. figure ($1,413). It is higher than in about 90% of U.S. cities and towns."
+---
+
+# Median Rent by Number of Bedrooms in Graham, WA: $2,095
+
+The median rent in Graham, WA is $2,095. That is 48% above the U.S. figure ($1,413). It is higher than in about 90% of U.S. cities and towns.
+
+## Median Rent by Number of Bedrooms in Graham, WA
+
+The median rent in Graham, WA is $2,095. That is 48% above the U.S. figure ($1,413).
+
+It is higher than in about 90% of U.S. cities and towns.
+
+Going from one bedroom to three adds $917 a month at the median.
+
+Graham has the 44th highest median rent of 183 Washington cities and towns.
+
+## How it compares
+
+Graham $2,095 Pierce County $1,806 Washington $1,760 United States $1,413
+
+## Rent by bedrooms
+
+Group Graham Washington U.S.
+
+Studio – $1,517 $1,248
+
+1 bedroom $992 $1,568 $1,235
+
+2 bedrooms $1,713 $1,756 $1,407
+
+3 bedrooms $1,909 $2,058 $1,584
+
+4 bedrooms $3,146 $2,535 $1,957
+
+5 or more $3,125 $2,654 $2,074
+
+## Where Graham falls among Washington cities and towns
+
+Each bar counts Washington cities and towns. The purple bar is where Graham falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 332 Washington cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher median rent (correlation 0.79). Graham's median household income is $116,862. Going by that alone, you would expect its median rent to be about $1,865. It is $2,095.
+
+↑ Median rent ($741 to $3,152) Median household income ($39,783 to $219,069) → Each dot is one of the Washington cities and towns; 166 of 332 are drawn. The purple dot is Graham. Two things moving together does not mean one causes the other.
+
+## Graham's statistical twins
+
+We compared Graham with 394 other Washington cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Orting.
+
+City or town Residents Median rent
+
+Graham 35,079 $2,095
+
+Orting 8,978 $2,284
+
+South Hill 68,025 $2,088
+
+Spanaway 34,019 $1,813
+
+Frederickson 25,383 $2,386
+
+Bonney Lake 22,090 $2,256
+
+## What else is unusual about Graham
+
+Measure Graham Against U.S. cities and towns
+
+Share of commuters traveling an hour or more 25.7% higher than about 98%
+
+Share of one-person households 11.8% lower than about 96%
+
+Share of adults who are veterans 13.4% higher than about 94%
+
+## Highest and lowest in Pierce County
+
+City or town Median rent
+
+North Fort Lewis $2,475
+
+Frederickson $2,386
+
+McChord AFB $2,323
+
+DuPont $2,322
+
+Gig Harbor $2,301
+
+Parkland $1,663
+
+Fircrest $1,554
+
+Midland $1,546
+
+Lakewood $1,525
+
+Summit $1,519
+
+30 cities and towns in Pierce County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-rent-by-bedrooms/graham-wa](https://www.aptologia.com/us/studies/median-rent-by-bedrooms/graham-wa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
