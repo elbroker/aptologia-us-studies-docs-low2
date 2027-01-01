@@ -1,0 +1,90 @@
+---
+title: "What People Do for Work in ZIP Code 03064 (Nashua, NH)"
+description: "In ZIP Code 03064 (Nashua, NH), 46.5% of workers are in management, business, science or arts jobs. That is 3.9 percentage points above the U.S. share"
+---
+
+# What People Do for Work in ZIP Code 03064 (Nashua, NH)
+
+In ZIP Code 03064 (Nashua, NH), 46.5% of workers are in management, business, science or arts jobs. That is 3.9 percentage points above the U.S. share…
+
+ZIP 03064 has the 81st highest share of 198 New Hampshire ZIP codes.
+
+## How it compares
+
+ZIP 03064 46.5% Hillsborough County 46.8% New Hampshire 45.6% United States 42.6%
+
+## The full picture in ZIP 03064
+
+The dark line marks the U.S. share.
+
+Management, science and arts 46.5% Service 14.0% Sales and office 19.7% Construction, farming, repair 10.1% Production and transportation 9.7% Group Workers Share New Hampshire U.S.
+
+Management, science and arts 3,909 46.5% 45.6% 42.6%
+
+Service 1,175 14.0% 14.5% 16.3%
+
+Sales and office 1,653 19.7% 19.9% 19.7%
+
+Construction, farming, repair 848 10.1% 8.6% 8.5%
+
+Production and transportation 818 9.7% 11.5% 12.9%
+
+## Where ZIP 03064 falls among New Hampshire ZIP codes
+
+Each bar counts New Hampshire ZIP codes. The purple bar is where ZIP 03064 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 199 New Hampshire ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers in management, science and arts (correlation 0.82). ZIP 03064's share of adults with a bachelor's degree is 39.0%. Going by that alone, you would expect its share of workers in management, science and arts to be about 43.7%. It is 46.5%, close to what you would expect.
+
+↑ Share of workers in management, science and arts (21.7% to 77.1%) Share of adults with a bachelor's degree (12.6% to 87.0%) → Each dot is one of the New Hampshire ZIP codes. The purple dot is ZIP 03064. Two things moving together does not mean one causes the other.
+
+## ZIP 03064's statistical twins
+
+We compared ZIP 03064 with 198 other New Hampshire ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 03104.
+
+ZIP code Residents Share of workers in management, science and arts
+
+ZIP 03064 14,391 46.5%
+
+ZIP 03104 35,237 46.1%
+
+ZIP 03038 34,474 44.1%
+
+ZIP 03865 7,861 41.0%
+
+ZIP 03867 22,732 31.7%
+
+ZIP 03301 33,995 49.4%
+
+## Highest and lowest in Hillsborough County
+
+ZIP code Share of workers in management, science and arts
+
+ZIP 03049 63.0%
+
+ZIP 03031 62.1%
+
+ZIP 03110 60.5%
+
+ZIP 03054 58.2%
+
+ZIP 03062 55.0%
+
+ZIP 03060 36.1%
+
+ZIP 03244 35.7%
+
+ZIP 03047 34.8%
+
+ZIP 03048 33.1%
+
+ZIP 03103 30.2%
+
+34 ZIP codes in Hillsborough County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/occupations/03064](https://www.aptologia.com/us/studies/occupations/03064)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

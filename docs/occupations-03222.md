@@ -1,0 +1,98 @@
+---
+title: "What People Do for Work in ZIP Code 03222 (Bristol, NH)"
+description: "In ZIP Code 03222 (Bristol, NH), 39.3% of workers are in management, business, science or arts jobs. That is 3.4 percentage points below the U.S. shar"
+---
+
+# What People Do for Work in ZIP Code 03222 (Bristol, NH)
+
+In ZIP Code 03222 (Bristol, NH), 39.3% of workers are in management, business, science or arts jobs. That is 3.4 percentage points below the U.S. share…
+
+ZIP 03222 has the 66th lowest share of 198 New Hampshire ZIP codes.
+
+## How it compares
+
+ZIP 03222 39.3% Grafton County 50.0% New Hampshire 45.6% United States 42.6%
+
+## The full picture in ZIP 03222
+
+The dark line marks the U.S. share.
+
+Management, science and arts 39.3% Service 18.2% Sales and office 17.6% Construction, farming, repair 12.3% Production and transportation 12.7% Group Workers Share New Hampshire U.S.
+
+Management, science and arts 1,104 39.3% 45.6% 42.6%
+
+Service 512 18.2% 14.5% 16.3%
+
+Sales and office 494 17.6% 19.9% 19.7%
+
+Construction, farming, repair 345 12.3% 8.6% 8.5%
+
+Production and transportation 357 12.7% 11.5% 12.9%
+
+## Where ZIP 03222 falls among New Hampshire ZIP codes
+
+Each bar counts New Hampshire ZIP codes. The purple bar is where ZIP 03222 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 199 New Hampshire ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers in management, science and arts (correlation 0.82). ZIP 03222's share of adults with a bachelor's degree is 32.4%. Going by that alone, you would expect its share of workers in management, science and arts to be about 39.5%. It is 39.3%, close to what you would expect.
+
+↑ Share of workers in management, science and arts (21.7% to 77.1%) Share of adults with a bachelor's degree (12.6% to 87.0%) → Each dot is one of the New Hampshire ZIP codes. The purple dot is ZIP 03222. Two things moving together does not mean one causes the other.
+
+## ZIP 03222's statistical twins
+
+We compared ZIP 03222 with 198 other New Hampshire ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 03585.
+
+ZIP code Residents Share of workers in management, science and arts
+
+ZIP 03222 6,097 39.3%
+
+ZIP 03585 2,456 33.9%
+
+ZIP 03220 7,393 33.2%
+
+ZIP 03221 2,200 43.4%
+
+ZIP 03455 2,242 37.3%
+
+ZIP 03773 7,681 37.8%
+
+## What else is unusual about ZIP 03222
+
+Measure ZIP 03222 Against U.S. ZIP codes
+
+Share of vacant homes kept for seasonal use 96.4% higher than about 99%
+
+Share of remote workers aged 25 to 44 20.5% lower than about 98%
+
+## Highest and lowest in Grafton County
+
+ZIP code Share of workers in management, science and arts
+
+ZIP 03750 93.9%
+
+ZIP 03755 77.1%
+
+ZIP 03784 75.2%
+
+ZIP 03780 73.4%
+
+ZIP 03768 67.4%
+
+ZIP 03585 33.9%
+
+ZIP 03785 33.7%
+
+ZIP 03774 33.4%
+
+ZIP 03561 30.5%
+
+ZIP 03240 28.4%
+
+28 ZIP codes in Grafton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/occupations/03222](https://www.aptologia.com/us/studies/occupations/03222)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
