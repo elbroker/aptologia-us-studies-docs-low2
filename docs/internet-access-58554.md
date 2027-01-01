@@ -1,0 +1,74 @@
+---
+title: "Internet Access at Home in ZIP Code 58554 (Mandan, ND): 4.9% Have No Internet"
+description: "In ZIP Code 58554 (Mandan, ND), 4.9% of households have no internet access. That is 1.6 percentage points below the U.S. share (6.5%). It also stands "
+---
+
+# Internet Access at Home in ZIP Code 58554 (Mandan, ND): 4.9% Have No Internet
+
+In ZIP Code 58554 (Mandan, ND), 4.9% of households have no internet access. That is 1.6 percentage points below the U.S. share (6.5%). It also stands out o
+
+In ZIP Code 58554 (Mandan, ND), 4.9% of households have no internet access. That is 1.6 percentage points below the U.S. share (6.5%). It also stands out on…
+
+## Internet Access at Home in ZIP Code 58554 (Mandan, ND)
+
+In ZIP Code 58554 (Mandan, ND), 4.9% of households have no internet access. That is 1.6 percentage points below the U.S. share (6.5%).
+
+It also stands out on “Cable, fiber or DSL”: 79.9%, against 75.6% nationwide.
+
+ZIP 58554 has the 19th lowest share of 78 North Dakota ZIP codes.
+
+## How it compares
+
+ZIP 58554 4.9% Morton County 5.7% North Dakota 7.0% United States 6.5%
+
+## The full picture in ZIP 58554
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Cable, fiber or DSL 79.9% Cellular data plan 85.5% Cellular plan only 9.8% Satellite 4.7% Access without paying 2.7% No internet access 4.9% Group Households Share North Dakota U.S.
+
+Cable, fiber or DSL 9,753 79.9% 76.7% 75.6%
+
+Cellular data plan 10,443 85.5% 82.0% 85.2%
+
+Cellular plan only 1,196 9.8% 9.7% 11.5%
+
+Satellite 570 4.7% 5.0% 6.6%
+
+Access without paying 333 2.7% 4.1% 2.4%
+
+No internet access 601 4.9% 7.0% 6.5%
+
+## Where ZIP 58554 falls among North Dakota ZIP codes
+
+Each bar counts North Dakota ZIP codes. The purple bar is where ZIP 58554 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 72 North Dakota ZIP codes with 1,000 or more residents, those with a higher median rent tend to have a lower share of households without internet (correlation -0.58). ZIP 58554's median rent is $1,091. Going by that alone, you would expect its share of households without internet to be about 5.5%. It is 4.9%, close to what you would expect.
+
+↑ Share of households without internet (0.0% to 18.8%) Median rent ($409 to $1,626) → Each dot is one of the North Dakota ZIP codes. The purple dot is ZIP 58554. Two things moving together does not mean one causes the other.
+
+## ZIP 58554's statistical twins
+
+We compared ZIP 58554 with 95 other North Dakota ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 58504.
+
+ZIP code Residents Share of households without internet
+
+ZIP 58554 29,479 4.9%
+
+ZIP 58504 30,212 9.1%
+
+ZIP 58501 29,405 8.5%
+
+ZIP 58703 22,139 3.8%
+
+ZIP 58577 1,954 4.1%
+
+ZIP 58601 29,916 7.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/internet-access/58554](https://www.aptologia.com/us/studies/internet-access/58554)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
