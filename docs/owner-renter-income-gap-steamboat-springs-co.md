@@ -1,0 +1,72 @@
+---
+title: "The Owner–Renter Income Gap in Steamboat Springs, CO: 2.00 times"
+description: "In Steamboat Springs, CO, the typical homeowner earns 2.00 times what the typical renter earns. That is 6% above the U.S. figure (1.89 times). Homeown"
+---
+
+# The Owner–Renter Income Gap in Steamboat Springs, CO: 2.00 times
+
+In Steamboat Springs, CO, the typical homeowner earns 2.00 times what the typical renter earns. That is 6% above the U.S. figure (1.89 times). Homeowners…
+
+## The Owner–Renter Income Gap in Steamboat Springs, CO
+
+In Steamboat Springs, CO, the typical homeowner earns 2.00 times what the typical renter earns. That is 6% above the U.S. figure (1.89 times).
+
+Homeowners there have a median household income of $128,382; renters, $64,162.
+
+Steamboat Springs has the 58th highest income gap between owners and renters of 184 Colorado cities and towns.
+
+## How it compares
+
+Steamboat Springs 2.00 times Routt County 1.77 times Colorado 1.85 times United States 1.89 times
+
+## Owners and renters
+
+Group Steamboat Springs Colorado U.S.
+
+Homeowners $128,382 $117,732 $100,009
+
+Renters $64,162 $63,537 $52,966
+
+## Where Steamboat Springs falls among Colorado cities and towns
+
+Each bar counts Colorado cities and towns. The purple bar is where Steamboat Springs falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 176 Colorado cities and towns with 1,000 or more residents, those with a higher share of renters spending 30% or more on rent tend to have a higher income gap between owners and renters (correlation 0.47). Steamboat Springs's share of renters spending 30% or more on rent is 61.4%. Going by that alone, you would expect its income gap between owners and renters to be about 2.12 times. It is 2.00 times, close to what you would expect.
+
+↑ Income gap between owners and renters (0.76 times to 4.27 times) Share of renters spending 30% or more on rent (9.6% to 83.1%) → Each dot is one of the Colorado cities and towns. The purple dot is Steamboat Springs. Two things moving together does not mean one causes the other.
+
+## Steamboat Springs's statistical twins
+
+We compared Steamboat Springs with 219 other Colorado cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Breckenridge.
+
+City or town Residents Income gap between owners and renters
+
+Steamboat Springs 13,433 2.00 times
+
+Breckenridge 4,959 2.44 times
+
+Carbondale 6,637 1.43 times
+
+Aspen 6,756 1.77 times
+
+Littleton 44,710 2.09 times
+
+Basalt 4,335 0.85 times
+
+## What else is unusual about Steamboat Springs
+
+Measure Steamboat Springs Against U.S. cities and towns
+
+Share of commuters who leave before 6 a.m. 1.8% lower than about 99%
+
+Share of homes in buildings with 10 or more units 29.5% higher than about 97%
+
+Median home value $981,800 higher than about 97%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/owner-renter-income-gap/steamboat-springs-co](https://www.aptologia.com/us/studies/owner-renter-income-gap/steamboat-springs-co)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

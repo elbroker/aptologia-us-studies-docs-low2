@@ -29001,3 +29001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [The Owner–Renter Income Gap in San Francisco County, CA: 1.69 times](owner-renter-income-gap-san-francisco-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/san-francisco-county-ca>
 - [The Owner–Renter Income Gap in San Luis, AZ: 1.28 times](owner-renter-income-gap-san-luis-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/san-luis-az>
 - [The Owner–Renter Income Gap in San Luis Obispo County, CA: 1.84 times](owner-renter-income-gap-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/san-luis-obispo-county-ca>
+- [The Owner–Renter Income Gap in San Marino, CA: 0.85 times](owner-renter-income-gap-san-marino-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/san-marino-ca>
+- [The Owner–Renter Income Gap in San Miguel County, NM: 3.23 times](owner-renter-income-gap-san-miguel-county-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/san-miguel-county-nm>
+- [The Owner–Renter Income Gap in San Patricio County, TX: 1.67 times](owner-renter-income-gap-san-patricio-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/san-patricio-county-tx>
+- [The Owner–Renter Income Gap in San Saba County, TX: 1.23 times](owner-renter-income-gap-san-saba-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/san-saba-county-tx>
+- [The Owner–Renter Income Gap in San Tan Valley, AZ: 1.16 times](owner-renter-income-gap-san-tan-valley-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/san-tan-valley-az>
+- [The Owner–Renter Income Gap in Sand Springs, OK: 1.70 times](owner-renter-income-gap-sand-springs-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sand-springs-ok>
+- [The Owner–Renter Income Gap in Sandpoint, ID: 2.11 times](owner-renter-income-gap-sandpoint-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sandpoint-id>
+- [The Owner–Renter Income Gap in Sandusky County, OH: 2.13 times](owner-renter-income-gap-sandusky-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sandusky-county-oh>
+- [The Owner–Renter Income Gap in Sandy Springs, GA: 1.99 times](owner-renter-income-gap-sandy-springs-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sandy-springs-ga>
+- [The Owner–Renter Income Gap in Sanford, FL: 1.46 times](owner-renter-income-gap-sanford-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sanford-fl>
+- [The Owner–Renter Income Gap in Sanford, ME: 1.73 times](owner-renter-income-gap-sanford-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sanford-me>
+- [The Owner–Renter Income Gap in Sanford, NC: 1.72 times](owner-renter-income-gap-sanford-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sanford-nc>
+- [The Owner–Renter Income Gap in Santa Barbara County, CA: 1.87 times](owner-renter-income-gap-santa-barbara-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/santa-barbara-county-ca>
+- [The Owner–Renter Income Gap in Santaquin, UT: 1.12 times](owner-renter-income-gap-santaquin-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/santaquin-ut>
+- [The Owner–Renter Income Gap in Saratoga County, NY: 1.91 times](owner-renter-income-gap-saratoga-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/saratoga-county-ny>
+- [The Owner–Renter Income Gap in Sargent County, ND: 1.82 times](owner-renter-income-gap-sargent-county-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sargent-county-nd>
+- [The Owner–Renter Income Gap in Savannah, GA: 1.70 times](owner-renter-income-gap-savannah-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/savannah-ga>
+- [The Owner–Renter Income Gap in Sawyer County, WI: 1.94 times](owner-renter-income-gap-sawyer-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sawyer-county-wi>
+- [The Owner–Renter Income Gap in Saylorville, IA: 1.42 times](owner-renter-income-gap-saylorville-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/saylorville-ia>
+- [The Owner–Renter Income Gap in Scaggsville, MD: 0.90 times](owner-renter-income-gap-scaggsville-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/scaggsville-md>
+- [The Owner–Renter Income Gap in Schererville, IN: 1.71 times](owner-renter-income-gap-schererville-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/schererville-in>
+- [The Owner–Renter Income Gap in Schley County, GA: 2.37 times](owner-renter-income-gap-schley-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/schley-county-ga>
+- [The Owner–Renter Income Gap in Schoharie County, NY: 2.07 times](owner-renter-income-gap-schoharie-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/schoharie-county-ny>
+- [The Owner–Renter Income Gap in Schuyler County, IL: 1.76 times](owner-renter-income-gap-schuyler-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/schuyler-county-il>
+- [The Owner–Renter Income Gap in Schuyler County, MO: 2.67 times](owner-renter-income-gap-schuyler-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/schuyler-county-mo>
+- [The Owner–Renter Income Gap in Scott City, KS: 1.62 times](owner-renter-income-gap-scott-city-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/scott-city-ks>
+- [The Owner–Renter Income Gap in Scott County, AR: 2.12 times](owner-renter-income-gap-scott-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/scott-county-ar>
+- [The Owner–Renter Income Gap in Scott County, MO: 1.99 times](owner-renter-income-gap-scott-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/scott-county-mo>
+- [The Owner–Renter Income Gap in Scott County, TN: 1.74 times](owner-renter-income-gap-scott-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/scott-county-tn>
+- [The Owner–Renter Income Gap in Scott County, VA: 2.01 times](owner-renter-income-gap-scott-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/scott-county-va>
+- [The Owner–Renter Income Gap in Scottsboro, AL: 2.25 times](owner-renter-income-gap-scottsboro-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/scottsboro-al>
+- [The Owner–Renter Income Gap in Screven County, GA: 1.73 times](owner-renter-income-gap-screven-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/screven-county-ga>
+- [The Owner–Renter Income Gap in Seaford, DE: 1.38 times](owner-renter-income-gap-seaford-de.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/seaford-de>
+- [The Owner–Renter Income Gap in SeaTac, WA: 2.22 times](owner-renter-income-gap-seatac-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/seatac-wa>
+- [The Owner–Renter Income Gap in Sedgwick County, CO: 2.21 times](owner-renter-income-gap-sedgwick-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sedgwick-county-co>
+- [The Owner–Renter Income Gap in Seminole County, GA: 1.21 times](owner-renter-income-gap-seminole-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/seminole-county-ga>
+- [The Owner–Renter Income Gap in Sevier County, AR: 1.77 times](owner-renter-income-gap-sevier-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sevier-county-ar>
+- [The Owner–Renter Income Gap in Sevier County, UT: 1.83 times](owner-renter-income-gap-sevier-county-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sevier-county-ut>
+- [The Owner–Renter Income Gap in Sharkey County, MS: 2.30 times](owner-renter-income-gap-sharkey-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sharkey-county-ms>
+- [The Owner–Renter Income Gap in Shasta County, CA: 1.80 times](owner-renter-income-gap-shasta-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shasta-county-ca>
+- [The Owner–Renter Income Gap in Sheboygan County, WI: 1.76 times](owner-renter-income-gap-sheboygan-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sheboygan-county-wi>
+- [The Owner–Renter Income Gap in Sheffield, AL: 3.63 times](owner-renter-income-gap-sheffield-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sheffield-al>
+- [The Owner–Renter Income Gap in Shelburne, VT: 2.06 times](owner-renter-income-gap-shelburne-vt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shelburne-vt>
+- [The Owner–Renter Income Gap in Shelby County, AL: 1.92 times](owner-renter-income-gap-shelby-county-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shelby-county-al>
+- [The Owner–Renter Income Gap in Shelby County, KY: 2.24 times](owner-renter-income-gap-shelby-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shelby-county-ky>
+- [The Owner–Renter Income Gap in Shelby County, OH: 1.95 times](owner-renter-income-gap-shelby-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shelby-county-oh>
+- [The Owner–Renter Income Gap in Shelby County, TN: 2.08 times](owner-renter-income-gap-shelby-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shelby-county-tn>
+- [The Owner–Renter Income Gap in Shelby County, TX: 1.54 times](owner-renter-income-gap-shelby-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shelby-county-tx>
+- [The Owner–Renter Income Gap in Shelbyville, KY: 2.32 times](owner-renter-income-gap-shelbyville-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shelbyville-ky>
+- [The Owner–Renter Income Gap in Shelbyville, TN: 1.57 times](owner-renter-income-gap-shelbyville-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shelbyville-tn>
+- [The Owner–Renter Income Gap in Shenandoah County, VA: 1.63 times](owner-renter-income-gap-shenandoah-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shenandoah-county-va>
+- [The Owner–Renter Income Gap in Sherman County, KS: 1.99 times](owner-renter-income-gap-sherman-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sherman-county-ks>
+- [The Owner–Renter Income Gap in Sherman County, OR: 1.12 times](owner-renter-income-gap-sherman-county-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sherman-county-or>
+- [The Owner–Renter Income Gap in Sherman County, TX: 1.63 times](owner-renter-income-gap-sherman-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sherman-county-tx>
+- [The Owner–Renter Income Gap in Shiprock, NM: 1.88 times](owner-renter-income-gap-shiprock-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shiprock-nm>
+- [The Owner–Renter Income Gap in Shirley, NY: 1.97 times](owner-renter-income-gap-shirley-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shirley-ny>
+- [The Owner–Renter Income Gap in Shoreline, WA: 2.24 times](owner-renter-income-gap-shoreline-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shoreline-wa>
+- [The Owner–Renter Income Gap in Shrewsbury, NJ: 5.98 times](owner-renter-income-gap-shrewsbury-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/shrewsbury-nj>
+- [The Owner–Renter Income Gap in Sibley, IA: 3.30 times](owner-renter-income-gap-sibley-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sibley-ia>
+- [The Owner–Renter Income Gap in Sidney, NE: 1.85 times](owner-renter-income-gap-sidney-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sidney-ne>
+- [The Owner–Renter Income Gap in Sierra County, CA: 1.23 times](owner-renter-income-gap-sierra-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sierra-county-ca>
+- [The Owner–Renter Income Gap in Sierra County, NM: 1.22 times](owner-renter-income-gap-sierra-county-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sierra-county-nm>
+- [The Owner–Renter Income Gap in Sierra Ridge, CO: 3.55 times](owner-renter-income-gap-sierra-ridge-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sierra-ridge-co>
+- [The Owner–Renter Income Gap in Silver City, NM: 1.42 times](owner-renter-income-gap-silver-city-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/silver-city-nm>
+- [The Owner–Renter Income Gap in Silver Hill, MD: 1.10 times](owner-renter-income-gap-silver-hill-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/silver-hill-md>
+- [The Owner–Renter Income Gap in Simi Valley, CA: 1.61 times](owner-renter-income-gap-simi-valley-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/simi-valley-ca>
+- [The Owner–Renter Income Gap in Simpson County, KY: 2.21 times](owner-renter-income-gap-simpson-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/simpson-county-ky>
+- [The Owner–Renter Income Gap in Simpson County, MS: 1.83 times](owner-renter-income-gap-simpson-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/simpson-county-ms>
+- [The Owner–Renter Income Gap in Sioux County, IA: 2.16 times](owner-renter-income-gap-sioux-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sioux-county-ia>
+- [The Owner–Renter Income Gap in Sioux Falls, SD: 2.13 times](owner-renter-income-gap-sioux-falls-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sioux-falls-sd>
+- [The Owner–Renter Income Gap in Sisco Heights, WA: 4.54 times](owner-renter-income-gap-sisco-heights-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sisco-heights-wa>
+- [The Owner–Renter Income Gap in Sissonville, WV: 3.85 times](owner-renter-income-gap-sissonville-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sissonville-wv>
+- [The Owner–Renter Income Gap in Skagit County, WA: 1.94 times](owner-renter-income-gap-skagit-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/skagit-county-wa>
+- [The Owner–Renter Income Gap in Skamania County, WA: 2.24 times](owner-renter-income-gap-skamania-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/skamania-county-wa>
+- [The Owner–Renter Income Gap in Slidell, LA: 1.78 times](owner-renter-income-gap-slidell-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/slidell-la>
+- [The Owner–Renter Income Gap in Smith County, TN: 1.82 times](owner-renter-income-gap-smith-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/smith-county-tn>
+- [The Owner–Renter Income Gap in Smithfield, UT: 1.66 times](owner-renter-income-gap-smithfield-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/smithfield-ut>
+- [The Owner–Renter Income Gap in Smyrna, DE: 1.10 times](owner-renter-income-gap-smyrna-de.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/smyrna-de>
+- [The Owner–Renter Income Gap in Snyder County, PA: 1.71 times](owner-renter-income-gap-snyder-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/snyder-county-pa>
+- [The Owner–Renter Income Gap in Socastee, SC: 1.21 times](owner-renter-income-gap-socastee-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/socastee-sc>
+- [The Owner–Renter Income Gap in Solon, IA: 3.06 times](owner-renter-income-gap-solon-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/solon-ia>
+- [The Owner–Renter Income Gap in Somerset, NJ: 1.57 times](owner-renter-income-gap-somerset-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/somerset-nj>
+- [The Owner–Renter Income Gap in Somersworth, NH: 1.63 times](owner-renter-income-gap-somersworth-nh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/somersworth-nh>
+- [The Owner–Renter Income Gap in South Dennis, MA: 1.23 times](owner-renter-income-gap-south-dennis-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/south-dennis-ma>
+- [The Owner–Renter Income Gap in South Hooksett, NH: 1.82 times](owner-renter-income-gap-south-hooksett-nh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/south-hooksett-nh>
+- [The Owner–Renter Income Gap in South Jordan, UT: 1.78 times](owner-renter-income-gap-south-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/south-jordan-ut>
+- [The Owner–Renter Income Gap in South Lakes, AK: 2.20 times](owner-renter-income-gap-south-lakes-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/south-lakes-ak>
+- [The Owner–Renter Income Gap in South Laurel, MD: 2.19 times](owner-renter-income-gap-south-laurel-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/south-laurel-md>
+- [The Owner–Renter Income Gap in South Paris, ME: 5.07 times](owner-renter-income-gap-south-paris-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/south-paris-me>
+- [The Owner–Renter Income Gap in South Plainfield, NJ: 1.36 times](owner-renter-income-gap-south-plainfield-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/south-plainfield-nj>
+- [The Owner–Renter Income Gap in South Salt Lake, UT: 1.66 times](owner-renter-income-gap-south-salt-lake-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/south-salt-lake-ut>
+- [The Owner–Renter Income Gap in Southeastern Connecticut Planning Region, CT](owner-renter-income-gap-southeastern-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/southeastern-connecticut-planning-region-ct>
+- [The Owner–Renter Income Gap in Southern Shops, SC: 0.81 times](owner-renter-income-gap-southern-shops-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/southern-shops-sc>
+- [The Owner–Renter Income Gap in Southwood Acres, CT: 1.04 times](owner-renter-income-gap-southwood-acres-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/southwood-acres-ct>
+- [The Owner–Renter Income Gap in Spanaway, WA: 1.29 times](owner-renter-income-gap-spanaway-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/spanaway-wa>
+- [The Owner–Renter Income Gap in Spanish Fork, UT: 1.92 times](owner-renter-income-gap-spanish-fork-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/spanish-fork-ut>
+- [The Owner–Renter Income Gap in Spartanburg, SC: 2.27 times](owner-renter-income-gap-spartanburg-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/spartanburg-sc>
+- [The Owner–Renter Income Gap in Spencer, IA: 2.39 times](owner-renter-income-gap-spencer-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/spencer-ia>
+- [The Owner–Renter Income Gap in Spokane County, WA: 1.99 times](owner-renter-income-gap-spokane-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/spokane-county-wa>
+- [The Owner–Renter Income Gap in Spokane Valley, WA: 1.71 times](owner-renter-income-gap-spokane-valley-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/spokane-valley-wa>
+- [The Owner–Renter Income Gap in Spotsylvania Courthouse, VA: 3.88 times](owner-renter-income-gap-spotsylvania-courthouse-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/spotsylvania-courthouse-va>
+- [The Owner–Renter Income Gap in Spring Valley, NV: 1.53 times](owner-renter-income-gap-spring-valley-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/spring-valley-nv>
+- [The Owner–Renter Income Gap in Springdale, AR: 1.86 times](owner-renter-income-gap-springdale-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/springdale-ar>
+- [The Owner–Renter Income Gap in Springfield, IL: 2.36 times](owner-renter-income-gap-springfield-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/springfield-il>
+- [The Owner–Renter Income Gap in Springfield, OR: 1.59 times](owner-renter-income-gap-springfield-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/springfield-or>
+- [The Owner–Renter Income Gap in Springfield, VA: 1.76 times](owner-renter-income-gap-springfield-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/springfield-va>
+- [The Owner–Renter Income Gap in Springfield, VT: 3.38 times](owner-renter-income-gap-springfield-vt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/springfield-vt>
+- [The Owner–Renter Income Gap in Springville, UT: 1.47 times](owner-renter-income-gap-springville-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/springville-ut>
+- [The Owner–Renter Income Gap in St. Charles County, MO: 1.98 times](owner-renter-income-gap-st-charles-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-charles-county-mo>
+- [The Owner–Renter Income Gap in St. Charles Parish, LA: 3.05 times](owner-renter-income-gap-st-charles-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-charles-parish-la>
+- [The Owner–Renter Income Gap in St. Clair County, MO: 2.00 times](owner-renter-income-gap-st-clair-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-clair-county-mo>
+- [The Owner–Renter Income Gap in St. Croix Falls, WI: 1.30 times](owner-renter-income-gap-st-croix-falls-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-croix-falls-wi>
+- [The Owner–Renter Income Gap in St. Francis County, AR: 2.51 times](owner-renter-income-gap-st-francis-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-francis-county-ar>
+- [The Owner–Renter Income Gap in St. Helena Parish, LA: 1.32 times](owner-renter-income-gap-st-helena-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-helena-parish-la>
+- [The Owner–Renter Income Gap in St. Helens, OR: 1.66 times](owner-renter-income-gap-st-helens-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-helens-or>
+- [The Owner–Renter Income Gap in St. John the Baptist Parish, LA: 1.69 times](owner-renter-income-gap-st-john-the-baptist-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-john-the-baptist-parish-la>
+- [The Owner–Renter Income Gap in St. Joseph County, MI: 1.86 times](owner-renter-income-gap-st-joseph-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-joseph-county-mi>
+- [The Owner–Renter Income Gap in St. Lawrence County, NY: 2.67 times](owner-renter-income-gap-st-lawrence-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-lawrence-county-ny>
+- [The Owner–Renter Income Gap in St. Louis County, MN: 2.32 times](owner-renter-income-gap-st-louis-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-louis-county-mn>
+- [The Owner–Renter Income Gap in St. Louis Park, MN: 1.69 times](owner-renter-income-gap-st-louis-park-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-louis-park-mn>
+- [The Owner–Renter Income Gap in St. Martin Parish, LA: 1.80 times](owner-renter-income-gap-st-martin-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-martin-parish-la>
+- [The Owner–Renter Income Gap in St. Mary's County, MD: 2.06 times](owner-renter-income-gap-st-marys-county-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-marys-county-md>
+- [The Owner–Renter Income Gap in St. Paul Park, MN: 0.94 times](owner-renter-income-gap-st-paul-park-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-paul-park-mn>
+- [The Owner–Renter Income Gap in St. Petersburg, FL: 1.62 times](owner-renter-income-gap-st-petersburg-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/st-petersburg-fl>
+- [The Owner–Renter Income Gap in Stanford, CA: 4.76 times](owner-renter-income-gap-stanford-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/stanford-ca>
+- [The Owner–Renter Income Gap in Stanley County, SD: 2.30 times](owner-renter-income-gap-stanley-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/stanley-county-sd>
+- [The Owner–Renter Income Gap in Stanton County, NE: 1.39 times](owner-renter-income-gap-stanton-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/stanton-county-ne>
+- [The Owner–Renter Income Gap in Star, ID: 1.64 times](owner-renter-income-gap-star-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/star-id>
+- [The Owner–Renter Income Gap in Staunton city, VA: 2.06 times](owner-renter-income-gap-staunton-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/staunton-city-va>
+- [The Owner–Renter Income Gap in Steamboat Springs, CO: 2.00 times](owner-renter-income-gap-steamboat-springs-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/steamboat-springs-co>
+- [The Owner–Renter Income Gap in Steele Creek, AK: 2.37 times](owner-renter-income-gap-steele-creek-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/steele-creek-ak>
+- [The Owner–Renter Income Gap in Steuben County, IN: 1.83 times](owner-renter-income-gap-steuben-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/steuben-county-in>
+- [The Owner–Renter Income Gap in Stoddard County, MO: 1.71 times](owner-renter-income-gap-stoddard-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/stoddard-county-mo>
+- [The Owner–Renter Income Gap in Stokes County, NC: 1.80 times](owner-renter-income-gap-stokes-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/stokes-county-nc>
+- [The Owner–Renter Income Gap in Storm Lake, IA: 1.56 times](owner-renter-income-gap-storm-lake-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/storm-lake-ia>
+- [The Owner–Renter Income Gap in Story City, IA: 3.21 times](owner-renter-income-gap-story-city-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/story-city-ia>
+- [The Owner–Renter Income Gap in Stow, OH: 1.94 times](owner-renter-income-gap-stow-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/stow-oh>
+- [The Owner–Renter Income Gap in Strafford County, NH: 2.05 times](owner-renter-income-gap-strafford-county-nh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/strafford-county-nh>
+- [The Owner–Renter Income Gap in Streamwood, IL: 2.14 times](owner-renter-income-gap-streamwood-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/streamwood-il>
+- [The Owner–Renter Income Gap in Strongsville, OH: 2.11 times](owner-renter-income-gap-strongsville-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/strongsville-oh>
+- [The Owner–Renter Income Gap in Summerlin South, NV: 1.15 times](owner-renter-income-gap-summerlin-south-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/summerlin-south-nv>
+- [The Owner–Renter Income Gap in Summerset, SD: 2.49 times](owner-renter-income-gap-summerset-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/summerset-sd>
+- [The Owner–Renter Income Gap in Summersville, WV: 4.65 times](owner-renter-income-gap-summersville-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/summersville-wv>
+- [The Owner–Renter Income Gap in Summerville, SC: 1.73 times](owner-renter-income-gap-summerville-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/summerville-sc>
+- [The Owner–Renter Income Gap in Summit County, UT: 1.61 times](owner-renter-income-gap-summit-county-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/summit-county-ut>
+- [The Owner–Renter Income Gap in Summit, NJ: 2.99 times](owner-renter-income-gap-summit-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/summit-nj>
+- [The Owner–Renter Income Gap in Sumner County, KS: 1.97 times](owner-renter-income-gap-sumner-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sumner-county-ks>
+- [The Owner–Renter Income Gap in Sun City, AZ: 1.18 times](owner-renter-income-gap-sun-city-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sun-city-az>
+- [The Owner–Renter Income Gap in Suncrest, WA: 1.08 times](owner-renter-income-gap-suncrest-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/suncrest-wa>
+- [The Owner–Renter Income Gap in Sunland Park, NM: 2.45 times](owner-renter-income-gap-sunland-park-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sunland-park-nm>
+- [The Owner–Renter Income Gap in Sunrise, FL: 1.29 times](owner-renter-income-gap-sunrise-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sunrise-fl>
+- [The Owner–Renter Income Gap in Superior, CO: 1.71 times](owner-renter-income-gap-superior-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/superior-co>
+- [The Owner–Renter Income Gap in Superior, WI: 2.66 times](owner-renter-income-gap-superior-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/superior-wi>
+- [The Owner–Renter Income Gap in Sussex County, NJ: 2.08 times](owner-renter-income-gap-sussex-county-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sussex-county-nj>
+- [The Owner–Renter Income Gap in Sussex County, VA: 2.05 times](owner-renter-income-gap-sussex-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sussex-county-va>
+- [The Owner–Renter Income Gap in Sutherlin, OR: 2.76 times](owner-renter-income-gap-sutherlin-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sutherlin-or>
+- [The Owner–Renter Income Gap in Sweet Grass County, MT: 1.63 times](owner-renter-income-gap-sweet-grass-county-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sweet-grass-county-mt>
+- [The Owner–Renter Income Gap in Sweetwater County, WY: 2.11 times](owner-renter-income-gap-sweetwater-county-wy.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sweetwater-county-wy>
+- [The Owner–Renter Income Gap in Sweetwater, TN: 3.96 times](owner-renter-income-gap-sweetwater-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sweetwater-tn>
+- [The Owner–Renter Income Gap in Swisher County, TX: 1.55 times](owner-renter-income-gap-swisher-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/swisher-county-tx>
+- [The Owner–Renter Income Gap in Switzerland County, IN: 1.83 times](owner-renter-income-gap-switzerland-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/switzerland-county-in>
+- [The Owner–Renter Income Gap in Sylacauga, AL: 2.29 times](owner-renter-income-gap-sylacauga-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/sylacauga-al>
+- [The Owner–Renter Income Gap in Talladega County, AL: 1.99 times](owner-renter-income-gap-talladega-county-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/talladega-county-al>
+- [The Owner–Renter Income Gap in Tallapoosa County, AL: 2.13 times](owner-renter-income-gap-tallapoosa-county-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tallapoosa-county-al>
+- [The Owner–Renter Income Gap in Tamarac, FL: 1.26 times](owner-renter-income-gap-tamarac-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tamarac-fl>
+- [The Owner–Renter Income Gap in Taneytown, MD: 5.08 times](owner-renter-income-gap-taneytown-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/taneytown-md>
+- [The Owner–Renter Income Gap in Taos County, NM: 2.07 times](owner-renter-income-gap-taos-county-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/taos-county-nm>
+- [The Owner–Renter Income Gap in Tarrant County, TX: 1.97 times](owner-renter-income-gap-tarrant-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tarrant-county-tx>
+- [The Owner–Renter Income Gap in Tate County, MS: 2.45 times](owner-renter-income-gap-tate-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tate-county-ms>
+- [The Owner–Renter Income Gap in Taylor, AZ: 2.85 times](owner-renter-income-gap-taylor-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/taylor-az>
+- [The Owner–Renter Income Gap in Taylor County, WI: 1.82 times](owner-renter-income-gap-taylor-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/taylor-county-wi>
+- [The Owner–Renter Income Gap in Taylor Creek, FL: 0.87 times](owner-renter-income-gap-taylor-creek-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/taylor-creek-fl>
+- [The Owner–Renter Income Gap in Taylorsville, UT: 1.59 times](owner-renter-income-gap-taylorsville-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/taylorsville-ut>
+- [The Owner–Renter Income Gap in Tazewell County, VA: 1.68 times](owner-renter-income-gap-tazewell-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tazewell-county-va>
+- [The Owner–Renter Income Gap in Tega Cay, SC: 0.93 times](owner-renter-income-gap-tega-cay-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tega-cay-sc>
+- [The Owner–Renter Income Gap in Teller County, CO: 1.54 times](owner-renter-income-gap-teller-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/teller-county-co>
+- [The Owner–Renter Income Gap in Tempe, AZ: 1.75 times](owner-renter-income-gap-tempe-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tempe-az>
+- [The Owner–Renter Income Gap in Terry County, TX: 1.74 times](owner-renter-income-gap-terry-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/terry-county-tx>
+- [The Owner–Renter Income Gap in Texas County, MO: 1.92 times](owner-renter-income-gap-texas-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/texas-county-mo>
+- [The Owner–Renter Income Gap in Thatcher, AZ: 2.15 times](owner-renter-income-gap-thatcher-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/thatcher-az>
+- [The Owner–Renter Income Gap in The Dalles, OR: 2.54 times](owner-renter-income-gap-the-dalles-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/the-dalles-or>
+- [The Owner–Renter Income Gap in The Villages, FL: 2.39 times](owner-renter-income-gap-the-villages-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/the-villages-fl>
+- [The Owner–Renter Income Gap in Thibodaux, LA: 2.62 times](owner-renter-income-gap-thibodaux-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/thibodaux-la>
+- [The Owner–Renter Income Gap in Thomas County, KS: 3.46 times](owner-renter-income-gap-thomas-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/thomas-county-ks>
+- [The Owner–Renter Income Gap in Thomaston, ME: 1.21 times](owner-renter-income-gap-thomaston-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/thomaston-me>
+- [The Owner–Renter Income Gap in Thompsonville, CT: 2.38 times](owner-renter-income-gap-thompsonville-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/thompsonville-ct>
+- [The Owner–Renter Income Gap in Thornton, CO: 1.78 times](owner-renter-income-gap-thornton-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/thornton-co>
+- [The Owner–Renter Income Gap in Throop, PA: 0.90 times](owner-renter-income-gap-throop-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/throop-pa>
+- [The Owner–Renter Income Gap in Thurston County, NE: 1.69 times](owner-renter-income-gap-thurston-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/thurston-county-ne>
+- [The Owner–Renter Income Gap in Tillmans Corner, AL: 2.02 times](owner-renter-income-gap-tillmans-corner-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tillmans-corner-al>
+- [The Owner–Renter Income Gap in Tinton Falls, NJ: 3.84 times](owner-renter-income-gap-tinton-falls-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tinton-falls-nj>
+- [The Owner–Renter Income Gap in Tioga County, PA: 1.94 times](owner-renter-income-gap-tioga-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tioga-county-pa>
+- [The Owner–Renter Income Gap in Tippah County, MS: 1.60 times](owner-renter-income-gap-tippah-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tippah-county-ms>
+- [The Owner–Renter Income Gap in Todd County, SD: 2.17 times](owner-renter-income-gap-todd-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/todd-county-sd>
+- [The Owner–Renter Income Gap in Tomahawk, WI: 3.01 times](owner-renter-income-gap-tomahawk-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tomahawk-wi>
+- [The Owner–Renter Income Gap in Tompkins County, NY: 2.55 times](owner-renter-income-gap-tompkins-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tompkins-county-ny>
+- [The Owner–Renter Income Gap in Tonawanda Town, NY: 2.22 times](owner-renter-income-gap-tonawanda-town-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tonawanda-town-ny>
+- [The Owner–Renter Income Gap in Tonopah, NV: 2.79 times](owner-renter-income-gap-tonopah-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tonopah-nv>
+- [The Owner–Renter Income Gap in Tooele County, UT: 1.88 times](owner-renter-income-gap-tooele-county-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tooele-county-ut>
+- [The Owner–Renter Income Gap in Topeka, KS: 1.76 times](owner-renter-income-gap-topeka-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/topeka-ks>
+- [The Owner–Renter Income Gap in Torrance, CA: 1.69 times](owner-renter-income-gap-torrance-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/torrance-ca>
+- [The Owner–Renter Income Gap in Torrington, WY: 1.70 times](owner-renter-income-gap-torrington-wy.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/torrington-wy>
+- [The Owner–Renter Income Gap in Towner County, ND: 1.87 times](owner-renter-income-gap-towner-county-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/towner-county-nd>
+- [The Owner–Renter Income Gap in Traill County, ND: 2.57 times](owner-renter-income-gap-traill-county-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/traill-county-nd>
+- [The Owner–Renter Income Gap in Transylvania County, NC: 2.02 times](owner-renter-income-gap-transylvania-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/transylvania-county-nc>
+- [The Owner–Renter Income Gap in Travelers Rest, SC: 3.04 times](owner-renter-income-gap-travelers-rest-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/travelers-rest-sc>
+- [The Owner–Renter Income Gap in Travis County, TX: 2.01 times](owner-renter-income-gap-travis-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/travis-county-tx>
+- [The Owner–Renter Income Gap in Tres Arroyos, NM: 5.01 times](owner-renter-income-gap-tres-arroyos-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tres-arroyos-nm>
+- [The Owner–Renter Income Gap in Triana, AL: 0.77 times](owner-renter-income-gap-triana-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/triana-al>
+- [The Owner–Renter Income Gap in Troup County, GA: 1.96 times](owner-renter-income-gap-troup-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/troup-county-ga>
+- [The Owner–Renter Income Gap in Troutdale, OR: 1.81 times](owner-renter-income-gap-troutdale-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/troutdale-or>
+- [The Owner–Renter Income Gap in Troy, OH: 1.81 times](owner-renter-income-gap-troy-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/troy-oh>
+- [The Owner–Renter Income Gap in Trumann, AR: 3.00 times](owner-renter-income-gap-trumann-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/trumann-ar>
+- [The Owner–Renter Income Gap in Trussville, AL: 1.74 times](owner-renter-income-gap-trussville-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/trussville-al>
+- [The Owner–Renter Income Gap in Tucker, GA: 2.31 times](owner-renter-income-gap-tucker-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tucker-ga>
+- [The Owner–Renter Income Gap in Tucson Estates, AZ: 0.91 times](owner-renter-income-gap-tucson-estates-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tucson-estates-az>
+- [The Owner–Renter Income Gap in Tuscaloosa, AL: 2.73 times](owner-renter-income-gap-tuscaloosa-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tuscaloosa-al>
+- [The Owner–Renter Income Gap in Tuscaloosa County, AL: 2.56 times](owner-renter-income-gap-tuscaloosa-county-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tuscaloosa-county-al>
+- [The Owner–Renter Income Gap in Tuscola County, MI: 1.85 times](owner-renter-income-gap-tuscola-county-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tuscola-county-mi>
+- [The Owner–Renter Income Gap in Twiggs County, GA: 2.84 times](owner-renter-income-gap-twiggs-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/twiggs-county-ga>
+- [The Owner–Renter Income Gap in Tyler County, TX: 1.70 times](owner-renter-income-gap-tyler-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tyler-county-tx>
+- [The Owner–Renter Income Gap in Tyrrell County, NC: 1.58 times](owner-renter-income-gap-tyrrell-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tyrrell-county-nc>
+- [The Owner–Renter Income Gap in Tysons, VA: 1.50 times](owner-renter-income-gap-tysons-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/tysons-va>
+- [The Owner–Renter Income Gap in Uinta County, WY: 2.35 times](owner-renter-income-gap-uinta-county-wy.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/uinta-county-wy>
+- [The Owner–Renter Income Gap in Ulster County, NY: 2.27 times](owner-renter-income-gap-ulster-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ulster-county-ny>
+- [The Owner–Renter Income Gap in Union County, AR: 1.86 times](owner-renter-income-gap-union-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/union-county-ar>
+- [The Owner–Renter Income Gap in Union County, IA: 2.26 times](owner-renter-income-gap-union-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/union-county-ia>
+- [The Owner–Renter Income Gap in Union County, MS: 1.55 times](owner-renter-income-gap-union-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/union-county-ms>
+- [The Owner–Renter Income Gap in Union County, NM: 1.87 times](owner-renter-income-gap-union-county-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/union-county-nm>
+- [The Owner–Renter Income Gap in Union County, PA: 2.22 times](owner-renter-income-gap-union-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/union-county-pa>
+- [The Owner–Renter Income Gap in Union Parish, LA: 2.54 times](owner-renter-income-gap-union-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/union-parish-la>
+- [The Owner–Renter Income Gap in University City, MO: 2.04 times](owner-renter-income-gap-university-city-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/university-city-mo>
+- [The Owner–Renter Income Gap in Upshur County, TX: 1.74 times](owner-renter-income-gap-upshur-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/upshur-county-tx>
+- [The Owner–Renter Income Gap in Upshur County, WV: 1.92 times](owner-renter-income-gap-upshur-county-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/upshur-county-wv>
+- [The Owner–Renter Income Gap in Urbandale, IA: 2.62 times](owner-renter-income-gap-urbandale-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/urbandale-ia>
+- [The Owner–Renter Income Gap in Utica, NY: 2.28 times](owner-renter-income-gap-utica-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/utica-ny>
+- [The Owner–Renter Income Gap in Val Verde County, TX: 1.55 times](owner-renter-income-gap-val-verde-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/val-verde-county-tx>
+- [The Owner–Renter Income Gap in Valdosta, GA: 2.04 times](owner-renter-income-gap-valdosta-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/valdosta-ga>
+- [The Owner–Renter Income Gap in Valencia County, NM: 1.82 times](owner-renter-income-gap-valencia-county-nm.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/valencia-county-nm>
+- [The Owner–Renter Income Gap in Valley City, ND: 2.62 times](owner-renter-income-gap-valley-city-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/valley-city-nd>
+- [The Owner–Renter Income Gap in Valley County, NE: 1.46 times](owner-renter-income-gap-valley-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/valley-county-ne>
+- [The Owner–Renter Income Gap in Valley Hill, NC: 0.75 times](owner-renter-income-gap-valley-hill-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/valley-hill-nc>
+- [The Owner–Renter Income Gap in Valparaiso, IN: 2.02 times](owner-renter-income-gap-valparaiso-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/valparaiso-in>
+- [The Owner–Renter Income Gap in Van Buren, AR: 1.77 times](owner-renter-income-gap-van-buren-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/van-buren-ar>
+- [The Owner–Renter Income Gap in Van Buren County, AR: 1.98 times](owner-renter-income-gap-van-buren-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/van-buren-county-ar>
+- [The Owner–Renter Income Gap in Van Buren County, IA: 2.25 times](owner-renter-income-gap-van-buren-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/van-buren-county-ia>
+- [The Owner–Renter Income Gap in Van Zandt County, TX: 1.95 times](owner-renter-income-gap-van-zandt-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/van-zandt-county-tx>
+- [The Owner–Renter Income Gap in Vandercook Lake, MI: 1.15 times](owner-renter-income-gap-vandercook-lake-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/vandercook-lake-mi>
+- [The Owner–Renter Income Gap in Ventura County, CA: 1.76 times](owner-renter-income-gap-ventura-county-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ventura-county-ca>
+- [The Owner–Renter Income Gap in Vermilion County, IL: 2.29 times](owner-renter-income-gap-vermilion-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/vermilion-county-il>
+- [The Owner–Renter Income Gap in Vermillion County, IN: 1.95 times](owner-renter-income-gap-vermillion-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/vermillion-county-in>
+- [The Owner–Renter Income Gap in Vernon County, WI: 1.78 times](owner-renter-income-gap-vernon-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/vernon-county-wi>
+- [The Owner–Renter Income Gap in Vestavia Hills, AL: 3.00 times](owner-renter-income-gap-vestavia-hills-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/vestavia-hills-al>
+- [The Owner–Renter Income Gap in Victor, ID: 1.18 times](owner-renter-income-gap-victor-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/victor-id>
+- [The Owner–Renter Income Gap in Vigo County, IN: 2.24 times](owner-renter-income-gap-vigo-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/vigo-county-in>
+- [The Owner–Renter Income Gap in Villa Rica, GA: 1.15 times](owner-renter-income-gap-villa-rica-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/villa-rica-ga>
+- [The Owner–Renter Income Gap in Vineland, NJ: 2.38 times](owner-renter-income-gap-vineland-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/vineland-nj>
+- [The Owner–Renter Income Gap in Vineyard, UT: 2.25 times](owner-renter-income-gap-vineyard-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/vineyard-ut>
+- [The Owner–Renter Income Gap in Vivian, LA: 1.28 times](owner-renter-income-gap-vivian-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/vivian-la>
+- [The Owner–Renter Income Gap in Wabash County, IN: 2.33 times](owner-renter-income-gap-wabash-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wabash-county-in>
+- [The Owner–Renter Income Gap in Wadena County, MN: 2.10 times](owner-renter-income-gap-wadena-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wadena-county-mn>
+- [The Owner–Renter Income Gap in Waggaman, LA: 3.11 times](owner-renter-income-gap-waggaman-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waggaman-la>
+- [The Owner–Renter Income Gap in Wahpeton, ND: 2.01 times](owner-renter-income-gap-wahpeton-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wahpeton-nd>
+- [The Owner–Renter Income Gap in Waianae, HI: 2.62 times](owner-renter-income-gap-waianae-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waianae-hi>
+- [The Owner–Renter Income Gap in Waikele, HI: 1.38 times](owner-renter-income-gap-waikele-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waikele-hi>
+- [The Owner–Renter Income Gap in Wailuku, HI: 2.07 times](owner-renter-income-gap-wailuku-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wailuku-hi>
+- [The Owner–Renter Income Gap in Waimanalo Beach, HI: 2.50 times](owner-renter-income-gap-waimanalo-beach-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waimanalo-beach-hi>
+- [The Owner–Renter Income Gap in Wake Forest, NC: 2.41 times](owner-renter-income-gap-wake-forest-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wake-forest-nc>
+- [The Owner–Renter Income Gap in Walbridge, OH: 0.92 times](owner-renter-income-gap-walbridge-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/walbridge-oh>
+- [The Owner–Renter Income Gap in Waldorf, MD: 1.70 times](owner-renter-income-gap-waldorf-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waldorf-md>
+- [The Owner–Renter Income Gap in Walker, MI: 1.69 times](owner-renter-income-gap-walker-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/walker-mi>
+- [The Owner–Renter Income Gap in Wallace County, KS: 1.40 times](owner-renter-income-gap-wallace-county-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wallace-county-ks>
+- [The Owner–Renter Income Gap in Wallingford Center, CT: 1.74 times](owner-renter-income-gap-wallingford-center-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wallingford-center-ct>
+- [The Owner–Renter Income Gap in Waltham, MA: 1.60 times](owner-renter-income-gap-waltham-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waltham-ma>
+- [The Owner–Renter Income Gap in Walton Park, NY: 0.86 times](owner-renter-income-gap-walton-park-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/walton-park-ny>
+- [The Owner–Renter Income Gap in Walworth County, SD: 2.26 times](owner-renter-income-gap-walworth-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/walworth-county-sd>
+- [The Owner–Renter Income Gap in Wareham Center, MA: 1.39 times](owner-renter-income-gap-wareham-center-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wareham-center-ma>
+- [The Owner–Renter Income Gap in Warren County, GA: 3.18 times](owner-renter-income-gap-warren-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warren-county-ga>
+- [The Owner–Renter Income Gap in Warren County, IA: 2.47 times](owner-renter-income-gap-warren-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warren-county-ia>
+- [The Owner–Renter Income Gap in Warren County, IN: 2.01 times](owner-renter-income-gap-warren-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warren-county-in>
+- [The Owner–Renter Income Gap in Warren County, KY: 2.24 times](owner-renter-income-gap-warren-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warren-county-ky>
+- [The Owner–Renter Income Gap in Warren County, MS: 2.03 times](owner-renter-income-gap-warren-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warren-county-ms>
+- [The Owner–Renter Income Gap in Warren County, NJ: 2.09 times](owner-renter-income-gap-warren-county-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warren-county-nj>
+- [The Owner–Renter Income Gap in Warren County, PA: 1.89 times](owner-renter-income-gap-warren-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warren-county-pa>
+- [The Owner–Renter Income Gap in Warren County, TN: 1.65 times](owner-renter-income-gap-warren-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warren-county-tn>
+- [The Owner–Renter Income Gap in Warrenton, OR: 1.21 times](owner-renter-income-gap-warrenton-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warrenton-or>
+- [The Owner–Renter Income Gap in Warrick County, IN: 1.86 times](owner-renter-income-gap-warrick-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warrick-county-in>
+- [The Owner–Renter Income Gap in Warwick, RI: 2.03 times](owner-renter-income-gap-warwick-ri.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/warwick-ri>
+- [The Owner–Renter Income Gap in Wasatch County, UT: 1.56 times](owner-renter-income-gap-wasatch-county-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wasatch-county-ut>
+- [The Owner–Renter Income Gap in Washington County, FL: 1.73 times](owner-renter-income-gap-washington-county-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-fl>
+- [The Owner–Renter Income Gap in Washington County, IA: 1.96 times](owner-renter-income-gap-washington-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-ia>
+- [The Owner–Renter Income Gap in Washington County, IL: 1.70 times](owner-renter-income-gap-washington-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-il>
+- [The Owner–Renter Income Gap in Washington County, MD: 2.11 times](owner-renter-income-gap-washington-county-md.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-md>
+- [The Owner–Renter Income Gap in Washington County, MS: 1.93 times](owner-renter-income-gap-washington-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-ms>
+- [The Owner–Renter Income Gap in Washington County, NY: 1.90 times](owner-renter-income-gap-washington-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-ny>
+- [The Owner–Renter Income Gap in Washington County, OH: 2.43 times](owner-renter-income-gap-washington-county-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-oh>
+- [The Owner–Renter Income Gap in Washington County, TN: 1.91 times](owner-renter-income-gap-washington-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-tn>
+- [The Owner–Renter Income Gap in Washington County, VA: 1.68 times](owner-renter-income-gap-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-va>
+- [The Owner–Renter Income Gap in Washington County, VT: 1.95 times](owner-renter-income-gap-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-vt>
+- [The Owner–Renter Income Gap in Washington County, WI: 1.90 times](owner-renter-income-gap-washington-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-county-wi>
+- [The Owner–Renter Income Gap in Washington, IA: 2.01 times](owner-renter-income-gap-washington-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-ia>
+- [The Owner–Renter Income Gap in Washington, PA: 1.74 times](owner-renter-income-gap-washington-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-pa>
+- [The Owner–Renter Income Gap in Washington Parish, LA: 2.05 times](owner-renter-income-gap-washington-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-parish-la>
+- [The Owner–Renter Income Gap in Washington Terrace, UT: 1.35 times](owner-renter-income-gap-washington-terrace-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-terrace-ut>
+- [The Owner–Renter Income Gap in Washington, UT: 1.81 times](owner-renter-income-gap-washington-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/washington-ut>
+- [The Owner–Renter Income Gap in Wasilla, AK: 3.26 times](owner-renter-income-gap-wasilla-ak.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wasilla-ak>
+- [The Owner–Renter Income Gap in Waterbury, CT: 2.19 times](owner-renter-income-gap-waterbury-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waterbury-ct>
+- [The Owner–Renter Income Gap in Waterloo, IL: 3.46 times](owner-renter-income-gap-waterloo-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waterloo-il>
+- [The Owner–Renter Income Gap in Waterville, ME: 2.40 times](owner-renter-income-gap-waterville-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waterville-me>
+- [The Owner–Renter Income Gap in Waunakee, WI: 2.44 times](owner-renter-income-gap-waunakee-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waunakee-wi>
+- [The Owner–Renter Income Gap in Wausau, WI: 2.03 times](owner-renter-income-gap-wausau-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wausau-wi>
+- [The Owner–Renter Income Gap in Waushara County, WI: 1.96 times](owner-renter-income-gap-waushara-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waushara-county-wi>
+- [The Owner–Renter Income Gap in Wauwatosa, WI: 2.06 times](owner-renter-income-gap-wauwatosa-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wauwatosa-wi>
+- [The Owner–Renter Income Gap in Waverly, IA: 1.66 times](owner-renter-income-gap-waverly-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waverly-ia>
+- [The Owner–Renter Income Gap in Wayne County, NE: 2.31 times](owner-renter-income-gap-wayne-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wayne-county-ne>
+- [The Owner–Renter Income Gap in Wayne County, PA: 1.83 times](owner-renter-income-gap-wayne-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wayne-county-pa>
+- [The Owner–Renter Income Gap in Waynesboro city, VA: 1.91 times](owner-renter-income-gap-waynesboro-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/waynesboro-city-va>
+- [The Owner–Renter Income Gap in Weaver, AL: 1.02 times](owner-renter-income-gap-weaver-al.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/weaver-al>
+- [The Owner–Renter Income Gap in Weaverville, CA: 0.49 times](owner-renter-income-gap-weaverville-ca.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/weaverville-ca>
+- [The Owner–Renter Income Gap in Weber County, UT: 1.73 times](owner-renter-income-gap-weber-county-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/weber-county-ut>
+- [The Owner–Renter Income Gap in Webster City, IA: 1.64 times](owner-renter-income-gap-webster-city-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/webster-city-ia>
+- [The Owner–Renter Income Gap in Webster County, IA: 2.20 times](owner-renter-income-gap-webster-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/webster-county-ia>
+- [The Owner–Renter Income Gap in Webster County, MO: 1.86 times](owner-renter-income-gap-webster-county-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/webster-county-mo>
+- [The Owner–Renter Income Gap in Webster County, NE: 2.08 times](owner-renter-income-gap-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/webster-county-ne>
+- [The Owner–Renter Income Gap in Webster County, WV: 4.16 times](owner-renter-income-gap-webster-county-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/webster-county-wv>
+- [The Owner–Renter Income Gap in Webster Groves, MO: 2.57 times](owner-renter-income-gap-webster-groves-mo.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/webster-groves-mo>
+- [The Owner–Renter Income Gap in Weirton, WV: 2.16 times](owner-renter-income-gap-weirton-wv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/weirton-wv>
+- [The Owner–Renter Income Gap in Weiser, ID: 1.86 times](owner-renter-income-gap-weiser-id.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/weiser-id>
+- [The Owner–Renter Income Gap in Wellington, CO: 1.45 times](owner-renter-income-gap-wellington-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wellington-co>
+- [The Owner–Renter Income Gap in Wellington, KS: 1.68 times](owner-renter-income-gap-wellington-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wellington-ks>
+- [The Owner–Renter Income Gap in Wells County, IN: 2.02 times](owner-renter-income-gap-wells-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wells-county-in>
+- [The Owner–Renter Income Gap in Wells County, ND: 2.39 times](owner-renter-income-gap-wells-county-nd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wells-county-nd>
+- [The Owner–Renter Income Gap in West Brattleboro, VT: 2.32 times](owner-renter-income-gap-west-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-brattleboro-vt>
+- [The Owner–Renter Income Gap in West Carroll Parish, LA: 1.65 times](owner-renter-income-gap-west-carroll-parish-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-carroll-parish-la>
+- [The Owner–Renter Income Gap in West Columbia, SC: 1.40 times](owner-renter-income-gap-west-columbia-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-columbia-sc>
+- [The Owner–Renter Income Gap in West Des Moines, IA: 2.25 times](owner-renter-income-gap-west-des-moines-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-des-moines-ia>
+- [The Owner–Renter Income Gap in West Haven, CT: 2.08 times](owner-renter-income-gap-west-haven-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-haven-ct>
+- [The Owner–Renter Income Gap in West Jordan, UT: 1.77 times](owner-renter-income-gap-west-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-jordan-ut>
+- [The Owner–Renter Income Gap in West Liberty, IA: 1.25 times](owner-renter-income-gap-west-liberty-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-liberty-ia>
+- [The Owner–Renter Income Gap in West Loch Estate, HI: 1.64 times](owner-renter-income-gap-west-loch-estate-hi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-loch-estate-hi>
+- [The Owner–Renter Income Gap in West Memphis, AR: 1.91 times](owner-renter-income-gap-west-memphis-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-memphis-ar>
+- [The Owner–Renter Income Gap in West Mifflin, PA: 2.39 times](owner-renter-income-gap-west-mifflin-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-mifflin-pa>
+- [The Owner–Renter Income Gap in West Point, NE: 1.88 times](owner-renter-income-gap-west-point-ne.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-point-ne>
+- [The Owner–Renter Income Gap in West Point, UT: 1.54 times](owner-renter-income-gap-west-point-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-point-ut>
+- [The Owner–Renter Income Gap in West Seneca, NY: 2.18 times](owner-renter-income-gap-west-seneca-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-seneca-ny>
+- [The Owner–Renter Income Gap in West Slope, OR: 3.24 times](owner-renter-income-gap-west-slope-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-slope-or>
+- [The Owner–Renter Income Gap in West St. Paul, MN: 2.74 times](owner-renter-income-gap-west-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-st-paul-mn>
+- [The Owner–Renter Income Gap in West Valley City, UT: 1.84 times](owner-renter-income-gap-west-valley-city-ut.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-valley-city-ut>
+- [The Owner–Renter Income Gap in West Wendover, NV: 3.11 times](owner-renter-income-gap-west-wendover-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-wendover-nv>
+- [The Owner–Renter Income Gap in West Yarmouth, MA: 1.38 times](owner-renter-income-gap-west-yarmouth-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/west-yarmouth-ma>
+- [The Owner–Renter Income Gap in Westbrook Center, CT: 3.78 times](owner-renter-income-gap-westbrook-center-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/westbrook-center-ct>
+- [The Owner–Renter Income Gap in Westbrook, ME: 2.18 times](owner-renter-income-gap-westbrook-me.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/westbrook-me>
+- [The Owner–Renter Income Gap in Westchester County, NY: 2.44 times](owner-renter-income-gap-westchester-county-ny.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/westchester-county-ny>
+- [The Owner–Renter Income Gap in Westfield, MA: 2.11 times](owner-renter-income-gap-westfield-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/westfield-ma>
+- [The Owner–Renter Income Gap in Westfield, NJ: 2.30 times](owner-renter-income-gap-westfield-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/westfield-nj>
+- [The Owner–Renter Income Gap in Westland, MI: 1.71 times](owner-renter-income-gap-westland-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/westland-mi>
+- [The Owner–Renter Income Gap in Weston, WI: 1.88 times](owner-renter-income-gap-weston-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/weston-wi>
+- [The Owner–Renter Income Gap in Whatcom County, WA: 2.03 times](owner-renter-income-gap-whatcom-county-wa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/whatcom-county-wa>
+- [The Owner–Renter Income Gap in Wheat Ridge, CO: 2.25 times](owner-renter-income-gap-wheat-ridge-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wheat-ridge-co>
+- [The Owner–Renter Income Gap in Wheatland County, MT: 1.62 times](owner-renter-income-gap-wheatland-county-mt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wheatland-county-mt>
+- [The Owner–Renter Income Gap in Wheeler County, GA: 2.30 times](owner-renter-income-gap-wheeler-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wheeler-county-ga>
+- [The Owner–Renter Income Gap in Wheeler County, TX: 1.43 times](owner-renter-income-gap-wheeler-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wheeler-county-tx>
+- [The Owner–Renter Income Gap in Wheelersburg, OH: 3.59 times](owner-renter-income-gap-wheelersburg-oh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wheelersburg-oh>
+- [The Owner–Renter Income Gap in White City, FL: 4.32 times](owner-renter-income-gap-white-city-fl.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/white-city-fl>
+- [The Owner–Renter Income Gap in White County, AR: 2.08 times](owner-renter-income-gap-white-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/white-county-ar>
+- [The Owner–Renter Income Gap in White County, GA: 1.71 times](owner-renter-income-gap-white-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/white-county-ga>
+- [The Owner–Renter Income Gap in White County, IN: 2.05 times](owner-renter-income-gap-white-county-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/white-county-in>
+- [The Owner–Renter Income Gap in White House, TN: 2.00 times](owner-renter-income-gap-white-house-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/white-house-tn>
+- [The Owner–Renter Income Gap in Whiteland, IN: 0.96 times](owner-renter-income-gap-whiteland-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/whiteland-in>
+- [The Owner–Renter Income Gap in Whitfield County, GA: 1.78 times](owner-renter-income-gap-whitfield-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/whitfield-county-ga>
+- [The Owner–Renter Income Gap in Whitinsville, MA: 3.62 times](owner-renter-income-gap-whitinsville-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/whitinsville-ma>
+- [The Owner–Renter Income Gap in Wichita Falls, TX: 1.90 times](owner-renter-income-gap-wichita-falls-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wichita-falls-tx>
+- [The Owner–Renter Income Gap in Wichita, KS: 2.11 times](owner-renter-income-gap-wichita-ks.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wichita-ks>
+- [The Owner–Renter Income Gap in Wilcox County, GA: 2.41 times](owner-renter-income-gap-wilcox-county-ga.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wilcox-county-ga>
+- [The Owner–Renter Income Gap in Wilder, VT: 1.74 times](owner-renter-income-gap-wilder-vt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wilder-vt>
+- [The Owner–Renter Income Gap in Wilkes-Barre, PA: 1.80 times](owner-renter-income-gap-wilkes-barre-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wilkes-barre-pa>
+- [The Owner–Renter Income Gap in Wilkes County, NC: 1.83 times](owner-renter-income-gap-wilkes-county-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wilkes-county-nc>
+- [The Owner–Renter Income Gap in Willacy County, TX: 2.26 times](owner-renter-income-gap-willacy-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/willacy-county-tx>
+- [The Owner–Renter Income Gap in Williams, AZ: 2.34 times](owner-renter-income-gap-williams-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/williams-az>
+- [The Owner–Renter Income Gap in Williamsburg County, SC: 2.57 times](owner-renter-income-gap-williamsburg-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/williamsburg-county-sc>
+- [The Owner–Renter Income Gap in Williamson, AZ: 2.94 times](owner-renter-income-gap-williamson-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/williamson-az>
+- [The Owner–Renter Income Gap in Williamson County, TN: 1.88 times](owner-renter-income-gap-williamson-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/williamson-county-tn>
+- [The Owner–Renter Income Gap in Willimantic, CT: 2.88 times](owner-renter-income-gap-willimantic-ct.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/willimantic-ct>
+- [The Owner–Renter Income Gap in Wilmington Manor, DE: 2.52 times](owner-renter-income-gap-wilmington-manor-de.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wilmington-manor-de>
+- [The Owner–Renter Income Gap in Wilmington, NC: 2.24 times](owner-renter-income-gap-wilmington-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wilmington-nc>
+- [The Owner–Renter Income Gap in Wilson County, TN: 1.83 times](owner-renter-income-gap-wilson-county-tn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wilson-county-tn>
+- [The Owner–Renter Income Gap in Wilsonville, OR: 1.81 times](owner-renter-income-gap-wilsonville-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wilsonville-or>
+- [The Owner–Renter Income Gap in Winchester city, VA: 1.75 times](owner-renter-income-gap-winchester-city-va.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/winchester-city-va>
+- [The Owner–Renter Income Gap in Winchester, NV: 1.70 times](owner-renter-income-gap-winchester-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/winchester-nv>
+- [The Owner–Renter Income Gap in Wind Gap, PA: 0.90 times](owner-renter-income-gap-wind-gap-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wind-gap-pa>
+- [The Owner–Renter Income Gap in Windsor County, VT: 1.75 times](owner-renter-income-gap-windsor-county-vt.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/windsor-county-vt>
+- [The Owner–Renter Income Gap in Winkler County, TX: 2.29 times](owner-renter-income-gap-winkler-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/winkler-county-tx>
+- [The Owner–Renter Income Gap in Winnebago County, IL: 2.06 times](owner-renter-income-gap-winnebago-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/winnebago-county-il>
+- [The Owner–Renter Income Gap in Winneshiek County, IA: 2.10 times](owner-renter-income-gap-winneshiek-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/winneshiek-county-ia>
+- [The Owner–Renter Income Gap in Winnie, TX: 0.69 times](owner-renter-income-gap-winnie-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/winnie-tx>
+- [The Owner–Renter Income Gap in Winnsboro, LA: 0.69 times](owner-renter-income-gap-winnsboro-la.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/winnsboro-la>
+- [The Owner–Renter Income Gap in Winona Lake, IN: 3.03 times](owner-renter-income-gap-winona-lake-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/winona-lake-in>
+- [The Owner–Renter Income Gap in Winston-Salem, NC: 2.03 times](owner-renter-income-gap-winston-salem-nc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/winston-salem-nc>
+- [The Owner–Renter Income Gap in Wise County, TX: 1.94 times](owner-renter-income-gap-wise-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wise-county-tx>
+- [The Owner–Renter Income Gap in Woburn, MA: 1.89 times](owner-renter-income-gap-woburn-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woburn-ma>
+- [The Owner–Renter Income Gap in Wolfe County, KY: 2.68 times](owner-renter-income-gap-wolfe-county-ky.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wolfe-county-ky>
+- [The Owner–Renter Income Gap in Wolfeboro, NH: 1.93 times](owner-renter-income-gap-wolfeboro-nh.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wolfeboro-nh>
+- [The Owner–Renter Income Gap in Wood County, TX: 2.18 times](owner-renter-income-gap-wood-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wood-county-tx>
+- [The Owner–Renter Income Gap in Wood County, WI: 1.92 times](owner-renter-income-gap-wood-county-wi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wood-county-wi>
+- [The Owner–Renter Income Gap in Wood Village, OR: 1.25 times](owner-renter-income-gap-wood-village-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wood-village-or>
+- [The Owner–Renter Income Gap in Woodburn, OR: 1.20 times](owner-renter-income-gap-woodburn-or.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woodburn-or>
+- [The Owner–Renter Income Gap in Woodbury County, IA: 2.03 times](owner-renter-income-gap-woodbury-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woodbury-county-ia>
+- [The Owner–Renter Income Gap in Woodbury, MN: 1.69 times](owner-renter-income-gap-woodbury-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woodbury-mn>
+- [The Owner–Renter Income Gap in Woodbury, NJ: 4.44 times](owner-renter-income-gap-woodbury-nj.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woodbury-nj>
+- [The Owner–Renter Income Gap in Woodford County, IL: 2.75 times](owner-renter-income-gap-woodford-county-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woodford-county-il>
+- [The Owner–Renter Income Gap in Woodridge, IL: 1.92 times](owner-renter-income-gap-woodridge-il.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woodridge-il>
+- [The Owner–Renter Income Gap in Woodruff County, AR: 2.56 times](owner-renter-income-gap-woodruff-county-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woodruff-county-ar>
+- [The Owner–Renter Income Gap in Woods County, OK: 2.53 times](owner-renter-income-gap-woods-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woods-county-ok>
+- [The Owner–Renter Income Gap in Woodward County, OK: 1.41 times](owner-renter-income-gap-woodward-county-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woodward-county-ok>
+- [The Owner–Renter Income Gap in Woodward, OK: 1.30 times](owner-renter-income-gap-woodward-ok.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woodward-ok>
+- [The Owner–Renter Income Gap in Woonsocket, RI: 2.41 times](owner-renter-income-gap-woonsocket-ri.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/woonsocket-ri>
+- [The Owner–Renter Income Gap in Worcester County, MA: 2.41 times](owner-renter-income-gap-worcester-county-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/worcester-county-ma>
+- [The Owner–Renter Income Gap in Worcester, MA: 2.26 times](owner-renter-income-gap-worcester-ma.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/worcester-ma>
+- [The Owner–Renter Income Gap in Worth County, IA: 1.86 times](owner-renter-income-gap-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/worth-county-ia>
+- [The Owner–Renter Income Gap in Wright County, MN: 1.97 times](owner-renter-income-gap-wright-county-mn.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wright-county-mn>
+- [The Owner–Renter Income Gap in Wynne, AR: 2.09 times](owner-renter-income-gap-wynne-ar.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wynne-ar>
+- [The Owner–Renter Income Gap in Wyoming County, PA: 1.70 times](owner-renter-income-gap-wyoming-county-pa.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/wyoming-county-pa>
+- [The Owner–Renter Income Gap in Yalobusha County, MS: 2.02 times](owner-renter-income-gap-yalobusha-county-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/yalobusha-county-ms>
+- [The Owner–Renter Income Gap in Yankton County, SD: 2.30 times](owner-renter-income-gap-yankton-county-sd.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/yankton-county-sd>
+- [The Owner–Renter Income Gap in Yazoo City, MS: 2.29 times](owner-renter-income-gap-yazoo-city-ms.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/yazoo-city-ms>
+- [The Owner–Renter Income Gap in Yerington, NV: 1.67 times](owner-renter-income-gap-yerington-nv.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/yerington-nv>
+- [The Owner–Renter Income Gap in Yoakum County, TX: 1.46 times](owner-renter-income-gap-yoakum-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/yoakum-county-tx>
+- [The Owner–Renter Income Gap in York County, SC: 1.95 times](owner-renter-income-gap-york-county-sc.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/york-county-sc>
+- [The Owner–Renter Income Gap in Ypsilanti, MI: 2.10 times](owner-renter-income-gap-ypsilanti-mi.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/ypsilanti-mi>
+- [The Owner–Renter Income Gap in Yuma, AZ: 1.62 times](owner-renter-income-gap-yuma-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/yuma-az>
+- [The Owner–Renter Income Gap in Yuma County, AZ: 1.57 times](owner-renter-income-gap-yuma-county-az.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/yuma-county-az>
+- [The Owner–Renter Income Gap in Yuma County, CO: 1.98 times](owner-renter-income-gap-yuma-county-co.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/yuma-county-co>
+- [The Owner–Renter Income Gap in Zapata County, TX: 2.47 times](owner-renter-income-gap-zapata-county-tx.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/zapata-county-tx>
+- [The Owner–Renter Income Gap in Zionsville, IN: 2.41 times](owner-renter-income-gap-zionsville-in.md) — source: <https://www.aptologia.com/us/studies/owner-renter-income-gap/zionsville-in>
+- [People Without Health Insurance in ZIP Code 01040 (Holyoke, MA)](people-without-health-insurance-01040.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01040>
+- [People Without Health Insurance in ZIP Code 01420 (Fitchburg, MA)](people-without-health-insurance-01420.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01420>
+- [People Without Health Insurance in ZIP Code 01545 (Shrewsbury, MA)](people-without-health-insurance-01545.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01545>
+- [People Without Health Insurance in ZIP Code 01702 (Framingham, MA)](people-without-health-insurance-01702.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01702>
+- [People Without Health Insurance in ZIP Code 01810 (Andover, MA)](people-without-health-insurance-01810.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01810>
+- [People Without Health Insurance in ZIP Code 01821 (Billerica, MA)](people-without-health-insurance-01821.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01821>
+- [People Without Health Insurance in ZIP Code 01843 (Lawrence, MA)](people-without-health-insurance-01843.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01843>
+- [People Without Health Insurance in ZIP Code 01844 (Methuen, MA)](people-without-health-insurance-01844.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01844>
+- [People Without Health Insurance in ZIP Code 01851 (Lowell, MA)](people-without-health-insurance-01851.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01851>
+- [People Without Health Insurance in ZIP Code 01854 (Lowell, MA)](people-without-health-insurance-01854.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01854>
+- [People Without Health Insurance in ZIP Code 01915 (Beverly, MA)](people-without-health-insurance-01915.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01915>
+- [People Without Health Insurance in ZIP Code 01970 (Salem, MA)](people-without-health-insurance-01970.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/01970>
+- [People Without Health Insurance in ZIP Code 02119 (Roxbury, MA)](people-without-health-insurance-02119.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02119>
+- [People Without Health Insurance in ZIP Code 02128 (Boston, MA)](people-without-health-insurance-02128.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02128>
+- [People Without Health Insurance in ZIP Code 02138 (Cambridge, MA)](people-without-health-insurance-02138.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02138>
+- [People Without Health Insurance in ZIP Code 02139 (Cambridge, MA)](people-without-health-insurance-02139.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02139>
+- [People Without Health Insurance in ZIP Code 02150 (Chelsea, MA)](people-without-health-insurance-02150.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02150>
+- [People Without Health Insurance in ZIP Code 02184 (Braintree, MA)](people-without-health-insurance-02184.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02184>
+- [People Without Health Insurance in ZIP Code 02360 (Plymouth, MA)](people-without-health-insurance-02360.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02360>
+- [People Without Health Insurance in ZIP Code 02446 (Brookline, MA)](people-without-health-insurance-02446.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02446>
+- [People Without Health Insurance in ZIP Code 02478 (Belmont, MA)](people-without-health-insurance-02478.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02478>
+- [People Without Health Insurance in ZIP Code 02807 (Block Island, RI)](people-without-health-insurance-02807.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02807>
+- [People Without Health Insurance in ZIP Code 02809 (Bristol, RI)](people-without-health-insurance-02809.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02809>
+- [People Without Health Insurance in ZIP Code 02813 (Charlestown, RI)](people-without-health-insurance-02813.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02813>
+- [People Without Health Insurance in ZIP Code 02818 (East Greenwich, RI)](people-without-health-insurance-02818.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02818>
+- [People Without Health Insurance in ZIP Code 02827 (Greene, RI)](people-without-health-insurance-02827.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02827>
+- [People Without Health Insurance in ZIP Code 02830 (Harrisville, RI)](people-without-health-insurance-02830.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02830>
+- [People Without Health Insurance in ZIP Code 02831 (Hope, RI)](people-without-health-insurance-02831.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02831>
+- [People Without Health Insurance in ZIP Code 02838 (Manville, RI)](people-without-health-insurance-02838.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02838>
+- [People Without Health Insurance in ZIP Code 02840 (Newport, RI)](people-without-health-insurance-02840.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02840>
+- [People Without Health Insurance in ZIP Code 02852 (North Kingstown, RI)](people-without-health-insurance-02852.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02852>
+- [People Without Health Insurance in ZIP Code 02863 (Central Falls, RI)](people-without-health-insurance-02863.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02863>
+- [People Without Health Insurance in ZIP Code 02878 (Tiverton, RI)](people-without-health-insurance-02878.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02878>
+- [People Without Health Insurance in ZIP Code 02886 (Warwick, RI)](people-without-health-insurance-02886.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02886>
+- [People Without Health Insurance in ZIP Code 02892 (West Kingston, RI)](people-without-health-insurance-02892.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02892>
+- [People Without Health Insurance in ZIP Code 02894 (Wood River Junction, RI)](people-without-health-insurance-02894.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02894>
+- [People Without Health Insurance in ZIP Code 02896 (North Smithfield, RI)](people-without-health-insurance-02896.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02896>
+- [People Without Health Insurance in ZIP Code 02898 (Wyoming, RI)](people-without-health-insurance-02898.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02898>
+- [People Without Health Insurance in ZIP Code 02903 (Providence, RI)](people-without-health-insurance-02903.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02903>
+- [People Without Health Insurance in ZIP Code 02905 (Providence, RI)](people-without-health-insurance-02905.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02905>
+- [People Without Health Insurance in ZIP Code 02906 (Providence, RI)](people-without-health-insurance-02906.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02906>
+- [People Without Health Insurance in ZIP Code 02908 (Providence, RI)](people-without-health-insurance-02908.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02908>
+- [People Without Health Insurance in ZIP Code 02910 (Cranston, RI)](people-without-health-insurance-02910.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02910>
+- [People Without Health Insurance in ZIP Code 02916 (Rumford, RI)](people-without-health-insurance-02916.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02916>
+- [People Without Health Insurance in ZIP Code 02919 (Johnston, RI)](people-without-health-insurance-02919.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/02919>
+- [People Without Health Insurance in ZIP Code 03038 (Derry, NH)](people-without-health-insurance-03038.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03038>
+- [People Without Health Insurance in ZIP Code 03042 (Epping, NH)](people-without-health-insurance-03042.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03042>
+- [People Without Health Insurance in ZIP Code 03051 (Hudson, NH)](people-without-health-insurance-03051.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03051>
+- [People Without Health Insurance in ZIP Code 03052 (Litchfield, NH)](people-without-health-insurance-03052.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03052>
+- [People Without Health Insurance in ZIP Code 03053 (Londonderry, NH)](people-without-health-insurance-03053.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03053>
+- [People Without Health Insurance in ZIP Code 03062 (Nashua, NH)](people-without-health-insurance-03062.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03062>
+- [People Without Health Insurance in ZIP Code 03063 (Nashua, NH)](people-without-health-insurance-03063.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03063>
+- [People Without Health Insurance in ZIP Code 03070 (New Boston, NH)](people-without-health-insurance-03070.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03070>
+- [People Without Health Insurance in ZIP Code 03076 (Pelham, NH)](people-without-health-insurance-03076.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03076>
+- [People Without Health Insurance in ZIP Code 03079 (Salem, NH)](people-without-health-insurance-03079.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03079>
+- [People Without Health Insurance in ZIP Code 03103 (Manchester, NH)](people-without-health-insurance-03103.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03103>
+- [People Without Health Insurance in ZIP Code 03244 (Hillsborough, NH)](people-without-health-insurance-03244.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03244>
+- [People Without Health Insurance in ZIP Code 03254 (Moultonborough, NH)](people-without-health-insurance-03254.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03254>
+- [People Without Health Insurance in ZIP Code 03264 (Plymouth, NH)](people-without-health-insurance-03264.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03264>
+- [People Without Health Insurance in ZIP Code 03275 (Suncook, NH)](people-without-health-insurance-03275.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03275>
+- [People Without Health Insurance in ZIP Code 03281 (Weare, NH)](people-without-health-insurance-03281.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03281>
+- [People Without Health Insurance in ZIP Code 03458 (Peterborough, NH)](people-without-health-insurance-03458.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03458>
+- [People Without Health Insurance in ZIP Code 03461 (Rindge, NH)](people-without-health-insurance-03461.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03461>
+- [People Without Health Insurance in ZIP Code 03570 (Berlin, NH)](people-without-health-insurance-03570.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03570>
+- [People Without Health Insurance in ZIP Code 03603 (Charlestown, NH)](people-without-health-insurance-03603.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03603>
+- [People Without Health Insurance in ZIP Code 03743 (Claremont, NH)](people-without-health-insurance-03743.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03743>
+- [People Without Health Insurance in ZIP Code 03766 (Lebanon, NH)](people-without-health-insurance-03766.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03766>
+- [People Without Health Insurance in ZIP Code 03801 (Portsmouth, NH)](people-without-health-insurance-03801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03801>
+- [People Without Health Insurance in ZIP Code 03811 (Atkinson, NH)](people-without-health-insurance-03811.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03811>
+- [People Without Health Insurance in ZIP Code 03820 (Dover, NH)](people-without-health-insurance-03820.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03820>
+- [People Without Health Insurance in ZIP Code 03841 (Hampstead, NH)](people-without-health-insurance-03841.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03841>
+- [People Without Health Insurance in ZIP Code 03873 (Sandown, NH)](people-without-health-insurance-03873.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03873>
+- [People Without Health Insurance in ZIP Code 03874 (Seabrook, NH)](people-without-health-insurance-03874.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/03874>
+- [People Without Health Insurance in ZIP Code 04009 (Bridgton, ME)](people-without-health-insurance-04009.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04009>
+- [People Without Health Insurance in ZIP Code 04011 (Brunswick, ME)](people-without-health-insurance-04011.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04011>
+- [People Without Health Insurance in ZIP Code 04021 (Cumberland Center, ME)](people-without-health-insurance-04021.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04021>
+- [People Without Health Insurance in ZIP Code 04027 (Lebanon, ME)](people-without-health-insurance-04027.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04027>
+- [People Without Health Insurance in ZIP Code 04038 (Gorham, ME)](people-without-health-insurance-04038.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04038>
+- [People Without Health Insurance in ZIP Code 04073 (Sanford, ME)](people-without-health-insurance-04073.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04073>
+- [People Without Health Insurance in ZIP Code 04083 (Springvale, ME)](people-without-health-insurance-04083.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04083>
+- [People Without Health Insurance in ZIP Code 04084 (Standish, ME)](people-without-health-insurance-04084.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04084>
+- [People Without Health Insurance in ZIP Code 04086 (Topsham, ME)](people-without-health-insurance-04086.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04086>
+- [People Without Health Insurance in ZIP Code 04093 (Buxton, ME)](people-without-health-insurance-04093.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04093>
+- [People Without Health Insurance in ZIP Code 04101 (Portland, ME)](people-without-health-insurance-04101.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04101>
+- [People Without Health Insurance in ZIP Code 04105 (Falmouth, ME)](people-without-health-insurance-04105.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04105>
+- [People Without Health Insurance in ZIP Code 04107 (Cape Elizabeth, ME)](people-without-health-insurance-04107.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04107>
+- [People Without Health Insurance in ZIP Code 04274 (Poland, ME)](people-without-health-insurance-04274.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04274>
+- [People Without Health Insurance in ZIP Code 04276 (Rumford, ME)](people-without-health-insurance-04276.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04276>
+- [People Without Health Insurance in ZIP Code 04281 (South Paris, ME)](people-without-health-insurance-04281.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04281>
+- [People Without Health Insurance in ZIP Code 04345 (Gardiner, ME)](people-without-health-insurance-04345.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04345>
+- [People Without Health Insurance in ZIP Code 04429 (Holden, ME)](people-without-health-insurance-04429.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04429>
+- [People Without Health Insurance in ZIP Code 04530 (Bath, ME)](people-without-health-insurance-04530.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04530>
+- [People Without Health Insurance in ZIP Code 04769 (Presque Isle, ME)](people-without-health-insurance-04769.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04769>
+- [People Without Health Insurance in ZIP Code 04901 (Waterville, ME)](people-without-health-insurance-04901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04901>
+- [People Without Health Insurance in ZIP Code 04938 (Farmington, ME)](people-without-health-insurance-04938.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04938>
+- [People Without Health Insurance in ZIP Code 04950 (Madison, ME)](people-without-health-insurance-04950.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04950>
+- [People Without Health Insurance in ZIP Code 04976 (Skowhegan, ME)](people-without-health-insurance-04976.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/04976>
+- [People Without Health Insurance in ZIP Code 05001 (White River Junction, VT)](people-without-health-insurance-05001.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05001>
+- [People Without Health Insurance in ZIP Code 05033 (Bradford, VT)](people-without-health-insurance-05033.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05033>
+- [People Without Health Insurance in ZIP Code 05048 (Hartland, VT)](people-without-health-insurance-05048.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05048>
+- [People Without Health Insurance in ZIP Code 05060 (Randolph, VT)](people-without-health-insurance-05060.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05060>
+- [People Without Health Insurance in ZIP Code 05068 (South Royalton, VT)](people-without-health-insurance-05068.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05068>
+- [People Without Health Insurance in ZIP Code 05101 (Bellows Falls, VT)](people-without-health-insurance-05101.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05101>
+- [People Without Health Insurance in ZIP Code 05143 (Chester, VT)](people-without-health-insurance-05143.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05143>
+- [People Without Health Insurance in ZIP Code 05149 (Ludlow, VT)](people-without-health-insurance-05149.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05149>
+- [People Without Health Insurance in ZIP Code 05401 (Burlington, VT)](people-without-health-insurance-05401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05401>
+- [People Without Health Insurance in ZIP Code 05405 (Burlington, VT)](people-without-health-insurance-05405.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05405>
+- [People Without Health Insurance in ZIP Code 05461 (Hinesburg, VT)](people-without-health-insurance-05461.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05461>
+- [People Without Health Insurance in ZIP Code 05482 (Shelburne, VT)](people-without-health-insurance-05482.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05482>
+- [People Without Health Insurance in ZIP Code 05489 (Underhill, VT)](people-without-health-insurance-05489.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05489>
+- [People Without Health Insurance in ZIP Code 05491 (Vergennes, VT)](people-without-health-insurance-05491.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05491>
+- [People Without Health Insurance in ZIP Code 05655 (Hyde Park, VT)](people-without-health-insurance-05655.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05655>
+- [People Without Health Insurance in ZIP Code 05673 (Waitsfield, VT)](people-without-health-insurance-05673.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05673>
+- [People Without Health Insurance in ZIP Code 05679 (Williamstown, VT)](people-without-health-insurance-05679.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05679>
+- [People Without Health Insurance in ZIP Code 05701 (Rutland, VT)](people-without-health-insurance-05701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05701>
+- [People Without Health Insurance in ZIP Code 05763 (Pittsford, VT)](people-without-health-insurance-05763.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05763>
+- [People Without Health Insurance in ZIP Code 05819 (Saint Johnsbury, VT)](people-without-health-insurance-05819.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05819>
+- [People Without Health Insurance in ZIP Code 05828 (Danville, VT)](people-without-health-insurance-05828.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05828>
+- [People Without Health Insurance in ZIP Code 05843 (Hardwick, VT)](people-without-health-insurance-05843.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05843>
+- [People Without Health Insurance in ZIP Code 05859 (North Troy, VT)](people-without-health-insurance-05859.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/05859>
+- [People Without Health Insurance in ZIP Code 06051 (New Britain, CT)](people-without-health-insurance-06051.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06051>
+- [People Without Health Insurance in ZIP Code 06062 (Plainville, CT)](people-without-health-insurance-06062.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06062>
+- [People Without Health Insurance in ZIP Code 06067 (Rocky Hill, CT)](people-without-health-insurance-06067.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06067>
+- [People Without Health Insurance in ZIP Code 06074 (South Windsor, CT)](people-without-health-insurance-06074.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06074>
+- [People Without Health Insurance in ZIP Code 06095 (Windsor, CT)](people-without-health-insurance-06095.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06095>
+- [People Without Health Insurance in ZIP Code 06105 (Hartford, CT)](people-without-health-insurance-06105.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06105>
+- [People Without Health Insurance in ZIP Code 06108 (East Hartford, CT)](people-without-health-insurance-06108.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06108>
+- [People Without Health Insurance in ZIP Code 06437 (Guilford, CT)](people-without-health-insurance-06437.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06437>
+- [People Without Health Insurance in ZIP Code 06460 (Milford, CT)](people-without-health-insurance-06460.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06460>
+- [People Without Health Insurance in ZIP Code 06468 (Monroe, CT)](people-without-health-insurance-06468.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06468>
+- [People Without Health Insurance in ZIP Code 06484 (Shelton, CT)](people-without-health-insurance-06484.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06484>
+- [People Without Health Insurance in ZIP Code 06511 (New Haven, CT)](people-without-health-insurance-06511.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06511>
+- [People Without Health Insurance in ZIP Code 06513 (New Haven, CT)](people-without-health-insurance-06513.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06513>
+- [People Without Health Insurance in ZIP Code 06604 (Bridgeport, CT)](people-without-health-insurance-06604.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06604>
+- [People Without Health Insurance in ZIP Code 06605 (Bridgeport, CT)](people-without-health-insurance-06605.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06605>
+- [People Without Health Insurance in ZIP Code 06606 (Bridgeport, CT)](people-without-health-insurance-06606.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06606>
+- [People Without Health Insurance in ZIP Code 06705 (Waterbury, CT)](people-without-health-insurance-06705.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06705>
+- [People Without Health Insurance in ZIP Code 06770 (Naugatuck, CT)](people-without-health-insurance-06770.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06770>
+- [People Without Health Insurance in ZIP Code 06776 (New Milford, CT)](people-without-health-insurance-06776.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06776>
+- [People Without Health Insurance in ZIP Code 06801 (Bethel, CT)](people-without-health-insurance-06801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06801>
+- [People Without Health Insurance in ZIP Code 06811 (Danbury, CT)](people-without-health-insurance-06811.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06811>
+- [People Without Health Insurance in ZIP Code 06850 (Norwalk, CT)](people-without-health-insurance-06850.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06850>
+- [People Without Health Insurance in ZIP Code 06905 (Stamford, CT)](people-without-health-insurance-06905.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/06905>
+- [People Without Health Insurance in ZIP Code 07055 (Passaic, NJ)](people-without-health-insurance-07055.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07055>
+- [People Without Health Insurance in ZIP Code 07104 (Newark, NJ)](people-without-health-insurance-07104.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07104>
+- [People Without Health Insurance in ZIP Code 07105 (Newark, NJ)](people-without-health-insurance-07105.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07105>
+- [People Without Health Insurance in ZIP Code 07202 (Elizabeth, NJ)](people-without-health-insurance-07202.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07202>
+- [People Without Health Insurance in ZIP Code 07470 (Wayne, NJ)](people-without-health-insurance-07470.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07470>
+- [People Without Health Insurance in ZIP Code 07712 (Asbury Park, NJ)](people-without-health-insurance-07712.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07712>
+- [People Without Health Insurance in ZIP Code 07726 (Englishtown, NJ)](people-without-health-insurance-07726.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07726>
+- [People Without Health Insurance in ZIP Code 07728 (Freehold, NJ)](people-without-health-insurance-07728.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07728>
+- [People Without Health Insurance in ZIP Code 07747 (Matawan, NJ)](people-without-health-insurance-07747.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/07747>
+- [People Without Health Insurance in ZIP Code 08054 (Mount Laurel, NJ)](people-without-health-insurance-08054.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08054>
+- [People Without Health Insurance in ZIP Code 08360 (Vineland, NJ)](people-without-health-insurance-08360.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08360>
+- [People Without Health Insurance in ZIP Code 08618 (Trenton, NJ)](people-without-health-insurance-08618.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08618>
+- [People Without Health Insurance in ZIP Code 08701 (Lakewood, NJ)](people-without-health-insurance-08701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08701>
+- [People Without Health Insurance in ZIP Code 08723 (Brick, NJ)](people-without-health-insurance-08723.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08723>
+- [People Without Health Insurance in ZIP Code 08724 (Brick, NJ)](people-without-health-insurance-08724.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08724>
+- [People Without Health Insurance in ZIP Code 08759 (Manchester Township, NJ)](people-without-health-insurance-08759.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08759>
+- [People Without Health Insurance in ZIP Code 08816 (East Brunswick, NJ)](people-without-health-insurance-08816.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08816>
+- [People Without Health Insurance in ZIP Code 08820 (Edison, NJ)](people-without-health-insurance-08820.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08820>
+- [People Without Health Insurance in ZIP Code 08822 (Flemington, NJ)](people-without-health-insurance-08822.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08822>
+- [People Without Health Insurance in ZIP Code 08844 (Hillsborough, NJ)](people-without-health-insurance-08844.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/08844>
+- [People Without Health Insurance in ZIP Code 10002 (New York, NY)](people-without-health-insurance-10002.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10002>
+- [People Without Health Insurance in ZIP Code 10033 (New York, NY)](people-without-health-insurance-10033.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10033>
+- [People Without Health Insurance in ZIP Code 10128 (New York, NY)](people-without-health-insurance-10128.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10128>
+- [People Without Health Insurance in ZIP Code 10456 (Bronx, NY)](people-without-health-insurance-10456.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10456>
+- [People Without Health Insurance in ZIP Code 10462 (Bronx, NY)](people-without-health-insurance-10462.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10462>
+- [People Without Health Insurance in ZIP Code 10469 (Bronx, NY)](people-without-health-insurance-10469.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10469>
+- [People Without Health Insurance in ZIP Code 10472 (Bronx, NY)](people-without-health-insurance-10472.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10472>
+- [People Without Health Insurance in ZIP Code 10701 (Yonkers, NY)](people-without-health-insurance-10701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/10701>
+- [People Without Health Insurance in ZIP Code 11201 (Brooklyn, NY)](people-without-health-insurance-11201.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11201>
+- [People Without Health Insurance in ZIP Code 11203 (Brooklyn, NY)](people-without-health-insurance-11203.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11203>
+- [People Without Health Insurance in ZIP Code 11204 (Brooklyn, NY)](people-without-health-insurance-11204.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11204>
+- [People Without Health Insurance in ZIP Code 11207 (Brooklyn, NY)](people-without-health-insurance-11207.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11207>
+- [People Without Health Insurance in ZIP Code 11208 (Brooklyn, NY)](people-without-health-insurance-11208.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11208>
+- [People Without Health Insurance in ZIP Code 11210 (Brooklyn, NY)](people-without-health-insurance-11210.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11210>
+- [People Without Health Insurance in ZIP Code 11212 (Brooklyn, NY)](people-without-health-insurance-11212.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11212>
+- [People Without Health Insurance in ZIP Code 11214 (Brooklyn, NY)](people-without-health-insurance-11214.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11214>
+- [People Without Health Insurance in ZIP Code 11221 (Brooklyn, NY)](people-without-health-insurance-11221.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11221>
+- [People Without Health Insurance in ZIP Code 11225 (Brooklyn, NY)](people-without-health-insurance-11225.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11225>
+- [People Without Health Insurance in ZIP Code 11236 (Brooklyn, NY)](people-without-health-insurance-11236.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11236>
+- [People Without Health Insurance in ZIP Code 11238 (Brooklyn, NY)](people-without-health-insurance-11238.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11238>
+- [People Without Health Insurance in ZIP Code 11372 (Jackson Heights, NY)](people-without-health-insurance-11372.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11372>
+- [People Without Health Insurance in ZIP Code 11434 (Jamaica, NY)](people-without-health-insurance-11434.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11434>
+- [People Without Health Insurance in ZIP Code 11758 (Massapequa, NY)](people-without-health-insurance-11758.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/11758>
+- [People Without Health Insurance in ZIP Code 15068 (New Kensington, PA)](people-without-health-insurance-15068.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/15068>
+- [People Without Health Insurance in ZIP Code 15108 (Coraopolis, PA)](people-without-health-insurance-15108.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/15108>
+- [People Without Health Insurance in ZIP Code 15642 (Irwin, PA)](people-without-health-insurance-15642.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/15642>
+- [People Without Health Insurance in ZIP Code 17522 (Ephrata, PA)](people-without-health-insurance-17522.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17522>
+- [People Without Health Insurance in ZIP Code 17601 (Lancaster, PA)](people-without-health-insurance-17601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17601>
+- [People Without Health Insurance in ZIP Code 17602 (Lancaster, PA)](people-without-health-insurance-17602.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17602>
+- [People Without Health Insurance in ZIP Code 17701 (Williamsport, PA)](people-without-health-insurance-17701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/17701>
+- [People Without Health Insurance in ZIP Code 18102 (Allentown, PA)](people-without-health-insurance-18102.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/18102>
+- [People Without Health Insurance in ZIP Code 18702 (Wilkes Barre, PA)](people-without-health-insurance-18702.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/18702>
+- [People Without Health Insurance in ZIP Code 18966 (Southampton, PA)](people-without-health-insurance-18966.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/18966>
+- [People Without Health Insurance in ZIP Code 19013 (Chester, PA)](people-without-health-insurance-19013.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19013>
+- [People Without Health Insurance in ZIP Code 19020 (Bensalem, PA)](people-without-health-insurance-19020.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19020>
+- [People Without Health Insurance in ZIP Code 19115 (Philadelphia, PA)](people-without-health-insurance-19115.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19115>
+- [People Without Health Insurance in ZIP Code 19116 (Philadelphia, PA)](people-without-health-insurance-19116.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19116>
+- [People Without Health Insurance in ZIP Code 19134 (Philadelphia, PA)](people-without-health-insurance-19134.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19134>
+- [People Without Health Insurance in ZIP Code 19146 (Philadelphia, PA)](people-without-health-insurance-19146.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19146>
+- [People Without Health Insurance in ZIP Code 19148 (Philadelphia, PA)](people-without-health-insurance-19148.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19148>
+- [People Without Health Insurance in ZIP Code 19149 (Philadelphia, PA)](people-without-health-insurance-19149.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19149>
+- [People Without Health Insurance in ZIP Code 19446 (Lansdale, PA)](people-without-health-insurance-19446.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19446>
+- [People Without Health Insurance in ZIP Code 19601 (Reading, PA)](people-without-health-insurance-19601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19601>
+- [People Without Health Insurance in ZIP Code 19702 (Newark, DE)](people-without-health-insurance-19702.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19702>
+- [People Without Health Insurance in ZIP Code 19707 (Hockessin, DE)](people-without-health-insurance-19707.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19707>
+- [People Without Health Insurance in ZIP Code 19709 (Middletown, DE)](people-without-health-insurance-19709.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19709>
+- [People Without Health Insurance in ZIP Code 19731 (Port Penn, DE)](people-without-health-insurance-19731.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19731>
+- [People Without Health Insurance in ZIP Code 19807 (Wilmington, DE)](people-without-health-insurance-19807.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19807>
+- [People Without Health Insurance in ZIP Code 19808 (Wilmington, DE)](people-without-health-insurance-19808.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19808>
+- [People Without Health Insurance in ZIP Code 19933 (Bridgeville, DE)](people-without-health-insurance-19933.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19933>
+- [People Without Health Insurance in ZIP Code 19943 (Felton, DE)](people-without-health-insurance-19943.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19943>
+- [People Without Health Insurance in ZIP Code 19945 (Frankford, DE)](people-without-health-insurance-19945.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19945>
+- [People Without Health Insurance in ZIP Code 19946 (Frederica, DE)](people-without-health-insurance-19946.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19946>
+- [People Without Health Insurance in ZIP Code 19954 (Houston, DE)](people-without-health-insurance-19954.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19954>
+- [People Without Health Insurance in ZIP Code 19960 (Lincoln, DE)](people-without-health-insurance-19960.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19960>
+- [People Without Health Insurance in ZIP Code 19964 (Marydel, DE)](people-without-health-insurance-19964.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19964>
+- [People Without Health Insurance in ZIP Code 19967 (Millville, DE)](people-without-health-insurance-19967.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19967>
+- [People Without Health Insurance in ZIP Code 19973 (Seaford, DE)](people-without-health-insurance-19973.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/19973>
+- [People Without Health Insurance in ZIP Code 20007 (Washington, DC)](people-without-health-insurance-20007.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20007>
+- [People Without Health Insurance in ZIP Code 20015 (Washington, DC)](people-without-health-insurance-20015.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20015>
+- [People Without Health Insurance in ZIP Code 20016 (Washington, DC)](people-without-health-insurance-20016.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20016>
+- [People Without Health Insurance in ZIP Code 20018 (Washington, DC)](people-without-health-insurance-20018.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20018>
+- [People Without Health Insurance in ZIP Code 20057 (Washington, DC)](people-without-health-insurance-20057.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20057>
+- [People Without Health Insurance in ZIP Code 20059 (Washington, DC)](people-without-health-insurance-20059.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20059>
+- [People Without Health Insurance in ZIP Code 20105 (Aldie, VA)](people-without-health-insurance-20105.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20105>
+- [People Without Health Insurance in ZIP Code 20120 (Centreville, VA)](people-without-health-insurance-20120.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20120>
+- [People Without Health Insurance in ZIP Code 20152 (Chantilly, VA)](people-without-health-insurance-20152.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20152>
+- [People Without Health Insurance in ZIP Code 20165 (Sterling, VA)](people-without-health-insurance-20165.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20165>
+- [People Without Health Insurance in ZIP Code 20170 (Herndon, VA)](people-without-health-insurance-20170.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20170>
+- [People Without Health Insurance in ZIP Code 20171 (Herndon, VA)](people-without-health-insurance-20171.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20171>
+- [People Without Health Insurance in ZIP Code 20603 (Waldorf, MD)](people-without-health-insurance-20603.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20603>
+- [People Without Health Insurance in ZIP Code 20721 (Bowie, MD)](people-without-health-insurance-20721.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20721>
+- [People Without Health Insurance in ZIP Code 20740 (College Park, MD)](people-without-health-insurance-20740.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20740>
+- [People Without Health Insurance in ZIP Code 20743 (Capitol Heights, MD)](people-without-health-insurance-20743.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20743>
+- [People Without Health Insurance in ZIP Code 20814 (Bethesda, MD)](people-without-health-insurance-20814.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20814>
+- [People Without Health Insurance in ZIP Code 20874 (Germantown, MD)](people-without-health-insurance-20874.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20874>
+- [People Without Health Insurance in ZIP Code 20877 (Gaithersburg, MD)](people-without-health-insurance-20877.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20877>
+- [People Without Health Insurance in ZIP Code 20878 (Gaithersburg, MD)](people-without-health-insurance-20878.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20878>
+- [People Without Health Insurance in ZIP Code 20901 (Silver Spring, MD)](people-without-health-insurance-20901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20901>
+- [People Without Health Insurance in ZIP Code 20910 (Silver Spring, MD)](people-without-health-insurance-20910.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/20910>
+- [People Without Health Insurance in ZIP Code 21009 (Abingdon, MD)](people-without-health-insurance-21009.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21009>
+- [People Without Health Insurance in ZIP Code 21042 (Ellicott City, MD)](people-without-health-insurance-21042.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21042>
+- [People Without Health Insurance in ZIP Code 21093 (Lutherville Timonium, MD)](people-without-health-insurance-21093.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21093>
+- [People Without Health Insurance in ZIP Code 21113 (Odenton, MD)](people-without-health-insurance-21113.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21113>
+- [People Without Health Insurance in ZIP Code 21212 (Baltimore, MD)](people-without-health-insurance-21212.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21212>
+- [People Without Health Insurance in ZIP Code 21218 (Baltimore, MD)](people-without-health-insurance-21218.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21218>
+- [People Without Health Insurance in ZIP Code 21220 (Middle River, MD)](people-without-health-insurance-21220.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21220>
+- [People Without Health Insurance in ZIP Code 21236 (Nottingham, MD)](people-without-health-insurance-21236.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21236>
+- [People Without Health Insurance in ZIP Code 21502 (Cumberland, MD)](people-without-health-insurance-21502.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21502>
+- [People Without Health Insurance in ZIP Code 21701 (Frederick, MD)](people-without-health-insurance-21701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21701>
+- [People Without Health Insurance in ZIP Code 21703 (Frederick, MD)](people-without-health-insurance-21703.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21703>
+- [People Without Health Insurance in ZIP Code 21771 (Mount Airy, MD)](people-without-health-insurance-21771.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21771>
+- [People Without Health Insurance in ZIP Code 21804 (Salisbury, MD)](people-without-health-insurance-21804.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21804>
+- [People Without Health Insurance in ZIP Code 21921 (Elkton, MD)](people-without-health-insurance-21921.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/21921>
+- [People Without Health Insurance in ZIP Code 22201 (Arlington, VA)](people-without-health-insurance-22201.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22201>
+- [People Without Health Insurance in ZIP Code 22304 (Alexandria, VA)](people-without-health-insurance-22304.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22304>
+- [People Without Health Insurance in ZIP Code 22407 (Fredericksburg, VA)](people-without-health-insurance-22407.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22407>
+- [People Without Health Insurance in ZIP Code 22901 (Charlottesville, VA)](people-without-health-insurance-22901.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22901>
+- [People Without Health Insurance in ZIP Code 22903 (Charlottesville, VA)](people-without-health-insurance-22903.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/22903>
+- [People Without Health Insurance in ZIP Code 23220 (Richmond, VA)](people-without-health-insurance-23220.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23220>
+- [People Without Health Insurance in ZIP Code 23224 (Richmond, VA)](people-without-health-insurance-23224.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23224>
+- [People Without Health Insurance in ZIP Code 23231 (Henrico, VA)](people-without-health-insurance-23231.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23231>
+- [People Without Health Insurance in ZIP Code 23234 (Richmond, VA)](people-without-health-insurance-23234.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23234>
+- [People Without Health Insurance in ZIP Code 23320 (Chesapeake, VA)](people-without-health-insurance-23320.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23320>
+- [People Without Health Insurance in ZIP Code 23323 (Chesapeake, VA)](people-without-health-insurance-23323.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23323>
+- [People Without Health Insurance in ZIP Code 23451 (Virginia Beach, VA)](people-without-health-insurance-23451.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23451>
+- [People Without Health Insurance in ZIP Code 23452 (Virginia Beach, VA)](people-without-health-insurance-23452.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23452>
+- [People Without Health Insurance in ZIP Code 23456 (Virginia Beach, VA)](people-without-health-insurance-23456.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23456>
+- [People Without Health Insurance in ZIP Code 23464 (Virginia Beach, VA)](people-without-health-insurance-23464.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23464>
+- [People Without Health Insurance in ZIP Code 23666 (Hampton, VA)](people-without-health-insurance-23666.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23666>
+- [People Without Health Insurance in ZIP Code 23669 (Hampton, VA)](people-without-health-insurance-23669.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23669>
+- [People Without Health Insurance in ZIP Code 23803 (Petersburg, VA)](people-without-health-insurance-23803.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23803>
+- [People Without Health Insurance in ZIP Code 23832 (Chesterfield, VA)](people-without-health-insurance-23832.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/23832>
+- [People Without Health Insurance in ZIP Code 24060 (Blacksburg, VA)](people-without-health-insurance-24060.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/24060>
+- [People Without Health Insurance in ZIP Code 24502 (Lynchburg, VA)](people-without-health-insurance-24502.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/24502>
+- [People Without Health Insurance in ZIP Code 24740 (Princeton, WV)](people-without-health-insurance-24740.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/24740>
+- [People Without Health Insurance in ZIP Code 25071 (Elkview, WV)](people-without-health-insurance-25071.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25071>
+- [People Without Health Insurance in ZIP Code 25213 (Winfield, WV)](people-without-health-insurance-25213.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25213>
+- [People Without Health Insurance in ZIP Code 25271 (Ripley, WV)](people-without-health-insurance-25271.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25271>
+- [People Without Health Insurance in ZIP Code 25304 (Charleston, WV)](people-without-health-insurance-25304.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25304>
+- [People Without Health Insurance in ZIP Code 25311 (Charleston, WV)](people-without-health-insurance-25311.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25311>
+- [People Without Health Insurance in ZIP Code 25312 (Charleston, WV)](people-without-health-insurance-25312.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25312>
+- [People Without Health Insurance in ZIP Code 25313 (Charleston, WV)](people-without-health-insurance-25313.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25313>
+- [People Without Health Insurance in ZIP Code 25403 (Martinsburg, WV)](people-without-health-insurance-25403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25403>
+- [People Without Health Insurance in ZIP Code 25404 (Martinsburg, WV)](people-without-health-insurance-25404.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25404>
+- [People Without Health Insurance in ZIP Code 25405 (Martinsburg, WV)](people-without-health-insurance-25405.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25405>
+- [People Without Health Insurance in ZIP Code 25428 (Inwood, WV)](people-without-health-insurance-25428.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25428>
+- [People Without Health Insurance in ZIP Code 25430 (Kearneysville, WV)](people-without-health-insurance-25430.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25430>
+- [People Without Health Insurance in ZIP Code 25438 (Ranson, WV)](people-without-health-insurance-25438.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25438>
+- [People Without Health Insurance in ZIP Code 25443 (Shepherdstown, WV)](people-without-health-insurance-25443.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25443>
+- [People Without Health Insurance in ZIP Code 25508 (Chapmanville, WV)](people-without-health-insurance-25508.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25508>
+- [People Without Health Insurance in ZIP Code 25570 (Wayne, WV)](people-without-health-insurance-25570.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25570>
+- [People Without Health Insurance in ZIP Code 25701 (Huntington, WV)](people-without-health-insurance-25701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25701>
+- [People Without Health Insurance in ZIP Code 25702 (Huntington, WV)](people-without-health-insurance-25702.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25702>
+- [People Without Health Insurance in ZIP Code 25704 (Huntington, WV)](people-without-health-insurance-25704.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25704>
+- [People Without Health Insurance in ZIP Code 25705 (Huntington, WV)](people-without-health-insurance-25705.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25705>
+- [People Without Health Insurance in ZIP Code 25801 (Beckley, WV)](people-without-health-insurance-25801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25801>
+- [People Without Health Insurance in ZIP Code 25880 (Mount Hope, WV)](people-without-health-insurance-25880.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/25880>
+- [People Without Health Insurance in ZIP Code 26105 (Vienna, WV)](people-without-health-insurance-26105.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26105>
+- [People Without Health Insurance in ZIP Code 26164 (Ravenswood, WV)](people-without-health-insurance-26164.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26164>
+- [People Without Health Insurance in ZIP Code 26201 (Buckhannon, WV)](people-without-health-insurance-26201.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26201>
+- [People Without Health Insurance in ZIP Code 26330 (Bridgeport, WV)](people-without-health-insurance-26330.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26330>
+- [People Without Health Insurance in ZIP Code 26354 (Grafton, WV)](people-without-health-insurance-26354.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26354>
+- [People Without Health Insurance in ZIP Code 26426 (Salem, WV)](people-without-health-insurance-26426.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26426>
+- [People Without Health Insurance in ZIP Code 26431 (Shinnston, WV)](people-without-health-insurance-26431.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26431>
+- [People Without Health Insurance in ZIP Code 26452 (Weston, WV)](people-without-health-insurance-26452.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26452>
+- [People Without Health Insurance in ZIP Code 26554 (Fairmont, WV)](people-without-health-insurance-26554.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26554>
+- [People Without Health Insurance in ZIP Code 26753 (Ridgeley, WV)](people-without-health-insurance-26753.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/26753>
+- [People Without Health Insurance in ZIP Code 27105 (Winston-Salem, NC)](people-without-health-insurance-27105.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27105>
+- [People Without Health Insurance in ZIP Code 27265 (High Point, NC)](people-without-health-insurance-27265.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27265>
+- [People Without Health Insurance in ZIP Code 27292 (Lexington, NC)](people-without-health-insurance-27292.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27292>
+- [People Without Health Insurance in ZIP Code 27295 (Lexington, NC)](people-without-health-insurance-27295.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27295>
+- [People Without Health Insurance in ZIP Code 27405 (Greensboro, NC)](people-without-health-insurance-27405.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27405>
+- [People Without Health Insurance in ZIP Code 27407 (Greensboro, NC)](people-without-health-insurance-27407.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27407>
+- [People Without Health Insurance in ZIP Code 27410 (Greensboro, NC)](people-without-health-insurance-27410.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27410>
+- [People Without Health Insurance in ZIP Code 27526 (Fuquay Varina, NC)](people-without-health-insurance-27526.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27526>
+- [People Without Health Insurance in ZIP Code 27529 (Garner, NC)](people-without-health-insurance-27529.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27529>
+- [People Without Health Insurance in ZIP Code 27540 (Holly Springs, NC)](people-without-health-insurance-27540.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27540>
+- [People Without Health Insurance in ZIP Code 27587 (Wake Forest, NC)](people-without-health-insurance-27587.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27587>
+- [People Without Health Insurance in ZIP Code 27604 (Raleigh, NC)](people-without-health-insurance-27604.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27604>
+- [People Without Health Insurance in ZIP Code 27612 (Raleigh, NC)](people-without-health-insurance-27612.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27612>
+- [People Without Health Insurance in ZIP Code 27615 (Raleigh, NC)](people-without-health-insurance-27615.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27615>
+- [People Without Health Insurance in ZIP Code 27713 (Durham, NC)](people-without-health-insurance-27713.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27713>
+- [People Without Health Insurance in ZIP Code 27858 (Greenville, NC)](people-without-health-insurance-27858.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/27858>
+- [People Without Health Insurance in ZIP Code 28105 (Matthews, NC)](people-without-health-insurance-28105.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28105>
+- [People Without Health Insurance in ZIP Code 28115 (Mooresville, NC)](people-without-health-insurance-28115.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28115>
+- [People Without Health Insurance in ZIP Code 28117 (Mooresville, NC)](people-without-health-insurance-28117.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28117>
+- [People Without Health Insurance in ZIP Code 28214 (Charlotte, NC)](people-without-health-insurance-28214.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28214>
+- [People Without Health Insurance in ZIP Code 28215 (Charlotte, NC)](people-without-health-insurance-28215.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28215>
+- [People Without Health Insurance in ZIP Code 28227 (Charlotte, NC)](people-without-health-insurance-28227.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28227>
+- [People Without Health Insurance in ZIP Code 28269 (Charlotte, NC)](people-without-health-insurance-28269.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28269>
+- [People Without Health Insurance in ZIP Code 28314 (Fayetteville, NC)](people-without-health-insurance-28314.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28314>
+- [People Without Health Insurance in ZIP Code 28403 (Wilmington, NC)](people-without-health-insurance-28403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28403>
+- [People Without Health Insurance in ZIP Code 28645 (Lenoir, NC)](people-without-health-insurance-28645.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/28645>
+- [People Without Health Insurance in ZIP Code 29154 (Sumter, SC)](people-without-health-insurance-29154.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29154>
+- [People Without Health Insurance in ZIP Code 29203 (Columbia, SC)](people-without-health-insurance-29203.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29203>
+- [People Without Health Insurance in ZIP Code 29210 (Columbia, SC)](people-without-health-insurance-29210.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29210>
+- [People Without Health Insurance in ZIP Code 29212 (Columbia, SC)](people-without-health-insurance-29212.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29212>
+- [People Without Health Insurance in ZIP Code 29229 (Columbia, SC)](people-without-health-insurance-29229.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29229>
+- [People Without Health Insurance in ZIP Code 29301 (Spartanburg, SC)](people-without-health-insurance-29301.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29301>
+- [People Without Health Insurance in ZIP Code 29303 (Spartanburg, SC)](people-without-health-insurance-29303.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29303>
+- [People Without Health Insurance in ZIP Code 29349 (Inman, SC)](people-without-health-insurance-29349.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29349>
+- [People Without Health Insurance in ZIP Code 29412 (Charleston, SC)](people-without-health-insurance-29412.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29412>
+- [People Without Health Insurance in ZIP Code 29414 (Charleston, SC)](people-without-health-insurance-29414.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29414>
+- [People Without Health Insurance in ZIP Code 29418 (North Charleston, SC)](people-without-health-insurance-29418.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29418>
+- [People Without Health Insurance in ZIP Code 29420 (North Charleston, SC)](people-without-health-insurance-29420.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29420>
+- [People Without Health Insurance in ZIP Code 29445 (Goose Creek, SC)](people-without-health-insurance-29445.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29445>
+- [People Without Health Insurance in ZIP Code 29461 (Moncks Corner, SC)](people-without-health-insurance-29461.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29461>
+- [People Without Health Insurance in ZIP Code 29483 (Summerville, SC)](people-without-health-insurance-29483.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29483>
+- [People Without Health Insurance in ZIP Code 29485 (Summerville, SC)](people-without-health-insurance-29485.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29485>
+- [People Without Health Insurance in ZIP Code 29486 (Summerville, SC)](people-without-health-insurance-29486.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29486>
+- [People Without Health Insurance in ZIP Code 29577 (Myrtle Beach, SC)](people-without-health-insurance-29577.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29577>
+- [People Without Health Insurance in ZIP Code 29579 (Myrtle Beach, SC)](people-without-health-insurance-29579.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29579>
+- [People Without Health Insurance in ZIP Code 29673 (Piedmont, SC)](people-without-health-insurance-29673.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29673>
+- [People Without Health Insurance in ZIP Code 29710 (Clover, SC)](people-without-health-insurance-29710.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29710>
+- [People Without Health Insurance in ZIP Code 29715 (Fort Mill, SC)](people-without-health-insurance-29715.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29715>
+- [People Without Health Insurance in ZIP Code 29720 (Lancaster, SC)](people-without-health-insurance-29720.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29720>
+- [People Without Health Insurance in ZIP Code 29745 (York, SC)](people-without-health-insurance-29745.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29745>
+- [People Without Health Insurance in ZIP Code 29801 (Aiken, SC)](people-without-health-insurance-29801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29801>
+- [People Without Health Insurance in ZIP Code 29906 (Beaufort, SC)](people-without-health-insurance-29906.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29906>
+- [People Without Health Insurance in ZIP Code 29926 (Hilton Head Island, SC)](people-without-health-insurance-29926.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/29926>
+- [People Without Health Insurance in ZIP Code 30004 (Alpharetta, GA)](people-without-health-insurance-30004.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30004>
+- [People Without Health Insurance in ZIP Code 30016 (Covington, GA)](people-without-health-insurance-30016.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30016>
+- [People Without Health Insurance in ZIP Code 30019 (Dacula, GA)](people-without-health-insurance-30019.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30019>
+- [People Without Health Insurance in ZIP Code 30024 (Suwanee, GA)](people-without-health-insurance-30024.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30024>
+- [People Without Health Insurance in ZIP Code 30032 (Decatur, GA)](people-without-health-insurance-30032.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30032>
+- [People Without Health Insurance in ZIP Code 30039 (Snellville, GA)](people-without-health-insurance-30039.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30039>
+- [People Without Health Insurance in ZIP Code 30041 (Cumming, GA)](people-without-health-insurance-30041.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30041>
+- [People Without Health Insurance in ZIP Code 30062 (Marietta, GA)](people-without-health-insurance-30062.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30062>
+- [People Without Health Insurance in ZIP Code 30120 (Cartersville, GA)](people-without-health-insurance-30120.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30120>
+- [People Without Health Insurance in ZIP Code 30135 (Douglasville, GA)](people-without-health-insurance-30135.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30135>
+- [People Without Health Insurance in ZIP Code 30144 (Kennesaw, GA)](people-without-health-insurance-30144.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30144>
+- [People Without Health Insurance in ZIP Code 30152 (Kennesaw, GA)](people-without-health-insurance-30152.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30152>
+- [People Without Health Insurance in ZIP Code 30165 (Rome, GA)](people-without-health-insurance-30165.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30165>
+- [People Without Health Insurance in ZIP Code 30180 (Villa Rica, GA)](people-without-health-insurance-30180.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30180>
+- [People Without Health Insurance in ZIP Code 30252 (Mcdonough, GA)](people-without-health-insurance-30252.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30252>
+- [People Without Health Insurance in ZIP Code 30281 (Stockbridge, GA)](people-without-health-insurance-30281.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30281>
+- [People Without Health Insurance in ZIP Code 30294 (Ellenwood, GA)](people-without-health-insurance-30294.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30294>
+- [People Without Health Insurance in ZIP Code 30349 (Atlanta, GA)](people-without-health-insurance-30349.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30349>
+- [People Without Health Insurance in ZIP Code 30506 (Gainesville, GA)](people-without-health-insurance-30506.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30506>
+- [People Without Health Insurance in ZIP Code 30680 (Winder, GA)](people-without-health-insurance-30680.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30680>
+- [People Without Health Insurance in ZIP Code 30736 (Ringgold, GA)](people-without-health-insurance-30736.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/30736>
+- [People Without Health Insurance in ZIP Code 32162 (The Villages, FL)](people-without-health-insurance-32162.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32162>
+- [People Without Health Insurance in ZIP Code 32256 (Jacksonville, FL)](people-without-health-insurance-32256.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32256>
+- [People Without Health Insurance in ZIP Code 32304 (Tallahassee, FL)](people-without-health-insurance-32304.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32304>
+- [People Without Health Insurance in ZIP Code 32608 (Gainesville, FL)](people-without-health-insurance-32608.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32608>
+- [People Without Health Insurance in ZIP Code 32712 (Apopka, FL)](people-without-health-insurance-32712.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32712>
+- [People Without Health Insurance in ZIP Code 32792 (Winter Park, FL)](people-without-health-insurance-32792.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32792>
+- [People Without Health Insurance in ZIP Code 32824 (Orlando, FL)](people-without-health-insurance-32824.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32824>
+- [People Without Health Insurance in ZIP Code 32828 (Orlando, FL)](people-without-health-insurance-32828.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/32828>
+- [People Without Health Insurance in ZIP Code 33012 (Hialeah, FL)](people-without-health-insurance-33012.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33012>
+- [People Without Health Insurance in ZIP Code 33018 (Hialeah, FL)](people-without-health-insurance-33018.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33018>
+- [People Without Health Insurance in ZIP Code 33025 (Hollywood, FL)](people-without-health-insurance-33025.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33025>
+- [People Without Health Insurance in ZIP Code 33063 (Pompano Beach, FL)](people-without-health-insurance-33063.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33063>
+- [People Without Health Insurance in ZIP Code 33176 (Miami, FL)](people-without-health-insurance-33176.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33176>
+- [People Without Health Insurance in ZIP Code 33186 (Miami, FL)](people-without-health-insurance-33186.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33186>
+- [People Without Health Insurance in ZIP Code 33321 (Fort Lauderdale, FL)](people-without-health-insurance-33321.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33321>
+- [People Without Health Insurance in ZIP Code 33411 (West Palm Beach, FL)](people-without-health-insurance-33411.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33411>
+- [People Without Health Insurance in ZIP Code 33414 (Wellington, FL)](people-without-health-insurance-33414.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33414>
+- [People Without Health Insurance in ZIP Code 33415 (West Palm Beach, FL)](people-without-health-insurance-33415.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/33415>
+- [People Without Health Insurance in ZIP Code 34221 (Palmetto, FL)](people-without-health-insurance-34221.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/34221>
+- [People Without Health Insurance in ZIP Code 34655 (New Port Richey, FL)](people-without-health-insurance-34655.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/34655>
+- [People Without Health Insurance in ZIP Code 34741 (Kissimmee, FL)](people-without-health-insurance-34741.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/34741>
+- [People Without Health Insurance in ZIP Code 35020 (Bessemer, AL)](people-without-health-insurance-35020.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35020>
+- [People Without Health Insurance in ZIP Code 35173 (Trussville, AL)](people-without-health-insurance-35173.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35173>
+- [People Without Health Insurance in ZIP Code 35209 (Birmingham, AL)](people-without-health-insurance-35209.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35209>
+- [People Without Health Insurance in ZIP Code 35215 (Birmingham, AL)](people-without-health-insurance-35215.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35215>
+- [People Without Health Insurance in ZIP Code 35242 (Birmingham, AL)](people-without-health-insurance-35242.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35242>
+- [People Without Health Insurance in ZIP Code 35404 (Tuscaloosa, AL)](people-without-health-insurance-35404.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35404>
+- [People Without Health Insurance in ZIP Code 35405 (Tuscaloosa, AL)](people-without-health-insurance-35405.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35405>
+- [People Without Health Insurance in ZIP Code 35406 (Tuscaloosa, AL)](people-without-health-insurance-35406.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35406>
+- [People Without Health Insurance in ZIP Code 35475 (Northport, AL)](people-without-health-insurance-35475.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35475>
+- [People Without Health Insurance in ZIP Code 35611 (Athens, AL)](people-without-health-insurance-35611.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35611>
+- [People Without Health Insurance in ZIP Code 35661 (Muscle Shoals, AL)](people-without-health-insurance-35661.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35661>
+- [People Without Health Insurance in ZIP Code 35763 (Owens Cross Roads, AL)](people-without-health-insurance-35763.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35763>
+- [People Without Health Insurance in ZIP Code 35805 (Huntsville, AL)](people-without-health-insurance-35805.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35805>
+- [People Without Health Insurance in ZIP Code 35810 (Huntsville, AL)](people-without-health-insurance-35810.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35810>
+- [People Without Health Insurance in ZIP Code 35811 (Huntsville, AL)](people-without-health-insurance-35811.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35811>
+- [People Without Health Insurance in ZIP Code 35950 (Albertville, AL)](people-without-health-insurance-35950.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/35950>
+- [People Without Health Insurance in ZIP Code 36067 (Prattville, AL)](people-without-health-insurance-36067.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36067>
+- [People Without Health Insurance in ZIP Code 36092 (Wetumpka, AL)](people-without-health-insurance-36092.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36092>
+- [People Without Health Insurance in ZIP Code 36203 (Oxford, AL)](people-without-health-insurance-36203.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36203>
+- [People Without Health Insurance in ZIP Code 36207 (Anniston, AL)](people-without-health-insurance-36207.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36207>
+- [People Without Health Insurance in ZIP Code 36265 (Jacksonville, AL)](people-without-health-insurance-36265.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36265>
+- [People Without Health Insurance in ZIP Code 36526 (Daphne, AL)](people-without-health-insurance-36526.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36526>
+- [People Without Health Insurance in ZIP Code 36532 (Fairhope, AL)](people-without-health-insurance-36532.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36532>
+- [People Without Health Insurance in ZIP Code 36535 (Foley, AL)](people-without-health-insurance-36535.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36535>
+- [People Without Health Insurance in ZIP Code 36542 (Gulf Shores, AL)](people-without-health-insurance-36542.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36542>
+- [People Without Health Insurance in ZIP Code 36575 (Semmes, AL)](people-without-health-insurance-36575.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36575>
+- [People Without Health Insurance in ZIP Code 36582 (Theodore, AL)](people-without-health-insurance-36582.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36582>
+- [People Without Health Insurance in ZIP Code 36801 (Opelika, AL)](people-without-health-insurance-36801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36801>
+- [People Without Health Insurance in ZIP Code 36804 (Opelika, AL)](people-without-health-insurance-36804.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36804>
+- [People Without Health Insurance in ZIP Code 36830 (Auburn, AL)](people-without-health-insurance-36830.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/36830>
+- [People Without Health Insurance in ZIP Code 37042 (Clarksville, TN)](people-without-health-insurance-37042.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37042>
+- [People Without Health Insurance in ZIP Code 37072 (Goodlettsville, TN)](people-without-health-insurance-37072.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37072>
+- [People Without Health Insurance in ZIP Code 37075 (Hendersonville, TN)](people-without-health-insurance-37075.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37075>
+- [People Without Health Insurance in ZIP Code 37076 (Hermitage, TN)](people-without-health-insurance-37076.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37076>
+- [People Without Health Insurance in ZIP Code 37160 (Shelbyville, TN)](people-without-health-insurance-37160.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37160>
+- [People Without Health Insurance in ZIP Code 37167 (Smyrna, TN)](people-without-health-insurance-37167.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37167>
+- [People Without Health Insurance in ZIP Code 37206 (Nashville, TN)](people-without-health-insurance-37206.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37206>
+- [People Without Health Insurance in ZIP Code 37217 (Nashville, TN)](people-without-health-insurance-37217.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37217>
+- [People Without Health Insurance in ZIP Code 37221 (Nashville, TN)](people-without-health-insurance-37221.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37221>
+- [People Without Health Insurance in ZIP Code 37311 (Cleveland, TN)](people-without-health-insurance-37311.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37311>
+- [People Without Health Insurance in ZIP Code 37355 (Manchester, TN)](people-without-health-insurance-37355.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37355>
+- [People Without Health Insurance in ZIP Code 37363 (Ooltewah, TN)](people-without-health-insurance-37363.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37363>
+- [People Without Health Insurance in ZIP Code 37379 (Soddy Daisy, TN)](people-without-health-insurance-37379.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37379>
+- [People Without Health Insurance in ZIP Code 37421 (Chattanooga, TN)](people-without-health-insurance-37421.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37421>
+- [People Without Health Insurance in ZIP Code 37620 (Bristol, TN)](people-without-health-insurance-37620.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37620>
+- [People Without Health Insurance in ZIP Code 37659 (Jonesborough, TN)](people-without-health-insurance-37659.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37659>
+- [People Without Health Insurance in ZIP Code 37801 (Maryville, TN)](people-without-health-insurance-37801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37801>
+- [People Without Health Insurance in ZIP Code 37849 (Powell, TN)](people-without-health-insurance-37849.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37849>
+- [People Without Health Insurance in ZIP Code 37918 (Knoxville, TN)](people-without-health-insurance-37918.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37918>
+- [People Without Health Insurance in ZIP Code 37931 (Knoxville, TN)](people-without-health-insurance-37931.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37931>
+- [People Without Health Insurance in ZIP Code 37934 (Knoxville, TN)](people-without-health-insurance-37934.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/37934>
+- [People Without Health Insurance in ZIP Code 38016 (Cordova, TN)](people-without-health-insurance-38016.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38016>
+- [People Without Health Insurance in ZIP Code 38116 (Memphis, TN)](people-without-health-insurance-38116.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38116>
+- [People Without Health Insurance in ZIP Code 38125 (Memphis, TN)](people-without-health-insurance-38125.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38125>
+- [People Without Health Insurance in ZIP Code 38128 (Memphis, TN)](people-without-health-insurance-38128.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38128>
+- [People Without Health Insurance in ZIP Code 38134 (Memphis, TN)](people-without-health-insurance-38134.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38134>
+- [People Without Health Insurance in ZIP Code 38135 (Memphis, TN)](people-without-health-insurance-38135.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38135>
+- [People Without Health Insurance in ZIP Code 38501 (Cookeville, TN)](people-without-health-insurance-38501.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38501>
+- [People Without Health Insurance in ZIP Code 38606 (Batesville, MS)](people-without-health-insurance-38606.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38606>
+- [People Without Health Insurance in ZIP Code 38611 (Byhalia, MS)](people-without-health-insurance-38611.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38611>
+- [People Without Health Insurance in ZIP Code 38614 (Clarksdale, MS)](people-without-health-insurance-38614.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38614>
+- [People Without Health Insurance in ZIP Code 38632 (Hernando, MS)](people-without-health-insurance-38632.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38632>
+- [People Without Health Insurance in ZIP Code 38635 (Holly Springs, MS)](people-without-health-insurance-38635.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38635>
+- [People Without Health Insurance in ZIP Code 38652 (New Albany, MS)](people-without-health-insurance-38652.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38652>
+- [People Without Health Insurance in ZIP Code 38654 (Olive Branch, MS)](people-without-health-insurance-38654.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38654>
+- [People Without Health Insurance in ZIP Code 38668 (Senatobia, MS)](people-without-health-insurance-38668.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38668>
+- [People Without Health Insurance in ZIP Code 38672 (Southaven, MS)](people-without-health-insurance-38672.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38672>
+- [People Without Health Insurance in ZIP Code 38801 (Tupelo, MS)](people-without-health-insurance-38801.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38801>
+- [People Without Health Insurance in ZIP Code 38804 (Tupelo, MS)](people-without-health-insurance-38804.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38804>
+- [People Without Health Insurance in ZIP Code 38829 (Booneville, MS)](people-without-health-insurance-38829.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/38829>
+- [People Without Health Insurance in ZIP Code 39042 (Brandon, MS)](people-without-health-insurance-39042.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39042>
+- [People Without Health Insurance in ZIP Code 39051 (Carthage, MS)](people-without-health-insurance-39051.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39051>
+- [People Without Health Insurance in ZIP Code 39074 (Forest, MS)](people-without-health-insurance-39074.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39074>
+- [People Without Health Insurance in ZIP Code 39110 (Madison, MS)](people-without-health-insurance-39110.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39110>
+- [People Without Health Insurance in ZIP Code 39180 (Vicksburg, MS)](people-without-health-insurance-39180.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39180>
+- [People Without Health Insurance in ZIP Code 39183 (Vicksburg, MS)](people-without-health-insurance-39183.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39183>
+- [People Without Health Insurance in ZIP Code 39204 (Jackson, MS)](people-without-health-insurance-39204.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39204>
+- [People Without Health Insurance in ZIP Code 39208 (Pearl, MS)](people-without-health-insurance-39208.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39208>
+- [People Without Health Insurance in ZIP Code 39209 (Jackson, MS)](people-without-health-insurance-39209.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39209>
+- [People Without Health Insurance in ZIP Code 39339 (Louisville, MS)](people-without-health-insurance-39339.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39339>
+- [People Without Health Insurance in ZIP Code 39367 (Waynesboro, MS)](people-without-health-insurance-39367.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39367>
+- [People Without Health Insurance in ZIP Code 39401 (Hattiesburg, MS)](people-without-health-insurance-39401.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39401>
+- [People Without Health Insurance in ZIP Code 39426 (Carriere, MS)](people-without-health-insurance-39426.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39426>
+- [People Without Health Insurance in ZIP Code 39440 (Laurel, MS)](people-without-health-insurance-39440.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39440>
+- [People Without Health Insurance in ZIP Code 39465 (Petal, MS)](people-without-health-insurance-39465.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39465>
+- [People Without Health Insurance in ZIP Code 39531 (Biloxi, MS)](people-without-health-insurance-39531.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39531>
+- [People Without Health Insurance in ZIP Code 39532 (Biloxi, MS)](people-without-health-insurance-39532.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39532>
+- [People Without Health Insurance in ZIP Code 39540 (Diberville, MS)](people-without-health-insurance-39540.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39540>
+- [People Without Health Insurance in ZIP Code 39560 (Long Beach, MS)](people-without-health-insurance-39560.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39560>
+- [People Without Health Insurance in ZIP Code 39562 (Moss Point, MS)](people-without-health-insurance-39562.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39562>
+- [People Without Health Insurance in ZIP Code 39601 (Brookhaven, MS)](people-without-health-insurance-39601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39601>
+- [People Without Health Insurance in ZIP Code 39648 (Mccomb, MS)](people-without-health-insurance-39648.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39648>
+- [People Without Health Insurance in ZIP Code 39702 (Columbus, MS)](people-without-health-insurance-39702.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39702>
+- [People Without Health Insurance in ZIP Code 39773 (West Point, MS)](people-without-health-insurance-39773.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/39773>
+- [People Without Health Insurance in ZIP Code 40160 (Radcliff, KY)](people-without-health-insurance-40160.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40160>
+- [People Without Health Insurance in ZIP Code 40207 (Louisville, KY)](people-without-health-insurance-40207.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40207>
+- [People Without Health Insurance in ZIP Code 40214 (Louisville, KY)](people-without-health-insurance-40214.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40214>
+- [People Without Health Insurance in ZIP Code 40215 (Louisville, KY)](people-without-health-insurance-40215.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40215>
+- [People Without Health Insurance in ZIP Code 40220 (Louisville, KY)](people-without-health-insurance-40220.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40220>
+- [People Without Health Insurance in ZIP Code 40222 (Louisville, KY)](people-without-health-insurance-40222.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40222>
+- [People Without Health Insurance in ZIP Code 40223 (Louisville, KY)](people-without-health-insurance-40223.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40223>
+- [People Without Health Insurance in ZIP Code 40229 (Louisville, KY)](people-without-health-insurance-40229.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40229>
+- [People Without Health Insurance in ZIP Code 40241 (Louisville, KY)](people-without-health-insurance-40241.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40241>
+- [People Without Health Insurance in ZIP Code 40342 (Lawrenceburg, KY)](people-without-health-insurance-40342.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40342>
+- [People Without Health Insurance in ZIP Code 40391 (Winchester, KY)](people-without-health-insurance-40391.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40391>
+- [People Without Health Insurance in ZIP Code 40403 (Berea, KY)](people-without-health-insurance-40403.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40403>
+- [People Without Health Insurance in ZIP Code 40505 (Lexington, KY)](people-without-health-insurance-40505.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40505>
+- [People Without Health Insurance in ZIP Code 40508 (Lexington, KY)](people-without-health-insurance-40508.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40508>
+- [People Without Health Insurance in ZIP Code 40509 (Lexington, KY)](people-without-health-insurance-40509.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40509>
+- [People Without Health Insurance in ZIP Code 40511 (Lexington, KY)](people-without-health-insurance-40511.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40511>
+- [People Without Health Insurance in ZIP Code 40517 (Lexington, KY)](people-without-health-insurance-40517.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40517>
+- [People Without Health Insurance in ZIP Code 40601 (Frankfort, KY)](people-without-health-insurance-40601.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40601>
+- [People Without Health Insurance in ZIP Code 40701 (Corbin, KY)](people-without-health-insurance-40701.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40701>
+- [People Without Health Insurance in ZIP Code 40744 (London, KY)](people-without-health-insurance-40744.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/40744>
+- [People Without Health Insurance in ZIP Code 41011 (Covington, KY)](people-without-health-insurance-41011.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/41011>
+- [People Without Health Insurance in ZIP Code 41071 (Newport, KY)](people-without-health-insurance-41071.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/41071>
+- [People Without Health Insurance in ZIP Code 41091 (Union, KY)](people-without-health-insurance-41091.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/41091>
+- [People Without Health Insurance in ZIP Code 41501 (Pikeville, KY)](people-without-health-insurance-41501.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/41501>
+- [People Without Health Insurance in ZIP Code 42025 (Benton, KY)](people-without-health-insurance-42025.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/42025>
+- [People Without Health Insurance in ZIP Code 42141 (Glasgow, KY)](people-without-health-insurance-42141.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/42141>
+- [People Without Health Insurance in ZIP Code 42303 (Owensboro, KY)](people-without-health-insurance-42303.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/42303>
+- [People Without Health Insurance in ZIP Code 42431 (Madisonville, KY)](people-without-health-insurance-42431.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/42431>
+- [People Without Health Insurance in ZIP Code 42503 (Somerset, KY)](people-without-health-insurance-42503.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/42503>
+- [People Without Health Insurance in ZIP Code 43035 (Lewis Center, OH)](people-without-health-insurance-43035.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43035>
+- [People Without Health Insurance in ZIP Code 43040 (Marysville, OH)](people-without-health-insurance-43040.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43040>
+- [People Without Health Insurance in ZIP Code 43068 (Reynoldsburg, OH)](people-without-health-insurance-43068.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43068>
+- [People Without Health Insurance in ZIP Code 43081 (Westerville, OH)](people-without-health-insurance-43081.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43081>
+- [People Without Health Insurance in ZIP Code 43082 (Westerville, OH)](people-without-health-insurance-43082.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43082>
+- [People Without Health Insurance in ZIP Code 43110 (Canal Winchester, OH)](people-without-health-insurance-43110.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43110>
+- [People Without Health Insurance in ZIP Code 43213 (Columbus, OH)](people-without-health-insurance-43213.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43213>
+- [People Without Health Insurance in ZIP Code 43228 (Columbus, OH)](people-without-health-insurance-43228.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43228>
+- [People Without Health Insurance in ZIP Code 43230 (Columbus, OH)](people-without-health-insurance-43230.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43230>
+- [People Without Health Insurance in ZIP Code 43232 (Columbus, OH)](people-without-health-insurance-43232.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43232>
+- [People Without Health Insurance in ZIP Code 43302 (Marion, OH)](people-without-health-insurance-43302.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43302>
+- [People Without Health Insurance in ZIP Code 43615 (Toledo, OH)](people-without-health-insurance-43615.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/43615>
+- [People Without Health Insurance in ZIP Code 44035 (Elyria, OH)](people-without-health-insurance-44035.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44035>
+- [People Without Health Insurance in ZIP Code 44039 (North Ridgeville, OH)](people-without-health-insurance-44039.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44039>
+- [People Without Health Insurance in ZIP Code 44077 (Painesville, OH)](people-without-health-insurance-44077.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44077>
+- [People Without Health Insurance in ZIP Code 44094 (Willoughby, OH)](people-without-health-insurance-44094.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44094>
+- [People Without Health Insurance in ZIP Code 44102 (Cleveland, OH)](people-without-health-insurance-44102.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44102>
+- [People Without Health Insurance in ZIP Code 44109 (Cleveland, OH)](people-without-health-insurance-44109.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44109>
+- [People Without Health Insurance in ZIP Code 44124 (Cleveland, OH)](people-without-health-insurance-44124.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44124>
+- [People Without Health Insurance in ZIP Code 44134 (Cleveland, OH)](people-without-health-insurance-44134.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44134>
+- [People Without Health Insurance in ZIP Code 44145 (Westlake, OH)](people-without-health-insurance-44145.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44145>
+- [People Without Health Insurance in ZIP Code 44224 (Stow, OH)](people-without-health-insurance-44224.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44224>
+- [People Without Health Insurance in ZIP Code 44256 (Medina, OH)](people-without-health-insurance-44256.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44256>
+- [People Without Health Insurance in ZIP Code 44646 (Massillon, OH)](people-without-health-insurance-44646.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/44646>
+- [People Without Health Insurance in ZIP Code 45211 (Cincinnati, OH)](people-without-health-insurance-45211.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/45211>
+- [People Without Health Insurance in ZIP Code 45238 (Cincinnati, OH)](people-without-health-insurance-45238.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/45238>
+- [People Without Health Insurance in ZIP Code 45324 (Fairborn, OH)](people-without-health-insurance-45324.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/45324>
+- [People Without Health Insurance in ZIP Code 45458 (Dayton, OH)](people-without-health-insurance-45458.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/45458>
+- [People Without Health Insurance in ZIP Code 46033 (Carmel, IN)](people-without-health-insurance-46033.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46033>
+- [People Without Health Insurance in ZIP Code 46038 (Fishers, IN)](people-without-health-insurance-46038.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46038>
+- [People Without Health Insurance in ZIP Code 46060 (Noblesville, IN)](people-without-health-insurance-46060.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46060>
+- [People Without Health Insurance in ZIP Code 46112 (Brownsburg, IN)](people-without-health-insurance-46112.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46112>
+- [People Without Health Insurance in ZIP Code 46143 (Greenwood, IN)](people-without-health-insurance-46143.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46143>
+- [People Without Health Insurance in ZIP Code 46151 (Martinsville, IN)](people-without-health-insurance-46151.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46151>
+- [People Without Health Insurance in ZIP Code 46203 (Indianapolis, IN)](people-without-health-insurance-46203.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46203>
+- [People Without Health Insurance in ZIP Code 46205 (Indianapolis, IN)](people-without-health-insurance-46205.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46205>
+- [People Without Health Insurance in ZIP Code 46217 (Indianapolis, IN)](people-without-health-insurance-46217.md) — source: <https://www.aptologia.com/us/studies/people-without-health-insurance/46217>
