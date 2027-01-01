@@ -1,0 +1,90 @@
+---
+title: "Why Homes Sit Empty in Mills County, IA: 13.4% Are Seasonal"
+description: "In Mills County, IA, 13.4% of vacant homes are kept for seasonal or occasional use. That is less than half the U.S. share (32.6%). It also stands out "
+---
+
+# Why Homes Sit Empty in Mills County, IA: 13.4% Are Seasonal
+
+In Mills County, IA, 13.4% of vacant homes are kept for seasonal or occasional use. That is less than half the U.S. share (32.6%). It also stands out on…
+
+## Why Homes Sit Empty in Mills County, IA
+
+In Mills County, IA, 13.4% of vacant homes are kept for seasonal or occasional use. That is less than half the U.S. share (32.6%).
+
+It also stands out on “Sold, not moved in”: 17.4%, against 4.1% nationwide.
+
+Mills County has the 36th lowest share of 74 Iowa counties.
+
+## How it compares
+
+Mills County 13.4% Iowa 19.1% United States 32.6%
+
+## The full picture in Mills County
+
+The dark line marks the U.S. share.
+
+For rent 2.6% Rented, not moved in 0.0% For sale 7.6% Sold, not moved in 17.4% Seasonal or occasional use 13.4% Migrant workers 0.0% Other vacant 59.1% Group Vacant homes Share Iowa U.S.
+
+For rent 19 2.6% 18.7% 18.2%
+
+Rented, not moved in 0 0.0% 4.4% 3.5%
+
+For sale 56 7.6% 6.3% 5.5%
+
+Sold, not moved in 129 17.4% 4.2% 4.1%
+
+Seasonal or occasional use 99 13.4% 19.1% 32.6%
+
+Migrant workers 0 0.0% 0.2% 0.2%
+
+Other vacant 437 59.1% 47.1% 35.9%
+
+## Where Mills County falls among Iowa counties
+
+Each bar counts Iowa counties. The purple bar is where Mills County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 99 Iowa counties with 1,000 or more residents, those with a higher share of homes worth $1 million or more tend to have a higher share of vacant homes kept for seasonal use (correlation 0.55). Mills County's share of homes worth $1 million or more is 2.1%. Going by that alone, you would expect its share of vacant homes kept for seasonal use to be about 30.7%. It is 13.4%.
+
+↑ Share of vacant homes kept for seasonal use (0.0% to 89.7%) Share of homes worth $1 million or more (0.0% to 5.4%) → Each dot is one of the Iowa counties. The purple dot is Mills County. Two things moving together does not mean one causes the other.
+
+## Mills County's statistical twins
+
+We compared Mills County with 98 other Iowa counties across up to 35 measures of housing, income, work and daily life. The closest match is Bremer County.
+
+County Residents Share of vacant homes kept for seasonal use
+
+Mills County 14,568 13.4%
+
+Bremer County 25,204 15.3%
+
+Winneshiek County 19,873 35.4%
+
+Boone County 26,668 8.9%
+
+Dubuque County 99,030 14.0%
+
+Lyon County 12,162 11.5%
+
+## What else is unusual about Mills County
+
+Measure Mills County Against U.S. counties
+
+Share of residents without health insurance 2.7% lower than about 99%
+
+Share of residents who came from another state 4.6% higher than about 94%
+
+Share of households that rent 16.5% lower than about 94%
+
+## Cities and towns in Mills County
+
+City or town Residents Share of vacant homes kept for seasonal use
+
+Glenwood 5,144 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/why-homes-sit-empty/mills-county-ia](https://www.aptologia.com/us/studies/why-homes-sit-empty/mills-county-ia)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

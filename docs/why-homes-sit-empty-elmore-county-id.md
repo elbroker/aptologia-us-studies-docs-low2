@@ -1,0 +1,88 @@
+---
+title: "Why Homes Sit Empty in Elmore County, ID: 49.2% Are Seasonal"
+description: "In Elmore County, ID, 49.2% of vacant homes are kept for seasonal or occasional use. That is 16.6 percentage points above the U.S. share (32.6%). It a"
+---
+
+# Why Homes Sit Empty in Elmore County, ID: 49.2% Are Seasonal
+
+In Elmore County, ID, 49.2% of vacant homes are kept for seasonal or occasional use. That is 16.6 percentage points above the U.S. share (32.6%). It also…
+
+## Why Homes Sit Empty in Elmore County, ID
+
+In Elmore County, ID, 49.2% of vacant homes are kept for seasonal or occasional use. That is 16.6 percentage points above the U.S. share (32.6%).
+
+It also stands out on “Migrant workers”: 6.0%, against 0.2% nationwide.
+
+Elmore County has the 16th lowest share of 32 Idaho counties.
+
+## How it compares
+
+Elmore County 49.2% Idaho 56.7% United States 32.6%
+
+## The full picture in Elmore County
+
+The dark line marks the U.S. share.
+
+For rent 0.5% Rented, not moved in 0.0% For sale 1.6% Sold, not moved in 0.9% Seasonal or occasional use 49.2% Migrant workers 6.0% Other vacant 41.9% Group Vacant homes Share Idaho U.S.
+
+For rent 6 0.5% 9.9% 18.2%
+
+Rented, not moved in 0 0.0% 2.7% 3.5%
+
+For sale 19 1.6% 4.6% 5.5%
+
+Sold, not moved in 11 0.9% 2.8% 4.1%
+
+Seasonal or occasional use 592 49.2% 56.7% 32.6%
+
+Migrant workers 72 6.0% 0.8% 0.2%
+
+Other vacant 504 41.9% 22.4% 35.9%
+
+## The pattern behind it
+
+Across 43 Idaho counties with 1,000 or more residents, those with a higher median age tend to have a higher share of vacant homes kept for seasonal use (correlation 0.63). Elmore County's median age is 33.1 years. Going by that alone, you would expect its share of vacant homes kept for seasonal use to be about 27.3%. It is 49.2%.
+
+↑ Share of vacant homes kept for seasonal use (5.8% to 94.0%) Median age (21.4 years to 60.0 years) → Each dot is one of the Idaho counties. The purple dot is Elmore County. Two things moving together does not mean one causes the other.
+
+## Elmore County's statistical twins
+
+We compared Elmore County with 42 other Idaho counties across up to 35 measures of housing, income, work and daily life. The closest match is Payette County.
+
+County Residents Share of vacant homes kept for seasonal use
+
+Elmore County 29,321 49.2%
+
+Payette County 26,771 35.9%
+
+Gem County 20,614 41.8%
+
+Shoshone County 13,785 44.9%
+
+Twin Falls County 93,734 16.3%
+
+Canyon County 250,790 15.0%
+
+## What else is unusual about Elmore County
+
+Measure Elmore County Against U.S. counties
+
+Share of adults who are veterans 20.8% higher than about 99%
+
+Share of households that moved in since 2020 31.6% higher than about 96%
+
+Median age 33.1 years lower than about 96%
+
+Income gap between owners and renters 1.37 times lower than about 95%
+
+## Cities and towns in Elmore County
+
+City or town Residents Share of vacant homes kept for seasonal use
+
+Mountain Home 16,493 7.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/why-homes-sit-empty/elmore-county-id](https://www.aptologia.com/us/studies/why-homes-sit-empty/elmore-county-id)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

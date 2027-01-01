@@ -1,0 +1,84 @@
+---
+title: "Why Homes Sit Empty in Carbondale, IL: 4.2% Are Seasonal"
+description: "In Carbondale, IL, 4.2% of vacant homes are kept for seasonal or occasional use. That is less than half the U.S. share (32.6%). It also stands out on…"
+---
+
+# Why Homes Sit Empty in Carbondale, IL: 4.2% Are Seasonal
+
+In Carbondale, IL, 4.2% of vacant homes are kept for seasonal or occasional use. That is less than half the U.S. share (32.6%). It also stands out on…
+
+## Why Homes Sit Empty in Carbondale, IL
+
+In Carbondale, IL, 4.2% of vacant homes are kept for seasonal or occasional use. That is less than half the U.S. share (32.6%).
+
+It also stands out on “Rented, not moved in”: 12.1%, against 3.5% nationwide.
+
+Carbondale has the 51st highest share of 121 Illinois cities and towns.
+
+## How it compares
+
+Carbondale 4.2% Jackson County 7.5% Illinois 10.7% United States 32.6%
+
+## The full picture in Carbondale
+
+The dark line marks the U.S. share.
+
+For rent 31.6% Rented, not moved in 12.1% For sale 7.2% Sold, not moved in 0.0% Seasonal or occasional use 4.2% Migrant workers 0.0% Other vacant 44.9% Group Vacant homes Share Illinois U.S.
+
+For rent 752 31.6% 20.7% 18.2%
+
+Rented, not moved in 287 12.1% 3.2% 3.5%
+
+For sale 172 7.2% 8.2% 5.5%
+
+Sold, not moved in 0 0.0% 6.1% 4.1%
+
+Seasonal or occasional use 101 4.2% 10.7% 32.6%
+
+Migrant workers 0 0.0% 0.1% 0.2%
+
+Other vacant 1,068 44.9% 51.0% 35.9%
+
+## Where Carbondale falls among Illinois cities and towns
+
+Each bar counts Illinois cities and towns. The purple bar is where Carbondale falls. The ends group the lowest and highest 1%.
+
+## Carbondale's statistical twins
+
+We compared Carbondale with 696 other Illinois cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Urbana.
+
+City or town Residents Share of vacant homes kept for seasonal use
+
+Carbondale 22,158 4.2%
+
+Urbana 39,341 1.3%
+
+Macomb 14,894 1.6%
+
+Champaign 89,996 13.1%
+
+Charleston 17,062 2.2%
+
+DeKalb 40,443 0.7%
+
+## What else is unusual about Carbondale
+
+Measure Carbondale Against U.S. cities and towns
+
+Share of households that moved in since 2020 47.4% higher than about 99%
+
+Share of one-person households 52.8% higher than about 99%
+
+Share of households that rent 73.6% higher than about 99%
+
+Median age 24.6 years lower than about 98%
+
+Share of workers in education and health care 40.0% higher than about 98%
+
+Median household income $32,128 lower than about 98%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/why-homes-sit-empty/carbondale-il](https://www.aptologia.com/us/studies/why-homes-sit-empty/carbondale-il)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
