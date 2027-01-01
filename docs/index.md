@@ -46001,3 +46001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Veterans in Arvada, CO: 6.4% Are Veterans](veterans-arvada-co.md) — source: <https://www.aptologia.com/us/studies/veterans/arvada-co>
 - [Veterans in Asheboro, NC: 7.3% Are Veterans](veterans-asheboro-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/asheboro-nc>
 - [Veterans in Ashland, KY: 8.7% Are Veterans](veterans-ashland-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/ashland-ky>
+- [Veterans in Ashwaubenon, WI: 6.9% Are Veterans](veterans-ashwaubenon-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/ashwaubenon-wi>
+- [Veterans in Aspen Hill, MD: 3.7% Are Veterans](veterans-aspen-hill-md.md) — source: <https://www.aptologia.com/us/studies/veterans/aspen-hill-md>
+- [Veterans in Atchison County, KS: 6.4% Are Veterans](veterans-atchison-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/atchison-county-ks>
+- [Veterans in Athena, OR: 3.1% Are Veterans](veterans-athena-or.md) — source: <https://www.aptologia.com/us/studies/veterans/athena-or>
+- [Veterans in Athens-Clarke County, GA: 3.7% Are Veterans](veterans-athens-clarke-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/athens-clarke-county-ga>
+- [Veterans in Atkinson County, GA: 3.8% Are Veterans](veterans-atkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/atkinson-county-ga>
+- [Veterans in Atlantic City, NJ: 3.6% Are Veterans](veterans-atlantic-city-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/atlantic-city-nj>
+- [Veterans in Atlantic County, NJ: 5.5% Are Veterans](veterans-atlantic-county-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/atlantic-county-nj>
+- [Veterans in Atoka County, OK: 7.0% Are Veterans](veterans-atoka-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/atoka-county-ok>
+- [Veterans in Auburn, NY: 6.3% Are Veterans](veterans-auburn-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/auburn-ny>
+- [Veterans in Audrain County, MO: 7.9% Are Veterans](veterans-audrain-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/audrain-county-mo>
+- [Veterans in Audubon County, IA: 7.7% Are Veterans](veterans-audubon-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/audubon-county-ia>
+- [Veterans in Augusta, ME: 8.9% Are Veterans](veterans-augusta-me.md) — source: <https://www.aptologia.com/us/studies/veterans/augusta-me>
+- [Veterans in Austin, TX: 3.8% Are Veterans](veterans-austin-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/austin-tx>
+- [Veterans in Avon, CO: 1.5% Are Veterans](veterans-avon-co.md) — source: <https://www.aptologia.com/us/studies/veterans/avon-co>
+- [Veterans in Avoyelles Parish, LA: 5.4% Are Veterans](veterans-avoyelles-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/avoyelles-parish-la>
+- [Veterans in Aztec, NM: 7.7% Are Veterans](veterans-aztec-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/aztec-nm>
+- [Veterans in Baca County, CO: 5.6% Are Veterans](veterans-baca-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/baca-county-co>
+- [Veterans in Badger, AK: 22.2% Are Veterans](veterans-badger-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/badger-ak>
+- [Veterans in Bakersfield, CA: 4.5% Are Veterans](veterans-bakersfield-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/bakersfield-ca>
+- [Veterans in Baldwin County, GA: 5.1% Are Veterans](veterans-baldwin-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/baldwin-county-ga>
+- [Veterans in Ballard County, KY: 5.8% Are Veterans](veterans-ballard-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/ballard-county-ky>
+- [Veterans in Ballenger Creek, MD: 5.6% Are Veterans](veterans-ballenger-creek-md.md) — source: <https://www.aptologia.com/us/studies/veterans/ballenger-creek-md>
+- [Veterans in Ballwin, MO: 4.8% Are Veterans](veterans-ballwin-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/ballwin-mo>
+- [Veterans in Baltimore County, MD: 5.8% Are Veterans](veterans-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/veterans/baltimore-county-md>
+- [Veterans in Bamberg County, SC: 6.3% Are Veterans](veterans-bamberg-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/bamberg-county-sc>
+- [Veterans in Bangor, ME: 7.8% Are Veterans](veterans-bangor-me.md) — source: <https://www.aptologia.com/us/studies/veterans/bangor-me>
+- [Veterans in Banner County, NE: 9.7% Are Veterans](veterans-banner-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/banner-county-ne>
+- [Veterans in Bar Nunn, WY: 8.8% Are Veterans](veterans-bar-nunn-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/bar-nunn-wy>
+- [Veterans in Barboursville, WV: 4.4% Are Veterans](veterans-barboursville-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/barboursville-wv>
+- [Veterans in Barry County, MO: 8.0% Are Veterans](veterans-barry-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/barry-county-mo>
+- [Veterans in Basehor, KS: 11.0% Are Veterans](veterans-basehor-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/basehor-ks>
+- [Veterans in Bath County, VA: 8.8% Are Veterans](veterans-bath-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/bath-county-va>
+- [Veterans in Bay St. Louis, MS: 10.1% Are Veterans](veterans-bay-st-louis-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/bay-st-louis-ms>
+- [Veterans in Baylor County, TX: 9.7% Are Veterans](veterans-baylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/baylor-county-tx>
+- [Veterans in Bayonne, NJ: 3.1% Are Veterans](veterans-bayonne-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/bayonne-nj>
+- [Veterans in Beadle County, SD: 6.2% Are Veterans](veterans-beadle-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/beadle-county-sd>
+- [Veterans in Bear Creek, AK: 8.0% Are Veterans](veterans-bear-creek-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/bear-creek-ak>
+- [Veterans in Bear, DE: 6.3% Are Veterans](veterans-bear-de.md) — source: <https://www.aptologia.com/us/studies/veterans/bear-de>
+- [Veterans in Beaver Lake, NE: 11.1% Are Veterans](veterans-beaver-lake-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/beaver-lake-ne>
+- [Veterans in Beavercreek, OH: 14.3% Are Veterans](veterans-beavercreek-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/beavercreek-oh>
+- [Veterans in Beaverton, OR: 4.7% Are Veterans](veterans-beaverton-or.md) — source: <https://www.aptologia.com/us/studies/veterans/beaverton-or>
+- [Veterans in Bel Air, MD: 17.9% Are Veterans](veterans-bel-air-md.md) — source: <https://www.aptologia.com/us/studies/veterans/bel-air-md>
+- [Veterans in Bel Air South, MD: 7.7% Are Veterans](veterans-bel-air-south-md.md) — source: <https://www.aptologia.com/us/studies/veterans/bel-air-south-md>
+- [Veterans in Belfast, ME: 5.4% Are Veterans](veterans-belfast-me.md) — source: <https://www.aptologia.com/us/studies/veterans/belfast-me>
+- [Veterans in Bell Hill, WA: 23.8% Are Veterans](veterans-bell-hill-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/bell-hill-wa>
+- [Veterans in Belle, WV: 14.8% Are Veterans](veterans-belle-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/belle-wv>
+- [Veterans in Bellevue, WA: 3.4% Are Veterans](veterans-bellevue-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/bellevue-wa>
+- [Veterans in Belmont County, OH: 6.9% Are Veterans](veterans-belmont-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/belmont-county-oh>
+- [Veterans in Beltrami County, MN: 7.5% Are Veterans](veterans-beltrami-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/beltrami-county-mn>
+- [Veterans in Bemiss, GA: 20.5% Are Veterans](veterans-bemiss-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/bemiss-ga>
+- [Veterans in Benewah County, ID: 9.8% Are Veterans](veterans-benewah-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/benewah-county-id>
+- [Veterans in Bennington, NE: 7.9% Are Veterans](veterans-bennington-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/bennington-ne>
+- [Veterans in Benton County, IN: 7.4% Are Veterans](veterans-benton-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/benton-county-in>
+- [Veterans in Benton County, MS: 4.8% Are Veterans](veterans-benton-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/benton-county-ms>
+- [Veterans in Benton County, WA: 7.5% Are Veterans](veterans-benton-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/benton-county-wa>
+- [Veterans in Benzie County, MI: 9.7% Are Veterans](veterans-benzie-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/benzie-county-mi>
+- [Veterans in Berkeley, CA: 2.1% Are Veterans](veterans-berkeley-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/berkeley-ca>
+- [Veterans in Berkeley County, SC: 12.4% Are Veterans](veterans-berkeley-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/berkeley-county-sc>
+- [Veterans in Berkeley County, WV: 9.2% Are Veterans](veterans-berkeley-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/berkeley-county-wv>
+- [Veterans in Berlin, NH: 10.2% Are Veterans](veterans-berlin-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/berlin-nh>
+- [Veterans in Bernalillo County, NM: 8.0% Are Veterans](veterans-bernalillo-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/bernalillo-county-nm>
+- [Veterans in Bernalillo, NM: 6.2% Are Veterans](veterans-bernalillo-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/bernalillo-nm>
+- [Veterans in Berrien County, GA: 8.7% Are Veterans](veterans-berrien-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/berrien-county-ga>
+- [Veterans in Bertie County, NC: 5.8% Are Veterans](veterans-bertie-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/bertie-county-nc>
+- [Veterans in Berwick, ME: 16.7% Are Veterans](veterans-berwick-me.md) — source: <https://www.aptologia.com/us/studies/veterans/berwick-me>
+- [Veterans in Bessemer, AL: 7.5% Are Veterans](veterans-bessemer-al.md) — source: <https://www.aptologia.com/us/studies/veterans/bessemer-al>
+- [Veterans in Bethany, OR: 3.8% Are Veterans](veterans-bethany-or.md) — source: <https://www.aptologia.com/us/studies/veterans/bethany-or>
+- [Veterans in Bethel, AK: 8.6% Are Veterans](veterans-bethel-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/bethel-ak>
+- [Veterans in Bethel, CT: 3.9% Are Veterans](veterans-bethel-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/bethel-ct>
+- [Veterans in Bethel Park, PA: 7.7% Are Veterans](veterans-bethel-park-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/bethel-park-pa>
+- [Veterans in Beulah, ND: 9.5% Are Veterans](veterans-beulah-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/beulah-nd>
+- [Veterans in Big Bass Lake, PA: 14.6% Are Veterans](veterans-big-bass-lake-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/big-bass-lake-pa>
+- [Veterans in Big Horn County, MT: 5.5% Are Veterans](veterans-big-horn-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/big-horn-county-mt>
+- [Veterans in Big Rapids, MI: 2.6% Are Veterans](veterans-big-rapids-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/big-rapids-mi>
+- [Veterans in Biloxi, MS: 14.1% Are Veterans](veterans-biloxi-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/biloxi-ms>
+- [Veterans in Bingham County, ID: 6.1% Are Veterans](veterans-bingham-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/bingham-county-id>
+- [Veterans in Binghamton University, NY: 0.1% Are Veterans](veterans-binghamton-university-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/binghamton-university-ny>
+- [Veterans in Black River, NY: 18.4% Are Veterans](veterans-black-river-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/black-river-ny>
+- [Veterans in Blacksburg, VA: 1.9% Are Veterans](veterans-blacksburg-va.md) — source: <https://www.aptologia.com/us/studies/veterans/blacksburg-va>
+- [Veterans in Bladensburg, MD: 2.5% Are Veterans](veterans-bladensburg-md.md) — source: <https://www.aptologia.com/us/studies/veterans/bladensburg-md>
+- [Veterans in Blanchard, LA: 10.0% Are Veterans](veterans-blanchard-la.md) — source: <https://www.aptologia.com/us/studies/veterans/blanchard-la>
+- [Veterans in Blanco County, TX: 8.4% Are Veterans](veterans-blanco-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/blanco-county-tx>
+- [Veterans in Bland County, VA: 6.8% Are Veterans](veterans-bland-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/bland-county-va>
+- [Veterans in Bledsoe County, TN: 4.9% Are Veterans](veterans-bledsoe-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/bledsoe-county-tn>
+- [Veterans in Bloomington, MN: 5.4% Are Veterans](veterans-bloomington-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/bloomington-mn>
+- [Veterans in Blount County, TN: 8.4% Are Veterans](veterans-blount-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/blount-county-tn>
+- [Veterans in Blue Ball, PA: 0.0% Are Veterans](veterans-blue-ball-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/blue-ball-pa>
+- [Veterans in Blue Mountain, MS: 1.2% Are Veterans](veterans-blue-mountain-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/blue-mountain-ms>
+- [Veterans in Blue Springs, MO: 8.4% Are Veterans](veterans-blue-springs-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/blue-springs-mo>
+- [Veterans in Bluefield, WV: 3.5% Are Veterans](veterans-bluefield-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/bluefield-wv>
+- [Veterans in Blythewood, SC: 14.1% Are Veterans](veterans-blythewood-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/blythewood-sc>
+- [Veterans in Bolingbrook, IL: 5.0% Are Veterans](veterans-bolingbrook-il.md) — source: <https://www.aptologia.com/us/studies/veterans/bolingbrook-il>
+- [Veterans in Bond County, IL: 6.5% Are Veterans](veterans-bond-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/bond-county-il>
+- [Veterans in Bondurant, IA: 5.5% Are Veterans](veterans-bondurant-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/bondurant-ia>
+- [Veterans in Bonneau Beach, SC: 28.2% Are Veterans](veterans-bonneau-beach-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/bonneau-beach-sc>
+- [Veterans in Bonner County, ID: 10.4% Are Veterans](veterans-bonner-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/bonner-county-id>
+- [Veterans in Bonner Springs, KS: 6.2% Are Veterans](veterans-bonner-springs-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/bonner-springs-ks>
+- [Veterans in Boone County, IN: 6.0% Are Veterans](veterans-boone-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/boone-county-in>
+- [Veterans in Boone County, MO: 5.3% Are Veterans](veterans-boone-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/boone-county-mo>
+- [Veterans in Bosque Farms, NM: 9.6% Are Veterans](veterans-bosque-farms-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/bosque-farms-nm>
+- [Veterans in Bothell East, WA: 1.6% Are Veterans](veterans-bothell-east-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/bothell-east-wa>
+- [Veterans in Bottineau County, ND: 9.7% Are Veterans](veterans-bottineau-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/bottineau-county-nd>
+- [Veterans in Boulder County, CO: 4.3% Are Veterans](veterans-boulder-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/boulder-county-co>
+- [Veterans in Boundary County, ID: 11.3% Are Veterans](veterans-boundary-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/boundary-county-id>
+- [Veterans in Bountiful, UT: 4.7% Are Veterans](veterans-bountiful-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/bountiful-ut>
+- [Veterans in Bourbon County, KY: 5.2% Are Veterans](veterans-bourbon-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/bourbon-county-ky>
+- [Veterans in Bowie, MD: 9.9% Are Veterans](veterans-bowie-md.md) — source: <https://www.aptologia.com/us/studies/veterans/bowie-md>
+- [Veterans in Box Elder County, UT: 4.8% Are Veterans](veterans-box-elder-county-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/box-elder-county-ut>
+- [Veterans in Bracken County, KY: 7.1% Are Veterans](veterans-bracken-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/bracken-county-ky>
+- [Veterans in Bradford County, PA: 8.1% Are Veterans](veterans-bradford-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/bradford-county-pa>
+- [Veterans in Bradley County, TN: 7.5% Are Veterans](veterans-bradley-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/bradley-county-tn>
+- [Veterans in Bradley, WV: 18.0% Are Veterans](veterans-bradley-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/bradley-wv>
+- [Veterans in Braintree Town, MA: 4.2% Are Veterans](veterans-braintree-town-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/braintree-town-ma>
+- [Veterans in Branford Center, CT: 5.2% Are Veterans](veterans-branford-center-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/branford-center-ct>
+- [Veterans in Brattleboro, VT: 5.9% Are Veterans](veterans-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/brattleboro-vt>
+- [Veterans in Bremer County, IA: 6.3% Are Veterans](veterans-bremer-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/bremer-county-ia>
+- [Veterans in Brewer, ME: 8.9% Are Veterans](veterans-brewer-me.md) — source: <https://www.aptologia.com/us/studies/veterans/brewer-me>
+- [Veterans in Brigham City, UT: 4.1% Are Veterans](veterans-brigham-city-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/brigham-city-ut>
+- [Veterans in Brinkley, AR: 3.7% Are Veterans](veterans-brinkley-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/brinkley-ar>
+- [Veterans in Briscoe County, TX: 7.4% Are Veterans](veterans-briscoe-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/briscoe-county-tx>
+- [Veterans in Bristol city, VA: 7.4% Are Veterans](veterans-bristol-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/bristol-city-va>
+- [Veterans in Bristol County, MA: 5.2% Are Veterans](veterans-bristol-county-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/bristol-county-ma>
+- [Veterans in Bristol County, RI: 5.3% Are Veterans](veterans-bristol-county-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/bristol-county-ri>
+- [Veterans in Broadwater County, MT: 9.9% Are Veterans](veterans-broadwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/broadwater-county-mt>
+- [Veterans in Brooke County, WV: 6.4% Are Veterans](veterans-brooke-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/brooke-county-wv>
+- [Veterans in Brookings, SD: 3.8% Are Veterans](veterans-brookings-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/brookings-sd>
+- [Veterans in Brookland, AR: 2.3% Are Veterans](veterans-brookland-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/brookland-ar>
+- [Veterans in Brooklet, GA: 16.0% Are Veterans](veterans-brooklet-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/brooklet-ga>
+- [Veterans in Brooklyn Park, MN: 5.4% Are Veterans](veterans-brooklyn-park-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/brooklyn-park-mn>
+- [Veterans in Brookmont, MD: 1.9% Are Veterans](veterans-brookmont-md.md) — source: <https://www.aptologia.com/us/studies/veterans/brookmont-md>
+- [Veterans in Brooks County, TX: 3.7% Are Veterans](veterans-brooks-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/brooks-county-tx>
+- [Veterans in Brown County, SD: 6.6% Are Veterans](veterans-brown-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/brown-county-sd>
+- [Veterans in Brown County, WI: 6.4% Are Veterans](veterans-brown-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/brown-county-wi>
+- [Veterans in Brunswick County, NC: 10.8% Are Veterans](veterans-brunswick-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/brunswick-county-nc>
+- [Veterans in Brunswick County, VA: 7.5% Are Veterans](veterans-brunswick-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/brunswick-county-va>
+- [Veterans in Brunswick, OH: 5.6% Are Veterans](veterans-brunswick-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/brunswick-oh>
+- [Veterans in Bryant, AR: 6.7% Are Veterans](veterans-bryant-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/bryant-ar>
+- [Veterans in Buccaneer Bay, NE: 22.6% Are Veterans](veterans-buccaneer-bay-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/buccaneer-bay-ne>
+- [Veterans in Buchanan County, IA: 6.9% Are Veterans](veterans-buchanan-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/buchanan-county-ia>
+- [Veterans in Buchanan County, VA: 4.9% Are Veterans](veterans-buchanan-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/buchanan-county-va>
+- [Veterans in Buckhannon, WV: 4.5% Are Veterans](veterans-buckhannon-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/buckhannon-wv>
+- [Veterans in Buena Vista city, VA: 6.0% Are Veterans](veterans-buena-vista-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/buena-vista-city-va>
+- [Veterans in Buffalo County, SD: 10.5% Are Veterans](veterans-buffalo-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/buffalo-county-sd>
+- [Veterans in Buffalo County, WI: 7.7% Are Veterans](veterans-buffalo-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/buffalo-county-wi>
+- [Veterans in Bull Shoals, AR: 14.7% Are Veterans](veterans-bull-shoals-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/bull-shoals-ar>
+- [Veterans in Buncombe County, NC: 6.3% Are Veterans](veterans-buncombe-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/buncombe-county-nc>
+- [Veterans in Bunker Hill, OR: 2.8% Are Veterans](veterans-bunker-hill-or.md) — source: <https://www.aptologia.com/us/studies/veterans/bunker-hill-or>
+- [Veterans in Bunkie, LA: 1.8% Are Veterans](veterans-bunkie-la.md) — source: <https://www.aptologia.com/us/studies/veterans/bunkie-la>
+- [Veterans in Burke County, NC: 6.4% Are Veterans](veterans-burke-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/burke-county-nc>
+- [Veterans in Burke, VA: 10.4% Are Veterans](veterans-burke-va.md) — source: <https://www.aptologia.com/us/studies/veterans/burke-va>
+- [Veterans in Burlington, KY: 6.3% Are Veterans](veterans-burlington-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/burlington-ky>
+- [Veterans in Burlington, NC: 7.3% Are Veterans](veterans-burlington-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/burlington-nc>
+- [Veterans in Burton, MI: 7.0% Are Veterans](veterans-burton-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/burton-mi>
+- [Veterans in Bushland, TX: 19.9% Are Veterans](veterans-bushland-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/bushland-tx>
+- [Veterans in Butler County, AL: 6.4% Are Veterans](veterans-butler-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/butler-county-al>
+- [Veterans in Butler County, IA: 6.9% Are Veterans](veterans-butler-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/butler-county-ia>
+- [Veterans in Butler County, KS: 8.7% Are Veterans](veterans-butler-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/butler-county-ks>
+- [Veterans in Butler County, KY: 5.9% Are Veterans](veterans-butler-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/butler-county-ky>
+- [Veterans in Butler County, MO: 9.9% Are Veterans](veterans-butler-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/butler-county-mo>
+- [Veterans in Butte, AK: 14.3% Are Veterans](veterans-butte-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/butte-ak>
+- [Veterans in Butte County, CA: 6.8% Are Veterans](veterans-butte-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/butte-county-ca>
+- [Veterans in Butte-Silver Bow (balance), MT: 9.0% Are Veterans](veterans-butte-silver-bow-balance-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/butte-silver-bow-balance-mt>
+- [Veterans in Butts County, GA: 6.5% Are Veterans](veterans-butts-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/butts-county-ga>
+- [Veterans in Byram, CT: 1.1% Are Veterans](veterans-byram-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/byram-ct>
+- [Veterans in Byram, MS: 11.6% Are Veterans](veterans-byram-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/byram-ms>
+- [Veterans in Cabarrus County, NC: 6.6% Are Veterans](veterans-cabarrus-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/cabarrus-county-nc>
+- [Veterans in Cabin John, MD: 2.4% Are Veterans](veterans-cabin-john-md.md) — source: <https://www.aptologia.com/us/studies/veterans/cabin-john-md>
+- [Veterans in Caddo County, OK: 6.6% Are Veterans](veterans-caddo-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/caddo-county-ok>
+- [Veterans in Calaveras County, CA: 8.6% Are Veterans](veterans-calaveras-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/calaveras-county-ca>
+- [Veterans in Calcasieu Parish, LA: 7.6% Are Veterans](veterans-calcasieu-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/calcasieu-parish-la>
+- [Veterans in Caldwell County, MO: 8.7% Are Veterans](veterans-caldwell-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/caldwell-county-mo>
+- [Veterans in Caldwell County, TX: 7.0% Are Veterans](veterans-caldwell-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/caldwell-county-tx>
+- [Veterans in Caldwell, ID: 7.3% Are Veterans](veterans-caldwell-id.md) — source: <https://www.aptologia.com/us/studies/veterans/caldwell-id>
+- [Veterans in Caledonia County, VT: 6.6% Are Veterans](veterans-caledonia-county-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/caledonia-county-vt>
+- [Veterans in Caledonia, WI: 6.2% Are Veterans](veterans-caledonia-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/caledonia-wi>
+- [Veterans in Calhoun County, AL: 7.6% Are Veterans](veterans-calhoun-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/calhoun-county-al>
+- [Veterans in Calhoun County, FL: 8.6% Are Veterans](veterans-calhoun-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/calhoun-county-fl>
+- [Veterans in Calhoun County, IL: 9.5% Are Veterans](veterans-calhoun-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/calhoun-county-il>
+- [Veterans in Calhoun County, SC: 9.6% Are Veterans](veterans-calhoun-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/calhoun-county-sc>
+- [Veterans in Calhoun County, WV: 9.0% Are Veterans](veterans-calhoun-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/calhoun-county-wv>
+- [Veterans in Calico Rock, AR: 2.7% Are Veterans](veterans-calico-rock-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/calico-rock-ar>
+- [Veterans in California, MD: 18.9% Are Veterans](veterans-california-md.md) — source: <https://www.aptologia.com/us/studies/veterans/california-md>
+- [Veterans in California Polytechnic State University, CA: 0.0% Are Veterans](veterans-california-polytechnic-state-university-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/california-polytechnic-state-university-ca>
+- [Veterans in Calloway County, KY: 5.0% Are Veterans](veterans-calloway-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/calloway-county-ky>
+- [Veterans in Cambridge, MA: 1.6% Are Veterans](veterans-cambridge-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/cambridge-ma>
+- [Veterans in Cameron Parish, LA: 7.8% Are Veterans](veterans-cameron-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/cameron-parish-la>
+- [Veterans in Campbell County, SD: 7.8% Are Veterans](veterans-campbell-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/campbell-county-sd>
+- [Veterans in Campbell County, TN: 8.1% Are Veterans](veterans-campbell-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/campbell-county-tn>
+- [Veterans in Canadian County, OK: 8.2% Are Veterans](veterans-canadian-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/canadian-county-ok>
+- [Veterans in Candler County, GA: 6.4% Are Veterans](veterans-candler-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/candler-county-ga>
+- [Veterans in Candler-McAfee, GA: 6.7% Are Veterans](veterans-candler-mcafee-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/candler-mcafee-ga>
+- [Veterans in Cane Savannah, SC: 18.2% Are Veterans](veterans-cane-savannah-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/cane-savannah-sc>
+- [Veterans in Cañon City, CO: 10.3% Are Veterans](veterans-canon-city-co.md) — source: <https://www.aptologia.com/us/studies/veterans/canon-city-co>
+- [Veterans in Canton, OH: 6.3% Are Veterans](veterans-canton-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/canton-oh>
+- [Veterans in Canyonville, OR: 15.7% Are Veterans](veterans-canyonville-or.md) — source: <https://www.aptologia.com/us/studies/veterans/canyonville-or>
+- [Veterans in Capitol Planning Region, CT: 4.5% Are Veterans](veterans-capitol-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/capitol-planning-region-ct>
+- [Veterans in Carbon County, PA: 8.0% Are Veterans](veterans-carbon-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/carbon-county-pa>
+- [Veterans in Carbondale, CO: 2.7% Are Veterans](veterans-carbondale-co.md) — source: <https://www.aptologia.com/us/studies/veterans/carbondale-co>
+- [Veterans in Carencro, LA: 6.6% Are Veterans](veterans-carencro-la.md) — source: <https://www.aptologia.com/us/studies/veterans/carencro-la>
+- [Veterans in Caribou, ME: 10.6% Are Veterans](veterans-caribou-me.md) — source: <https://www.aptologia.com/us/studies/veterans/caribou-me>
+- [Veterans in Carlisle County, KY: 7.4% Are Veterans](veterans-carlisle-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/carlisle-county-ky>
+- [Veterans in Carrington, ND: 5.2% Are Veterans](veterans-carrington-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/carrington-nd>
+- [Veterans in Carroll County, IA: 6.4% Are Veterans](veterans-carroll-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/carroll-county-ia>
+- [Veterans in Carroll County, IL: 8.6% Are Veterans](veterans-carroll-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/carroll-county-il>
+- [Veterans in Carroll County, MD: 7.5% Are Veterans](veterans-carroll-county-md.md) — source: <https://www.aptologia.com/us/studies/veterans/carroll-county-md>
+- [Veterans in Carroll County, MO: 6.9% Are Veterans](veterans-carroll-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/carroll-county-mo>
+- [Veterans in Carroll County, TN: 9.1% Are Veterans](veterans-carroll-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/carroll-county-tn>
+- [Veterans in Carroll, IA: 6.8% Are Veterans](veterans-carroll-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/carroll-ia>
+- [Veterans in Carrollton, TX: 4.2% Are Veterans](veterans-carrollton-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/carrollton-tx>
+- [Veterans in Carrollton, VA: 19.2% Are Veterans](veterans-carrollton-va.md) — source: <https://www.aptologia.com/us/studies/veterans/carrollton-va>
+- [Veterans in Carter County, KY: 7.4% Are Veterans](veterans-carter-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/carter-county-ky>
+- [Veterans in Carter County, MT: 9.9% Are Veterans](veterans-carter-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/carter-county-mt>
+- [Veterans in Carteret County, NC: 12.0% Are Veterans](veterans-carteret-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/carteret-county-nc>
+- [Veterans in Carteret, NJ: 3.7% Are Veterans](veterans-carteret-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/carteret-nj>
+- [Veterans in Casa Grande, AZ: 9.6% Are Veterans](veterans-casa-grande-az.md) — source: <https://www.aptologia.com/us/studies/veterans/casa-grande-az>
+- [Veterans in Casey County, KY: 5.9% Are Veterans](veterans-casey-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/casey-county-ky>
+- [Veterans in Caseyville, IL: 14.0% Are Veterans](veterans-caseyville-il.md) — source: <https://www.aptologia.com/us/studies/veterans/caseyville-il>
+- [Veterans in Cass County, MO: 8.2% Are Veterans](veterans-cass-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/cass-county-mo>
+- [Veterans in Casselton, ND: 8.5% Are Veterans](veterans-casselton-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/casselton-nd>
+- [Veterans in Castle Dale, UT: 2.4% Are Veterans](veterans-castle-dale-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/castle-dale-ut>
+- [Veterans in Catoosa County, GA: 7.0% Are Veterans](veterans-catoosa-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/catoosa-county-ga>
+- [Veterans in Cavalier County, ND: 7.4% Are Veterans](veterans-cavalier-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/cavalier-county-nd>
+- [Veterans in Cave Spring, VA: 6.5% Are Veterans](veterans-cave-spring-va.md) — source: <https://www.aptologia.com/us/studies/veterans/cave-spring-va>
+- [Veterans in Cecilia, LA: 0.0% Are Veterans](veterans-cecilia-la.md) — source: <https://www.aptologia.com/us/studies/veterans/cecilia-la>
+- [Veterans in Cedar County, MO: 9.9% Are Veterans](veterans-cedar-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/cedar-county-mo>
+- [Veterans in Cedar Falls, IA: 4.6% Are Veterans](veterans-cedar-falls-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/cedar-falls-ia>
+- [Veterans in Cedar Glen Lakes, NJ: 15.3% Are Veterans](veterans-cedar-glen-lakes-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/cedar-glen-lakes-nj>
+- [Veterans in Cedar Rapids, IA: 7.6% Are Veterans](veterans-cedar-rapids-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/cedar-rapids-ia>
+- [Veterans in Center Point, AL: 7.8% Are Veterans](veterans-center-point-al.md) — source: <https://www.aptologia.com/us/studies/veterans/center-point-al>
+- [Veterans in Central Point, OR: 11.7% Are Veterans](veterans-central-point-or.md) — source: <https://www.aptologia.com/us/studies/veterans/central-point-or>
+- [Veterans in Centre County, PA: 5.0% Are Veterans](veterans-centre-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/centre-county-pa>
+- [Veterans in Chalmette, LA: 4.0% Are Veterans](veterans-chalmette-la.md) — source: <https://www.aptologia.com/us/studies/veterans/chalmette-la>
+- [Veterans in Chambersburg, PA: 7.8% Are Veterans](veterans-chambersburg-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/chambersburg-pa>
+- [Veterans in Chamblee, GA: 2.5% Are Veterans](veterans-chamblee-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/chamblee-ga>
+- [Veterans in Champlin, MN: 6.2% Are Veterans](veterans-champlin-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/champlin-mn>
+- [Veterans in Chandler, AZ: 6.2% Are Veterans](veterans-chandler-az.md) — source: <https://www.aptologia.com/us/studies/veterans/chandler-az>
+- [Veterans in Chantilly, VA: 5.7% Are Veterans](veterans-chantilly-va.md) — source: <https://www.aptologia.com/us/studies/veterans/chantilly-va>
+- [Veterans in Chaparral, NM: 6.6% Are Veterans](veterans-chaparral-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/chaparral-nm>
+- [Veterans in Charles City, IA: 9.5% Are Veterans](veterans-charles-city-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/charles-city-ia>
+- [Veterans in Charles Town, WV: 9.4% Are Veterans](veterans-charles-town-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/charles-town-wv>
+- [Veterans in Charleston, SC: 6.8% Are Veterans](veterans-charleston-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/charleston-sc>
+- [Veterans in Charleston, WV: 5.5% Are Veterans](veterans-charleston-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/charleston-wv>
+- [Veterans in Charlottesville, VA: 3.5% Are Veterans](veterans-charlottesville-va.md) — source: <https://www.aptologia.com/us/studies/veterans/charlottesville-va>
+- [Veterans in Charlton County, GA: 7.0% Are Veterans](veterans-charlton-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/charlton-county-ga>
+- [Veterans in Chatham, MA: 11.6% Are Veterans](veterans-chatham-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/chatham-ma>
+- [Veterans in Chautauqua County, KS: 5.1% Are Veterans](veterans-chautauqua-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/chautauqua-county-ks>
+- [Veterans in Chautauqua County, NY: 7.3% Are Veterans](veterans-chautauqua-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/chautauqua-county-ny>
+- [Veterans in Cheboygan County, MI: 9.3% Are Veterans](veterans-cheboygan-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/cheboygan-county-mi>
+- [Veterans in Chelan County, WA: 6.4% Are Veterans](veterans-chelan-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/chelan-county-wa>
+- [Veterans in Chenango County, NY: 7.7% Are Veterans](veterans-chenango-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/chenango-county-ny>
+- [Veterans in Cherokee County, GA: 7.3% Are Veterans](veterans-cherokee-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/cherokee-county-ga>
+- [Veterans in Cherokee County, NC: 10.2% Are Veterans](veterans-cherokee-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/cherokee-county-nc>
+- [Veterans in Cherry County, NE: 6.5% Are Veterans](veterans-cherry-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/cherry-county-ne>
+- [Veterans in Cherry Hill, VA: 10.5% Are Veterans](veterans-cherry-hill-va.md) — source: <https://www.aptologia.com/us/studies/veterans/cherry-hill-va>
+- [Veterans in Chesapeake city, VA: 15.6% Are Veterans](veterans-chesapeake-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/chesapeake-city-va>
+- [Veterans in Cheshire Village, CT: 4.3% Are Veterans](veterans-cheshire-village-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/cheshire-village-ct>
+- [Veterans in Chester, PA: 5.4% Are Veterans](veterans-chester-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/chester-pa>
+- [Veterans in Chesterfield County, VA: 8.9% Are Veterans](veterans-chesterfield-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/chesterfield-county-va>
+- [Veterans in Chesterfield, MO: 5.5% Are Veterans](veterans-chesterfield-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/chesterfield-mo>
+- [Veterans in Cheyenne County, CO: 7.7% Are Veterans](veterans-cheyenne-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/cheyenne-county-co>
+- [Veterans in Cheyenne County, KS: 3.4% Are Veterans](veterans-cheyenne-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/cheyenne-county-ks>
+- [Veterans in Cheyenne County, NE: 7.2% Are Veterans](veterans-cheyenne-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/cheyenne-county-ne>
+- [Veterans in Chickasha, OK: 5.7% Are Veterans](veterans-chickasha-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/chickasha-ok>
+- [Veterans in Childress County, TX: 3.1% Are Veterans](veterans-childress-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/childress-county-tx>
+- [Veterans in Chippewa County, WI: 8.0% Are Veterans](veterans-chippewa-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/chippewa-county-wi>
+- [Veterans in Chisholm, MN: 14.0% Are Veterans](veterans-chisholm-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/chisholm-mn>
+- [Veterans in Chittenden County, VT: 4.5% Are Veterans](veterans-chittenden-county-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/chittenden-county-vt>
+- [Veterans in Choctaw County, OK: 9.3% Are Veterans](veterans-choctaw-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/choctaw-county-ok>
+- [Veterans in Cimarron County, OK: 5.4% Are Veterans](veterans-cimarron-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/cimarron-county-ok>
+- [Veterans in Circle D-KC Estates, TX: 20.1% Are Veterans](veterans-circle-d-kc-estates-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/circle-d-kc-estates-tx>
+- [Veterans in Citrus County, FL: 12.8% Are Veterans](veterans-citrus-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/citrus-county-fl>
+- [Veterans in Claiborne County, MS: 3.6% Are Veterans](veterans-claiborne-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/claiborne-county-ms>
+- [Veterans in Claremont, NH: 10.5% Are Veterans](veterans-claremont-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/claremont-nh>
+- [Veterans in Clarion County, PA: 7.3% Are Veterans](veterans-clarion-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/clarion-county-pa>
+- [Veterans in Clark County, KS: 8.7% Are Veterans](veterans-clark-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/clark-county-ks>
+- [Veterans in Clark County, MO: 8.0% Are Veterans](veterans-clark-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/clark-county-mo>
+- [Veterans in Clark County, WA: 8.0% Are Veterans](veterans-clark-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/clark-county-wa>
+- [Veterans in Clark County, WI: 6.2% Are Veterans](veterans-clark-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/clark-county-wi>
+- [Veterans in Clark, SD: 10.6% Are Veterans](veterans-clark-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/clark-sd>
+- [Veterans in Clarke County, GA: 3.8% Are Veterans](veterans-clarke-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/clarke-county-ga>
+- [Veterans in Clarke County, MS: 5.6% Are Veterans](veterans-clarke-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/clarke-county-ms>
+- [Veterans in Clarksburg, MD: 4.1% Are Veterans](veterans-clarksburg-md.md) — source: <https://www.aptologia.com/us/studies/veterans/clarksburg-md>
+- [Veterans in Clatskanie, OR: 15.6% Are Veterans](veterans-clatskanie-or.md) — source: <https://www.aptologia.com/us/studies/veterans/clatskanie-or>
+- [Veterans in Clay County, AR: 7.6% Are Veterans](veterans-clay-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-ar>
+- [Veterans in Clay County, GA: 7.8% Are Veterans](veterans-clay-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-ga>
+- [Veterans in Clay County, IL: 8.9% Are Veterans](veterans-clay-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-il>
+- [Veterans in Clay County, SD: 5.1% Are Veterans](veterans-clay-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-sd>
+- [Veterans in Clay County, TN: 7.6% Are Veterans](veterans-clay-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-tn>
+- [Veterans in Clay County, WV: 6.1% Are Veterans](veterans-clay-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/clay-county-wv>
+- [Veterans in Claymont, DE: 5.0% Are Veterans](veterans-claymont-de.md) — source: <https://www.aptologia.com/us/studies/veterans/claymont-de>
+- [Veterans in Clayton, NY: 16.0% Are Veterans](veterans-clayton-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/clayton-ny>
+- [Veterans in Clear Lake, IA: 5.5% Are Veterans](veterans-clear-lake-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/clear-lake-ia>
+- [Veterans in Clearwater County, ID: 11.6% Are Veterans](veterans-clearwater-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/clearwater-county-id>
+- [Veterans in Clearwater County, MN: 9.2% Are Veterans](veterans-clearwater-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/clearwater-county-mn>
+- [Veterans in Clermont County, OH: 7.1% Are Veterans](veterans-clermont-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/clermont-county-oh>
+- [Veterans in Cleveland County, NC: 7.3% Are Veterans](veterans-cleveland-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/cleveland-county-nc>
+- [Veterans in Cleveland, OH: 5.1% Are Veterans](veterans-cleveland-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/cleveland-oh>
+- [Veterans in Clifton, CO: 8.8% Are Veterans](veterans-clifton-co.md) — source: <https://www.aptologia.com/us/studies/veterans/clifton-co>
+- [Veterans in Clinch County, GA: 4.3% Are Veterans](veterans-clinch-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/clinch-county-ga>
+- [Veterans in Clinton County, IA: 8.3% Are Veterans](veterans-clinton-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/clinton-county-ia>
+- [Veterans in Clinton County, KY: 8.2% Are Veterans](veterans-clinton-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/clinton-county-ky>
+- [Veterans in Clinton County, MI: 6.5% Are Veterans](veterans-clinton-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/clinton-county-mi>
+- [Veterans in Clinton County, MO: 8.3% Are Veterans](veterans-clinton-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/clinton-county-mo>
+- [Veterans in Clinton County, NY: 7.8% Are Veterans](veterans-clinton-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/clinton-county-ny>
+- [Veterans in Clinton County, PA: 8.0% Are Veterans](veterans-clinton-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/clinton-county-pa>
+- [Veterans in Clive, IA: 5.3% Are Veterans](veterans-clive-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/clive-ia>
+- [Veterans in Cloud County, KS: 8.5% Are Veterans](veterans-cloud-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/cloud-county-ks>
+- [Veterans in Clovis, NM: 13.2% Are Veterans](veterans-clovis-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/clovis-nm>
+- [Veterans in Cobb County, GA: 6.1% Are Veterans](veterans-cobb-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/cobb-county-ga>
+- [Veterans in Cochran County, TX: 2.9% Are Veterans](veterans-cochran-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/cochran-county-tx>
+- [Veterans in Cody, WY: 7.8% Are Veterans](veterans-cody-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/cody-wy>
+- [Veterans in Colbert County, AL: 7.3% Are Veterans](veterans-colbert-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/colbert-county-al>
+- [Veterans in Coldwater, OH: 2.0% Are Veterans](veterans-coldwater-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/coldwater-oh>
+- [Veterans in Cole County, MO: 7.7% Are Veterans](veterans-cole-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/cole-county-mo>
+- [Veterans in Coles County, IL: 5.7% Are Veterans](veterans-coles-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/coles-county-il>
+- [Veterans in Colfax County, NE: 6.2% Are Veterans](veterans-colfax-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/colfax-county-ne>
+- [Veterans in Colfax County, NM: 8.3% Are Veterans](veterans-colfax-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/colfax-county-nm>
+- [Veterans in College Park, MD: 2.1% Are Veterans](veterans-college-park-md.md) — source: <https://www.aptologia.com/us/studies/veterans/college-park-md>
+- [Veterans in College Station, TX: 3.5% Are Veterans](veterans-college-station-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/college-station-tx>
+- [Veterans in Collegedale, TN: 5.0% Are Veterans](veterans-collegedale-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/collegedale-tn>
+- [Veterans in Colmar Manor, MD: 1.4% Are Veterans](veterans-colmar-manor-md.md) — source: <https://www.aptologia.com/us/studies/veterans/colmar-manor-md>
+- [Veterans in Cologne, MN: 3.5% Are Veterans](veterans-cologne-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/cologne-mn>
+- [Veterans in Colonial Heights city, VA: 13.8% Are Veterans](veterans-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/colonial-heights-city-va>
+- [Veterans in Colstrip, MT: 21.3% Are Veterans](veterans-colstrip-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/colstrip-mt>
+- [Veterans in Columbia County, NY: 6.2% Are Veterans](veterans-columbia-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/columbia-county-ny>
+- [Veterans in Columbia, SC: 7.1% Are Veterans](veterans-columbia-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/columbia-sc>
+- [Veterans in Columbia, TN: 6.2% Are Veterans](veterans-columbia-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/columbia-tn>
+- [Veterans in Columbus, GA: 14.0% Are Veterans](veterans-columbus-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/columbus-ga>
+- [Veterans in Comanche County, KS: 5.7% Are Veterans](veterans-comanche-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/comanche-county-ks>
+- [Veterans in Commack, NY: 4.0% Are Veterans](veterans-commack-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/commack-ny>
+- [Veterans in Commerce City, CO: 7.0% Are Veterans](veterans-commerce-city-co.md) — source: <https://www.aptologia.com/us/studies/veterans/commerce-city-co>
+- [Veterans in Concord, CA: 3.7% Are Veterans](veterans-concord-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/concord-ca>
+- [Veterans in Congress, AZ: 26.5% Are Veterans](veterans-congress-az.md) — source: <https://www.aptologia.com/us/studies/veterans/congress-az>
+- [Veterans in Conning Towers-Nautilus Park, CT: 13.0% Are Veterans](veterans-conning-towers-nautilus-park-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/conning-towers-nautilus-park-ct>
+- [Veterans in Conrad, MT: 8.8% Are Veterans](veterans-conrad-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/conrad-mt>
+- [Veterans in Conway, NH: 11.3% Are Veterans](veterans-conway-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/conway-nh>
+- [Veterans in Conway, SC: 6.4% Are Veterans](veterans-conway-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/conway-sc>
+- [Veterans in Cook County, MN: 6.8% Are Veterans](veterans-cook-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/cook-county-mn>
+- [Veterans in Coon Rapids, MN: 6.9% Are Veterans](veterans-coon-rapids-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/coon-rapids-mn>
+- [Veterans in Coralville, IA: 3.5% Are Veterans](veterans-coralville-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/coralville-ia>
+- [Veterans in Corbin, KY: 5.5% Are Veterans](veterans-corbin-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/corbin-ky>
+- [Veterans in Cortland County, NY: 6.2% Are Veterans](veterans-cortland-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/cortland-county-ny>
+- [Veterans in Coryell County, TX: 18.4% Are Veterans](veterans-coryell-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/coryell-county-tx>
+- [Veterans in Cottle County, TX: 2.2% Are Veterans](veterans-cottle-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/cottle-county-tx>
+- [Veterans in Cotton County, OK: 10.0% Are Veterans](veterans-cotton-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/cotton-county-ok>
+- [Veterans in Covington city, VA: 5.6% Are Veterans](veterans-covington-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/covington-city-va>
+- [Veterans in Covington, KY: 5.5% Are Veterans](veterans-covington-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/covington-ky>
+- [Veterans in Covington, LA: 4.0% Are Veterans](veterans-covington-la.md) — source: <https://www.aptologia.com/us/studies/veterans/covington-la>
+- [Veterans in Craigsville, WV: 3.7% Are Veterans](veterans-craigsville-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/craigsville-wv>
+- [Veterans in Crane County, TX: 7.2% Are Veterans](veterans-crane-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/crane-county-tx>
+- [Veterans in Cranston, RI: 3.6% Are Veterans](veterans-cranston-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/cranston-ri>
+- [Veterans in Craven County, NC: 14.5% Are Veterans](veterans-craven-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/craven-county-nc>
+- [Veterans in Crawford County, IA: 6.7% Are Veterans](veterans-crawford-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/crawford-county-ia>
+- [Veterans in Crawford County, IN: 7.6% Are Veterans](veterans-crawford-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/crawford-county-in>
+- [Veterans in Crawford County, KS: 4.9% Are Veterans](veterans-crawford-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/crawford-county-ks>
+- [Veterans in Crawford County, MI: 10.9% Are Veterans](veterans-crawford-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/crawford-county-mi>
+- [Veterans in Creston, IA: 8.9% Are Veterans](veterans-creston-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/creston-ia>
+- [Veterans in Crete, NE: 4.5% Are Veterans](veterans-crete-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/crete-ne>
+- [Veterans in Creve Coeur, MO: 4.7% Are Veterans](veterans-creve-coeur-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/creve-coeur-mo>
+- [Veterans in Crittenden County, AR: 5.3% Are Veterans](veterans-crittenden-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/crittenden-county-ar>
+- [Veterans in Crittenden County, KY: 6.4% Are Veterans](veterans-crittenden-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/crittenden-county-ky>
+- [Veterans in Crockett County, TX: 2.9% Are Veterans](veterans-crockett-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/crockett-county-tx>
+- [Veterans in Crook County, WY: 10.0% Are Veterans](veterans-crook-county-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/crook-county-wy>
+- [Veterans in Crosby County, TX: 5.4% Are Veterans](veterans-crosby-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/crosby-county-tx>
+- [Veterans in Cross County, AR: 6.5% Are Veterans](veterans-cross-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/cross-county-ar>
+- [Veterans in Crow Wing County, MN: 8.3% Are Veterans](veterans-crow-wing-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/crow-wing-county-mn>
+- [Veterans in Crownsville, MD: 15.5% Are Veterans](veterans-crownsville-md.md) — source: <https://www.aptologia.com/us/studies/veterans/crownsville-md>
+- [Veterans in Crystal Lake, CT: 11.6% Are Veterans](veterans-crystal-lake-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/crystal-lake-ct>
+- [Veterans in Culberson County, TX: 12.7% Are Veterans](veterans-culberson-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/culberson-county-tx>
+- [Veterans in Culloden, WV: 13.8% Are Veterans](veterans-culloden-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/culloden-wv>
+- [Veterans in Cumberland County, KY: 6.9% Are Veterans](veterans-cumberland-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/cumberland-county-ky>
+- [Veterans in Cumberland County, ME: 6.3% Are Veterans](veterans-cumberland-county-me.md) — source: <https://www.aptologia.com/us/studies/veterans/cumberland-county-me>
+- [Veterans in Cumberland Hill, RI: 5.8% Are Veterans](veterans-cumberland-hill-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/cumberland-hill-ri>
+- [Veterans in Cumings, TX: 0.0% Are Veterans](veterans-cumings-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/cumings-tx>
+- [Veterans in Curry County, OR: 11.1% Are Veterans](veterans-curry-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/curry-county-or>
+- [Veterans in Cushing, OK: 6.7% Are Veterans](veterans-cushing-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/cushing-ok>
+- [Veterans in Custer County, NE: 6.0% Are Veterans](veterans-custer-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/custer-county-ne>
+- [Veterans in Dade County, MO: 8.1% Are Veterans](veterans-dade-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/dade-county-mo>
+- [Veterans in Dakota County, NE: 4.2% Are Veterans](veterans-dakota-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/dakota-county-ne>
+- [Veterans in Dakota Dunes, SD: 2.9% Are Veterans](veterans-dakota-dunes-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/dakota-dunes-sd>
+- [Veterans in Dale City, VA: 9.8% Are Veterans](veterans-dale-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/dale-city-va>
+- [Veterans in Dale County, AL: 14.1% Are Veterans](veterans-dale-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/dale-county-al>
+- [Veterans in Daleville, AL: 17.2% Are Veterans](veterans-daleville-al.md) — source: <https://www.aptologia.com/us/studies/veterans/daleville-al>
+- [Veterans in Dallam County, TX: 7.1% Are Veterans](veterans-dallam-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/dallam-county-tx>
+- [Veterans in Dallas County, AL: 6.5% Are Veterans](veterans-dallas-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/dallas-county-al>
+- [Veterans in Dalton, GA: 3.9% Are Veterans](veterans-dalton-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/dalton-ga>
+- [Veterans in Danbury, CT: 3.3% Are Veterans](veterans-danbury-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/danbury-ct>
+- [Veterans in Danville, AR: 2.6% Are Veterans](veterans-danville-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/danville-ar>
+- [Veterans in Danville city, VA: 8.9% Are Veterans](veterans-danville-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/danville-city-va>
+- [Veterans in Daphne, AL: 9.9% Are Veterans](veterans-daphne-al.md) — source: <https://www.aptologia.com/us/studies/veterans/daphne-al>
+- [Veterans in Dare County, NC: 8.1% Are Veterans](veterans-dare-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/dare-county-nc>
+- [Veterans in Daviess County, KY: 6.7% Are Veterans](veterans-daviess-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/daviess-county-ky>
+- [Veterans in Daviess County, MO: 9.4% Are Veterans](veterans-daviess-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/daviess-county-mo>
+- [Veterans in Davison County, SD: 7.1% Are Veterans](veterans-davison-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/davison-county-sd>
+- [Veterans in Dawson County, GA: 7.2% Are Veterans](veterans-dawson-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/dawson-county-ga>
+- [Veterans in Dawson County, NE: 5.0% Are Veterans](veterans-dawson-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/dawson-county-ne>
+- [Veterans in Dayton, OH: 7.4% Are Veterans](veterans-dayton-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/dayton-oh>
+- [Veterans in Deaf Smith County, TX: 3.7% Are Veterans](veterans-deaf-smith-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/deaf-smith-county-tx>
+- [Veterans in Decatur County, IA: 6.0% Are Veterans](veterans-decatur-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/decatur-county-ia>
+- [Veterans in Decatur, GA: 3.1% Are Veterans](veterans-decatur-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/decatur-ga>
+- [Veterans in Decatur, IL: 6.7% Are Veterans](veterans-decatur-il.md) — source: <https://www.aptologia.com/us/studies/veterans/decatur-il>
+- [Veterans in Decorah, IA: 7.2% Are Veterans](veterans-decorah-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/decorah-ia>
+- [Veterans in Deer Park, NY: 4.3% Are Veterans](veterans-deer-park-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/deer-park-ny>
+- [Veterans in Deerfield, WI: 3.2% Are Veterans](veterans-deerfield-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/deerfield-wi>
+- [Veterans in DeKalb County, IN: 6.7% Are Veterans](veterans-dekalb-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/dekalb-county-in>
+- [Veterans in DeKalb County, MO: 7.9% Are Veterans](veterans-dekalb-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/dekalb-county-mo>
+- [Veterans in Del Norte County, CA: 7.8% Are Veterans](veterans-del-norte-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/del-norte-county-ca>
+- [Veterans in Delaware City, DE: 6.6% Are Veterans](veterans-delaware-city-de.md) — source: <https://www.aptologia.com/us/studies/veterans/delaware-city-de>
+- [Veterans in Delaware County, IA: 6.3% Are Veterans](veterans-delaware-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/delaware-county-ia>
+- [Veterans in Delaware County, NY: 6.4% Are Veterans](veterans-delaware-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/delaware-county-ny>
+- [Veterans in Delaware County, PA: 4.9% Are Veterans](veterans-delaware-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/delaware-county-pa>
+- [Veterans in Delmar, DE: 5.9% Are Veterans](veterans-delmar-de.md) — source: <https://www.aptologia.com/us/studies/veterans/delmar-de>
+- [Veterans in Delta County, TX: 8.2% Are Veterans](veterans-delta-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/delta-county-tx>
+- [Veterans in Denison, IA: 4.5% Are Veterans](veterans-denison-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/denison-ia>
+- [Veterans in Dent County, MO: 11.4% Are Veterans](veterans-dent-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/dent-county-mo>
+- [Veterans in Denton, TX: 5.7% Are Veterans](veterans-denton-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/denton-tx>
+- [Veterans in Dentsville, SC: 10.3% Are Veterans](veterans-dentsville-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/dentsville-sc>
+- [Veterans in Derby, CT: 7.4% Are Veterans](veterans-derby-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/derby-ct>
+- [Veterans in DeRidder, LA: 16.7% Are Veterans](veterans-deridder-la.md) — source: <https://www.aptologia.com/us/studies/veterans/deridder-la>
+- [Veterans in Des Plaines, IL: 3.4% Are Veterans](veterans-des-plaines-il.md) — source: <https://www.aptologia.com/us/studies/veterans/des-plaines-il>
+- [Veterans in Deschutes County, OR: 7.3% Are Veterans](veterans-deschutes-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/deschutes-county-or>
+- [Veterans in Deuel County, SD: 7.5% Are Veterans](veterans-deuel-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/deuel-county-sd>
+- [Veterans in Devens, MA: 12.0% Are Veterans](veterans-devens-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/devens-ma>
+- [Veterans in Diamondhead, MS: 14.3% Are Veterans](veterans-diamondhead-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/diamondhead-ms>
+- [Veterans in D'Iberville, MS: 14.7% Are Veterans](veterans-diberville-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/diberville-ms>
+- [Veterans in Dickens County, TX: 4.0% Are Veterans](veterans-dickens-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/dickens-county-tx>
+- [Veterans in Dickenson County, VA: 5.5% Are Veterans](veterans-dickenson-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/dickenson-county-va>
+- [Veterans in Dickey County, ND: 6.2% Are Veterans](veterans-dickey-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/dickey-county-nd>
+- [Veterans in Dickinson County, KS: 11.5% Are Veterans](veterans-dickinson-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/dickinson-county-ks>
+- [Veterans in Dinwiddie County, VA: 8.6% Are Veterans](veterans-dinwiddie-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/dinwiddie-county-va>
+- [Veterans in Divide County, ND: 12.0% Are Veterans](veterans-divide-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/divide-county-nd>
+- [Veterans in Dixon County, NE: 8.2% Are Veterans](veterans-dixon-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/dixon-county-ne>
+- [Veterans in Doddridge County, WV: 7.2% Are Veterans](veterans-doddridge-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/doddridge-county-wv>
+- [Veterans in Dodge City, KS: 2.5% Are Veterans](veterans-dodge-city-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/dodge-city-ks>
+- [Veterans in Dodge County, WI: 6.8% Are Veterans](veterans-dodge-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/dodge-county-wi>
+- [Veterans in Doña Ana County, NM: 7.4% Are Veterans](veterans-dona-ana-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/dona-ana-county-nm>
+- [Veterans in Doniphan County, KS: 5.1% Are Veterans](veterans-doniphan-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/doniphan-county-ks>
+- [Veterans in Doral, FL: 1.0% Are Veterans](veterans-doral-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/doral-fl>
+- [Veterans in Dorchester County, MD: 7.9% Are Veterans](veterans-dorchester-county-md.md) — source: <https://www.aptologia.com/us/studies/veterans/dorchester-county-md>
+- [Veterans in Dorchester County, SC: 11.8% Are Veterans](veterans-dorchester-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/dorchester-county-sc>
+- [Veterans in Dothan, AL: 10.1% Are Veterans](veterans-dothan-al.md) — source: <https://www.aptologia.com/us/studies/veterans/dothan-al>
+- [Veterans in Douglas, AZ: 4.6% Are Veterans](veterans-douglas-az.md) — source: <https://www.aptologia.com/us/studies/veterans/douglas-az>
+- [Veterans in Douglas County, GA: 9.4% Are Veterans](veterans-douglas-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/douglas-county-ga>
+- [Veterans in Douglas County, NE: 5.9% Are Veterans](veterans-douglas-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/douglas-county-ne>
+- [Veterans in Douglas County, OR: 13.2% Are Veterans](veterans-douglas-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/douglas-county-or>
+- [Veterans in Douglas County, SD: 7.4% Are Veterans](veterans-douglas-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/douglas-county-sd>
+- [Veterans in Douglas County, WA: 7.3% Are Veterans](veterans-douglas-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/douglas-county-wa>
+- [Veterans in Dover, AR: 22.3% Are Veterans](veterans-dover-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/dover-ar>
+- [Veterans in Dover Base Housing, DE: 21.4% Are Veterans](veterans-dover-base-housing-de.md) — source: <https://www.aptologia.com/us/studies/veterans/dover-base-housing-de>
+- [Veterans in Dover-Foxcroft, ME: 6.7% Are Veterans](veterans-dover-foxcroft-me.md) — source: <https://www.aptologia.com/us/studies/veterans/dover-foxcroft-me>
+- [Veterans in Draper, UT: 3.6% Are Veterans](veterans-draper-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/draper-ut>
+- [Veterans in Duchesne County, UT: 4.4% Are Veterans](veterans-duchesne-county-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/duchesne-county-ut>
+- [Veterans in Duluth, GA: 5.2% Are Veterans](veterans-duluth-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/duluth-ga>
+- [Veterans in Dunbar, WV: 10.2% Are Veterans](veterans-dunbar-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/dunbar-wv>
+- [Veterans in Duncan, OK: 8.7% Are Veterans](veterans-duncan-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/duncan-ok>
+- [Veterans in Dundalk, MD: 5.6% Are Veterans](veterans-dundalk-md.md) — source: <https://www.aptologia.com/us/studies/veterans/dundalk-md>
+- [Veterans in Dundas, MN: 2.4% Are Veterans](veterans-dundas-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/dundas-mn>
+- [Veterans in Dunlap, IA: 13.5% Are Veterans](veterans-dunlap-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/dunlap-ia>
+- [Veterans in Dunn County, WI: 5.4% Are Veterans](veterans-dunn-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/dunn-county-wi>
+- [Veterans in Dunwoody, GA: 5.4% Are Veterans](veterans-dunwoody-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/dunwoody-ga>
+- [Veterans in Durango, CO: 4.2% Are Veterans](veterans-durango-co.md) — source: <https://www.aptologia.com/us/studies/veterans/durango-co>
+- [Veterans in Durant, OK: 5.3% Are Veterans](veterans-durant-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/durant-ok>
+- [Veterans in Duval County, TX: 5.1% Are Veterans](veterans-duval-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/duval-county-tx>
+- [Veterans in Duxbury, MA: 12.0% Are Veterans](veterans-duxbury-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/duxbury-ma>
+- [Veterans in Eagle County, CO: 4.8% Are Veterans](veterans-eagle-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/eagle-county-co>
+- [Veterans in Early County, GA: 7.2% Are Veterans](veterans-early-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/early-county-ga>
+- [Veterans in East Brewton, AL: 2.5% Are Veterans](veterans-east-brewton-al.md) — source: <https://www.aptologia.com/us/studies/veterans/east-brewton-al>
+- [Veterans in East Carbon, UT: 8.1% Are Veterans](veterans-east-carbon-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/east-carbon-ut>
+- [Veterans in East Carroll Parish, LA: 4.9% Are Veterans](veterans-east-carroll-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/east-carroll-parish-la>
+- [Veterans in East End, AR: 9.4% Are Veterans](veterans-east-end-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/east-end-ar>
+- [Veterans in East Feliciana Parish, LA: 5.0% Are Veterans](veterans-east-feliciana-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/east-feliciana-parish-la>
+- [Veterans in East Kapolei, HI: 11.0% Are Veterans](veterans-east-kapolei-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/east-kapolei-hi>
+- [Veterans in East Lansing, MI: 1.9% Are Veterans](veterans-east-lansing-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/east-lansing-mi>
+- [Veterans in East Los Angeles, CA: 1.2% Are Veterans](veterans-east-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/east-los-angeles-ca>
+- [Veterans in East Ridge, TN: 6.8% Are Veterans](veterans-east-ridge-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/east-ridge-tn>
+- [Veterans in East Riverdale, MD: 2.2% Are Veterans](veterans-east-riverdale-md.md) — source: <https://www.aptologia.com/us/studies/veterans/east-riverdale-md>
+- [Veterans in East Vineland, NJ: 23.9% Are Veterans](veterans-east-vineland-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/east-vineland-nj>
+- [Veterans in Easton, PA: 3.6% Are Veterans](veterans-easton-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/easton-pa>
+- [Veterans in Eaton County, MI: 7.4% Are Veterans](veterans-eaton-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/eaton-county-mi>
+- [Veterans in Eau Claire, WI: 5.4% Are Veterans](veterans-eau-claire-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/eau-claire-wi>
+- [Veterans in Eddy County, ND: 7.4% Are Veterans](veterans-eddy-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/eddy-county-nd>
+- [Veterans in Eden Isle, LA: 12.6% Are Veterans](veterans-eden-isle-la.md) — source: <https://www.aptologia.com/us/studies/veterans/eden-isle-la>
+- [Veterans in Edgewood, MD: 10.2% Are Veterans](veterans-edgewood-md.md) — source: <https://www.aptologia.com/us/studies/veterans/edgewood-md>
+- [Veterans in Edmonson County, KY: 7.3% Are Veterans](veterans-edmonson-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/edmonson-county-ky>
+- [Veterans in Edwards County, IL: 7.0% Are Veterans](veterans-edwards-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/edwards-county-il>
+- [Veterans in Edwards County, TX: 3.5% Are Veterans](veterans-edwards-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/edwards-county-tx>
+- [Veterans in Edwardsville, KS: 2.8% Are Veterans](veterans-edwardsville-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/edwardsville-ks>
+- [Veterans in Efland, NC: 1.4% Are Veterans](veterans-efland-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/efland-nc>
+- [Veterans in Eleanor, WV: 11.6% Are Veterans](veterans-eleanor-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/eleanor-wv>
+- [Veterans in Elgin, OK: 27.3% Are Veterans](veterans-elgin-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/elgin-ok>
+- [Veterans in Elizabeth City, NC: 8.8% Are Veterans](veterans-elizabeth-city-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/elizabeth-city-nc>
+- [Veterans in Elizabeth, NJ: 1.4% Are Veterans](veterans-elizabeth-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/elizabeth-nj>
+- [Veterans in Elk City, OK: 4.1% Are Veterans](veterans-elk-city-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/elk-city-ok>
+- [Veterans in Elk County, PA: 7.5% Are Veterans](veterans-elk-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/elk-county-pa>
+- [Veterans in Elk Grove, CA: 5.1% Are Veterans](veterans-elk-grove-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/elk-grove-ca>
+- [Veterans in Elk Point, SD: 10.5% Are Veterans](veterans-elk-point-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/elk-point-sd>
+- [Veterans in Elkhart, IN: 5.0% Are Veterans](veterans-elkhart-in.md) — source: <https://www.aptologia.com/us/studies/veterans/elkhart-in>
+- [Veterans in Elko County, NV: 6.8% Are Veterans](veterans-elko-county-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/elko-county-nv>
+- [Veterans in Elko New Market, MN: 1.9% Are Veterans](veterans-elko-new-market-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/elko-new-market-mn>
+- [Veterans in Elko, NV: 4.8% Are Veterans](veterans-elko-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/elko-nv>
+- [Veterans in Elkridge, MD: 4.8% Are Veterans](veterans-elkridge-md.md) — source: <https://www.aptologia.com/us/studies/veterans/elkridge-md>
+- [Veterans in Ellis County, KS: 3.8% Are Veterans](veterans-ellis-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/ellis-county-ks>
+- [Veterans in Ellis County, OK: 6.8% Are Veterans](veterans-ellis-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/ellis-county-ok>
+- [Veterans in Elmont, NY: 1.9% Are Veterans](veterans-elmont-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/elmont-ny>
+- [Veterans in Elmore, AL: 14.6% Are Veterans](veterans-elmore-al.md) — source: <https://www.aptologia.com/us/studies/veterans/elmore-al>
+- [Veterans in Elmore County, AL: 9.4% Are Veterans](veterans-elmore-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/elmore-county-al>
+- [Veterans in Elmore County, ID: 20.8% Are Veterans](veterans-elmore-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/elmore-county-id>
+- [Veterans in Elmwood Park, NJ: 2.4% Are Veterans](veterans-elmwood-park-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/elmwood-park-nj>
+- [Veterans in Elsmere, DE: 4.8% Are Veterans](veterans-elsmere-de.md) — source: <https://www.aptologia.com/us/studies/veterans/elsmere-de>
+- [Veterans in Elsmere, KY: 4.6% Are Veterans](veterans-elsmere-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/elsmere-ky>
+- [Veterans in Elwood, UT: 1.9% Are Veterans](veterans-elwood-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/elwood-ut>
+- [Veterans in Emerald Mountain, AL: 25.3% Are Veterans](veterans-emerald-mountain-al.md) — source: <https://www.aptologia.com/us/studies/veterans/emerald-mountain-al>
+- [Veterans in Emma, NC: 0.4% Are Veterans](veterans-emma-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/emma-nc>
+- [Veterans in Emmett, ID: 7.3% Are Veterans](veterans-emmett-id.md) — source: <https://www.aptologia.com/us/studies/veterans/emmett-id>
+- [Veterans in Englewood, CO: 4.3% Are Veterans](veterans-englewood-co.md) — source: <https://www.aptologia.com/us/studies/veterans/englewood-co>
+- [Veterans in Enosburg Falls, VT: 7.7% Are Veterans](veterans-enosburg-falls-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/enosburg-falls-vt>
+- [Veterans in Ephrata, PA: 6.5% Are Veterans](veterans-ephrata-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/ephrata-pa>
+- [Veterans in Erath County, TX: 6.3% Are Veterans](veterans-erath-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/erath-county-tx>
+- [Veterans in Erie, CO: 6.9% Are Veterans](veterans-erie-co.md) — source: <https://www.aptologia.com/us/studies/veterans/erie-co>
+- [Veterans in Erie County, PA: 6.9% Are Veterans](veterans-erie-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/erie-county-pa>
+- [Veterans in Esmeralda County, NV: 10.9% Are Veterans](veterans-esmeralda-county-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/esmeralda-county-nv>
+- [Veterans in Essex County, MA: 4.3% Are Veterans](veterans-essex-county-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/essex-county-ma>
+- [Veterans in Essex County, NJ: 2.6% Are Veterans](veterans-essex-county-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/essex-county-nj>
+- [Veterans in Estill Springs, TN: 15.1% Are Veterans](veterans-estill-springs-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/estill-springs-tn>
+- [Veterans in Evansdale, IA: 3.2% Are Veterans](veterans-evansdale-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/evansdale-ia>
+- [Veterans in Evanston, IL: 2.9% Are Veterans](veterans-evanston-il.md) — source: <https://www.aptologia.com/us/studies/veterans/evanston-il>
+- [Veterans in Evansville, WY: 6.0% Are Veterans](veterans-evansville-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/evansville-wy>
+- [Veterans in Evergreen, MT: 8.3% Are Veterans](veterans-evergreen-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/evergreen-mt>
+- [Veterans in Ewa Gentry, HI: 11.3% Are Veterans](veterans-ewa-gentry-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/ewa-gentry-hi>
+- [Veterans in Ewa Villages, HI: 5.0% Are Veterans](veterans-ewa-villages-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/ewa-villages-hi>
+- [Veterans in Fair Haven, VT: 5.8% Are Veterans](veterans-fair-haven-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/fair-haven-vt>
+- [Veterans in Fair Lawn, NJ: 3.1% Are Veterans](veterans-fair-lawn-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/fair-lawn-nj>
+- [Veterans in Fairfield, CA: 7.9% Are Veterans](veterans-fairfield-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/fairfield-ca>
+- [Veterans in Fairfield, OH: 5.3% Are Veterans](veterans-fairfield-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/fairfield-oh>
+- [Veterans in Fairfield University, CT: 0.1% Are Veterans](veterans-fairfield-university-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/fairfield-university-ct>
+- [Veterans in Fairhope, AL: 8.7% Are Veterans](veterans-fairhope-al.md) — source: <https://www.aptologia.com/us/studies/veterans/fairhope-al>
+- [Veterans in Fall River County, SD: 15.0% Are Veterans](veterans-fall-river-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/fall-river-county-sd>
+- [Veterans in Falling Water, TN: 15.4% Are Veterans](veterans-falling-water-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/falling-water-tn>
+- [Veterans in Falls County, TX: 8.3% Are Veterans](veterans-falls-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/falls-county-tx>
+- [Veterans in Falmouth, ME: 4.6% Are Veterans](veterans-falmouth-me.md) — source: <https://www.aptologia.com/us/studies/veterans/falmouth-me>
+- [Veterans in Fannin County, GA: 9.5% Are Veterans](veterans-fannin-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/fannin-county-ga>
+- [Veterans in Faribault, MN: 6.7% Are Veterans](veterans-faribault-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/faribault-mn>
+- [Veterans in Farmington, MO: 8.8% Are Veterans](veterans-farmington-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/farmington-mo>
+- [Veterans in Faulk County, SD: 7.3% Are Veterans](veterans-faulk-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/faulk-county-sd>
+- [Veterans in Faulkner County, AR: 5.7% Are Veterans](veterans-faulkner-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/faulkner-county-ar>
+- [Veterans in Fayette County, AL: 6.1% Are Veterans](veterans-fayette-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/fayette-county-al>
+- [Veterans in Fayette County, IL: 6.7% Are Veterans](veterans-fayette-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/fayette-county-il>
+- [Veterans in Fayette County, OH: 6.2% Are Veterans](veterans-fayette-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/fayette-county-oh>
+- [Veterans in Fayetteville, NC: 18.4% Are Veterans](veterans-fayetteville-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/fayetteville-nc>
+- [Veterans in Fergus County, MT: 11.9% Are Veterans](veterans-fergus-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/fergus-county-mt>
+- [Veterans in Fernley, NV: 9.7% Are Veterans](veterans-fernley-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/fernley-nv>
+- [Veterans in Ferrum, VA: 2.9% Are Veterans](veterans-ferrum-va.md) — source: <https://www.aptologia.com/us/studies/veterans/ferrum-va>
+- [Veterans in Fillmore County, NE: 7.1% Are Veterans](veterans-fillmore-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/fillmore-county-ne>
+- [Veterans in Finney County, KS: 3.6% Are Veterans](veterans-finney-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/finney-county-ks>
+- [Veterans in Flandreau, SD: 7.3% Are Veterans](veterans-flandreau-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/flandreau-sd>
+- [Veterans in Fleming County, KY: 5.7% Are Veterans](veterans-fleming-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/fleming-county-ky>
+- [Veterans in Flint, MI: 5.3% Are Veterans](veterans-flint-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/flint-mi>
+- [Veterans in Florence, AZ: 7.9% Are Veterans](veterans-florence-az.md) — source: <https://www.aptologia.com/us/studies/veterans/florence-az>
+- [Veterans in Florence County, WI: 11.3% Are Veterans](veterans-florence-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/florence-county-wi>
+- [Veterans in Florissant, MO: 6.8% Are Veterans](veterans-florissant-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/florissant-mo>
+- [Veterans in Flower Mound, TX: 5.6% Are Veterans](veterans-flower-mound-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/flower-mound-tx>
+- [Veterans in Flowood, MS: 5.4% Are Veterans](veterans-flowood-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/flowood-ms>
+- [Veterans in Floyd County, IN: 6.6% Are Veterans](veterans-floyd-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/floyd-county-in>
+- [Veterans in Floyd County, VA: 8.2% Are Veterans](veterans-floyd-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/floyd-county-va>
+- [Veterans in Fontana, CA: 3.2% Are Veterans](veterans-fontana-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/fontana-ca>
+- [Veterans in Forest Park, GA: 3.9% Are Veterans](veterans-forest-park-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/forest-park-ga>
+- [Veterans in Forsyth County, NC: 6.3% Are Veterans](veterans-forsyth-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/forsyth-county-nc>
+- [Veterans in Fort Bliss, TX: 26.7% Are Veterans](veterans-fort-bliss-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-bliss-tx>
+- [Veterans in Fort Branch, IN: 2.9% Are Veterans](veterans-fort-branch-in.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-branch-in>
+- [Veterans in Fort Hall, ID: 8.8% Are Veterans](veterans-fort-hall-id.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-hall-id>
+- [Veterans in Fort Hood, TX: 23.4% Are Veterans](veterans-fort-hood-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-hood-tx>
+- [Veterans in Fort Lee, NJ: 1.8% Are Veterans](veterans-fort-lee-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-lee-nj>
+- [Veterans in Fort Polk South, LA: 16.5% Are Veterans](veterans-fort-polk-south-la.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-polk-south-la>
+- [Veterans in Fort Riley, KS: 14.4% Are Veterans](veterans-fort-riley-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-riley-ks>
+- [Veterans in Fort Smith, AR: 6.8% Are Veterans](veterans-fort-smith-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-smith-ar>
+- [Veterans in Fort Thomas, KY: 4.6% Are Veterans](veterans-fort-thomas-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-thomas-ky>
+- [Veterans in Fort Wayne, IN: 5.9% Are Veterans](veterans-fort-wayne-in.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-wayne-in>
+- [Veterans in Fort Worth, TX: 5.9% Are Veterans](veterans-fort-worth-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/fort-worth-tx>
+- [Veterans in Fortuna Foothills, AZ: 16.7% Are Veterans](veterans-fortuna-foothills-az.md) — source: <https://www.aptologia.com/us/studies/veterans/fortuna-foothills-az>
+- [Veterans in Fountain Inn, SC: 8.8% Are Veterans](veterans-fountain-inn-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/fountain-inn-sc>
+- [Veterans in Framingham, MA: 2.9% Are Veterans](veterans-framingham-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/framingham-ma>
+- [Veterans in Frankfort, KY: 5.2% Are Veterans](veterans-frankfort-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/frankfort-ky>
+- [Veterans in Franklin city, VA: 12.3% Are Veterans](veterans-franklin-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-city-va>
+- [Veterans in Franklin County, AR: 10.4% Are Veterans](veterans-franklin-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-county-ar>
+- [Veterans in Franklin County, IN: 9.0% Are Veterans](veterans-franklin-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-county-in>
+- [Veterans in Franklin County, MS: 6.8% Are Veterans](veterans-franklin-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-county-ms>
+- [Veterans in Franklin County, OH: 5.1% Are Veterans](veterans-franklin-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-county-oh>
+- [Veterans in Franklin County, PA: 8.4% Are Veterans](veterans-franklin-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-county-pa>
+- [Veterans in Franklin County, TN: 10.5% Are Veterans](veterans-franklin-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-county-tn>
+- [Veterans in Franklin County, VA: 7.9% Are Veterans](veterans-franklin-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-county-va>
+- [Veterans in Franklin County, WA: 5.9% Are Veterans](veterans-franklin-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-county-wa>
+- [Veterans in Franklin, KY: 6.4% Are Veterans](veterans-franklin-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-ky>
+- [Veterans in Franklin, NH: 9.4% Are Veterans](veterans-franklin-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-nh>
+- [Veterans in Franklin Park, PA: 4.2% Are Veterans](veterans-franklin-park-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/franklin-park-pa>
+- [Veterans in Frederick, MD: 7.1% Are Veterans](veterans-frederick-md.md) — source: <https://www.aptologia.com/us/studies/veterans/frederick-md>
+- [Veterans in Freestone County, TX: 7.5% Are Veterans](veterans-freestone-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/freestone-county-tx>
+- [Veterans in Fremont, CA: 2.0% Are Veterans](veterans-fremont-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/fremont-ca>
+- [Veterans in Fremont, NE: 8.2% Are Veterans](veterans-fremont-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/fremont-ne>
+- [Veterans in Frenchtown, MT: 14.4% Are Veterans](veterans-frenchtown-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/frenchtown-mt>
+- [Veterans in Frisco, TX: 4.2% Are Veterans](veterans-frisco-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/frisco-tx>
+- [Veterans in Fullerton, CA: 3.0% Are Veterans](veterans-fullerton-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/fullerton-ca>
+- [Veterans in Fulton County, GA: 4.6% Are Veterans](veterans-fulton-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/fulton-county-ga>
+- [Veterans in Fulton County, IL: 7.3% Are Veterans](veterans-fulton-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/fulton-county-il>
+- [Veterans in Fulton County, NY: 8.3% Are Veterans](veterans-fulton-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/fulton-county-ny>
+- [Veterans in Fulton County, OH: 6.6% Are Veterans](veterans-fulton-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/fulton-county-oh>
+- [Veterans in Fuquay-Varina, NC: 7.8% Are Veterans](veterans-fuquay-varina-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/fuquay-varina-nc>
+- [Veterans in Gadsden County, FL: 7.1% Are Veterans](veterans-gadsden-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/gadsden-county-fl>
+- [Veterans in Gaffney, SC: 7.0% Are Veterans](veterans-gaffney-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/gaffney-sc>
+- [Veterans in Gaines County, TX: 2.9% Are Veterans](veterans-gaines-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/gaines-county-tx>
+- [Veterans in Gainesville, GA: 4.9% Are Veterans](veterans-gainesville-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/gainesville-ga>
+- [Veterans in Galax city, VA: 9.4% Are Veterans](veterans-galax-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/galax-city-va>
+- [Veterans in Gallatin County, MT: 5.1% Are Veterans](veterans-gallatin-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/gallatin-county-mt>
+- [Veterans in Gallia County, OH: 6.6% Are Veterans](veterans-gallia-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/gallia-county-oh>
+- [Veterans in Galveston County, TX: 7.3% Are Veterans](veterans-galveston-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/galveston-county-tx>
+- [Veterans in Gardner, KS: 6.6% Are Veterans](veterans-gardner-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/gardner-ks>
+- [Veterans in Garfield County, CO: 5.6% Are Veterans](veterans-garfield-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/garfield-county-co>
+- [Veterans in Garfield County, OK: 8.5% Are Veterans](veterans-garfield-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/garfield-county-ok>
+- [Veterans in Garfield County, UT: 3.4% Are Veterans](veterans-garfield-county-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/garfield-county-ut>
+- [Veterans in Garfield County, WA: 10.5% Are Veterans](veterans-garfield-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/garfield-county-wa>
+- [Veterans in Garfield, NJ: 1.5% Are Veterans](veterans-garfield-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/garfield-nj>
+- [Veterans in Garnett, KS: 11.1% Are Veterans](veterans-garnett-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/garnett-ks>
+- [Veterans in Garrard County, KY: 8.3% Are Veterans](veterans-garrard-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/garrard-county-ky>
+- [Veterans in Garrett County, MD: 9.0% Are Veterans](veterans-garrett-county-md.md) — source: <https://www.aptologia.com/us/studies/veterans/garrett-county-md>
+- [Veterans in Gaston County, NC: 6.7% Are Veterans](veterans-gaston-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/gaston-county-nc>
+- [Veterans in Geary County, KS: 20.5% Are Veterans](veterans-geary-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/geary-county-ks>
+- [Veterans in Geauga County, OH: 6.5% Are Veterans](veterans-geauga-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/geauga-county-oh>
+- [Veterans in Gem County, ID: 9.4% Are Veterans](veterans-gem-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/gem-county-id>
+- [Veterans in Genoa, NV: 11.1% Are Veterans](veterans-genoa-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/genoa-nv>
+- [Veterans in Georgetown, DE: 5.2% Are Veterans](veterans-georgetown-de.md) — source: <https://www.aptologia.com/us/studies/veterans/georgetown-de>
+- [Veterans in Gering, NE: 7.6% Are Veterans](veterans-gering-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/gering-ne>
+- [Veterans in Germantown, MD: 4.7% Are Veterans](veterans-germantown-md.md) — source: <https://www.aptologia.com/us/studies/veterans/germantown-md>
+- [Veterans in Germantown, TN: 6.5% Are Veterans](veterans-germantown-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/germantown-tn>
+- [Veterans in Gervais, OR: 1.6% Are Veterans](veterans-gervais-or.md) — source: <https://www.aptologia.com/us/studies/veterans/gervais-or>
+- [Veterans in Gibraltar, MI: 14.8% Are Veterans](veterans-gibraltar-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/gibraltar-mi>
+- [Veterans in Gibson County, IN: 5.9% Are Veterans](veterans-gibson-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/gibson-county-in>
+- [Veterans in Gibson County, TN: 8.0% Are Veterans](veterans-gibson-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/gibson-county-tn>
+- [Veterans in Gila County, AZ: 10.7% Are Veterans](veterans-gila-county-az.md) — source: <https://www.aptologia.com/us/studies/veterans/gila-county-az>
+- [Veterans in Gilliam County, OR: 14.2% Are Veterans](veterans-gilliam-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/gilliam-county-or>
+- [Veterans in Gilmer County, GA: 10.2% Are Veterans](veterans-gilmer-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/gilmer-county-ga>
+- [Veterans in Glacier County, MT: 5.7% Are Veterans](veterans-glacier-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/glacier-county-mt>
+- [Veterans in Gladstone, MO: 8.3% Are Veterans](veterans-gladstone-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/gladstone-mo>
+- [Veterans in Gladstone, OR: 8.7% Are Veterans](veterans-gladstone-or.md) — source: <https://www.aptologia.com/us/studies/veterans/gladstone-or>
+- [Veterans in Glascock County, GA: 6.2% Are Veterans](veterans-glascock-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/glascock-county-ga>
+- [Veterans in Glasgow, DE: 8.4% Are Veterans](veterans-glasgow-de.md) — source: <https://www.aptologia.com/us/studies/veterans/glasgow-de>
+- [Veterans in Glen Cove, NY: 2.8% Are Veterans](veterans-glen-cove-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/glen-cove-ny>
+- [Veterans in Glendale, CA: 1.6% Are Veterans](veterans-glendale-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/glendale-ca>
+- [Veterans in Glendale, MO: 3.6% Are Veterans](veterans-glendale-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/glendale-mo>
+- [Veterans in Gleneagle, CO: 20.8% Are Veterans](veterans-gleneagle-co.md) — source: <https://www.aptologia.com/us/studies/veterans/gleneagle-co>
+- [Veterans in Glenpool, OK: 6.4% Are Veterans](veterans-glenpool-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/glenpool-ok>
+- [Veterans in Glenrock, WY: 8.6% Are Veterans](veterans-glenrock-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/glenrock-wy>
+- [Veterans in Gloucester, MA: 5.2% Are Veterans](veterans-gloucester-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/gloucester-ma>
+- [Veterans in Glynn County, GA: 8.0% Are Veterans](veterans-glynn-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/glynn-county-ga>
+- [Veterans in Gogebic County, MI: 10.2% Are Veterans](veterans-gogebic-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/gogebic-county-mi>
+- [Veterans in Gold Canyon, AZ: 15.9% Are Veterans](veterans-gold-canyon-az.md) — source: <https://www.aptologia.com/us/studies/veterans/gold-canyon-az>
+- [Veterans in Golden Valley, NV: 6.6% Are Veterans](veterans-golden-valley-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/golden-valley-nv>
+- [Veterans in Goochland County, VA: 8.5% Are Veterans](veterans-goochland-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/goochland-county-va>
+- [Veterans in Gordon County, GA: 6.6% Are Veterans](veterans-gordon-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/gordon-county-ga>
+- [Veterans in Goreville, IL: 12.7% Are Veterans](veterans-goreville-il.md) — source: <https://www.aptologia.com/us/studies/veterans/goreville-il>
+- [Veterans in Gorham, NH: 11.6% Are Veterans](veterans-gorham-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/gorham-nh>
+- [Veterans in Goshen County, WY: 8.8% Are Veterans](veterans-goshen-county-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/goshen-county-wy>
+- [Veterans in Gove County, KS: 7.5% Are Veterans](veterans-gove-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/gove-county-ks>
+- [Veterans in Governors Village, NC: 2.6% Are Veterans](veterans-governors-village-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/governors-village-nc>
+- [Veterans in Grafton, ND: 7.6% Are Veterans](veterans-grafton-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/grafton-nd>
+- [Veterans in Grafton, WV: 9.5% Are Veterans](veterans-grafton-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/grafton-wv>
+- [Veterans in Graham County, AZ: 6.0% Are Veterans](veterans-graham-county-az.md) — source: <https://www.aptologia.com/us/studies/veterans/graham-county-az>
+- [Veterans in Grand Junction, CO: 8.9% Are Veterans](veterans-grand-junction-co.md) — source: <https://www.aptologia.com/us/studies/veterans/grand-junction-co>
+- [Veterans in Grandview Plaza, KS: 23.1% Are Veterans](veterans-grandview-plaza-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/grandview-plaza-ks>
+- [Veterans in Grant County, KY: 6.0% Are Veterans](veterans-grant-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/grant-county-ky>
+- [Veterans in Grant County, OK: 9.1% Are Veterans](veterans-grant-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/grant-county-ok>
+- [Veterans in Grant County, OR: 12.7% Are Veterans](veterans-grant-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/grant-county-or>
+- [Veterans in Grant County, WA: 6.5% Are Veterans](veterans-grant-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/grant-county-wa>
+- [Veterans in Grant County, WV: 8.3% Are Veterans](veterans-grant-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/grant-county-wv>
+- [Veterans in Grant, NE: 10.1% Are Veterans](veterans-grant-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/grant-ne>
+- [Veterans in Grants, NM: 7.2% Are Veterans](veterans-grants-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/grants-nm>
+- [Veterans in Grants Pass, OR: 11.5% Are Veterans](veterans-grants-pass-or.md) — source: <https://www.aptologia.com/us/studies/veterans/grants-pass-or>
+- [Veterans in Granville, WV: 2.4% Are Veterans](veterans-granville-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/granville-wv>
+- [Veterans in Gray County, KS: 4.1% Are Veterans](veterans-gray-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/gray-county-ks>
+- [Veterans in Grays Harbor County, WA: 10.9% Are Veterans](veterans-grays-harbor-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/grays-harbor-county-wa>
+- [Veterans in Greater Bridgeport Planning Region, CT: 3.0% Are Veterans](veterans-greater-bridgeport-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/greater-bridgeport-planning-region-ct>
+- [Veterans in Green, OH: 5.2% Are Veterans](veterans-green-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/green-oh>
+- [Veterans in Greene County, IN: 9.4% Are Veterans](veterans-greene-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/greene-county-in>
+- [Veterans in Greene County, MO: 7.0% Are Veterans](veterans-greene-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/greene-county-mo>
+- [Veterans in Greene, IA: 10.5% Are Veterans](veterans-greene-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/greene-ia>
+- [Veterans in Greenfield, IN: 8.6% Are Veterans](veterans-greenfield-in.md) — source: <https://www.aptologia.com/us/studies/veterans/greenfield-in>
+- [Veterans in Greenfield, WI: 6.3% Are Veterans](veterans-greenfield-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/greenfield-wi>
+- [Veterans in Greenville County, SC: 6.6% Are Veterans](veterans-greenville-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/greenville-county-sc>
+- [Veterans in Greenville, DE: 3.0% Are Veterans](veterans-greenville-de.md) — source: <https://www.aptologia.com/us/studies/veterans/greenville-de>
+- [Veterans in Greenville, KY: 15.6% Are Veterans](veterans-greenville-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/greenville-ky>
+- [Veterans in Greenwich, CT: 2.4% Are Veterans](veterans-greenwich-ct.md) — source: <https://www.aptologia.com/us/studies/veterans/greenwich-ct>
+- [Veterans in Greenwood County, KS: 10.1% Are Veterans](veterans-greenwood-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/greenwood-county-ks>
+- [Veterans in Greenwood County, SC: 6.4% Are Veterans](veterans-greenwood-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/greenwood-county-sc>
+- [Veterans in Greenwood, IN: 6.2% Are Veterans](veterans-greenwood-in.md) — source: <https://www.aptologia.com/us/studies/veterans/greenwood-in>
+- [Veterans in Greenwood, MS: 2.1% Are Veterans](veterans-greenwood-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/greenwood-ms>
+- [Veterans in Greenwood, SC: 4.0% Are Veterans](veterans-greenwood-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/greenwood-sc>
+- [Veterans in Greer, SC: 5.9% Are Veterans](veterans-greer-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/greer-sc>
+- [Veterans in Gregg County, TX: 6.5% Are Veterans](veterans-gregg-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/gregg-county-tx>
+- [Veterans in Gregory County, SD: 8.0% Are Veterans](veterans-gregory-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/gregory-county-sd>
+- [Veterans in Grenada, MS: 7.6% Are Veterans](veterans-grenada-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/grenada-ms>
+- [Veterans in Griffin, GA: 7.0% Are Veterans](veterans-griffin-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/griffin-ga>
+- [Veterans in Groton, SD: 6.1% Are Veterans](veterans-groton-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/groton-sd>
+- [Veterans in Grundy County, IL: 7.1% Are Veterans](veterans-grundy-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/grundy-county-il>
+- [Veterans in Guadalupe County, NM: 6.9% Are Veterans](veterans-guadalupe-county-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/guadalupe-county-nm>
+- [Veterans in Guadalupe County, TX: 13.9% Are Veterans](veterans-guadalupe-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/guadalupe-county-tx>
+- [Veterans in Guernsey County, OH: 7.7% Are Veterans](veterans-guernsey-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/guernsey-county-oh>
+- [Veterans in Guilford County, NC: 5.8% Are Veterans](veterans-guilford-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/guilford-county-nc>
+- [Veterans in Gulfport, MS: 12.6% Are Veterans](veterans-gulfport-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/gulfport-ms>
+- [Veterans in Guymon, OK: 1.9% Are Veterans](veterans-guymon-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/guymon-ok>
+- [Veterans in Gwinn, MI: 20.3% Are Veterans](veterans-gwinn-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/gwinn-mi>
+- [Veterans in Hagerstown, MD: 6.2% Are Veterans](veterans-hagerstown-md.md) — source: <https://www.aptologia.com/us/studies/veterans/hagerstown-md>
+- [Veterans in Haines, AK: 12.0% Are Veterans](veterans-haines-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/haines-ak>
+- [Veterans in Haines Borough, AK: 10.5% Are Veterans](veterans-haines-borough-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/haines-borough-ak>
+- [Veterans in Halawa, HI: 9.5% Are Veterans](veterans-halawa-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/halawa-hi>
+- [Veterans in Hamblen County, TN: 8.6% Are Veterans](veterans-hamblen-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/hamblen-county-tn>
+- [Veterans in Hamilton College, NY: under 0.1% Are Veterans](veterans-hamilton-college-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/hamilton-college-ny>
+- [Veterans in Hamilton County, FL: 6.5% Are Veterans](veterans-hamilton-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/hamilton-county-fl>
+- [Veterans in Hamilton County, NY: 8.6% Are Veterans](veterans-hamilton-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/hamilton-county-ny>
+- [Veterans in Hamilton County, TN: 6.7% Are Veterans](veterans-hamilton-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/hamilton-county-tn>
+- [Veterans in Hamilton, OH: 5.7% Are Veterans](veterans-hamilton-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/hamilton-oh>
+- [Veterans in Hampden, ME: 5.1% Are Veterans](veterans-hampden-me.md) — source: <https://www.aptologia.com/us/studies/veterans/hampden-me>
+- [Veterans in Hampshire County, MA: 5.1% Are Veterans](veterans-hampshire-county-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/hampshire-county-ma>
+- [Veterans in Hampton, NH: 8.6% Are Veterans](veterans-hampton-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/hampton-nh>
+- [Veterans in Hampton, VA: 16.9% Are Veterans](veterans-hampton-va.md) — source: <https://www.aptologia.com/us/studies/veterans/hampton-va>
+- [Veterans in Hamtramck, MI: 1.6% Are Veterans](veterans-hamtramck-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/hamtramck-mi>
+- [Veterans in Hancock County, IA: 7.6% Are Veterans](veterans-hancock-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/hancock-county-ia>
+- [Veterans in Hancock County, IL: 7.1% Are Veterans](veterans-hancock-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/hancock-county-il>
+- [Veterans in Hancock County, KY: 8.6% Are Veterans](veterans-hancock-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/hancock-county-ky>
+- [Veterans in Hancock County, ME: 8.0% Are Veterans](veterans-hancock-county-me.md) — source: <https://www.aptologia.com/us/studies/veterans/hancock-county-me>
+- [Veterans in Hanson County, SD: 7.9% Are Veterans](veterans-hanson-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/hanson-county-sd>
+- [Veterans in Hapeville, GA: 1.9% Are Veterans](veterans-hapeville-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/hapeville-ga>
+- [Veterans in Hardeman County, TN: 7.7% Are Veterans](veterans-hardeman-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/hardeman-county-tn>
+- [Veterans in Hardin County, KY: 15.3% Are Veterans](veterans-hardin-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/hardin-county-ky>
+- [Veterans in Hardin County, OH: 6.6% Are Veterans](veterans-hardin-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/hardin-county-oh>
+- [Veterans in Hardin County, TN: 6.5% Are Veterans](veterans-hardin-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/hardin-county-tn>
+- [Veterans in Hardin, MT: 6.5% Are Veterans](veterans-hardin-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/hardin-mt>
+- [Veterans in Harding County, SD: 9.8% Are Veterans](veterans-harding-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/harding-county-sd>
+- [Veterans in Harford County, MD: 8.6% Are Veterans](veterans-harford-county-md.md) — source: <https://www.aptologia.com/us/studies/veterans/harford-county-md>
+- [Veterans in Harker Heights, TX: 27.3% Are Veterans](veterans-harker-heights-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/harker-heights-tx>
+- [Veterans in Harmon County, OK: 4.1% Are Veterans](veterans-harmon-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/harmon-county-ok>
+- [Veterans in Harris County, TX: 4.2% Are Veterans](veterans-harris-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/harris-county-tx>
+- [Veterans in Harrison County, IA: 8.6% Are Veterans](veterans-harrison-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/harrison-county-ia>
+- [Veterans in Harrison County, TX: 7.1% Are Veterans](veterans-harrison-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/harrison-county-tx>
+- [Veterans in Harrison, MI: 14.0% Are Veterans](veterans-harrison-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/harrison-mi>
+- [Veterans in Harrison, NY: 1.7% Are Veterans](veterans-harrison-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/harrison-ny>
+- [Veterans in Harrisonburg city, VA: 3.5% Are Veterans](veterans-harrisonburg-city-va.md) — source: <https://www.aptologia.com/us/studies/veterans/harrisonburg-city-va>
+- [Veterans in Harrisonburg, VA: 3.5% Are Veterans](veterans-harrisonburg-va.md) — source: <https://www.aptologia.com/us/studies/veterans/harrisonburg-va>
+- [Veterans in Harrodsburg, KY: 7.3% Are Veterans](veterans-harrodsburg-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/harrodsburg-ky>
+- [Veterans in Hart County, GA: 7.8% Are Veterans](veterans-hart-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/hart-county-ga>
+- [Veterans in Hartford, SD: 12.6% Are Veterans](veterans-hartford-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/hartford-sd>
+- [Veterans in Hartley County, TX: 4.6% Are Veterans](veterans-hartley-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/hartley-county-tx>
+- [Veterans in Hartselle, AL: 8.1% Are Veterans](veterans-hartselle-al.md) — source: <https://www.aptologia.com/us/studies/veterans/hartselle-al>
+- [Veterans in Havre, MT: 6.3% Are Veterans](veterans-havre-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/havre-mt>
+- [Veterans in Hawaiian Paradise Park, HI: 3.7% Are Veterans](veterans-hawaiian-paradise-park-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/hawaiian-paradise-park-hi>
+- [Veterans in Hayes County, NE: 12.1% Are Veterans](veterans-hayes-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/hayes-county-ne>
+- [Veterans in Hazel Dell, WA: 8.0% Are Veterans](veterans-hazel-dell-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/hazel-dell-wa>
+- [Veterans in Hazen, ND: 9.6% Are Veterans](veterans-hazen-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/hazen-nd>
+- [Veterans in Helena, MT: 7.3% Are Veterans](veterans-helena-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/helena-mt>
+- [Veterans in Helena Valley Southeast, MT: 10.8% Are Veterans](veterans-helena-valley-southeast-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/helena-valley-southeast-mt>
+- [Veterans in Helena-West Helena, AR: 4.6% Are Veterans](veterans-helena-west-helena-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/helena-west-helena-ar>
+- [Veterans in Hemlock, MI: 2.4% Are Veterans](veterans-hemlock-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/hemlock-mi>
+- [Veterans in Henderson County, KY: 5.6% Are Veterans](veterans-henderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/henderson-county-ky>
+- [Veterans in Henderson County, TN: 6.9% Are Veterans](veterans-henderson-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/henderson-county-tn>
+- [Veterans in Henderson, KY: 5.3% Are Veterans](veterans-henderson-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/henderson-ky>
+- [Veterans in Henderson, NV: 9.2% Are Veterans](veterans-henderson-nv.md) — source: <https://www.aptologia.com/us/studies/veterans/henderson-nv>
+- [Veterans in Hendricks County, IN: 5.6% Are Veterans](veterans-hendricks-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/hendricks-county-in>
+- [Veterans in Hendry County, FL: 3.7% Are Veterans](veterans-hendry-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/hendry-county-fl>
+- [Veterans in Henry County, AL: 8.5% Are Veterans](veterans-henry-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/henry-county-al>
+- [Veterans in Henry County, IL: 7.5% Are Veterans](veterans-henry-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/henry-county-il>
+- [Veterans in Henry County, KY: 7.8% Are Veterans](veterans-henry-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/henry-county-ky>
+- [Veterans in Henry County, MO: 10.3% Are Veterans](veterans-henry-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/henry-county-mo>
+- [Veterans in Hermiston, OR: 5.1% Are Veterans](veterans-hermiston-or.md) — source: <https://www.aptologia.com/us/studies/veterans/hermiston-or>
+- [Veterans in Hernando, MS: 6.1% Are Veterans](veterans-hernando-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/hernando-ms>
+- [Veterans in Herndon, VA: 5.4% Are Veterans](veterans-herndon-va.md) — source: <https://www.aptologia.com/us/studies/veterans/herndon-va>
+- [Veterans in Hickam Housing, HI: 27.6% Are Veterans](veterans-hickam-housing-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/hickam-housing-hi>
+- [Veterans in Hickman County, KY: 5.2% Are Veterans](veterans-hickman-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/hickman-county-ky>
+- [Veterans in Hickman County, TN: 7.7% Are Veterans](veterans-hickman-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/hickman-county-tn>
+- [Veterans in Hickory County, MO: 12.5% Are Veterans](veterans-hickory-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/hickory-county-mo>
+- [Veterans in Hickory, NC: 6.2% Are Veterans](veterans-hickory-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/hickory-nc>
+- [Veterans in Highland County, OH: 7.1% Are Veterans](veterans-highland-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/highland-county-oh>
+- [Veterans in Highland, IN: 6.6% Are Veterans](veterans-highland-in.md) — source: <https://www.aptologia.com/us/studies/veterans/highland-in>
+- [Veterans in Hill County, MT: 6.5% Are Veterans](veterans-hill-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/hill-county-mt>
+- [Veterans in Hilliard, OH: 5.1% Are Veterans](veterans-hilliard-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/hilliard-oh>
+- [Veterans in Hillsboro, OR: 5.9% Are Veterans](veterans-hillsboro-or.md) — source: <https://www.aptologia.com/us/studies/veterans/hillsboro-or>
+- [Veterans in Hillsborough County, FL: 7.3% Are Veterans](veterans-hillsborough-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/hillsborough-county-fl>
+- [Veterans in Hillsborough, NJ: 2.9% Are Veterans](veterans-hillsborough-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/hillsborough-nj>
+- [Veterans in Hinton, OK: 3.8% Are Veterans](veterans-hinton-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/hinton-ok>
+- [Veterans in Hitchcock County, NE: 8.8% Are Veterans](veterans-hitchcock-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/hitchcock-county-ne>
+- [Veterans in Hodgeman County, KS: 7.0% Are Veterans](veterans-hodgeman-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/hodgeman-county-ks>
+- [Veterans in Holland, MI: 5.1% Are Veterans](veterans-holland-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/holland-mi>
+- [Veterans in Holmes County, FL: 9.5% Are Veterans](veterans-holmes-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/holmes-county-fl>
+- [Veterans in Holmes County, OH: 3.0% Are Veterans](veterans-holmes-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/holmes-county-oh>
+- [Veterans in Holt County, NE: 6.9% Are Veterans](veterans-holt-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/holt-county-ne>
+- [Veterans in Homewood, AL: 2.8% Are Veterans](veterans-homewood-al.md) — source: <https://www.aptologia.com/us/studies/veterans/homewood-al>
+- [Veterans in Hopkins County, TX: 6.5% Are Veterans](veterans-hopkins-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/hopkins-county-tx>
+- [Veterans in Horseshoe Bend, AR: 16.3% Are Veterans](veterans-horseshoe-bend-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/horseshoe-bend-ar>
+- [Veterans in Houlton, ME: 8.0% Are Veterans](veterans-houlton-me.md) — source: <https://www.aptologia.com/us/studies/veterans/houlton-me>
+- [Veterans in Houma, LA: 6.9% Are Veterans](veterans-houma-la.md) — source: <https://www.aptologia.com/us/studies/veterans/houma-la>
+- [Veterans in Houston, AK: 13.8% Are Veterans](veterans-houston-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/houston-ak>
+- [Veterans in Houston County, AL: 9.8% Are Veterans](veterans-houston-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/houston-county-al>
+- [Veterans in Houston County, GA: 15.8% Are Veterans](veterans-houston-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/houston-county-ga>
+- [Veterans in Houston County, TN: 10.0% Are Veterans](veterans-houston-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/houston-county-tn>
+- [Veterans in Howard County, AR: 5.4% Are Veterans](veterans-howard-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/howard-county-ar>
+- [Veterans in Howard County, MD: 6.0% Are Veterans](veterans-howard-county-md.md) — source: <https://www.aptologia.com/us/studies/veterans/howard-county-md>
+- [Veterans in Howard County, MO: 6.4% Are Veterans](veterans-howard-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/howard-county-mo>
+- [Veterans in Hoyt Lakes, MN: 14.2% Are Veterans](veterans-hoyt-lakes-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/hoyt-lakes-mn>
+- [Veterans in Huachuca City, AZ: 19.1% Are Veterans](veterans-huachuca-city-az.md) — source: <https://www.aptologia.com/us/studies/veterans/huachuca-city-az>
+- [Veterans in Hubbard County, MN: 10.0% Are Veterans](veterans-hubbard-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/hubbard-county-mn>
+- [Veterans in Huber Heights, OH: 11.9% Are Veterans](veterans-huber-heights-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/huber-heights-oh>
+- [Veterans in Hudson, CO: 2.9% Are Veterans](veterans-hudson-co.md) — source: <https://www.aptologia.com/us/studies/veterans/hudson-co>
+- [Veterans in Hudson County, NJ: 1.7% Are Veterans](veterans-hudson-county-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/hudson-county-nj>
+- [Veterans in Humphreys County, TN: 8.7% Are Veterans](veterans-humphreys-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/humphreys-county-tn>
+- [Veterans in Huntingdon County, PA: 8.3% Are Veterans](veterans-huntingdon-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/huntingdon-county-pa>
+- [Veterans in Huntington Beach, CA: 4.9% Are Veterans](veterans-huntington-beach-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/huntington-beach-ca>
+- [Veterans in Huntington County, IN: 6.9% Are Veterans](veterans-huntington-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/huntington-county-in>
+- [Veterans in Huntington, IN: 6.1% Are Veterans](veterans-huntington-in.md) — source: <https://www.aptologia.com/us/studies/veterans/huntington-in>
+- [Veterans in Huntington Station, NY: 2.9% Are Veterans](veterans-huntington-station-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/huntington-station-ny>
+- [Veterans in Huntington, WV: 6.5% Are Veterans](veterans-huntington-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/huntington-wv>
+- [Veterans in Huron County, MI: 6.5% Are Veterans](veterans-huron-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/huron-county-mi>
+- [Veterans in Huron, SD: 5.7% Are Veterans](veterans-huron-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/huron-sd>
+- [Veterans in Hurricane, WV: 7.7% Are Veterans](veterans-hurricane-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/hurricane-wv>
+- [Veterans in Hutchinson County, SD: 6.9% Are Veterans](veterans-hutchinson-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/hutchinson-county-sd>
+- [Veterans in Hutchinson County, TX: 7.9% Are Veterans](veterans-hutchinson-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/hutchinson-county-tx>
+- [Veterans in Hyattsville, MD: 1.8% Are Veterans](veterans-hyattsville-md.md) — source: <https://www.aptologia.com/us/studies/veterans/hyattsville-md>
+- [Veterans in Iberia Parish, LA: 5.9% Are Veterans](veterans-iberia-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/iberia-parish-la>
+- [Veterans in Ilchester, MD: 3.7% Are Veterans](veterans-ilchester-md.md) — source: <https://www.aptologia.com/us/studies/veterans/ilchester-md>
+- [Veterans in Imperial County, CA: 3.4% Are Veterans](veterans-imperial-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/imperial-county-ca>
+- [Veterans in Independence, MO: 7.3% Are Veterans](veterans-independence-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/independence-mo>
+- [Veterans in Indiana County, PA: 6.9% Are Veterans](veterans-indiana-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/indiana-county-pa>
+- [Veterans in Indianola, IA: 6.4% Are Veterans](veterans-indianola-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/indianola-ia>
+- [Veterans in Inkerman, PA: 15.6% Are Veterans](veterans-inkerman-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/inkerman-pa>
+- [Veterans in Inkster, MI: 4.0% Are Veterans](veterans-inkster-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/inkster-mi>
+- [Veterans in Iona, ID: 2.7% Are Veterans](veterans-iona-id.md) — source: <https://www.aptologia.com/us/studies/veterans/iona-id>
+- [Veterans in Iowa, LA: 10.6% Are Veterans](veterans-iowa-la.md) — source: <https://www.aptologia.com/us/studies/veterans/iowa-la>
+- [Veterans in Irion County, TX: 6.4% Are Veterans](veterans-irion-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/irion-county-tx>
+- [Veterans in Irvine, CA: 2.5% Are Veterans](veterans-irvine-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/irvine-ca>
+- [Veterans in Irving, TX: 3.1% Are Veterans](veterans-irving-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/irving-tx>
+- [Veterans in Island County, WA: 15.3% Are Veterans](veterans-island-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/island-county-wa>
+- [Veterans in Itawamba County, MS: 5.7% Are Veterans](veterans-itawamba-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/itawamba-county-ms>
+- [Veterans in Jackson County, GA: 6.3% Are Veterans](veterans-jackson-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-ga>
+- [Veterans in Jackson County, IL: 5.0% Are Veterans](veterans-jackson-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-il>
+- [Veterans in Jackson County, KS: 9.0% Are Veterans](veterans-jackson-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-ks>
+- [Veterans in Jackson County, KY: 5.8% Are Veterans](veterans-jackson-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-ky>
+- [Veterans in Jackson County, MI: 6.7% Are Veterans](veterans-jackson-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-mi>
+- [Veterans in Jackson County, MO: 6.3% Are Veterans](veterans-jackson-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-mo>
+- [Veterans in Jackson County, MS: 10.4% Are Veterans](veterans-jackson-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-ms>
+- [Veterans in Jackson County, OH: 9.6% Are Veterans](veterans-jackson-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-oh>
+- [Veterans in Jackson County, TN: 7.6% Are Veterans](veterans-jackson-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-tn>
+- [Veterans in Jackson County, TX: 5.5% Are Veterans](veterans-jackson-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-tx>
+- [Veterans in Jackson County, WV: 8.8% Are Veterans](veterans-jackson-county-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-county-wv>
+- [Veterans in Jackson, MI: 4.7% Are Veterans](veterans-jackson-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-mi>
+- [Veterans in Jackson, MS: 4.7% Are Veterans](veterans-jackson-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/jackson-ms>
+- [Veterans in Jacksonville, NC: 20.3% Are Veterans](veterans-jacksonville-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/jacksonville-nc>
+- [Veterans in James City County, VA: 13.0% Are Veterans](veterans-james-city-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/james-city-county-va>
+- [Veterans in Jamestown, TN: 3.0% Are Veterans](veterans-jamestown-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/jamestown-tn>
+- [Veterans in Janesville, WI: 6.7% Are Veterans](veterans-janesville-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/janesville-wi>
+- [Veterans in Jarales, NM: 20.0% Are Veterans](veterans-jarales-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/jarales-nm>
+- [Veterans in Jasper County, MO: 7.9% Are Veterans](veterans-jasper-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/jasper-county-mo>
+- [Veterans in Jasper, IN: 8.2% Are Veterans](veterans-jasper-in.md) — source: <https://www.aptologia.com/us/studies/veterans/jasper-in>
+- [Veterans in Jeff Davis County, TX: 9.3% Are Veterans](veterans-jeff-davis-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/jeff-davis-county-tx>
+- [Veterans in Jefferson County, AR: 6.8% Are Veterans](veterans-jefferson-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/jefferson-county-ar>
+- [Veterans in Jefferson County, FL: 10.3% Are Veterans](veterans-jefferson-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/jefferson-county-fl>
+- [Veterans in Jefferson County, GA: 7.4% Are Veterans](veterans-jefferson-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/jefferson-county-ga>
+- [Veterans in Jefferson County, ID: 5.2% Are Veterans](veterans-jefferson-county-id.md) — source: <https://www.aptologia.com/us/studies/veterans/jefferson-county-id>
+- [Veterans in Jefferson County, IN: 6.2% Are Veterans](veterans-jefferson-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/jefferson-county-in>
+- [Veterans in Jefferson County, KS: 7.8% Are Veterans](veterans-jefferson-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/jefferson-county-ks>
+- [Veterans in Jefferson County, NE: 6.5% Are Veterans](veterans-jefferson-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/jefferson-county-ne>
+- [Veterans in Jefferson County, TX: 6.7% Are Veterans](veterans-jefferson-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/jefferson-county-tx>
+- [Veterans in Jefferson County, WI: 6.4% Are Veterans](veterans-jefferson-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/jefferson-county-wi>
+- [Veterans in Jefferson Parish, LA: 5.1% Are Veterans](veterans-jefferson-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/jefferson-parish-la>
+- [Veterans in Jeffersontown, KY: 8.3% Are Veterans](veterans-jeffersontown-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/jeffersontown-ky>
+- [Veterans in Jeffersonville, IN: 8.2% Are Veterans](veterans-jeffersonville-in.md) — source: <https://www.aptologia.com/us/studies/veterans/jeffersonville-in>
+- [Veterans in Jennings, LA: 5.7% Are Veterans](veterans-jennings-la.md) — source: <https://www.aptologia.com/us/studies/veterans/jennings-la>
+- [Veterans in Jerauld County, SD: 8.2% Are Veterans](veterans-jerauld-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/jerauld-county-sd>
+- [Veterans in Jersey City, NJ: 1.7% Are Veterans](veterans-jersey-city-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/jersey-city-nj>
+- [Veterans in Jo Daviess County, IL: 7.3% Are Veterans](veterans-jo-daviess-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/jo-daviess-county-il>
+- [Veterans in Johns Creek, GA: 4.1% Are Veterans](veterans-johns-creek-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/johns-creek-ga>
+- [Veterans in Johnson City, TN: 8.1% Are Veterans](veterans-johnson-city-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/johnson-city-tn>
+- [Veterans in Johnson County, GA: 6.5% Are Veterans](veterans-johnson-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/johnson-county-ga>
+- [Veterans in Johnson County, IA: 3.9% Are Veterans](veterans-johnson-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/johnson-county-ia>
+- [Veterans in Johnson County, IN: 6.2% Are Veterans](veterans-johnson-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/johnson-county-in>
+- [Veterans in Johnson County, KY: 4.9% Are Veterans](veterans-johnson-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/johnson-county-ky>
+- [Veterans in Johnson County, MO: 13.3% Are Veterans](veterans-johnson-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/johnson-county-mo>
+- [Veterans in Jones County, GA: 8.3% Are Veterans](veterans-jones-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/jones-county-ga>
+- [Veterans in Jones County, IA: 8.5% Are Veterans](veterans-jones-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/jones-county-ia>
+- [Veterans in Jones County, NC: 12.2% Are Veterans](veterans-jones-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/jones-county-nc>
+- [Veterans in Jones County, TX: 6.8% Are Veterans](veterans-jones-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/jones-county-tx>
+- [Veterans in Jones, OK: 12.1% Are Veterans](veterans-jones-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/jones-ok>
+- [Veterans in Judith Basin County, MT: 8.8% Are Veterans](veterans-judith-basin-county-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/judith-basin-county-mt>
+- [Veterans in Junction City, KS: 20.5% Are Veterans](veterans-junction-city-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/junction-city-ks>
+- [Veterans in Junction City, KY: 2.1% Are Veterans](veterans-junction-city-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/junction-city-ky>
+- [Veterans in Juneau, AK: 6.9% Are Veterans](veterans-juneau-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/juneau-ak>
+- [Veterans in Kahaluu, HI: 11.1% Are Veterans](veterans-kahaluu-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/kahaluu-hi>
+- [Veterans in Kailua CDP (Hawaii County), HI: 6.3% Are Veterans](veterans-kailua-cdp-hawaii-county-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/kailua-cdp-hawaii-county-hi>
+- [Veterans in Kalaheo, HI: 11.9% Are Veterans](veterans-kalaheo-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/kalaheo-hi>
+- [Veterans in Kalifornsky, AK: 10.7% Are Veterans](veterans-kalifornsky-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/kalifornsky-ak>
+- [Veterans in Kalkaska County, MI: 9.5% Are Veterans](veterans-kalkaska-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/kalkaska-county-mi>
+- [Veterans in Kanabec County, MN: 9.4% Are Veterans](veterans-kanabec-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/kanabec-county-mn>
+- [Veterans in Kaneohe, HI: 8.1% Are Veterans](veterans-kaneohe-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/kaneohe-hi>
+- [Veterans in Kannapolis, NC: 7.9% Are Veterans](veterans-kannapolis-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/kannapolis-nc>
+- [Veterans in Kaukauna, WI: 4.2% Are Veterans](veterans-kaukauna-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/kaukauna-wi>
+- [Veterans in Kayak Point, WA: 18.9% Are Veterans](veterans-kayak-point-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/kayak-point-wa>
+- [Veterans in Kean University, NJ: 0.0% Are Veterans](veterans-kean-university-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/kean-university-nj>
+- [Veterans in Kearney County, NE: 6.7% Are Veterans](veterans-kearney-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/kearney-county-ne>
+- [Veterans in Kearny, NJ: 2.3% Are Veterans](veterans-kearny-nj.md) — source: <https://www.aptologia.com/us/studies/veterans/kearny-nj>
+- [Veterans in Keene, NH: 7.0% Are Veterans](veterans-keene-nh.md) — source: <https://www.aptologia.com/us/studies/veterans/keene-nh>
+- [Veterans in Kemmerer, WY: 13.0% Are Veterans](veterans-kemmerer-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/kemmerer-wy>
+- [Veterans in Kemper County, MS: 7.5% Are Veterans](veterans-kemper-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/kemper-county-ms>
+- [Veterans in Kendall County, TX: 9.0% Are Veterans](veterans-kendall-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/kendall-county-tx>
+- [Veterans in Kenilworth, IL: 1.9% Are Veterans](veterans-kenilworth-il.md) — source: <https://www.aptologia.com/us/studies/veterans/kenilworth-il>
+- [Veterans in Kennewick, WA: 6.8% Are Veterans](veterans-kennewick-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/kennewick-wa>
+- [Veterans in Kenosha County, WI: 6.0% Are Veterans](veterans-kenosha-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/kenosha-county-wi>
+- [Veterans in Kenosha, WI: 6.1% Are Veterans](veterans-kenosha-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/kenosha-wi>
+- [Veterans in Kent Acres, DE: 7.9% Are Veterans](veterans-kent-acres-de.md) — source: <https://www.aptologia.com/us/studies/veterans/kent-acres-de>
+- [Veterans in Kent, WA: 5.4% Are Veterans](veterans-kent-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/kent-wa>
+- [Veterans in Kentwood, MI: 4.5% Are Veterans](veterans-kentwood-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/kentwood-mi>
+- [Veterans in Keokuk County, IA: 6.5% Are Veterans](veterans-keokuk-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/keokuk-county-ia>
+- [Veterans in Keweenaw County, MI: 13.6% Are Veterans](veterans-keweenaw-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/keweenaw-county-mi>
+- [Veterans in Keya Paha County, NE: 4.8% Are Veterans](veterans-keya-paha-county-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/keya-paha-county-ne>
+- [Veterans in Keyser, WV: 4.1% Are Veterans](veterans-keyser-wv.md) — source: <https://www.aptologia.com/us/studies/veterans/keyser-wv>
+- [Veterans in Kidder County, ND: 8.1% Are Veterans](veterans-kidder-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/kidder-county-nd>
+- [Veterans in Kihei, HI: 5.5% Are Veterans](veterans-kihei-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/kihei-hi>
+- [Veterans in Kimball, NE: 5.9% Are Veterans](veterans-kimball-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/kimball-ne>
+- [Veterans in King Arthur Park, MT: 0.0% Are Veterans](veterans-king-arthur-park-mt.md) — source: <https://www.aptologia.com/us/studies/veterans/king-arthur-park-mt>
+- [Veterans in King Cove, AK: 5.7% Are Veterans](veterans-king-cove-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/king-cove-ak>
+- [Veterans in King George, VA: 18.5% Are Veterans](veterans-king-george-va.md) — source: <https://www.aptologia.com/us/studies/veterans/king-george-va>
+- [Veterans in King, WI: 30.0% Are Veterans](veterans-king-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/king-wi>
+- [Veterans in Kings County, CA: 6.7% Are Veterans](veterans-kings-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/kings-county-ca>
+- [Veterans in Kings County, NY: 1.5% Are Veterans](veterans-kings-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/kings-county-ny>
+- [Veterans in Kingsport, TN: 9.3% Are Veterans](veterans-kingsport-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/kingsport-tn>
+- [Veterans in Kingston, RI: 0.7% Are Veterans](veterans-kingston-ri.md) — source: <https://www.aptologia.com/us/studies/veterans/kingston-ri>
+- [Veterans in Kirksville, MO: 3.7% Are Veterans](veterans-kirksville-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/kirksville-mo>
+- [Veterans in Kirkwood, MO: 6.5% Are Veterans](veterans-kirkwood-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/kirkwood-mo>
+- [Veterans in Kiryas Joel, NY: 0.2% Are Veterans](veterans-kiryas-joel-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/kiryas-joel-ny>
+- [Veterans in Kit Carson County, CO: 7.6% Are Veterans](veterans-kit-carson-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/kit-carson-county-co>
+- [Veterans in Kitsap County, WA: 14.6% Are Veterans](veterans-kitsap-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/kitsap-county-wa>
+- [Veterans in Kittery, ME: 12.1% Are Veterans](veterans-kittery-me.md) — source: <https://www.aptologia.com/us/studies/veterans/kittery-me>
+- [Veterans in Kittson County, MN: 7.5% Are Veterans](veterans-kittson-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/kittson-county-mn>
+- [Veterans in Klamath Falls, OR: 9.3% Are Veterans](veterans-klamath-falls-or.md) — source: <https://www.aptologia.com/us/studies/veterans/klamath-falls-or>
+- [Veterans in Knox County, IL: 7.3% Are Veterans](veterans-knox-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/knox-county-il>
+- [Veterans in Knox County, MO: 8.6% Are Veterans](veterans-knox-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/knox-county-mo>
+- [Veterans in Knoxville, IA: 5.1% Are Veterans](veterans-knoxville-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/knoxville-ia>
+- [Veterans in Knoxville, TN: 5.5% Are Veterans](veterans-knoxville-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/knoxville-tn>
+- [Veterans in Kossuth County, IA: 6.9% Are Veterans](veterans-kossuth-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/kossuth-county-ia>
+- [Veterans in La Cienega, NM: 8.7% Are Veterans](veterans-la-cienega-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/la-cienega-nm>
+- [Veterans in La Grande, OR: 6.8% Are Veterans](veterans-la-grande-or.md) — source: <https://www.aptologia.com/us/studies/veterans/la-grande-or>
+- [Veterans in La Villa, TX: 0.0% Are Veterans](veterans-la-villa-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/la-villa-tx>
+- [Veterans in Labadieville, LA: 1.6% Are Veterans](veterans-labadieville-la.md) — source: <https://www.aptologia.com/us/studies/veterans/labadieville-la>
+- [Veterans in Lackawanna County, PA: 5.9% Are Veterans](veterans-lackawanna-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/lackawanna-county-pa>
+- [Veterans in Ladson, SC: 14.1% Are Veterans](veterans-ladson-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/ladson-sc>
+- [Veterans in Lafayette County, AR: 8.8% Are Veterans](veterans-lafayette-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/lafayette-county-ar>
+- [Veterans in Lafayette County, FL: 6.6% Are Veterans](veterans-lafayette-county-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/lafayette-county-fl>
+- [Veterans in Lafayette, LA: 5.4% Are Veterans](veterans-lafayette-la.md) — source: <https://www.aptologia.com/us/studies/veterans/lafayette-la>
+- [Veterans in Laie, HI: 2.7% Are Veterans](veterans-laie-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/laie-hi>
+- [Veterans in Lake Arrowhead, ME: 14.5% Are Veterans](veterans-lake-arrowhead-me.md) — source: <https://www.aptologia.com/us/studies/veterans/lake-arrowhead-me>
+- [Veterans in Lake Charles, LA: 7.7% Are Veterans](veterans-lake-charles-la.md) — source: <https://www.aptologia.com/us/studies/veterans/lake-charles-la>
+- [Veterans in Lake County, OH: 7.1% Are Veterans](veterans-lake-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/lake-county-oh>
+- [Veterans in Lake County, OR: 8.1% Are Veterans](veterans-lake-county-or.md) — source: <https://www.aptologia.com/us/studies/veterans/lake-county-or>
+- [Veterans in Lake Geneva, WI: 3.4% Are Veterans](veterans-lake-geneva-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/lake-geneva-wi>
+- [Veterans in Lake Lorelei, OH: 1.8% Are Veterans](veterans-lake-lorelei-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/lake-lorelei-oh>
+- [Veterans in Lake Lorraine, FL: 21.8% Are Veterans](veterans-lake-lorraine-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/lake-lorraine-fl>
+- [Veterans in Lake of the Woods County, MN: 10.9% Are Veterans](veterans-lake-of-the-woods-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/lake-of-the-woods-county-mn>
+- [Veterans in Lakeville, MN: 5.7% Are Veterans](veterans-lakeville-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/lakeville-mn>
+- [Veterans in LaMoure County, ND: 6.4% Are Veterans](veterans-lamoure-county-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/lamoure-county-nd>
+- [Veterans in Lampasas County, TX: 19.7% Are Veterans](veterans-lampasas-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/lampasas-county-tx>
+- [Veterans in Lancaster, CA: 6.1% Are Veterans](veterans-lancaster-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/lancaster-ca>
+- [Veterans in Lancaster County, SC: 7.7% Are Veterans](veterans-lancaster-county-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/lancaster-county-sc>
+- [Veterans in Lancaster County, VA: 11.4% Are Veterans](veterans-lancaster-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/lancaster-county-va>
+- [Veterans in Lancaster, OH: 9.0% Are Veterans](veterans-lancaster-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/lancaster-oh>
+- [Veterans in Landover, MD: 2.9% Are Veterans](veterans-landover-md.md) — source: <https://www.aptologia.com/us/studies/veterans/landover-md>
+- [Veterans in Langdon, ND: 9.0% Are Veterans](veterans-langdon-nd.md) — source: <https://www.aptologia.com/us/studies/veterans/langdon-nd>
+- [Veterans in Laramie, WY: 5.4% Are Veterans](veterans-laramie-wy.md) — source: <https://www.aptologia.com/us/studies/veterans/laramie-wy>
+- [Veterans in Largo, FL: 8.8% Are Veterans](veterans-largo-fl.md) — source: <https://www.aptologia.com/us/studies/veterans/largo-fl>
+- [Veterans in Larue County, KY: 7.2% Are Veterans](veterans-larue-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/larue-county-ky>
+- [Veterans in Las Animas County, CO: 9.1% Are Veterans](veterans-las-animas-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/las-animas-county-co>
+- [Veterans in Las Cruces, NM: 8.0% Are Veterans](veterans-las-cruces-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/las-cruces-nm>
+- [Veterans in Lassen County, CA: 7.4% Are Veterans](veterans-lassen-county-ca.md) — source: <https://www.aptologia.com/us/studies/veterans/lassen-county-ca>
+- [Veterans in Lauderdale County, TN: 5.6% Are Veterans](veterans-lauderdale-county-tn.md) — source: <https://www.aptologia.com/us/studies/veterans/lauderdale-county-tn>
+- [Veterans in Lawrence County, AL: 7.5% Are Veterans](veterans-lawrence-county-al.md) — source: <https://www.aptologia.com/us/studies/veterans/lawrence-county-al>
+- [Veterans in Lawrence County, KY: 5.0% Are Veterans](veterans-lawrence-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/lawrence-county-ky>
+- [Veterans in Lawrence County, OH: 8.1% Are Veterans](veterans-lawrence-county-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/lawrence-county-oh>
+- [Veterans in Lawrence County, PA: 7.8% Are Veterans](veterans-lawrence-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/lawrence-county-pa>
+- [Veterans in Lawrence County, SD: 10.4% Are Veterans](veterans-lawrence-county-sd.md) — source: <https://www.aptologia.com/us/studies/veterans/lawrence-county-sd>
+- [Veterans in Lawrence, IN: 5.3% Are Veterans](veterans-lawrence-in.md) — source: <https://www.aptologia.com/us/studies/veterans/lawrence-in>
+- [Veterans in Lawrence, KS: 4.4% Are Veterans](veterans-lawrence-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/lawrence-ks>
+- [Veterans in Lawrence, MA: 1.7% Are Veterans](veterans-lawrence-ma.md) — source: <https://www.aptologia.com/us/studies/veterans/lawrence-ma>
+- [Veterans in Lawrenceville, GA: 4.4% Are Veterans](veterans-lawrenceville-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/lawrenceville-ga>
+- [Veterans in Layton, UT: 7.1% Are Veterans](veterans-layton-ut.md) — source: <https://www.aptologia.com/us/studies/veterans/layton-ut>
+- [Veterans in Le Mars, IA: 5.5% Are Veterans](veterans-le-mars-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/le-mars-ia>
+- [Veterans in Leake County, MS: 6.3% Are Veterans](veterans-leake-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/leake-county-ms>
+- [Veterans in Leander, TX: 6.4% Are Veterans](veterans-leander-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/leander-tx>
+- [Veterans in Leavenworth County, KS: 15.4% Are Veterans](veterans-leavenworth-county-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/leavenworth-county-ks>
+- [Veterans in Leavenworth, KS: 19.0% Are Veterans](veterans-leavenworth-ks.md) — source: <https://www.aptologia.com/us/studies/veterans/leavenworth-ks>
+- [Veterans in Lebanon, IL: 12.1% Are Veterans](veterans-lebanon-il.md) — source: <https://www.aptologia.com/us/studies/veterans/lebanon-il>
+- [Veterans in Lebanon, MO: 6.9% Are Veterans](veterans-lebanon-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/lebanon-mo>
+- [Veterans in Lebanon, PA: 5.3% Are Veterans](veterans-lebanon-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/lebanon-pa>
+- [Veterans in Lee Acres, NM: 6.0% Are Veterans](veterans-lee-acres-nm.md) — source: <https://www.aptologia.com/us/studies/veterans/lee-acres-nm>
+- [Veterans in Lee County, IL: 6.4% Are Veterans](veterans-lee-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/lee-county-il>
+- [Veterans in Lee County, KY: 5.7% Are Veterans](veterans-lee-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/lee-county-ky>
+- [Veterans in Lee County, MS: 5.4% Are Veterans](veterans-lee-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/lee-county-ms>
+- [Veterans in Lee County, TX: 6.3% Are Veterans](veterans-lee-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/lee-county-tx>
