@@ -1,0 +1,110 @@
+---
+title: "Mortgage-Free Homes in Lake Wylie, SC: 20.4% Have No Mortgage"
+description: "In Lake Wylie, SC, 20.4% of owner-occupied homes have no mortgage. That is 18.9 percentage points below the U.S. share (39.4%). Lake Wylie has the 4th"
+---
+
+# Mortgage-Free Homes in Lake Wylie, SC: 20.4% Have No Mortgage
+
+In Lake Wylie, SC, 20.4% of owner-occupied homes have no mortgage. That is 18.9 percentage points below the U.S. share (39.4%). Lake Wylie has the 4th lowe
+
+In Lake Wylie, SC, 20.4% of owner-occupied homes have no mortgage. That is 18.9 percentage points below the U.S. share (39.4%). Lake Wylie has the 4th lowest…
+
+## Mortgage-Free Homes in Lake Wylie, SC
+
+In Lake Wylie, SC, 20.4% of owner-occupied homes have no mortgage. That is 18.9 percentage points below the U.S. share (39.4%).
+
+Lake Wylie has the 4th lowest share of 204 South Carolina cities and towns.
+
+It is the lowest of the 10 cities and towns measured in York County.
+
+It also stands out on “One mortgage only”: 68.0%, against 52.8% nationwide.
+
+It is lower than in about 96% of U.S. cities and towns.
+
+## How it compares
+
+Lake Wylie 20.4% York County 32.0% South Carolina 42.9% United States 39.4%
+
+## The full picture in Lake Wylie
+
+The dark line marks the U.S. share.
+
+No mortgage 20.4% One mortgage only 68.0% Mortgage plus second loan 9.4% Home equity loan only 2.2% Group Owner-occupied homes Share South Carolina U.S.
+
+No mortgage 965 20.4% 42.9% 39.4%
+
+One mortgage only 3,211 68.0% 51.0% 52.8%
+
+Mortgage plus second loan 443 9.4% 4.7% 6.1%
+
+Home equity loan only 104 2.2% 1.4% 1.7%
+
+## Where Lake Wylie falls among South Carolina cities and towns
+
+Each bar counts South Carolina cities and towns. The purple bar is where Lake Wylie falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 266 South Carolina cities and towns with 1,000 or more residents, those with a higher share of homes built since 2010 tend to have a lower share of homeowners with no mortgage (correlation -0.52). Lake Wylie's share of homes built since 2010 is 41.3%. Going by that alone, you would expect its share of homeowners with no mortgage to be about 29.5%. It is 20.4%.
+
+↑ Share of homeowners with no mortgage (19.6% to 86.8%) Share of homes built since 2010 (0.0% to 60.3%) → Each dot is one of the South Carolina cities and towns; 133 of 266 are drawn. The purple dot is Lake Wylie. Two things moving together does not mean one causes the other.
+
+## Lake Wylie's statistical twins
+
+We compared Lake Wylie with 267 other South Carolina cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Fort Mill.
+
+City or town Residents Share of homeowners with no mortgage
+
+Lake Wylie 16,006 20.4%
+
+Fort Mill 30,775 24.8%
+
+India Hook 3,960 21.7%
+
+Lake Murray of Richland 7,023 37.9%
+
+Reidville 2,194 30.9%
+
+Baxter Village 4,542 34.3%
+
+## What else is unusual about Lake Wylie
+
+Measure Lake Wylie Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 74.2% higher than about 99%
+
+Share of homes built since 2010 41.3% higher than about 98%
+
+Share of homes with nine or more rooms 30.9% higher than about 94%
+
+## Highest and lowest in York County
+
+City or town Share of homeowners with no mortgage
+
+Newport 42.1%
+
+York 38.4%
+
+Baxter Village 34.3%
+
+Rock Hill 30.7%
+
+Clover 27.9%
+
+Fort Mill 24.8%
+
+Lesslie 23.6%
+
+Tega Cay 22.7%
+
+India Hook 21.7%
+
+Lake Wylie 20.4%
+
+10 cities and towns in York County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/mortgage-free-homes/lake-wylie-sc](https://www.aptologia.com/us/studies/mortgage-free-homes/lake-wylie-sc)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
