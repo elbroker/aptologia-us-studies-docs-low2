@@ -1,0 +1,82 @@
+---
+title: "Year Homes Were Built in ZIP Code 52501 (Ottumwa, IA): 1.6% Built Since 2010"
+description: "In ZIP Code 52501 (Ottumwa, IA), 1.6% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%). It also stands out on “1939"
+---
+
+# Year Homes Were Built in ZIP Code 52501 (Ottumwa, IA): 1.6% Built Since 2010
+
+In ZIP Code 52501 (Ottumwa, IA), 1.6% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%). It also stands out on “1939 or…
+
+## Year Homes Were Built in ZIP Code 52501 (Ottumwa, IA)
+
+In ZIP Code 52501 (Ottumwa, IA), 1.6% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%).
+
+It also stands out on “1939 or earlier”: 27.4%, against 11.7% nationwide.
+
+It is lower than in about 92% of U.S. ZIP codes.
+
+ZIP 52501 has the 30th lowest share of 435 Iowa ZIP codes.
+
+## How it compares
+
+ZIP 52501 1.6% Wapello County 2.2% Iowa 10.9% United States 11.4%
+
+## The full picture in ZIP 52501
+
+The dark line marks the U.S. share.
+
+2020 or later 0.4% 2010–2019 1.2% 2000–2009 7.3% 1990–1999 6.8% 1980–1989 7.0% 1970–1979 12.3% 1960–1969 11.5% 1950–1959 14.8% 1940–1949 11.2% 1939 or earlier 27.4% Group Homes Share Iowa U.S.
+
+2020 or later 60 0.4% 1.7% 2.0%
+
+2010–2019 159 1.2% 9.2% 9.4%
+
+2000–2009 997 7.3% 10.8% 13.6%
+
+1990–1999 928 6.8% 9.6% 12.4%
+
+1980–1989 951 7.0% 7.1% 12.9%
+
+1970–1979 1,668 12.3% 14.0% 14.2%
+
+1960–1969 1,557 11.5% 9.7% 9.9%
+
+1950–1959 2,005 14.8% 9.7% 9.5%
+
+1940–1949 1,521 11.2% 4.6% 4.4%
+
+1939 or earlier 3,724 27.4% 23.5% 11.7%
+
+## Where ZIP 52501 falls among Iowa ZIP codes
+
+Each bar counts Iowa ZIP codes. The purple bar is where ZIP 52501 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 460 Iowa ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of homes built since 2010 (correlation 0.65). ZIP 52501's median home value is $122,700. Going by that alone, you would expect its share of homes built since 2010 to be about 2.9%. It is 1.6%, close to what you would expect.
+
+↑ Share of homes built since 2010 (0.4% to 45.6%) Median home value ($84,800 to $417,500) → Each dot is one of the Iowa ZIP codes; 230 of 460 are drawn. The purple dot is ZIP 52501. Two things moving together does not mean one causes the other.
+
+## ZIP 52501's statistical twins
+
+We compared ZIP 52501 with 464 other Iowa ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 50220.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 52501 30,371 1.6%
+
+ZIP 50220 9,216 7.3%
+
+ZIP 51103 16,895 3.4%
+
+ZIP 50158 31,396 4.8%
+
+ZIP 52732 25,880 4.9%
+
+ZIP 52804 26,835 5.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/52501](https://www.aptologia.com/us/studies/year-homes-were-built/52501)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

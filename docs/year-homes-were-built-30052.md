@@ -1,0 +1,110 @@
+---
+title: "Year Homes Were Built in ZIP Code 30052 (Loganville, GA)"
+description: "In ZIP Code 30052 (Loganville, GA), 21.8% of homes were built in 2010 or later. That is 10.4 percentage points above the U.S. share (11.4%). It also s"
+---
+
+# Year Homes Were Built in ZIP Code 30052 (Loganville, GA)
+
+In ZIP Code 30052 (Loganville, GA), 21.8% of homes were built in 2010 or later. That is 10.4 percentage points above the U.S. share (11.4%). It also stands
+
+In ZIP Code 30052 (Loganville, GA), 21.8% of homes were built in 2010 or later. That is 10.4 percentage points above the U.S. share (11.4%).
+
+It also stands out on “2000–2009”: 35.3%, against 13.6% nationwide.
+
+It is the highest of the 5 ZIP codes measured in Walton County.
+
+It is higher than in about 92% of U.S. ZIP codes.
+
+ZIP 30052 has the 78th highest share of 615 Georgia ZIP codes.
+
+## How it compares
+
+ZIP 30052 21.8% Walton County 13.5% Georgia 14.2% United States 11.4%
+
+## The full picture in ZIP 30052
+
+The dark line marks the U.S. share.
+
+2020 or later 5.6% 2010–2019 16.2% 2000–2009 35.3% 1990–1999 23.0% 1980–1989 10.3% 1970–1979 4.4% 1960–1969 2.8% 1950–1959 0.9% 1940–1949 0.6% 1939 or earlier 0.9% Group Homes Share Georgia U.S.
+
+2020 or later 1,497 5.6% 2.7% 2.0%
+
+2010–2019 4,316 16.2% 11.6% 9.4%
+
+2000–2009 9,407 35.3% 20.9% 13.6%
+
+1990–1999 6,147 23.0% 17.9% 12.4%
+
+1980–1989 2,745 10.3% 15.5% 12.9%
+
+1970–1979 1,181 4.4% 12.1% 14.2%
+
+1960–1969 747 2.8% 7.6% 9.9%
+
+1950–1959 232 0.9% 5.3% 9.5%
+
+1940–1949 161 0.6% 2.4% 4.4%
+
+1939 or earlier 238 0.9% 3.9% 11.7%
+
+## Where ZIP 30052 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 30052 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 610 Georgia ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes built since 2010 (correlation 0.50). ZIP 30052's median household income is $93,764. Going by that alone, you would expect its share of homes built since 2010 to be about 15.9%. It is 21.8%.
+
+↑ Share of homes built since 2010 (0.6% to 38.7%) Median household income ($30,238 to $150,101) → Each dot is one of the Georgia ZIP codes; 204 of 610 are drawn. The purple dot is ZIP 30052. Two things moving together does not mean one causes the other.
+
+## ZIP 30052's statistical twins
+
+We compared ZIP 30052 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 30252.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 30052 79,811 21.8%
+
+ZIP 30252 49,554 21.3%
+
+ZIP 30519 59,997 29.9%
+
+ZIP 30132 53,348 32.3%
+
+ZIP 30039 52,783 12.0%
+
+ZIP 30248 36,038 24.8%
+
+## What else is unusual about ZIP 30052
+
+Measure ZIP 30052 Against U.S. ZIP codes
+
+Share of homes with four or more bedrooms 53.9% higher than about 98%
+
+Share of homeowners with no mortgage 24.0% lower than about 97%
+
+Share of commuters traveling an hour or more 22.2% higher than about 96%
+
+Share of one-person households 15.3% lower than about 94%
+
+## Highest and lowest in Walton County
+
+ZIP code Share of homes built since 2010
+
+ZIP 30052 21.8%
+
+ZIP 30655 15.3%
+
+ZIP 30641 12.8%
+
+ZIP 30025 12.1%
+
+ZIP 30656 9.4%
+
+5 ZIP codes in Walton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/30052](https://www.aptologia.com/us/studies/year-homes-were-built/30052)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

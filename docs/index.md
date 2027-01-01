@@ -60001,3 +60001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Why Homes Sit Empty in Starke County, IN: 62.9% Are Seasonal](why-homes-sit-empty-starke-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/starke-county-in>
 - [Why Homes Sit Empty in Starkville, MS: 33.5% Are Seasonal](why-homes-sit-empty-starkville-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/starkville-ms>
 - [Why Homes Sit Empty in State College, PA: 9.3% Are Seasonal](why-homes-sit-empty-state-college-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/state-college-pa>
+- [Why Homes Sit Empty in Statesboro, GA: 4.3% Are Seasonal](why-homes-sit-empty-statesboro-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/statesboro-ga>
+- [Why Homes Sit Empty in Steele County, MN: 20.4% Are Seasonal](why-homes-sit-empty-steele-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/steele-county-mn>
+- [Why Homes Sit Empty in Stephens County, GA: 25.7% Are Seasonal](why-homes-sit-empty-stephens-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stephens-county-ga>
+- [Why Homes Sit Empty in Stephens County, OK: 9.7% Are Seasonal](why-homes-sit-empty-stephens-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stephens-county-ok>
+- [Why Homes Sit Empty in Stephens County, TX: 46.6% Are Seasonal](why-homes-sit-empty-stephens-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stephens-county-tx>
+- [Why Homes Sit Empty in Sterling Heights, MI: 3.3% Are Seasonal](why-homes-sit-empty-sterling-heights-mi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sterling-heights-mi>
+- [Why Homes Sit Empty in Stillwater, OK: 5.2% Are Seasonal](why-homes-sit-empty-stillwater-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stillwater-ok>
+- [Why Homes Sit Empty in Stockton, CA: 2.2% Are Seasonal](why-homes-sit-empty-stockton-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stockton-ca>
+- [Why Homes Sit Empty in Stoddard County, MO: 17.9% Are Seasonal](why-homes-sit-empty-stoddard-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stoddard-county-mo>
+- [Why Homes Sit Empty in Stokes County, NC: 25.2% Are Seasonal](why-homes-sit-empty-stokes-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stokes-county-nc>
+- [Why Homes Sit Empty in Stone County, MS: 11.3% Are Seasonal](why-homes-sit-empty-stone-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/stone-county-ms>
+- [Why Homes Sit Empty in Story County, IA: 6.3% Are Seasonal](why-homes-sit-empty-story-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/story-county-ia>
+- [Why Homes Sit Empty in Sublette County, WY: 52.8% Are Seasonal](why-homes-sit-empty-sublette-county-wy.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sublette-county-wy>
+- [Why Homes Sit Empty in Suffolk County, MA: 15.9% Are Seasonal](why-homes-sit-empty-suffolk-county-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/suffolk-county-ma>
+- [Why Homes Sit Empty in Sullivan County, MO: 4.6% Are Seasonal](why-homes-sit-empty-sullivan-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sullivan-county-mo>
+- [Why Homes Sit Empty in Sullivan County, NH: 74.1% Are Seasonal](why-homes-sit-empty-sullivan-county-nh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sullivan-county-nh>
+- [Why Homes Sit Empty in Sullivan County, NY: 77.2% Are Seasonal](why-homes-sit-empty-sullivan-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sullivan-county-ny>
+- [Why Homes Sit Empty in Summerlin South, NV: 37.1% Are Seasonal](why-homes-sit-empty-summerlin-south-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/summerlin-south-nv>
+- [Why Homes Sit Empty in Summit County, UT: 85.3% Are Seasonal](why-homes-sit-empty-summit-county-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/summit-county-ut>
+- [Why Homes Sit Empty in Sumter County, AL: 26.2% Are Seasonal](why-homes-sit-empty-sumter-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sumter-county-al>
+- [Why Homes Sit Empty in Sumter County, SC: 14.7% Are Seasonal](why-homes-sit-empty-sumter-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sumter-county-sc>
+- [Why Homes Sit Empty in Sunset Beach, NC: 71.1% Are Seasonal](why-homes-sit-empty-sunset-beach-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/sunset-beach-nc>
+- [Why Homes Sit Empty in Surry County, NC: 22.3% Are Seasonal](why-homes-sit-empty-surry-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/surry-county-nc>
+- [Why Homes Sit Empty in Susquehanna County, PA: 63.3% Are Seasonal](why-homes-sit-empty-susquehanna-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/susquehanna-county-pa>
+- [Why Homes Sit Empty in Suwannee County, FL: 22.0% Are Seasonal](why-homes-sit-empty-suwannee-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/suwannee-county-fl>
+- [Why Homes Sit Empty in Swisher County, TX: 1.5% Are Seasonal](why-homes-sit-empty-swisher-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/swisher-county-tx>
+- [Why Homes Sit Empty in Talbot County, GA: 20.0% Are Seasonal](why-homes-sit-empty-talbot-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/talbot-county-ga>
+- [Why Homes Sit Empty in Tallahatchie County, MS: 17.8% Are Seasonal](why-homes-sit-empty-tallahatchie-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tallahatchie-county-ms>
+- [Why Homes Sit Empty in Tallapoosa County, AL: 56.4% Are Seasonal](why-homes-sit-empty-tallapoosa-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tallapoosa-county-al>
+- [Why Homes Sit Empty in Tate County, MS: 3.7% Are Seasonal](why-homes-sit-empty-tate-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tate-county-ms>
+- [Why Homes Sit Empty in Taunton, MA: 1.2% Are Seasonal](why-homes-sit-empty-taunton-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/taunton-ma>
+- [Why Homes Sit Empty in Taylor County, TX: 6.8% Are Seasonal](why-homes-sit-empty-taylor-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/taylor-county-tx>
+- [Why Homes Sit Empty in Temecula, CA: 15.4% Are Seasonal](why-homes-sit-empty-temecula-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/temecula-ca>
+- [Why Homes Sit Empty in Tensas Parish, LA: 44.6% Are Seasonal](why-homes-sit-empty-tensas-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tensas-parish-la>
+- [Why Homes Sit Empty in Terrebonne Parish, LA: 19.5% Are Seasonal](why-homes-sit-empty-terrebonne-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/terrebonne-parish-la>
+- [Why Homes Sit Empty in Texas City, TX: 0.0% Are Seasonal](why-homes-sit-empty-texas-city-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/texas-city-tx>
+- [Why Homes Sit Empty in Texas County, OK: 4.5% Are Seasonal](why-homes-sit-empty-texas-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/texas-county-ok>
+- [Why Homes Sit Empty in The Galena Territory, IL: 94.7% Are Seasonal](why-homes-sit-empty-the-galena-territory-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/the-galena-territory-il>
+- [Why Homes Sit Empty in The Hideout, PA: 97.6% Are Seasonal](why-homes-sit-empty-the-hideout-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/the-hideout-pa>
+- [Why Homes Sit Empty in Thomas County, GA: 23.2% Are Seasonal](why-homes-sit-empty-thomas-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/thomas-county-ga>
+- [Why Homes Sit Empty in Thomasville, GA: 17.8% Are Seasonal](why-homes-sit-empty-thomasville-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/thomasville-ga>
+- [Why Homes Sit Empty in Tifton, GA: 6.3% Are Seasonal](why-homes-sit-empty-tifton-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tifton-ga>
+- [Why Homes Sit Empty in Tipton County, TN: 1.9% Are Seasonal](why-homes-sit-empty-tipton-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tipton-county-tn>
+- [Why Homes Sit Empty in Tishomingo County, MS: 28.9% Are Seasonal](why-homes-sit-empty-tishomingo-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tishomingo-county-ms>
+- [Why Homes Sit Empty in Tompkins County, NY: 12.4% Are Seasonal](why-homes-sit-empty-tompkins-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tompkins-county-ny>
+- [Why Homes Sit Empty in Toms River, NJ: 43.0% Are Seasonal](why-homes-sit-empty-toms-river-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/toms-river-nj>
+- [Why Homes Sit Empty in Tooele County, UT: 7.7% Are Seasonal](why-homes-sit-empty-tooele-county-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tooele-county-ut>
+- [Why Homes Sit Empty in Toombs County, GA: 23.3% Are Seasonal](why-homes-sit-empty-toombs-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/toombs-county-ga>
+- [Why Homes Sit Empty in Torrance, CA: 33.3% Are Seasonal](why-homes-sit-empty-torrance-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/torrance-ca>
+- [Why Homes Sit Empty in Torrance County, NM: 26.3% Are Seasonal](why-homes-sit-empty-torrance-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/torrance-county-nm>
+- [Why Homes Sit Empty in Torrington, CT: 24.4% Are Seasonal](why-homes-sit-empty-torrington-ct.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/torrington-ct>
+- [Why Homes Sit Empty in Towns County, GA: 76.1% Are Seasonal](why-homes-sit-empty-towns-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/towns-county-ga>
+- [Why Homes Sit Empty in Towson, MD: 5.0% Are Seasonal](why-homes-sit-empty-towson-md.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/towson-md>
+- [Why Homes Sit Empty in Transylvania County, NC: 70.8% Are Seasonal](why-homes-sit-empty-transylvania-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/transylvania-county-nc>
+- [Why Homes Sit Empty in Trigg County, KY: 38.5% Are Seasonal](why-homes-sit-empty-trigg-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/trigg-county-ky>
+- [Why Homes Sit Empty in Trinity County, CA: 68.6% Are Seasonal](why-homes-sit-empty-trinity-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/trinity-county-ca>
+- [Why Homes Sit Empty in Trotwood, OH: 5.2% Are Seasonal](why-homes-sit-empty-trotwood-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/trotwood-oh>
+- [Why Homes Sit Empty in Troy, AL: 5.6% Are Seasonal](why-homes-sit-empty-troy-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/troy-al>
+- [Why Homes Sit Empty in Tulsa, OK: 5.7% Are Seasonal](why-homes-sit-empty-tulsa-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tulsa-ok>
+- [Why Homes Sit Empty in Tunica County, MS: 16.2% Are Seasonal](why-homes-sit-empty-tunica-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tunica-county-ms>
+- [Why Homes Sit Empty in Tupelo, MS: 0.0% Are Seasonal](why-homes-sit-empty-tupelo-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tupelo-ms>
+- [Why Homes Sit Empty in Turner County, GA: 38.0% Are Seasonal](why-homes-sit-empty-turner-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/turner-county-ga>
+- [Why Homes Sit Empty in Tuscaloosa County, AL: 40.2% Are Seasonal](why-homes-sit-empty-tuscaloosa-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tuscaloosa-county-al>
+- [Why Homes Sit Empty in Tuscarawas County, OH: 16.1% Are Seasonal](why-homes-sit-empty-tuscarawas-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tuscarawas-county-oh>
+- [Why Homes Sit Empty in Twiggs County, GA: 16.4% Are Seasonal](why-homes-sit-empty-twiggs-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/twiggs-county-ga>
+- [Why Homes Sit Empty in Tyler County, TX: 40.8% Are Seasonal](why-homes-sit-empty-tyler-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tyler-county-tx>
+- [Why Homes Sit Empty in Tyrrell County, NC: 42.7% Are Seasonal](why-homes-sit-empty-tyrrell-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tyrrell-county-nc>
+- [Why Homes Sit Empty in Tysons, VA: 15.6% Are Seasonal](why-homes-sit-empty-tysons-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/tysons-va>
+- [Why Homes Sit Empty in Union City, NJ: 4.7% Are Seasonal](why-homes-sit-empty-union-city-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-city-nj>
+- [Why Homes Sit Empty in Union County, AR: 41.8% Are Seasonal](why-homes-sit-empty-union-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-county-ar>
+- [Why Homes Sit Empty in Union County, GA: 73.2% Are Seasonal](why-homes-sit-empty-union-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-county-ga>
+- [Why Homes Sit Empty in Union County, IA: 2.7% Are Seasonal](why-homes-sit-empty-union-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-county-ia>
+- [Why Homes Sit Empty in Union County, OH: 25.1% Are Seasonal](why-homes-sit-empty-union-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-county-oh>
+- [Why Homes Sit Empty in Union County, OR: 36.4% Are Seasonal](why-homes-sit-empty-union-county-or.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-county-or>
+- [Why Homes Sit Empty in Union County, SC: 13.4% Are Seasonal](why-homes-sit-empty-union-county-sc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-county-sc>
+- [Why Homes Sit Empty in Union Parish, LA: 20.3% Are Seasonal](why-homes-sit-empty-union-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/union-parish-la>
+- [Why Homes Sit Empty in University City, MO: 6.1% Are Seasonal](why-homes-sit-empty-university-city-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/university-city-mo>
+- [Why Homes Sit Empty in Urban Honolulu, HI: 28.6% Are Seasonal](why-homes-sit-empty-urban-honolulu-hi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/urban-honolulu-hi>
+- [Why Homes Sit Empty in Urbana, IL: 1.3% Are Seasonal](why-homes-sit-empty-urbana-il.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/urbana-il>
+- [Why Homes Sit Empty in Utica, NY: 2.1% Are Seasonal](why-homes-sit-empty-utica-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/utica-ny>
+- [Why Homes Sit Empty in Valdosta, GA: 3.0% Are Seasonal](why-homes-sit-empty-valdosta-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/valdosta-ga>
+- [Why Homes Sit Empty in Valencia County, NM: 23.4% Are Seasonal](why-homes-sit-empty-valencia-county-nm.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/valencia-county-nm>
+- [Why Homes Sit Empty in Valley County, ID: 94.0% Are Seasonal](why-homes-sit-empty-valley-county-id.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/valley-county-id>
+- [Why Homes Sit Empty in Vancouver, WA: 8.7% Are Seasonal](why-homes-sit-empty-vancouver-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vancouver-wa>
+- [Why Homes Sit Empty in Venango County, PA: 51.7% Are Seasonal](why-homes-sit-empty-venango-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/venango-county-pa>
+- [Why Homes Sit Empty in Vernon County, MO: 6.2% Are Seasonal](why-homes-sit-empty-vernon-county-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vernon-county-mo>
+- [Why Homes Sit Empty in Victoria County, TX: 6.0% Are Seasonal](why-homes-sit-empty-victoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/victoria-county-tx>
+- [Why Homes Sit Empty in Village of Four Seasons, MO: 95.7% Are Seasonal](why-homes-sit-empty-village-of-four-seasons-mo.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/village-of-four-seasons-mo>
+- [Why Homes Sit Empty in Vinton County, OH: 21.1% Are Seasonal](why-homes-sit-empty-vinton-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/vinton-county-oh>
+- [Why Homes Sit Empty in Wabash County, IN: 2.5% Are Seasonal](why-homes-sit-empty-wabash-county-in.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wabash-county-in>
+- [Why Homes Sit Empty in Wailea, HI: 66.8% Are Seasonal](why-homes-sit-empty-wailea-hi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wailea-hi>
+- [Why Homes Sit Empty in Waldo County, ME: 69.4% Are Seasonal](why-homes-sit-empty-waldo-county-me.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/waldo-county-me>
+- [Why Homes Sit Empty in Walker County, GA: 14.6% Are Seasonal](why-homes-sit-empty-walker-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/walker-county-ga>
+- [Why Homes Sit Empty in Waltham, MA: 8.0% Are Seasonal](why-homes-sit-empty-waltham-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/waltham-ma>
+- [Why Homes Sit Empty in Walworth County, SD: 35.4% Are Seasonal](why-homes-sit-empty-walworth-county-sd.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/walworth-county-sd>
+- [Why Homes Sit Empty in Ward County, TX: 6.0% Are Seasonal](why-homes-sit-empty-ward-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/ward-county-tx>
+- [Why Homes Sit Empty in Warren County, GA: 60.0% Are Seasonal](why-homes-sit-empty-warren-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warren-county-ga>
+- [Why Homes Sit Empty in Warren County, MS: 7.8% Are Seasonal](why-homes-sit-empty-warren-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warren-county-ms>
+- [Why Homes Sit Empty in Warren County, NJ: 8.0% Are Seasonal](why-homes-sit-empty-warren-county-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warren-county-nj>
+- [Why Homes Sit Empty in Warren County, NY: 76.1% Are Seasonal](why-homes-sit-empty-warren-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warren-county-ny>
+- [Why Homes Sit Empty in Warren County, OH: 9.7% Are Seasonal](why-homes-sit-empty-warren-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warren-county-oh>
+- [Why Homes Sit Empty in Warren County, VA: 23.2% Are Seasonal](why-homes-sit-empty-warren-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/warren-county-va>
+- [Why Homes Sit Empty in Washington County, AL: 31.5% Are Seasonal](why-homes-sit-empty-washington-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-al>
+- [Why Homes Sit Empty in Washington County, FL: 34.1% Are Seasonal](why-homes-sit-empty-washington-county-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-fl>
+- [Why Homes Sit Empty in Washington County, IA: 1.5% Are Seasonal](why-homes-sit-empty-washington-county-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-ia>
+- [Why Homes Sit Empty in Washington County, ME: 67.9% Are Seasonal](why-homes-sit-empty-washington-county-me.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-me>
+- [Why Homes Sit Empty in Washington County, NC: 31.0% Are Seasonal](why-homes-sit-empty-washington-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-nc>
+- [Why Homes Sit Empty in Washington County, TN: 11.6% Are Seasonal](why-homes-sit-empty-washington-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-tn>
+- [Why Homes Sit Empty in Washington County, UT: 67.0% Are Seasonal](why-homes-sit-empty-washington-county-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-ut>
+- [Why Homes Sit Empty in Washington County, VA: 26.9% Are Seasonal](why-homes-sit-empty-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-va>
+- [Why Homes Sit Empty in Washington County, VT: 72.5% Are Seasonal](why-homes-sit-empty-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washington-county-vt>
+- [Why Homes Sit Empty in Washita County, OK: 5.2% Are Seasonal](why-homes-sit-empty-washita-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/washita-county-ok>
+- [Why Homes Sit Empty in Wausau, WI: 8.4% Are Seasonal](why-homes-sit-empty-wausau-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wausau-wi>
+- [Why Homes Sit Empty in Wayne County, NC: 12.0% Are Seasonal](why-homes-sit-empty-wayne-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wayne-county-nc>
+- [Why Homes Sit Empty in Wayne County, NY: 42.8% Are Seasonal](why-homes-sit-empty-wayne-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wayne-county-ny>
+- [Why Homes Sit Empty in Wayne County, OH: 9.7% Are Seasonal](why-homes-sit-empty-wayne-county-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wayne-county-oh>
+- [Why Homes Sit Empty in Wayne County, TN: 32.0% Are Seasonal](why-homes-sit-empty-wayne-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wayne-county-tn>
+- [Why Homes Sit Empty in Wayne County, UT: 75.8% Are Seasonal](why-homes-sit-empty-wayne-county-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wayne-county-ut>
+- [Why Homes Sit Empty in Wayne County, WV: 2.6% Are Seasonal](why-homes-sit-empty-wayne-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wayne-county-wv>
+- [Why Homes Sit Empty in Weber County, UT: 35.0% Are Seasonal](why-homes-sit-empty-weber-county-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/weber-county-ut>
+- [Why Homes Sit Empty in Webster County, KY: 4.6% Are Seasonal](why-homes-sit-empty-webster-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/webster-county-ky>
+- [Why Homes Sit Empty in West Allis, WI: 0.8% Are Seasonal](why-homes-sit-empty-west-allis-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-allis-wi>
+- [Why Homes Sit Empty in West Baton Rouge Parish, LA: 0.0% Are Seasonal](why-homes-sit-empty-west-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-baton-rouge-parish-la>
+- [Why Homes Sit Empty in West Des Moines, IA: 14.6% Are Seasonal](why-homes-sit-empty-west-des-moines-ia.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-des-moines-ia>
+- [Why Homes Sit Empty in West Feliciana Parish, LA: 58.8% Are Seasonal](why-homes-sit-empty-west-feliciana-parish-la.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-feliciana-parish-la>
+- [Why Homes Sit Empty in West Haven, CT: 5.4% Are Seasonal](why-homes-sit-empty-west-haven-ct.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-haven-ct>
+- [Why Homes Sit Empty in West New York, NJ: 20.9% Are Seasonal](why-homes-sit-empty-west-new-york-nj.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-new-york-nj>
+- [Why Homes Sit Empty in West Pensacola, FL: 4.4% Are Seasonal](why-homes-sit-empty-west-pensacola-fl.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-pensacola-fl>
+- [Why Homes Sit Empty in West Sacramento, CA: 2.3% Are Seasonal](why-homes-sit-empty-west-sacramento-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-sacramento-ca>
+- [Why Homes Sit Empty in West Seneca, NY: 12.5% Are Seasonal](why-homes-sit-empty-west-seneca-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-seneca-ny>
+- [Why Homes Sit Empty in West Valley City, UT: 3.8% Are Seasonal](why-homes-sit-empty-west-valley-city-ut.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-valley-city-ut>
+- [Why Homes Sit Empty in West Yarmouth, MA: 95.8% Are Seasonal](why-homes-sit-empty-west-yarmouth-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/west-yarmouth-ma>
+- [Why Homes Sit Empty in Westchester County, NY: 18.7% Are Seasonal](why-homes-sit-empty-westchester-county-ny.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/westchester-county-ny>
+- [Why Homes Sit Empty in Westlake, OH: 15.8% Are Seasonal](why-homes-sit-empty-westlake-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/westlake-oh>
+- [Why Homes Sit Empty in Westminster, CO: 12.9% Are Seasonal](why-homes-sit-empty-westminster-co.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/westminster-co>
+- [Why Homes Sit Empty in Westmoreland County, VA: 54.6% Are Seasonal](why-homes-sit-empty-westmoreland-county-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/westmoreland-county-va>
+- [Why Homes Sit Empty in Whatcom County, WA: 51.6% Are Seasonal](why-homes-sit-empty-whatcom-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/whatcom-county-wa>
+- [Why Homes Sit Empty in Wheeler County, TX: 10.0% Are Seasonal](why-homes-sit-empty-wheeler-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wheeler-county-tx>
+- [Why Homes Sit Empty in Whitfield County, GA: 3.0% Are Seasonal](why-homes-sit-empty-whitfield-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/whitfield-county-ga>
+- [Why Homes Sit Empty in Whitley County, KY: 15.7% Are Seasonal](why-homes-sit-empty-whitley-county-ky.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/whitley-county-ky>
+- [Why Homes Sit Empty in Whitman County, WA: 5.3% Are Seasonal](why-homes-sit-empty-whitman-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/whitman-county-wa>
+- [Why Homes Sit Empty in Wichita County, TX: 5.0% Are Seasonal](why-homes-sit-empty-wichita-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wichita-county-tx>
+- [Why Homes Sit Empty in Wichita, KS: 4.0% Are Seasonal](why-homes-sit-empty-wichita-ks.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wichita-ks>
+- [Why Homes Sit Empty in Wilkes County, GA: 60.3% Are Seasonal](why-homes-sit-empty-wilkes-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wilkes-county-ga>
+- [Why Homes Sit Empty in Wilkes County, NC: 26.2% Are Seasonal](why-homes-sit-empty-wilkes-county-nc.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wilkes-county-nc>
+- [Why Homes Sit Empty in Wilkinson County, GA: 12.4% Are Seasonal](why-homes-sit-empty-wilkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wilkinson-county-ga>
+- [Why Homes Sit Empty in Willacy County, TX: 22.9% Are Seasonal](why-homes-sit-empty-willacy-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/willacy-county-tx>
+- [Why Homes Sit Empty in Williamson County, TN: 12.9% Are Seasonal](why-homes-sit-empty-williamson-county-tn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/williamson-county-tn>
+- [Why Homes Sit Empty in Wilmington, DE: 3.4% Are Seasonal](why-homes-sit-empty-wilmington-de.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wilmington-de>
+- [Why Homes Sit Empty in Wilson County, TX: 9.8% Are Seasonal](why-homes-sit-empty-wilson-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wilson-county-tx>
+- [Why Homes Sit Empty in Winchester, NV: 42.7% Are Seasonal](why-homes-sit-empty-winchester-nv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/winchester-nv>
+- [Why Homes Sit Empty in Winnebago County, WI: 23.7% Are Seasonal](why-homes-sit-empty-winnebago-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/winnebago-county-wi>
+- [Why Homes Sit Empty in Winona County, MN: 25.0% Are Seasonal](why-homes-sit-empty-winona-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/winona-county-mn>
+- [Why Homes Sit Empty in Winston County, AL: 45.7% Are Seasonal](why-homes-sit-empty-winston-county-al.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/winston-county-al>
+- [Why Homes Sit Empty in Wintergreen, VA: 82.0% Are Seasonal](why-homes-sit-empty-wintergreen-va.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wintergreen-va>
+- [Why Homes Sit Empty in Wirt County, WV: 21.8% Are Seasonal](why-homes-sit-empty-wirt-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wirt-county-wv>
+- [Why Homes Sit Empty in Wood County, TX: 52.8% Are Seasonal](why-homes-sit-empty-wood-county-tx.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wood-county-tx>
+- [Why Homes Sit Empty in Wood County, WI: 21.9% Are Seasonal](why-homes-sit-empty-wood-county-wi.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wood-county-wi>
+- [Why Homes Sit Empty in Woodruff County, AR: 38.8% Are Seasonal](why-homes-sit-empty-woodruff-county-ar.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/woodruff-county-ar>
+- [Why Homes Sit Empty in Woodward County, OK: 6.8% Are Seasonal](why-homes-sit-empty-woodward-county-ok.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/woodward-county-ok>
+- [Why Homes Sit Empty in Wooster, OH: 6.3% Are Seasonal](why-homes-sit-empty-wooster-oh.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wooster-oh>
+- [Why Homes Sit Empty in Worcester County, MA: 16.2% Are Seasonal](why-homes-sit-empty-worcester-county-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/worcester-county-ma>
+- [Why Homes Sit Empty in Worcester, MA: 5.4% Are Seasonal](why-homes-sit-empty-worcester-ma.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/worcester-ma>
+- [Why Homes Sit Empty in Wright County, MN: 65.8% Are Seasonal](why-homes-sit-empty-wright-county-mn.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wright-county-mn>
+- [Why Homes Sit Empty in Wyoming County, WV: 5.3% Are Seasonal](why-homes-sit-empty-wyoming-county-wv.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/wyoming-county-wv>
+- [Why Homes Sit Empty in Yakima County, WA: 15.2% Are Seasonal](why-homes-sit-empty-yakima-county-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/yakima-county-wa>
+- [Why Homes Sit Empty in Yakima, WA: 5.0% Are Seasonal](why-homes-sit-empty-yakima-wa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/yakima-wa>
+- [Why Homes Sit Empty in Yalobusha County, MS: 40.2% Are Seasonal](why-homes-sit-empty-yalobusha-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/yalobusha-county-ms>
+- [Why Homes Sit Empty in Yavapai County, AZ: 62.4% Are Seasonal](why-homes-sit-empty-yavapai-county-az.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/yavapai-county-az>
+- [Why Homes Sit Empty in Yazoo County, MS: 14.3% Are Seasonal](why-homes-sit-empty-yazoo-county-ms.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/yazoo-county-ms>
+- [Why Homes Sit Empty in Yellowstone County, MT: 9.9% Are Seasonal](why-homes-sit-empty-yellowstone-county-mt.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/yellowstone-county-mt>
+- [Why Homes Sit Empty in Yolo County, CA: 6.6% Are Seasonal](why-homes-sit-empty-yolo-county-ca.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/yolo-county-ca>
+- [Why Homes Sit Empty in York County, NE: 8.7% Are Seasonal](why-homes-sit-empty-york-county-ne.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/york-county-ne>
+- [Why Homes Sit Empty in York County, PA: 10.8% Are Seasonal](why-homes-sit-empty-york-county-pa.md) — source: <https://www.aptologia.com/us/studies/why-homes-sit-empty/york-county-pa>
+- [Year Homes Were Built in ZIP Code 01020 (Chicopee, MA): 1.7% Built Since 2010](year-homes-were-built-01020.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01020>
+- [Year Homes Were Built in ZIP Code 01109 (Springfield, MA)](year-homes-were-built-01109.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01109>
+- [Year Homes Were Built in ZIP Code 01420 (Fitchburg, MA): 2.4% Built Since 2010](year-homes-were-built-01420.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01420>
+- [Year Homes Were Built in ZIP Code 01545 (Shrewsbury, MA)](year-homes-were-built-01545.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01545>
+- [Year Homes Were Built in ZIP Code 01604 (Worcester, MA): 3.5% Built Since 2010](year-homes-were-built-01604.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01604>
+- [Year Homes Were Built in ZIP Code 01801 (Woburn, MA): 8.4% Built Since 2010](year-homes-were-built-01801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01801>
+- [Year Homes Were Built in ZIP Code 01821 (Billerica, MA): 5.6% Built Since 2010](year-homes-were-built-01821.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01821>
+- [Year Homes Were Built in ZIP Code 01826 (Dracut, MA): 5.4% Built Since 2010](year-homes-were-built-01826.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01826>
+- [Year Homes Were Built in ZIP Code 01852 (Lowell, MA): 6.3% Built Since 2010](year-homes-were-built-01852.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01852>
+- [Year Homes Were Built in ZIP Code 01854 (Lowell, MA): 4.8% Built Since 2010](year-homes-were-built-01854.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01854>
+- [Year Homes Were Built in ZIP Code 01906 (Saugus, MA): 5.0% Built Since 2010](year-homes-were-built-01906.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01906>
+- [Year Homes Were Built in ZIP Code 01960 (Peabody, MA): 3.0% Built Since 2010](year-homes-were-built-01960.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/01960>
+- [Year Homes Were Built in ZIP Code 02038 (Franklin, MA): 11.5% Built Since 2010](year-homes-were-built-02038.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02038>
+- [Year Homes Were Built in ZIP Code 02072 (Stoughton, MA): 8.0% Built Since 2010](year-homes-were-built-02072.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02072>
+- [Year Homes Were Built in ZIP Code 02118 (Boston, MA): 15.7% Built Since 2010](year-homes-were-built-02118.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02118>
+- [Year Homes Were Built in ZIP Code 02121 (Dorchester, MA)](year-homes-were-built-02121.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02121>
+- [Year Homes Were Built in ZIP Code 02130 (Jamaica Plain, MA)](year-homes-were-built-02130.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02130>
+- [Year Homes Were Built in ZIP Code 02135 (Brighton, MA): 11.9% Built Since 2010](year-homes-were-built-02135.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02135>
+- [Year Homes Were Built in ZIP Code 02136 (Hyde Park, MA): 5.1% Built Since 2010](year-homes-were-built-02136.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02136>
+- [Year Homes Were Built in ZIP Code 02139 (Cambridge, MA): 4.9% Built Since 2010](year-homes-were-built-02139.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02139>
+- [Year Homes Were Built in ZIP Code 02148 (Malden, MA): 9.1% Built Since 2010](year-homes-were-built-02148.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02148>
+- [Year Homes Were Built in ZIP Code 02184 (Braintree, MA): 7.0% Built Since 2010](year-homes-were-built-02184.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02184>
+- [Year Homes Were Built in ZIP Code 02453 (Waltham, MA): 9.2% Built Since 2010](year-homes-were-built-02453.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02453>
+- [Year Homes Were Built in ZIP Code 02474 (Arlington, MA): 6.0% Built Since 2010](year-homes-were-built-02474.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02474>
+- [Year Homes Were Built in ZIP Code 02780 (Taunton, MA): 3.1% Built Since 2010](year-homes-were-built-02780.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02780>
+- [Year Homes Were Built in ZIP Code 02806 (Barrington, RI)](year-homes-were-built-02806.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02806>
+- [Year Homes Were Built in ZIP Code 02809 (Bristol, RI): 3.6% Built Since 2010](year-homes-were-built-02809.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02809>
+- [Year Homes Were Built in ZIP Code 02813 (Charlestown, RI)](year-homes-were-built-02813.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02813>
+- [Year Homes Were Built in ZIP Code 02814 (Chepachet, RI)](year-homes-were-built-02814.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02814>
+- [Year Homes Were Built in ZIP Code 02818 (East Greenwich, RI)](year-homes-were-built-02818.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02818>
+- [Year Homes Were Built in ZIP Code 02827 (Greene, RI): 6.3% Built Since 2010](year-homes-were-built-02827.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02827>
+- [Year Homes Were Built in ZIP Code 02840 (Newport, RI): 3.1% Built Since 2010](year-homes-were-built-02840.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02840>
+- [Year Homes Were Built in ZIP Code 02842 (Middletown, RI)](year-homes-were-built-02842.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02842>
+- [Year Homes Were Built in ZIP Code 02852 (North Kingstown, RI)](year-homes-were-built-02852.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02852>
+- [Year Homes Were Built in ZIP Code 02861 (Pawtucket, RI): 1.6% Built Since 2010](year-homes-were-built-02861.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02861>
+- [Year Homes Were Built in ZIP Code 02864 (Cumberland, RI)](year-homes-were-built-02864.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02864>
+- [Year Homes Were Built in ZIP Code 02885 (Warren, RI): 3.4% Built Since 2010](year-homes-were-built-02885.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02885>
+- [Year Homes Were Built in ZIP Code 02891 (Westerly, RI): 6.8% Built Since 2010](year-homes-were-built-02891.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02891>
+- [Year Homes Were Built in ZIP Code 02893 (West Warwick, RI)](year-homes-were-built-02893.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02893>
+- [Year Homes Were Built in ZIP Code 02896 (North Smithfield, RI)](year-homes-were-built-02896.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02896>
+- [Year Homes Were Built in ZIP Code 02905 (Providence, RI)](year-homes-were-built-02905.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02905>
+- [Year Homes Were Built in ZIP Code 02909 (Providence, RI)](year-homes-were-built-02909.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02909>
+- [Year Homes Were Built in ZIP Code 02911 (North Providence, RI)](year-homes-were-built-02911.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02911>
+- [Year Homes Were Built in ZIP Code 02916 (Rumford, RI): 2.2% Built Since 2010](year-homes-were-built-02916.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02916>
+- [Year Homes Were Built in ZIP Code 02917 (Smithfield, RI)](year-homes-were-built-02917.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/02917>
+- [Year Homes Were Built in ZIP Code 03045 (Goffstown, NH): 2.4% Built Since 2010](year-homes-were-built-03045.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03045>
+- [Year Homes Were Built in ZIP Code 03051 (Hudson, NH): 10.2% Built Since 2010](year-homes-were-built-03051.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03051>
+- [Year Homes Were Built in ZIP Code 03063 (Nashua, NH): 2.4% Built Since 2010](year-homes-were-built-03063.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03063>
+- [Year Homes Were Built in ZIP Code 03064 (Nashua, NH): 3.7% Built Since 2010](year-homes-were-built-03064.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03064>
+- [Year Homes Were Built in ZIP Code 03077 (Raymond, NH): 7.7% Built Since 2010](year-homes-were-built-03077.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03077>
+- [Year Homes Were Built in ZIP Code 03087 (Windham, NH): 16.4% Built Since 2010](year-homes-were-built-03087.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03087>
+- [Year Homes Were Built in ZIP Code 03229 (Contoocook, NH)](year-homes-were-built-03229.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03229>
+- [Year Homes Were Built in ZIP Code 03264 (Plymouth, NH): 6.2% Built Since 2010](year-homes-were-built-03264.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03264>
+- [Year Homes Were Built in ZIP Code 03307 (Loudon, NH): 10.8% Built Since 2010](year-homes-were-built-03307.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03307>
+- [Year Homes Were Built in ZIP Code 03431 (Keene, NH): 4.9% Built Since 2010](year-homes-were-built-03431.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03431>
+- [Year Homes Were Built in ZIP Code 03452 (Jaffrey, NH): 4.2% Built Since 2010](year-homes-were-built-03452.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03452>
+- [Year Homes Were Built in ZIP Code 03570 (Berlin, NH): 1.5% Built Since 2010](year-homes-were-built-03570.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03570>
+- [Year Homes Were Built in ZIP Code 03755 (Hanover, NH): 6.3% Built Since 2010](year-homes-were-built-03755.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03755>
+- [Year Homes Were Built in ZIP Code 03820 (Dover, NH): 10.5% Built Since 2010](year-homes-were-built-03820.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03820>
+- [Year Homes Were Built in ZIP Code 03825 (Barrington, NH)](year-homes-were-built-03825.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03825>
+- [Year Homes Were Built in ZIP Code 03842 (Hampton, NH): 9.5% Built Since 2010](year-homes-were-built-03842.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03842>
+- [Year Homes Were Built in ZIP Code 03857 (Newmarket, NH): 5.6% Built Since 2010](year-homes-were-built-03857.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03857>
+- [Year Homes Were Built in ZIP Code 03865 (Plaistow, NH): 2.5% Built Since 2010](year-homes-were-built-03865.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03865>
+- [Year Homes Were Built in ZIP Code 03878 (Somersworth, NH)](year-homes-were-built-03878.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03878>
+- [Year Homes Were Built in ZIP Code 03908 (South Berwick, ME)](year-homes-were-built-03908.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/03908>
+- [Year Homes Were Built in ZIP Code 04002 (Alfred, ME): 11.6% Built Since 2010](year-homes-were-built-04002.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04002>
+- [Year Homes Were Built in ZIP Code 04009 (Bridgton, ME): 7.5% Built Since 2010](year-homes-were-built-04009.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04009>
+- [Year Homes Were Built in ZIP Code 04021 (Cumberland Center, ME)](year-homes-were-built-04021.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04021>
+- [Year Homes Were Built in ZIP Code 04038 (Gorham, ME): 18.2% Built Since 2010](year-homes-were-built-04038.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04038>
+- [Year Homes Were Built in ZIP Code 04039 (Gray, ME): 11.1% Built Since 2010](year-homes-were-built-04039.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04039>
+- [Year Homes Were Built in ZIP Code 04062 (Windham, ME): 12.3% Built Since 2010](year-homes-were-built-04062.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04062>
+- [Year Homes Were Built in ZIP Code 04071 (Raymond, ME): 8.2% Built Since 2010](year-homes-were-built-04071.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04071>
+- [Year Homes Were Built in ZIP Code 04073 (Sanford, ME): 4.5% Built Since 2010](year-homes-were-built-04073.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04073>
+- [Year Homes Were Built in ZIP Code 04074 (Scarborough, ME)](year-homes-were-built-04074.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04074>
+- [Year Homes Were Built in ZIP Code 04092 (Westbrook, ME)](year-homes-were-built-04092.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04092>
+- [Year Homes Were Built in ZIP Code 04103 (Portland, ME): 3.2% Built Since 2010](year-homes-were-built-04103.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04103>
+- [Year Homes Were Built in ZIP Code 04105 (Falmouth, ME): 14.2% Built Since 2010](year-homes-were-built-04105.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04105>
+- [Year Homes Were Built in ZIP Code 04107 (Cape Elizabeth, ME)](year-homes-were-built-04107.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04107>
+- [Year Homes Were Built in ZIP Code 04250 (Lisbon, ME): 13.2% Built Since 2010](year-homes-were-built-04250.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04250>
+- [Year Homes Were Built in ZIP Code 04252 (Lisbon Falls, ME)](year-homes-were-built-04252.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04252>
+- [Year Homes Were Built in ZIP Code 04260 (New Gloucester, ME)](year-homes-were-built-04260.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04260>
+- [Year Homes Were Built in ZIP Code 04268 (Norway, ME): 7.9% Built Since 2010](year-homes-were-built-04268.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04268>
+- [Year Homes Were Built in ZIP Code 04276 (Rumford, ME): 4.0% Built Since 2010](year-homes-were-built-04276.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04276>
+- [Year Homes Were Built in ZIP Code 04282 (Turner, ME): 8.0% Built Since 2010](year-homes-were-built-04282.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04282>
+- [Year Homes Were Built in ZIP Code 04412 (Brewer, ME): 4.9% Built Since 2010](year-homes-were-built-04412.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04412>
+- [Year Homes Were Built in ZIP Code 04444 (Hampden, ME): 10.3% Built Since 2010](year-homes-were-built-04444.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04444>
+- [Year Homes Were Built in ZIP Code 04468 (Old Town, ME): 8.4% Built Since 2010](year-homes-were-built-04468.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04468>
+- [Year Homes Were Built in ZIP Code 04473 (Orono, ME): 11.2% Built Since 2010](year-homes-were-built-04473.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04473>
+- [Year Homes Were Built in ZIP Code 04841 (Rockland, ME): 2.4% Built Since 2010](year-homes-were-built-04841.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04841>
+- [Year Homes Were Built in ZIP Code 04843 (Camden, ME): 4.7% Built Since 2010](year-homes-were-built-04843.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04843>
+- [Year Homes Were Built in ZIP Code 04915 (Belfast, ME): 11.8% Built Since 2010](year-homes-were-built-04915.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04915>
+- [Year Homes Were Built in ZIP Code 04950 (Madison, ME): 3.6% Built Since 2010](year-homes-were-built-04950.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04950>
+- [Year Homes Were Built in ZIP Code 04963 (Oakland, ME): 5.9% Built Since 2010](year-homes-were-built-04963.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04963>
+- [Year Homes Were Built in ZIP Code 04976 (Skowhegan, ME): 4.5% Built Since 2010](year-homes-were-built-04976.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/04976>
+- [Year Homes Were Built in ZIP Code 05001 (White River Junction, VT)](year-homes-were-built-05001.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05001>
+- [Year Homes Were Built in ZIP Code 05032 (Bethel, VT): 4.9% Built Since 2010](year-homes-were-built-05032.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05032>
+- [Year Homes Were Built in ZIP Code 05060 (Randolph, VT): 6.5% Built Since 2010](year-homes-were-built-05060.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05060>
+- [Year Homes Were Built in ZIP Code 05201 (Bennington, VT)](year-homes-were-built-05201.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05201>
+- [Year Homes Were Built in ZIP Code 05257 (North Bennington, VT)](year-homes-were-built-05257.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05257>
+- [Year Homes Were Built in ZIP Code 05346 (Putney, VT): 3.4% Built Since 2010](year-homes-were-built-05346.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05346>
+- [Year Homes Were Built in ZIP Code 05354 (Vernon, VT): 9.4% Built Since 2010](year-homes-were-built-05354.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05354>
+- [Year Homes Were Built in ZIP Code 05452 (Essex Junction, VT)](year-homes-were-built-05452.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05452>
+- [Year Homes Were Built in ZIP Code 05458 (Grand Isle, VT)](year-homes-were-built-05458.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05458>
+- [Year Homes Were Built in ZIP Code 05459 (Highgate Center, VT)](year-homes-were-built-05459.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05459>
+- [Year Homes Were Built in ZIP Code 05464 (Jeffersonville, VT)](year-homes-were-built-05464.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05464>
+- [Year Homes Were Built in ZIP Code 05465 (Jericho, VT): 3.9% Built Since 2010](year-homes-were-built-05465.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05465>
+- [Year Homes Were Built in ZIP Code 05468 (Milton, VT): 10.7% Built Since 2010](year-homes-were-built-05468.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05468>
+- [Year Homes Were Built in ZIP Code 05472 (New Haven, VT): 4.1% Built Since 2010](year-homes-were-built-05472.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05472>
+- [Year Homes Were Built in ZIP Code 05477 (Richmond, VT): 5.3% Built Since 2010](year-homes-were-built-05477.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05477>
+- [Year Homes Were Built in ZIP Code 05491 (Vergennes, VT): 7.1% Built Since 2010](year-homes-were-built-05491.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05491>
+- [Year Homes Were Built in ZIP Code 05602 (Montpelier, VT)](year-homes-were-built-05602.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05602>
+- [Year Homes Were Built in ZIP Code 05663 (Northfield, VT)](year-homes-were-built-05663.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05663>
+- [Year Homes Were Built in ZIP Code 05667 (Plainfield, VT)](year-homes-were-built-05667.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05667>
+- [Year Homes Were Built in ZIP Code 05672 (Stowe, VT): 8.4% Built Since 2010](year-homes-were-built-05672.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05672>
+- [Year Homes Were Built in ZIP Code 05676 (Waterbury, VT)](year-homes-were-built-05676.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05676>
+- [Year Homes Were Built in ZIP Code 05733 (Brandon, VT): 5.1% Built Since 2010](year-homes-were-built-05733.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05733>
+- [Year Homes Were Built in ZIP Code 05735 (Castleton, VT): 5.0% Built Since 2010](year-homes-were-built-05735.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05735>
+- [Year Homes Were Built in ZIP Code 05851 (Lyndonville, VT)](year-homes-were-built-05851.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05851>
+- [Year Homes Were Built in ZIP Code 05855 (Newport, VT): 4.8% Built Since 2010](year-homes-were-built-05855.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05855>
+- [Year Homes Were Built in ZIP Code 05859 (North Troy, VT)](year-homes-were-built-05859.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/05859>
+- [Year Homes Were Built in ZIP Code 06010 (Bristol, CT): 2.4% Built Since 2010](year-homes-were-built-06010.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06010>
+- [Year Homes Were Built in ZIP Code 06042 (Manchester, CT)](year-homes-were-built-06042.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06042>
+- [Year Homes Were Built in ZIP Code 06082 (Enfield, CT): 2.2% Built Since 2010](year-homes-were-built-06082.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06082>
+- [Year Homes Were Built in ZIP Code 06095 (Windsor, CT): 5.2% Built Since 2010](year-homes-were-built-06095.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06095>
+- [Year Homes Were Built in ZIP Code 06108 (East Hartford, CT)](year-homes-were-built-06108.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06108>
+- [Year Homes Were Built in ZIP Code 06320 (New London, CT)](year-homes-were-built-06320.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06320>
+- [Year Homes Were Built in ZIP Code 06460 (Milford, CT): 4.5% Built Since 2010](year-homes-were-built-06460.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06460>
+- [Year Homes Were Built in ZIP Code 06489 (Southington, CT)](year-homes-were-built-06489.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06489>
+- [Year Homes Were Built in ZIP Code 06515 (New Haven, CT): 6.3% Built Since 2010](year-homes-were-built-06515.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06515>
+- [Year Homes Were Built in ZIP Code 06518 (Hamden, CT): 1.0% Built Since 2010](year-homes-were-built-06518.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06518>
+- [Year Homes Were Built in ZIP Code 06604 (Bridgeport, CT)](year-homes-were-built-06604.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06604>
+- [Year Homes Were Built in ZIP Code 06605 (Bridgeport, CT)](year-homes-were-built-06605.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06605>
+- [Year Homes Were Built in ZIP Code 06611 (Trumbull, CT): 3.2% Built Since 2010](year-homes-were-built-06611.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06611>
+- [Year Homes Were Built in ZIP Code 06801 (Bethel, CT): 10.0% Built Since 2010](year-homes-were-built-06801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06801>
+- [Year Homes Were Built in ZIP Code 06804 (Brookfield, CT)](year-homes-were-built-06804.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06804>
+- [Year Homes Were Built in ZIP Code 06811 (Danbury, CT): 0.9% Built Since 2010](year-homes-were-built-06811.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06811>
+- [Year Homes Were Built in ZIP Code 06825 (Fairfield, CT): 7.7% Built Since 2010](year-homes-were-built-06825.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06825>
+- [Year Homes Were Built in ZIP Code 06830 (Greenwich, CT): 6.6% Built Since 2010](year-homes-were-built-06830.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06830>
+- [Year Homes Were Built in ZIP Code 06880 (Westport, CT): 12.9% Built Since 2010](year-homes-were-built-06880.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06880>
+- [Year Homes Were Built in ZIP Code 06897 (Wilton, CT): 5.6% Built Since 2010](year-homes-were-built-06897.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06897>
+- [Year Homes Were Built in ZIP Code 06905 (Stamford, CT): 4.7% Built Since 2010](year-homes-were-built-06905.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/06905>
+- [Year Homes Were Built in ZIP Code 07002 (Bayonne, NJ): 7.9% Built Since 2010](year-homes-were-built-07002.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07002>
+- [Year Homes Were Built in ZIP Code 07024 (Fort Lee, NJ): 10.2% Built Since 2010](year-homes-were-built-07024.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07024>
+- [Year Homes Were Built in ZIP Code 07026 (Garfield, NJ): 4.4% Built Since 2010](year-homes-were-built-07026.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07026>
+- [Year Homes Were Built in ZIP Code 07030 (Hoboken, NJ): 10.9% Built Since 2010](year-homes-were-built-07030.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07030>
+- [Year Homes Were Built in ZIP Code 07055 (Passaic, NJ): 2.7% Built Since 2010](year-homes-were-built-07055.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07055>
+- [Year Homes Were Built in ZIP Code 07083 (Union, NJ): 6.2% Built Since 2010](year-homes-were-built-07083.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07083>
+- [Year Homes Were Built in ZIP Code 07104 (Newark, NJ): 6.1% Built Since 2010](year-homes-were-built-07104.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07104>
+- [Year Homes Were Built in ZIP Code 07106 (Newark, NJ): 1.7% Built Since 2010](year-homes-were-built-07106.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07106>
+- [Year Homes Were Built in ZIP Code 07107 (Newark, NJ): 3.3% Built Since 2010](year-homes-were-built-07107.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07107>
+- [Year Homes Were Built in ZIP Code 07304 (Jersey City, NJ)](year-homes-were-built-07304.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07304>
+- [Year Homes Were Built in ZIP Code 07410 (Fair Lawn, NJ): 4.2% Built Since 2010](year-homes-were-built-07410.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07410>
+- [Year Homes Were Built in ZIP Code 07501 (Paterson, NJ): 15.7% Built Since 2010](year-homes-were-built-07501.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07501>
+- [Year Homes Were Built in ZIP Code 07601 (Hackensack, NJ)](year-homes-were-built-07601.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07601>
+- [Year Homes Were Built in ZIP Code 07712 (Asbury Park, NJ)](year-homes-were-built-07712.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07712>
+- [Year Homes Were Built in ZIP Code 07731 (Howell, NJ): 8.1% Built Since 2010](year-homes-were-built-07731.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07731>
+- [Year Homes Were Built in ZIP Code 07960 (Morristown, NJ)](year-homes-were-built-07960.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/07960>
+- [Year Homes Were Built in ZIP Code 08012 (Blackwood, NJ): 4.1% Built Since 2010](year-homes-were-built-08012.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08012>
+- [Year Homes Were Built in ZIP Code 08054 (Mount Laurel, NJ)](year-homes-were-built-08054.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08054>
+- [Year Homes Were Built in ZIP Code 08234 (Egg Harbor Township, NJ)](year-homes-were-built-08234.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08234>
+- [Year Homes Were Built in ZIP Code 08401 (Atlantic City, NJ)](year-homes-were-built-08401.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08401>
+- [Year Homes Were Built in ZIP Code 08527 (Jackson, NJ): 8.3% Built Since 2010](year-homes-were-built-08527.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08527>
+- [Year Homes Were Built in ZIP Code 08618 (Trenton, NJ): 3.6% Built Since 2010](year-homes-were-built-08618.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08618>
+- [Year Homes Were Built in ZIP Code 08723 (Brick, NJ): 4.9% Built Since 2010](year-homes-were-built-08723.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08723>
+- [Year Homes Were Built in ZIP Code 08724 (Brick, NJ): 1.3% Built Since 2010](year-homes-were-built-08724.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08724>
+- [Year Homes Were Built in ZIP Code 08753 (Toms River, NJ)](year-homes-were-built-08753.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08753>
+- [Year Homes Were Built in ZIP Code 08757 (Toms River, NJ)](year-homes-were-built-08757.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08757>
+- [Year Homes Were Built in ZIP Code 08816 (East Brunswick, NJ)](year-homes-were-built-08816.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08816>
+- [Year Homes Were Built in ZIP Code 08822 (Flemington, NJ)](year-homes-were-built-08822.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08822>
+- [Year Homes Were Built in ZIP Code 08854 (Piscataway, NJ)](year-homes-were-built-08854.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08854>
+- [Year Homes Were Built in ZIP Code 08861 (Perth Amboy, NJ)](year-homes-were-built-08861.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08861>
+- [Year Homes Were Built in ZIP Code 08902 (North Brunswick, NJ)](year-homes-were-built-08902.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/08902>
+- [Year Homes Were Built in ZIP Code 10003 (New York, NY): 2.4% Built Since 2010](year-homes-were-built-10003.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10003>
+- [Year Homes Were Built in ZIP Code 10009 (New York, NY): 4.9% Built Since 2010](year-homes-were-built-10009.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10009>
+- [Year Homes Were Built in ZIP Code 10032 (New York, NY): 4.6% Built Since 2010](year-homes-were-built-10032.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10032>
+- [Year Homes Were Built in ZIP Code 10128 (New York, NY): 2.2% Built Since 2010](year-homes-were-built-10128.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10128>
+- [Year Homes Were Built in ZIP Code 10306 (Staten Island, NY)](year-homes-were-built-10306.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10306>
+- [Year Homes Were Built in ZIP Code 10312 (Staten Island, NY)](year-homes-were-built-10312.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10312>
+- [Year Homes Were Built in ZIP Code 10452 (Bronx, NY): 6.9% Built Since 2010](year-homes-were-built-10452.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10452>
+- [Year Homes Were Built in ZIP Code 10457 (Bronx, NY): 12.8% Built Since 2010](year-homes-were-built-10457.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10457>
+- [Year Homes Were Built in ZIP Code 10460 (Bronx, NY): 14.6% Built Since 2010](year-homes-were-built-10460.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10460>
+- [Year Homes Were Built in ZIP Code 10463 (Bronx, NY): 2.4% Built Since 2010](year-homes-were-built-10463.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10463>
+- [Year Homes Were Built in ZIP Code 10467 (Bronx, NY): 5.3% Built Since 2010](year-homes-were-built-10467.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10467>
+- [Year Homes Were Built in ZIP Code 10468 (Bronx, NY): 7.5% Built Since 2010](year-homes-were-built-10468.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10468>
+- [Year Homes Were Built in ZIP Code 10473 (Bronx, NY): 3.5% Built Since 2010](year-homes-were-built-10473.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/10473>
+- [Year Homes Were Built in ZIP Code 11206 (Brooklyn, NY): 15.0% Built Since 2010](year-homes-were-built-11206.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11206>
+- [Year Homes Were Built in ZIP Code 11207 (Brooklyn, NY): 8.4% Built Since 2010](year-homes-were-built-11207.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11207>
+- [Year Homes Were Built in ZIP Code 11208 (Brooklyn, NY): 5.0% Built Since 2010](year-homes-were-built-11208.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11208>
+- [Year Homes Were Built in ZIP Code 11212 (Brooklyn, NY): 7.1% Built Since 2010](year-homes-were-built-11212.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11212>
+- [Year Homes Were Built in ZIP Code 11214 (Brooklyn, NY): 3.4% Built Since 2010](year-homes-were-built-11214.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11214>
+- [Year Homes Were Built in ZIP Code 11216 (Brooklyn, NY): 9.0% Built Since 2010](year-homes-were-built-11216.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11216>
+- [Year Homes Were Built in ZIP Code 11223 (Brooklyn, NY): 2.3% Built Since 2010](year-homes-were-built-11223.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11223>
+- [Year Homes Were Built in ZIP Code 11229 (Brooklyn, NY): 3.1% Built Since 2010](year-homes-were-built-11229.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11229>
+- [Year Homes Were Built in ZIP Code 11233 (Brooklyn, NY): 8.7% Built Since 2010](year-homes-were-built-11233.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11233>
+- [Year Homes Were Built in ZIP Code 11234 (Brooklyn, NY): 0.9% Built Since 2010](year-homes-were-built-11234.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11234>
+- [Year Homes Were Built in ZIP Code 11235 (Brooklyn, NY): 3.2% Built Since 2010](year-homes-were-built-11235.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11235>
+- [Year Homes Were Built in ZIP Code 11368 (Corona, NY): 3.8% Built Since 2010](year-homes-were-built-11368.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11368>
+- [Year Homes Were Built in ZIP Code 11377 (Woodside, NY): 2.6% Built Since 2010](year-homes-were-built-11377.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/11377>
+- [Year Homes Were Built in ZIP Code 14580 (Webster, NY): 14.0% Built Since 2010](year-homes-were-built-14580.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/14580>
+- [Year Homes Were Built in ZIP Code 15068 (New Kensington, PA)](year-homes-were-built-15068.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/15068>
+- [Year Homes Were Built in ZIP Code 15301 (Washington, PA)](year-homes-were-built-15301.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/15301>
+- [Year Homes Were Built in ZIP Code 15317 (Canonsburg, PA)](year-homes-were-built-15317.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/15317>
+- [Year Homes Were Built in ZIP Code 16066 (Cranberry Township, PA)](year-homes-were-built-16066.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/16066>
+- [Year Homes Were Built in ZIP Code 16801 (State College, PA)](year-homes-were-built-16801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/16801>
+- [Year Homes Were Built in ZIP Code 17013 (Carlisle, PA): 6.8% Built Since 2010](year-homes-were-built-17013.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/17013>
+- [Year Homes Were Built in ZIP Code 17050 (Mechanicsburg, PA)](year-homes-were-built-17050.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/17050>
+- [Year Homes Were Built in ZIP Code 17331 (Hanover, PA): 10.5% Built Since 2010](year-homes-were-built-17331.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/17331>
+- [Year Homes Were Built in ZIP Code 17402 (York, PA): 8.6% Built Since 2010](year-homes-were-built-17402.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/17402>
+- [Year Homes Were Built in ZIP Code 17543 (Lititz, PA): 11.7% Built Since 2010](year-homes-were-built-17543.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/17543>
+- [Year Homes Were Built in ZIP Code 17602 (Lancaster, PA): 5.9% Built Since 2010](year-homes-were-built-17602.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/17602>
+- [Year Homes Were Built in ZIP Code 18103 (Allentown, PA): 3.1% Built Since 2010](year-homes-were-built-18103.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/18103>
+- [Year Homes Were Built in ZIP Code 18702 (Wilkes Barre, PA)](year-homes-were-built-18702.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/18702>
+- [Year Homes Were Built in ZIP Code 19020 (Bensalem, PA): 4.4% Built Since 2010](year-homes-were-built-19020.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19020>
+- [Year Homes Were Built in ZIP Code 19067 (Morrisville, PA)](year-homes-were-built-19067.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19067>
+- [Year Homes Were Built in ZIP Code 19104 (Philadelphia, PA)](year-homes-were-built-19104.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19104>
+- [Year Homes Were Built in ZIP Code 19111 (Philadelphia, PA)](year-homes-were-built-19111.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19111>
+- [Year Homes Were Built in ZIP Code 19116 (Philadelphia, PA)](year-homes-were-built-19116.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19116>
+- [Year Homes Were Built in ZIP Code 19120 (Philadelphia, PA)](year-homes-were-built-19120.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19120>
+- [Year Homes Were Built in ZIP Code 19136 (Philadelphia, PA)](year-homes-were-built-19136.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19136>
+- [Year Homes Were Built in ZIP Code 19143 (Philadelphia, PA)](year-homes-were-built-19143.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19143>
+- [Year Homes Were Built in ZIP Code 19144 (Philadelphia, PA)](year-homes-were-built-19144.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19144>
+- [Year Homes Were Built in ZIP Code 19145 (Philadelphia, PA)](year-homes-were-built-19145.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19145>
+- [Year Homes Were Built in ZIP Code 19147 (Philadelphia, PA)](year-homes-were-built-19147.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19147>
+- [Year Homes Were Built in ZIP Code 19148 (Philadelphia, PA)](year-homes-were-built-19148.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19148>
+- [Year Homes Were Built in ZIP Code 19154 (Philadelphia, PA)](year-homes-were-built-19154.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19154>
+- [Year Homes Were Built in ZIP Code 19320 (Coatesville, PA)](year-homes-were-built-19320.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19320>
+- [Year Homes Were Built in ZIP Code 19403 (Norristown, PA)](year-homes-were-built-19403.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19403>
+- [Year Homes Were Built in ZIP Code 19702 (Newark, DE): 12.0% Built Since 2010](year-homes-were-built-19702.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19702>
+- [Year Homes Were Built in ZIP Code 19706 (Delaware City, DE)](year-homes-were-built-19706.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19706>
+- [Year Homes Were Built in ZIP Code 19707 (Hockessin, DE): 3.7% Built Since 2010](year-homes-were-built-19707.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19707>
+- [Year Homes Were Built in ZIP Code 19709 (Middletown, DE)](year-homes-were-built-19709.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19709>
+- [Year Homes Were Built in ZIP Code 19720 (New Castle, DE)](year-homes-were-built-19720.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19720>
+- [Year Homes Were Built in ZIP Code 19734 (Townsend, DE): 27.5% Built Since 2010](year-homes-were-built-19734.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19734>
+- [Year Homes Were Built in ZIP Code 19801 (Wilmington, DE)](year-homes-were-built-19801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19801>
+- [Year Homes Were Built in ZIP Code 19807 (Wilmington, DE)](year-homes-were-built-19807.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19807>
+- [Year Homes Were Built in ZIP Code 19809 (Wilmington, DE)](year-homes-were-built-19809.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19809>
+- [Year Homes Were Built in ZIP Code 19810 (Wilmington, DE)](year-homes-were-built-19810.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19810>
+- [Year Homes Were Built in ZIP Code 19939 (Dagsboro, DE): 27.4% Built Since 2010](year-homes-were-built-19939.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19939>
+- [Year Homes Were Built in ZIP Code 19946 (Frederica, DE)](year-homes-were-built-19946.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19946>
+- [Year Homes Were Built in ZIP Code 19947 (Georgetown, DE)](year-homes-were-built-19947.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19947>
+- [Year Homes Were Built in ZIP Code 19950 (Greenwood, DE): 9.3% Built Since 2010](year-homes-were-built-19950.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19950>
+- [Year Homes Were Built in ZIP Code 19951 (Harbeson, DE): 39.7% Built Since 2010](year-homes-were-built-19951.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19951>
+- [Year Homes Were Built in ZIP Code 19956 (Laurel, DE): 13.5% Built Since 2010](year-homes-were-built-19956.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19956>
+- [Year Homes Were Built in ZIP Code 19958 (Lewes, DE): 33.0% Built Since 2010](year-homes-were-built-19958.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19958>
+- [Year Homes Were Built in ZIP Code 19966 (Millsboro, DE)](year-homes-were-built-19966.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19966>
+- [Year Homes Were Built in ZIP Code 19968 (Milton, DE): 36.6% Built Since 2010](year-homes-were-built-19968.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19968>
+- [Year Homes Were Built in ZIP Code 19970 (Ocean View, DE)](year-homes-were-built-19970.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19970>
+- [Year Homes Were Built in ZIP Code 19973 (Seaford, DE): 17.5% Built Since 2010](year-homes-were-built-19973.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/19973>
+- [Year Homes Were Built in ZIP Code 20005 (Washington, DC)](year-homes-were-built-20005.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20005>
+- [Year Homes Were Built in ZIP Code 20007 (Washington, DC)](year-homes-were-built-20007.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20007>
+- [Year Homes Were Built in ZIP Code 20010 (Washington, DC)](year-homes-were-built-20010.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20010>
+- [Year Homes Were Built in ZIP Code 20015 (Washington, DC)](year-homes-were-built-20015.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20015>
+- [Year Homes Were Built in ZIP Code 20019 (Washington, DC)](year-homes-were-built-20019.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20019>
+- [Year Homes Were Built in ZIP Code 20024 (Washington, DC)](year-homes-were-built-20024.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20024>
+- [Year Homes Were Built in ZIP Code 20036 (Washington, DC)](year-homes-were-built-20036.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20036>
+- [Year Homes Were Built in ZIP Code 20037 (Washington, DC)](year-homes-were-built-20037.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20037>
+- [Year Homes Were Built in ZIP Code 20109 (Manassas, VA): 12.8% Built Since 2010](year-homes-were-built-20109.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20109>
+- [Year Homes Were Built in ZIP Code 20148 (Ashburn, VA): 52.9% Built Since 2010](year-homes-were-built-20148.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20148>
+- [Year Homes Were Built in ZIP Code 20155 (Gainesville, VA)](year-homes-were-built-20155.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20155>
+- [Year Homes Were Built in ZIP Code 20164 (Sterling, VA): 3.3% Built Since 2010](year-homes-were-built-20164.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20164>
+- [Year Homes Were Built in ZIP Code 20171 (Herndon, VA): 19.2% Built Since 2010](year-homes-were-built-20171.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20171>
+- [Year Homes Were Built in ZIP Code 20707 (Laurel, MD): 13.5% Built Since 2010](year-homes-were-built-20707.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20707>
+- [Year Homes Were Built in ZIP Code 20723 (Laurel, MD): 13.2% Built Since 2010](year-homes-were-built-20723.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20723>
+- [Year Homes Were Built in ZIP Code 20747 (District Heights, MD)](year-homes-were-built-20747.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20747>
+- [Year Homes Were Built in ZIP Code 20784 (Hyattsville, MD)](year-homes-were-built-20784.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20784>
+- [Year Homes Were Built in ZIP Code 20850 (Rockville, MD)](year-homes-were-built-20850.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20850>
+- [Year Homes Were Built in ZIP Code 20877 (Gaithersburg, MD)](year-homes-were-built-20877.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20877>
+- [Year Homes Were Built in ZIP Code 20886 (Montgomery Village, MD)](year-homes-were-built-20886.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/20886>
+- [Year Homes Were Built in ZIP Code 21009 (Abingdon, MD): 9.4% Built Since 2010](year-homes-were-built-21009.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21009>
+- [Year Homes Were Built in ZIP Code 21044 (Columbia, MD): 11.7% Built Since 2010](year-homes-were-built-21044.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21044>
+- [Year Homes Were Built in ZIP Code 21133 (Randallstown, MD)](year-homes-were-built-21133.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21133>
+- [Year Homes Were Built in ZIP Code 21206 (Baltimore, MD): 1.7% Built Since 2010](year-homes-were-built-21206.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21206>
+- [Year Homes Were Built in ZIP Code 21207 (Gwynn Oak, MD): 1.9% Built Since 2010](year-homes-were-built-21207.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21207>
+- [Year Homes Were Built in ZIP Code 21208 (Pikesville, MD)](year-homes-were-built-21208.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21208>
+- [Year Homes Were Built in ZIP Code 21222 (Dundalk, MD): 3.7% Built Since 2010](year-homes-were-built-21222.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21222>
+- [Year Homes Were Built in ZIP Code 21224 (Baltimore, MD): 8.1% Built Since 2010](year-homes-were-built-21224.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21224>
+- [Year Homes Were Built in ZIP Code 21227 (Halethorpe, MD)](year-homes-were-built-21227.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21227>
+- [Year Homes Were Built in ZIP Code 21237 (Rosedale, MD): 7.9% Built Since 2010](year-homes-were-built-21237.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21237>
+- [Year Homes Were Built in ZIP Code 21502 (Cumberland, MD)](year-homes-were-built-21502.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21502>
+- [Year Homes Were Built in ZIP Code 21702 (Frederick, MD)](year-homes-were-built-21702.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21702>
+- [Year Homes Were Built in ZIP Code 21703 (Frederick, MD)](year-homes-were-built-21703.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21703>
+- [Year Homes Were Built in ZIP Code 21742 (Hagerstown, MD)](year-homes-were-built-21742.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21742>
+- [Year Homes Were Built in ZIP Code 21771 (Mount Airy, MD)](year-homes-were-built-21771.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21771>
+- [Year Homes Were Built in ZIP Code 21784 (Sykesville, MD)](year-homes-were-built-21784.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/21784>
+- [Year Homes Were Built in ZIP Code 22031 (Fairfax, VA): 19.7% Built Since 2010](year-homes-were-built-22031.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/22031>
+- [Year Homes Were Built in ZIP Code 22042 (Falls Church, VA)](year-homes-were-built-22042.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/22042>
+- [Year Homes Were Built in ZIP Code 22204 (Arlington, VA)](year-homes-were-built-22204.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/22204>
+- [Year Homes Were Built in ZIP Code 22309 (Alexandria, VA)](year-homes-were-built-22309.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/22309>
+- [Year Homes Were Built in ZIP Code 22314 (Alexandria, VA)](year-homes-were-built-22314.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/22314>
+- [Year Homes Were Built in ZIP Code 22554 (Stafford, VA): 21.4% Built Since 2010](year-homes-were-built-22554.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/22554>
+- [Year Homes Were Built in ZIP Code 22630 (Front Royal, VA)](year-homes-were-built-22630.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/22630>
+- [Year Homes Were Built in ZIP Code 22701 (Culpeper, VA): 17.8% Built Since 2010](year-homes-were-built-22701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/22701>
+- [Year Homes Were Built in ZIP Code 22801 (Harrisonburg, VA)](year-homes-were-built-22801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/22801>
+- [Year Homes Were Built in ZIP Code 23060 (Glen Allen, VA)](year-homes-were-built-23060.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23060>
+- [Year Homes Were Built in ZIP Code 23112 (Midlothian, VA)](year-homes-were-built-23112.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23112>
+- [Year Homes Were Built in ZIP Code 23185 (Williamsburg, VA)](year-homes-were-built-23185.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23185>
+- [Year Homes Were Built in ZIP Code 23220 (Richmond, VA): 10.6% Built Since 2010](year-homes-were-built-23220.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23220>
+- [Year Homes Were Built in ZIP Code 23223 (Richmond, VA): 13.4% Built Since 2010](year-homes-were-built-23223.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23223>
+- [Year Homes Were Built in ZIP Code 23229 (Henrico, VA): 3.3% Built Since 2010](year-homes-were-built-23229.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23229>
+- [Year Homes Were Built in ZIP Code 23231 (Henrico, VA): 15.8% Built Since 2010](year-homes-were-built-23231.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23231>
+- [Year Homes Were Built in ZIP Code 23234 (Richmond, VA): 8.2% Built Since 2010](year-homes-were-built-23234.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23234>
+- [Year Homes Were Built in ZIP Code 23451 (Virginia Beach, VA)](year-homes-were-built-23451.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23451>
+- [Year Homes Were Built in ZIP Code 23462 (Virginia Beach, VA)](year-homes-were-built-23462.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23462>
+- [Year Homes Were Built in ZIP Code 23666 (Hampton, VA): 11.4% Built Since 2010](year-homes-were-built-23666.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/23666>
+- [Year Homes Were Built in ZIP Code 24018 (Roanoke, VA): 7.8% Built Since 2010](year-homes-were-built-24018.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/24018>
+- [Year Homes Were Built in ZIP Code 24060 (Blacksburg, VA)](year-homes-were-built-24060.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/24060>
+- [Year Homes Were Built in ZIP Code 24153 (Salem, VA): 6.3% Built Since 2010](year-homes-were-built-24153.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/24153>
+- [Year Homes Were Built in ZIP Code 24701 (Bluefield, WV): 3.0% Built Since 2010](year-homes-were-built-24701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/24701>
+- [Year Homes Were Built in ZIP Code 24901 (Lewisburg, WV): 6.9% Built Since 2010](year-homes-were-built-24901.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/24901>
+- [Year Homes Were Built in ZIP Code 25213 (Winfield, WV): 10.7% Built Since 2010](year-homes-were-built-25213.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25213>
+- [Year Homes Were Built in ZIP Code 25276 (Spencer, WV): 3.1% Built Since 2010](year-homes-were-built-25276.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25276>
+- [Year Homes Were Built in ZIP Code 25311 (Charleston, WV)](year-homes-were-built-25311.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25311>
+- [Year Homes Were Built in ZIP Code 25404 (Martinsburg, WV)](year-homes-were-built-25404.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25404>
+- [Year Homes Were Built in ZIP Code 25414 (Charles Town, WV)](year-homes-were-built-25414.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25414>
+- [Year Homes Were Built in ZIP Code 25526 (Hurricane, WV)](year-homes-were-built-25526.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25526>
+- [Year Homes Were Built in ZIP Code 25530 (Kenova, WV): 0.8% Built Since 2010](year-homes-were-built-25530.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25530>
+- [Year Homes Were Built in ZIP Code 25541 (Milton, WV): 11.8% Built Since 2010](year-homes-were-built-25541.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25541>
+- [Year Homes Were Built in ZIP Code 25560 (Scott Depot, WV)](year-homes-were-built-25560.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25560>
+- [Year Homes Were Built in ZIP Code 25704 (Huntington, WV)](year-homes-were-built-25704.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25704>
+- [Year Homes Were Built in ZIP Code 25901 (Oak Hill, WV): 3.4% Built Since 2010](year-homes-were-built-25901.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/25901>
+- [Year Homes Were Built in ZIP Code 26062 (Weirton, WV): 1.5% Built Since 2010](year-homes-were-built-26062.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/26062>
+- [Year Homes Were Built in ZIP Code 26164 (Ravenswood, WV)](year-homes-were-built-26164.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/26164>
+- [Year Homes Were Built in ZIP Code 26201 (Buckhannon, WV)](year-homes-were-built-26201.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/26201>
+- [Year Homes Were Built in ZIP Code 26426 (Salem, WV): 8.9% Built Since 2010](year-homes-were-built-26426.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/26426>
+- [Year Homes Were Built in ZIP Code 26525 (Bruceton Mills, WV)](year-homes-were-built-26525.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/26525>
+- [Year Homes Were Built in ZIP Code 26726 (Keyser, WV): 8.0% Built Since 2010](year-homes-were-built-26726.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/26726>
+- [Year Homes Were Built in ZIP Code 27105 (Winston-Salem, NC)](year-homes-were-built-27105.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27105>
+- [Year Homes Were Built in ZIP Code 27106 (Winston-Salem, NC)](year-homes-were-built-27106.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27106>
+- [Year Homes Were Built in ZIP Code 27284 (Kernersville, NC)](year-homes-were-built-27284.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27284>
+- [Year Homes Were Built in ZIP Code 27330 (Sanford, NC): 14.1% Built Since 2010](year-homes-were-built-27330.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27330>
+- [Year Homes Were Built in ZIP Code 27513 (Cary, NC): 15.3% Built Since 2010](year-homes-were-built-27513.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27513>
+- [Year Homes Were Built in ZIP Code 27603 (Raleigh, NC): 24.9% Built Since 2010](year-homes-were-built-27603.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27603>
+- [Year Homes Were Built in ZIP Code 27613 (Raleigh, NC): 7.4% Built Since 2010](year-homes-were-built-27613.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27613>
+- [Year Homes Were Built in ZIP Code 27616 (Raleigh, NC): 34.9% Built Since 2010](year-homes-were-built-27616.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27616>
+- [Year Homes Were Built in ZIP Code 27834 (Greenville, NC)](year-homes-were-built-27834.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/27834>
+- [Year Homes Were Built in ZIP Code 28208 (Charlotte, NC)](year-homes-were-built-28208.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28208>
+- [Year Homes Were Built in ZIP Code 28210 (Charlotte, NC): 7.5% Built Since 2010](year-homes-were-built-28210.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28210>
+- [Year Homes Were Built in ZIP Code 28216 (Charlotte, NC)](year-homes-were-built-28216.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28216>
+- [Year Homes Were Built in ZIP Code 28269 (Charlotte, NC)](year-homes-were-built-28269.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28269>
+- [Year Homes Were Built in ZIP Code 28277 (Charlotte, NC)](year-homes-were-built-28277.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28277>
+- [Year Homes Were Built in ZIP Code 28376 (Raeford, NC): 25.4% Built Since 2010](year-homes-were-built-28376.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28376>
+- [Year Homes Were Built in ZIP Code 28451 (Leland, NC): 45.7% Built Since 2010](year-homes-were-built-28451.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28451>
+- [Year Homes Were Built in ZIP Code 28540 (Jacksonville, NC)](year-homes-were-built-28540.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28540>
+- [Year Homes Were Built in ZIP Code 28601 (Hickory, NC): 7.6% Built Since 2010](year-homes-were-built-28601.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28601>
+- [Year Homes Were Built in ZIP Code 28625 (Statesville, NC)](year-homes-were-built-28625.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28625>
+- [Year Homes Were Built in ZIP Code 28645 (Lenoir, NC): 5.7% Built Since 2010](year-homes-were-built-28645.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/28645>
+- [Year Homes Were Built in ZIP Code 29045 (Elgin, SC): 37.3% Built Since 2010](year-homes-were-built-29045.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29045>
+- [Year Homes Were Built in ZIP Code 29072 (Lexington, SC)](year-homes-were-built-29072.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29072>
+- [Year Homes Were Built in ZIP Code 29209 (Columbia, SC): 14.7% Built Since 2010](year-homes-were-built-29209.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29209>
+- [Year Homes Were Built in ZIP Code 29303 (Spartanburg, SC)](year-homes-were-built-29303.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29303>
+- [Year Homes Were Built in ZIP Code 29316 (Boiling Springs, SC)](year-homes-were-built-29316.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29316>
+- [Year Homes Were Built in ZIP Code 29406 (Charleston, SC)](year-homes-were-built-29406.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29406>
+- [Year Homes Were Built in ZIP Code 29445 (Goose Creek, SC)](year-homes-were-built-29445.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29445>
+- [Year Homes Were Built in ZIP Code 29486 (Summerville, SC)](year-homes-were-built-29486.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29486>
+- [Year Homes Were Built in ZIP Code 29501 (Florence, SC): 12.7% Built Since 2010](year-homes-were-built-29501.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29501>
+- [Year Homes Were Built in ZIP Code 29505 (Florence, SC): 12.4% Built Since 2010](year-homes-were-built-29505.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29505>
+- [Year Homes Were Built in ZIP Code 29577 (Myrtle Beach, SC)](year-homes-were-built-29577.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29577>
+- [Year Homes Were Built in ZIP Code 29642 (Easley, SC): 18.2% Built Since 2010](year-homes-were-built-29642.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29642>
+- [Year Homes Were Built in ZIP Code 29687 (Taylors, SC): 14.6% Built Since 2010](year-homes-were-built-29687.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29687>
+- [Year Homes Were Built in ZIP Code 29710 (Clover, SC): 34.0% Built Since 2010](year-homes-were-built-29710.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29710>
+- [Year Homes Were Built in ZIP Code 29715 (Fort Mill, SC)](year-homes-were-built-29715.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29715>
+- [Year Homes Were Built in ZIP Code 29720 (Lancaster, SC)](year-homes-were-built-29720.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29720>
+- [Year Homes Were Built in ZIP Code 29801 (Aiken, SC): 19.1% Built Since 2010](year-homes-were-built-29801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29801>
+- [Year Homes Were Built in ZIP Code 29841 (North Augusta, SC)](year-homes-were-built-29841.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29841>
+- [Year Homes Were Built in ZIP Code 29909 (Okatie, SC): 29.1% Built Since 2010](year-homes-were-built-29909.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/29909>
+- [Year Homes Were Built in ZIP Code 30022 (Alpharetta, GA)](year-homes-were-built-30022.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30022>
+- [Year Homes Were Built in ZIP Code 30024 (Suwanee, GA): 25.7% Built Since 2010](year-homes-were-built-30024.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30024>
+- [Year Homes Were Built in ZIP Code 30034 (Decatur, GA): 6.7% Built Since 2010](year-homes-were-built-30034.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30034>
+- [Year Homes Were Built in ZIP Code 30043 (Lawrenceville, GA)](year-homes-were-built-30043.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30043>
+- [Year Homes Were Built in ZIP Code 30044 (Lawrenceville, GA)](year-homes-were-built-30044.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30044>
+- [Year Homes Were Built in ZIP Code 30046 (Lawrenceville, GA)](year-homes-were-built-30046.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30046>
+- [Year Homes Were Built in ZIP Code 30052 (Loganville, GA)](year-homes-were-built-30052.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30052>
+- [Year Homes Were Built in ZIP Code 30064 (Marietta, GA): 12.1% Built Since 2010](year-homes-were-built-30064.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30064>
+- [Year Homes Were Built in ZIP Code 30066 (Marietta, GA): 13.1% Built Since 2010](year-homes-were-built-30066.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30066>
+- [Year Homes Were Built in ZIP Code 30067 (Marietta, GA): 6.6% Built Since 2010](year-homes-were-built-30067.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30067>
+- [Year Homes Were Built in ZIP Code 30076 (Roswell, GA): 6.6% Built Since 2010](year-homes-were-built-30076.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30076>
+- [Year Homes Were Built in ZIP Code 30078 (Snellville, GA)](year-homes-were-built-30078.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30078>
+- [Year Homes Were Built in ZIP Code 30083 (Stone Mountain, GA)](year-homes-were-built-30083.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30083>
+- [Year Homes Were Built in ZIP Code 30097 (Duluth, GA): 21.2% Built Since 2010](year-homes-were-built-30097.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30097>
+- [Year Homes Were Built in ZIP Code 30114 (Canton, GA): 25.2% Built Since 2010](year-homes-were-built-30114.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30114>
+- [Year Homes Were Built in ZIP Code 30132 (Dallas, GA): 32.3% Built Since 2010](year-homes-were-built-30132.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30132>
+- [Year Homes Were Built in ZIP Code 30144 (Kennesaw, GA): 12.0% Built Since 2010](year-homes-were-built-30144.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30144>
+- [Year Homes Were Built in ZIP Code 30157 (Dallas, GA): 17.5% Built Since 2010](year-homes-were-built-30157.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30157>
+- [Year Homes Were Built in ZIP Code 30180 (Villa Rica, GA)](year-homes-were-built-30180.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30180>
+- [Year Homes Were Built in ZIP Code 30213 (Fairburn, GA): 34.1% Built Since 2010](year-homes-were-built-30213.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30213>
+- [Year Homes Were Built in ZIP Code 30253 (Mcdonough, GA)](year-homes-were-built-30253.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30253>
+- [Year Homes Were Built in ZIP Code 30319 (Atlanta, GA): 20.6% Built Since 2010](year-homes-were-built-30319.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30319>
+- [Year Homes Were Built in ZIP Code 30331 (Atlanta, GA): 11.8% Built Since 2010](year-homes-were-built-30331.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30331>
+- [Year Homes Were Built in ZIP Code 30518 (Buford, GA): 26.4% Built Since 2010](year-homes-were-built-30518.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30518>
+- [Year Homes Were Built in ZIP Code 30606 (Athens, GA): 11.5% Built Since 2010](year-homes-were-built-30606.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30606>
+- [Year Homes Were Built in ZIP Code 30701 (Calhoun, GA): 8.0% Built Since 2010](year-homes-were-built-30701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30701>
+- [Year Homes Were Built in ZIP Code 30736 (Ringgold, GA): 10.1% Built Since 2010](year-homes-were-built-30736.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30736>
+- [Year Homes Were Built in ZIP Code 30809 (Evans, GA): 27.7% Built Since 2010](year-homes-were-built-30809.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30809>
+- [Year Homes Were Built in ZIP Code 30907 (Augusta, GA): 11.7% Built Since 2010](year-homes-were-built-30907.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/30907>
+- [Year Homes Were Built in ZIP Code 31088 (Warner Robins, GA)](year-homes-were-built-31088.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/31088>
+- [Year Homes Were Built in ZIP Code 31313 (Hinesville, GA)](year-homes-were-built-31313.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/31313>
+- [Year Homes Were Built in ZIP Code 32068 (Middleburg, FL)](year-homes-were-built-32068.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32068>
+- [Year Homes Were Built in ZIP Code 32174 (Ormond Beach, FL)](year-homes-were-built-32174.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32174>
+- [Year Homes Were Built in ZIP Code 32218 (Jacksonville, FL)](year-homes-were-built-32218.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32218>
+- [Year Homes Were Built in ZIP Code 32303 (Tallahassee, FL)](year-homes-were-built-32303.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32303>
+- [Year Homes Were Built in ZIP Code 32304 (Tallahassee, FL)](year-homes-were-built-32304.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32304>
+- [Year Homes Were Built in ZIP Code 32608 (Gainesville, FL)](year-homes-were-built-32608.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32608>
+- [Year Homes Were Built in ZIP Code 32703 (Apopka, FL): 21.9% Built Since 2010](year-homes-were-built-32703.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32703>
+- [Year Homes Were Built in ZIP Code 32765 (Oviedo, FL): 17.0% Built Since 2010](year-homes-were-built-32765.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32765>
+- [Year Homes Were Built in ZIP Code 32808 (Orlando, FL): 6.9% Built Since 2010](year-homes-were-built-32808.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32808>
+- [Year Homes Were Built in ZIP Code 32825 (Orlando, FL): 11.3% Built Since 2010](year-homes-were-built-32825.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32825>
+- [Year Homes Were Built in ZIP Code 32828 (Orlando, FL): 11.3% Built Since 2010](year-homes-were-built-32828.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32828>
+- [Year Homes Were Built in ZIP Code 32837 (Orlando, FL): 6.7% Built Since 2010](year-homes-were-built-32837.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/32837>
+- [Year Homes Were Built in ZIP Code 33015 (Hialeah, FL): 2.7% Built Since 2010](year-homes-were-built-33015.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33015>
+- [Year Homes Were Built in ZIP Code 33027 (Hollywood, FL): 5.6% Built Since 2010](year-homes-were-built-33027.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33027>
+- [Year Homes Were Built in ZIP Code 33032 (Homestead, FL)](year-homes-were-built-33032.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33032>
+- [Year Homes Were Built in ZIP Code 33063 (Pompano Beach, FL)](year-homes-were-built-33063.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33063>
+- [Year Homes Were Built in ZIP Code 33065 (Pompano Beach, FL)](year-homes-were-built-33065.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33065>
+- [Year Homes Were Built in ZIP Code 33142 (Miami, FL): 11.8% Built Since 2010](year-homes-were-built-33142.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33142>
+- [Year Homes Were Built in ZIP Code 33147 (Miami, FL): 14.0% Built Since 2010](year-homes-were-built-33147.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33147>
+- [Year Homes Were Built in ZIP Code 33161 (Miami, FL): 3.4% Built Since 2010](year-homes-were-built-33161.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33161>
+- [Year Homes Were Built in ZIP Code 33177 (Miami, FL): 9.0% Built Since 2010](year-homes-were-built-33177.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33177>
+- [Year Homes Were Built in ZIP Code 33178 (Miami, FL): 37.5% Built Since 2010](year-homes-were-built-33178.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33178>
+- [Year Homes Were Built in ZIP Code 33186 (Miami, FL): 3.0% Built Since 2010](year-homes-were-built-33186.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33186>
+- [Year Homes Were Built in ZIP Code 33319 (Fort Lauderdale, FL)](year-homes-were-built-33319.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33319>
+- [Year Homes Were Built in ZIP Code 33321 (Fort Lauderdale, FL)](year-homes-were-built-33321.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33321>
+- [Year Homes Were Built in ZIP Code 33414 (Wellington, FL)](year-homes-were-built-33414.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33414>
+- [Year Homes Were Built in ZIP Code 33458 (Jupiter, FL): 13.5% Built Since 2010](year-homes-were-built-33458.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33458>
+- [Year Homes Were Built in ZIP Code 33511 (Brandon, FL): 11.2% Built Since 2010](year-homes-were-built-33511.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/33511>
+- [Year Homes Were Built in ZIP Code 34221 (Palmetto, FL): 25.7% Built Since 2010](year-homes-were-built-34221.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/34221>
+- [Year Homes Were Built in ZIP Code 34744 (Kissimmee, FL)](year-homes-were-built-34744.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/34744>
+- [Year Homes Were Built in ZIP Code 34953 (Port Saint Lucie, FL)](year-homes-were-built-34953.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/34953>
+- [Year Homes Were Built in ZIP Code 35010 (Alexander City, AL)](year-homes-were-built-35010.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35010>
+- [Year Homes Were Built in ZIP Code 35022 (Bessemer, AL): 13.9% Built Since 2010](year-homes-were-built-35022.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35022>
+- [Year Homes Were Built in ZIP Code 35040 (Calera, AL): 25.6% Built Since 2010](year-homes-were-built-35040.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35040>
+- [Year Homes Were Built in ZIP Code 35173 (Trussville, AL)](year-homes-were-built-35173.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35173>
+- [Year Homes Were Built in ZIP Code 35216 (Birmingham, AL)](year-homes-were-built-35216.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35216>
+- [Year Homes Were Built in ZIP Code 35226 (Birmingham, AL)](year-homes-were-built-35226.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35226>
+- [Year Homes Were Built in ZIP Code 35601 (Decatur, AL): 2.1% Built Since 2010](year-homes-were-built-35601.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35601>
+- [Year Homes Were Built in ZIP Code 35633 (Florence, AL): 12.4% Built Since 2010](year-homes-were-built-35633.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35633>
+- [Year Homes Were Built in ZIP Code 35756 (Madison, AL): 65.9% Built Since 2010](year-homes-were-built-35756.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35756>
+- [Year Homes Were Built in ZIP Code 35763 (Owens Cross Roads, AL)](year-homes-were-built-35763.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35763>
+- [Year Homes Were Built in ZIP Code 35802 (Huntsville, AL)](year-homes-were-built-35802.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35802>
+- [Year Homes Were Built in ZIP Code 35811 (Huntsville, AL)](year-homes-were-built-35811.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/35811>
+- [Year Homes Were Built in ZIP Code 36067 (Prattville, AL)](year-homes-were-built-36067.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36067>
+- [Year Homes Were Built in ZIP Code 36330 (Enterprise, AL)](year-homes-were-built-36330.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36330>
+- [Year Homes Were Built in ZIP Code 36360 (Ozark, AL): 6.2% Built Since 2010](year-homes-were-built-36360.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36360>
+- [Year Homes Were Built in ZIP Code 36532 (Fairhope, AL): 24.7% Built Since 2010](year-homes-were-built-36532.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36532>
+- [Year Homes Were Built in ZIP Code 36535 (Foley, AL): 30.0% Built Since 2010](year-homes-were-built-36535.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36535>
+- [Year Homes Were Built in ZIP Code 36575 (Semmes, AL): 21.5% Built Since 2010](year-homes-were-built-36575.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36575>
+- [Year Homes Were Built in ZIP Code 36608 (Mobile, AL): 10.6% Built Since 2010](year-homes-were-built-36608.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36608>
+- [Year Homes Were Built in ZIP Code 36867 (Phenix City, AL)](year-homes-were-built-36867.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36867>
+- [Year Homes Were Built in ZIP Code 36869 (Phenix City, AL)](year-homes-were-built-36869.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/36869>
+- [Year Homes Were Built in ZIP Code 37013 (Antioch, TN): 20.8% Built Since 2010](year-homes-were-built-37013.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37013>
+- [Year Homes Were Built in ZIP Code 37040 (Clarksville, TN)](year-homes-were-built-37040.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37040>
+- [Year Homes Were Built in ZIP Code 37066 (Gallatin, TN): 37.6% Built Since 2010](year-homes-were-built-37066.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37066>
+- [Year Homes Were Built in ZIP Code 37130 (Murfreesboro, TN)](year-homes-were-built-37130.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37130>
+- [Year Homes Were Built in ZIP Code 37323 (Cleveland, TN)](year-homes-were-built-37323.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37323>
+- [Year Homes Were Built in ZIP Code 37343 (Hixson, TN): 14.2% Built Since 2010](year-homes-were-built-37343.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37343>
+- [Year Homes Were Built in ZIP Code 37355 (Manchester, TN)](year-homes-were-built-37355.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37355>
+- [Year Homes Were Built in ZIP Code 37363 (Ooltewah, TN): 30.1% Built Since 2010](year-homes-were-built-37363.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37363>
+- [Year Homes Were Built in ZIP Code 37664 (Kingsport, TN): 8.4% Built Since 2010](year-homes-were-built-37664.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37664>
+- [Year Homes Were Built in ZIP Code 37814 (Morristown, TN)](year-homes-were-built-37814.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37814>
+- [Year Homes Were Built in ZIP Code 37918 (Knoxville, TN): 9.9% Built Since 2010](year-homes-were-built-37918.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37918>
+- [Year Homes Were Built in ZIP Code 37923 (Knoxville, TN): 7.9% Built Since 2010](year-homes-were-built-37923.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/37923>
+- [Year Homes Were Built in ZIP Code 38002 (Arlington, TN)](year-homes-were-built-38002.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38002>
+- [Year Homes Were Built in ZIP Code 38115 (Memphis, TN): 1.8% Built Since 2010](year-homes-were-built-38115.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38115>
+- [Year Homes Were Built in ZIP Code 38127 (Memphis, TN): 2.4% Built Since 2010](year-homes-were-built-38127.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38127>
+- [Year Homes Were Built in ZIP Code 38305 (Jackson, TN): 11.8% Built Since 2010](year-homes-were-built-38305.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38305>
+- [Year Homes Were Built in ZIP Code 38401 (Columbia, TN): 19.3% Built Since 2010](year-homes-were-built-38401.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38401>
+- [Year Homes Were Built in ZIP Code 38506 (Cookeville, TN)](year-homes-were-built-38506.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38506>
+- [Year Homes Were Built in ZIP Code 38614 (Clarksdale, MS)](year-homes-were-built-38614.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38614>
+- [Year Homes Were Built in ZIP Code 38637 (Horn Lake, MS): 7.9% Built Since 2010](year-homes-were-built-38637.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38637>
+- [Year Homes Were Built in ZIP Code 38672 (Southaven, MS)](year-homes-were-built-38672.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38672>
+- [Year Homes Were Built in ZIP Code 38801 (Tupelo, MS): 12.5% Built Since 2010](year-homes-were-built-38801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38801>
+- [Year Homes Were Built in ZIP Code 38804 (Tupelo, MS): 11.5% Built Since 2010](year-homes-were-built-38804.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38804>
+- [Year Homes Were Built in ZIP Code 38863 (Pontotoc, MS): 13.6% Built Since 2010](year-homes-were-built-38863.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38863>
+- [Year Homes Were Built in ZIP Code 38930 (Greenwood, MS): 5.5% Built Since 2010](year-homes-were-built-38930.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/38930>
+- [Year Homes Were Built in ZIP Code 39042 (Brandon, MS): 20.2% Built Since 2010](year-homes-were-built-39042.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39042>
+- [Year Homes Were Built in ZIP Code 39056 (Clinton, MS): 6.9% Built Since 2010](year-homes-were-built-39056.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39056>
+- [Year Homes Were Built in ZIP Code 39073 (Florence, MS): 12.8% Built Since 2010](year-homes-were-built-39073.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39073>
+- [Year Homes Were Built in ZIP Code 39120 (Natchez, MS): 4.9% Built Since 2010](year-homes-were-built-39120.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39120>
+- [Year Homes Were Built in ZIP Code 39180 (Vicksburg, MS): 6.7% Built Since 2010](year-homes-were-built-39180.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39180>
+- [Year Homes Were Built in ZIP Code 39272 (Byram, MS): 14.5% Built Since 2010](year-homes-were-built-39272.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39272>
+- [Year Homes Were Built in ZIP Code 39307 (Meridian, MS): 6.5% Built Since 2010](year-homes-were-built-39307.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39307>
+- [Year Homes Were Built in ZIP Code 39339 (Louisville, MS)](year-homes-were-built-39339.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39339>
+- [Year Homes Were Built in ZIP Code 39401 (Hattiesburg, MS)](year-homes-were-built-39401.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39401>
+- [Year Homes Were Built in ZIP Code 39402 (Hattiesburg, MS)](year-homes-were-built-39402.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39402>
+- [Year Homes Were Built in ZIP Code 39443 (Laurel, MS): 14.2% Built Since 2010](year-homes-were-built-39443.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39443>
+- [Year Homes Were Built in ZIP Code 39452 (Lucedale, MS): 19.4% Built Since 2010](year-homes-were-built-39452.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39452>
+- [Year Homes Were Built in ZIP Code 39482 (Sumrall, MS): 26.3% Built Since 2010](year-homes-were-built-39482.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39482>
+- [Year Homes Were Built in ZIP Code 39503 (Gulfport, MS): 21.0% Built Since 2010](year-homes-were-built-39503.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39503>
+- [Year Homes Were Built in ZIP Code 39520 (Bay Saint Louis, MS)](year-homes-were-built-39520.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39520>
+- [Year Homes Were Built in ZIP Code 39562 (Moss Point, MS)](year-homes-were-built-39562.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39562>
+- [Year Homes Were Built in ZIP Code 39564 (Ocean Springs, MS)](year-homes-were-built-39564.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39564>
+- [Year Homes Were Built in ZIP Code 39565 (Vancleave, MS)](year-homes-were-built-39565.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39565>
+- [Year Homes Were Built in ZIP Code 39574 (Saucier, MS): 15.8% Built Since 2010](year-homes-were-built-39574.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39574>
+- [Year Homes Were Built in ZIP Code 39759 (Starkville, MS)](year-homes-were-built-39759.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/39759>
+- [Year Homes Were Built in ZIP Code 40004 (Bardstown, KY)](year-homes-were-built-40004.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40004>
+- [Year Homes Were Built in ZIP Code 40165 (Shepherdsville, KY)](year-homes-were-built-40165.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40165>
+- [Year Homes Were Built in ZIP Code 40205 (Louisville, KY)](year-homes-were-built-40205.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40205>
+- [Year Homes Were Built in ZIP Code 40218 (Louisville, KY)](year-homes-were-built-40218.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40218>
+- [Year Homes Were Built in ZIP Code 40222 (Louisville, KY)](year-homes-were-built-40222.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40222>
+- [Year Homes Were Built in ZIP Code 40229 (Louisville, KY)](year-homes-were-built-40229.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40229>
+- [Year Homes Were Built in ZIP Code 40241 (Louisville, KY)](year-homes-were-built-40241.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40241>
+- [Year Homes Were Built in ZIP Code 40324 (Georgetown, KY)](year-homes-were-built-40324.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40324>
+- [Year Homes Were Built in ZIP Code 40342 (Lawrenceburg, KY)](year-homes-were-built-40342.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40342>
+- [Year Homes Were Built in ZIP Code 40351 (Morehead, KY): 11.1% Built Since 2010](year-homes-were-built-40351.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40351>
+- [Year Homes Were Built in ZIP Code 40422 (Danville, KY): 6.5% Built Since 2010](year-homes-were-built-40422.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40422>
+- [Year Homes Were Built in ZIP Code 40475 (Richmond, KY): 16.5% Built Since 2010](year-homes-were-built-40475.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40475>
+- [Year Homes Were Built in ZIP Code 40503 (Lexington, KY): 2.5% Built Since 2010](year-homes-were-built-40503.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40503>
+- [Year Homes Were Built in ZIP Code 40511 (Lexington, KY)](year-homes-were-built-40511.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40511>
+- [Year Homes Were Built in ZIP Code 40601 (Frankfort, KY): 5.5% Built Since 2010](year-homes-were-built-40601.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/40601>
+- [Year Homes Were Built in ZIP Code 41005 (Burlington, KY)](year-homes-were-built-41005.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/41005>
+- [Year Homes Were Built in ZIP Code 41018 (Erlanger, KY): 7.0% Built Since 2010](year-homes-were-built-41018.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/41018>
+- [Year Homes Were Built in ZIP Code 41042 (Florence, KY): 8.4% Built Since 2010](year-homes-were-built-41042.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/41042>
+- [Year Homes Were Built in ZIP Code 41091 (Union, KY): 33.1% Built Since 2010](year-homes-were-built-41091.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/41091>
+- [Year Homes Were Built in ZIP Code 42104 (Bowling Green, KY)](year-homes-were-built-42104.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/42104>
+- [Year Homes Were Built in ZIP Code 42141 (Glasgow, KY): 12.6% Built Since 2010](year-homes-were-built-42141.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/42141>
+- [Year Homes Were Built in ZIP Code 42420 (Henderson, KY): 6.7% Built Since 2010](year-homes-were-built-42420.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/42420>
+- [Year Homes Were Built in ZIP Code 42431 (Madisonville, KY)](year-homes-were-built-42431.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/42431>
+- [Year Homes Were Built in ZIP Code 42503 (Somerset, KY): 12.5% Built Since 2010](year-homes-were-built-42503.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/42503>
+- [Year Homes Were Built in ZIP Code 42701 (Elizabethtown, KY)](year-homes-were-built-42701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/42701>
+- [Year Homes Were Built in ZIP Code 43016 (Dublin, OH): 27.7% Built Since 2010](year-homes-were-built-43016.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43016>
+- [Year Homes Were Built in ZIP Code 43017 (Dublin, OH): 12.5% Built Since 2010](year-homes-were-built-43017.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43017>
+- [Year Homes Were Built in ZIP Code 43026 (Hilliard, OH): 16.8% Built Since 2010](year-homes-were-built-43026.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43026>
+- [Year Homes Were Built in ZIP Code 43040 (Marysville, OH)](year-homes-were-built-43040.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43040>
+- [Year Homes Were Built in ZIP Code 43068 (Reynoldsburg, OH)](year-homes-were-built-43068.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43068>
+- [Year Homes Were Built in ZIP Code 43082 (Westerville, OH)](year-homes-were-built-43082.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43082>
+- [Year Homes Were Built in ZIP Code 43123 (Grove City, OH)](year-homes-were-built-43123.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43123>
+- [Year Homes Were Built in ZIP Code 43235 (Columbus, OH): 18.0% Built Since 2010](year-homes-were-built-43235.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43235>
+- [Year Homes Were Built in ZIP Code 43615 (Toledo, OH): 7.7% Built Since 2010](year-homes-were-built-43615.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/43615>
+- [Year Homes Were Built in ZIP Code 44035 (Elyria, OH): 3.8% Built Since 2010](year-homes-were-built-44035.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44035>
+- [Year Homes Were Built in ZIP Code 44094 (Willoughby, OH)](year-homes-were-built-44094.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44094>
+- [Year Homes Were Built in ZIP Code 44102 (Cleveland, OH): 5.7% Built Since 2010](year-homes-were-built-44102.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44102>
+- [Year Homes Were Built in ZIP Code 44107 (Lakewood, OH): 0.9% Built Since 2010](year-homes-were-built-44107.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44107>
+- [Year Homes Were Built in ZIP Code 44120 (Cleveland, OH): 1.3% Built Since 2010](year-homes-were-built-44120.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44120>
+- [Year Homes Were Built in ZIP Code 44134 (Cleveland, OH): 0.9% Built Since 2010](year-homes-were-built-44134.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44134>
+- [Year Homes Were Built in ZIP Code 44212 (Brunswick, OH)](year-homes-were-built-44212.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44212>
+- [Year Homes Were Built in ZIP Code 44256 (Medina, OH): 10.7% Built Since 2010](year-homes-were-built-44256.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44256>
+- [Year Homes Were Built in ZIP Code 44601 (Alliance, OH): 1.8% Built Since 2010](year-homes-were-built-44601.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44601>
+- [Year Homes Were Built in ZIP Code 44691 (Wooster, OH): 5.8% Built Since 2010](year-homes-were-built-44691.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44691>
+- [Year Homes Were Built in ZIP Code 44720 (North Canton, OH)](year-homes-were-built-44720.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44720>
+- [Year Homes Were Built in ZIP Code 44870 (Sandusky, OH): 2.5% Built Since 2010](year-homes-were-built-44870.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/44870>
+- [Year Homes Were Built in ZIP Code 45011 (Hamilton, OH): 13.2% Built Since 2010](year-homes-were-built-45011.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/45011>
+- [Year Homes Were Built in ZIP Code 45013 (Hamilton, OH): 4.0% Built Since 2010](year-homes-were-built-45013.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/45013>
+- [Year Homes Were Built in ZIP Code 45040 (Mason, OH): 17.6% Built Since 2010](year-homes-were-built-45040.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/45040>
+- [Year Homes Were Built in ZIP Code 45324 (Fairborn, OH): 6.3% Built Since 2010](year-homes-were-built-45324.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/45324>
+- [Year Homes Were Built in ZIP Code 45373 (Troy, OH): 7.7% Built Since 2010](year-homes-were-built-45373.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/45373>
+- [Year Homes Were Built in ZIP Code 46060 (Noblesville, IN)](year-homes-were-built-46060.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46060>
+- [Year Homes Were Built in ZIP Code 46205 (Indianapolis, IN)](year-homes-were-built-46205.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46205>
+- [Year Homes Were Built in ZIP Code 46227 (Indianapolis, IN)](year-homes-were-built-46227.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46227>
+- [Year Homes Were Built in ZIP Code 46234 (Indianapolis, IN)](year-homes-were-built-46234.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46234>
+- [Year Homes Were Built in ZIP Code 46237 (Indianapolis, IN)](year-homes-were-built-46237.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46237>
+- [Year Homes Were Built in ZIP Code 46350 (La Porte, IN): 3.7% Built Since 2010](year-homes-were-built-46350.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46350>
+- [Year Homes Were Built in ZIP Code 46368 (Portage, IN): 9.2% Built Since 2010](year-homes-were-built-46368.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46368>
+- [Year Homes Were Built in ZIP Code 46514 (Elkhart, IN): 5.9% Built Since 2010](year-homes-were-built-46514.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46514>
+- [Year Homes Were Built in ZIP Code 46530 (Granger, IN): 8.9% Built Since 2010](year-homes-were-built-46530.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46530>
+- [Year Homes Were Built in ZIP Code 46544 (Mishawaka, IN): 8.6% Built Since 2010](year-homes-were-built-46544.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46544>
+- [Year Homes Were Built in ZIP Code 46614 (South Bend, IN)](year-homes-were-built-46614.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46614>
+- [Year Homes Were Built in ZIP Code 46902 (Kokomo, IN): 5.1% Built Since 2010](year-homes-were-built-46902.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/46902>
+- [Year Homes Were Built in ZIP Code 47630 (Newburgh, IN): 17.8% Built Since 2010](year-homes-were-built-47630.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/47630>
+- [Year Homes Were Built in ZIP Code 47711 (Evansville, IN)](year-homes-were-built-47711.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/47711>
+- [Year Homes Were Built in ZIP Code 47714 (Evansville, IN)](year-homes-were-built-47714.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/47714>
+- [Year Homes Were Built in ZIP Code 47802 (Terre Haute, IN)](year-homes-were-built-47802.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/47802>
+- [Year Homes Were Built in ZIP Code 47933 (Crawfordsville, IN)](year-homes-were-built-47933.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/47933>
+- [Year Homes Were Built in ZIP Code 48021 (Eastpointe, MI)](year-homes-were-built-48021.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48021>
+- [Year Homes Were Built in ZIP Code 48047 (New Baltimore, MI)](year-homes-were-built-48047.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48047>
+- [Year Homes Were Built in ZIP Code 48089 (Warren, MI): 1.7% Built Since 2010](year-homes-were-built-48089.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48089>
+- [Year Homes Were Built in ZIP Code 48103 (Ann Arbor, MI): 7.3% Built Since 2010](year-homes-were-built-48103.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48103>
+- [Year Homes Were Built in ZIP Code 48105 (Ann Arbor, MI)](year-homes-were-built-48105.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48105>
+- [Year Homes Were Built in ZIP Code 48154 (Livonia, MI): 1.1% Built Since 2010](year-homes-were-built-48154.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48154>
+- [Year Homes Were Built in ZIP Code 48174 (Romulus, MI): 10.1% Built Since 2010](year-homes-were-built-48174.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48174>
+- [Year Homes Were Built in ZIP Code 48183 (Trenton, MI): 3.4% Built Since 2010](year-homes-were-built-48183.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48183>
+- [Year Homes Were Built in ZIP Code 48186 (Westland, MI): 0.8% Built Since 2010](year-homes-were-built-48186.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48186>
+- [Year Homes Were Built in ZIP Code 48197 (Ypsilanti, MI): 7.3% Built Since 2010](year-homes-were-built-48197.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48197>
+- [Year Homes Were Built in ZIP Code 48205 (Detroit, MI): 0.5% Built Since 2010](year-homes-were-built-48205.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48205>
+- [Year Homes Were Built in ZIP Code 48228 (Detroit, MI): 2.2% Built Since 2010](year-homes-were-built-48228.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48228>
+- [Year Homes Were Built in ZIP Code 48234 (Detroit, MI): 0.5% Built Since 2010](year-homes-were-built-48234.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48234>
+- [Year Homes Were Built in ZIP Code 48307 (Rochester, MI): 5.7% Built Since 2010](year-homes-were-built-48307.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48307>
+- [Year Homes Were Built in ZIP Code 48310 (Sterling Heights, MI)](year-homes-were-built-48310.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48310>
+- [Year Homes Were Built in ZIP Code 48312 (Sterling Heights, MI)](year-homes-were-built-48312.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48312>
+- [Year Homes Were Built in ZIP Code 48640 (Midland, MI): 5.8% Built Since 2010](year-homes-were-built-48640.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48640>
+- [Year Homes Were Built in ZIP Code 48910 (Lansing, MI): 1.7% Built Since 2010](year-homes-were-built-48910.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48910>
+- [Year Homes Were Built in ZIP Code 48917 (Lansing, MI): 4.6% Built Since 2010](year-homes-were-built-48917.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/48917>
+- [Year Homes Were Built in ZIP Code 49341 (Rockford, MI): 16.0% Built Since 2010](year-homes-were-built-49341.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/49341>
+- [Year Homes Were Built in ZIP Code 49441 (Muskegon, MI): 3.3% Built Since 2010](year-homes-were-built-49441.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/49441>
+- [Year Homes Were Built in ZIP Code 49442 (Muskegon, MI): 4.0% Built Since 2010](year-homes-were-built-49442.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/49442>
+- [Year Homes Were Built in ZIP Code 49503 (Grand Rapids, MI)](year-homes-were-built-49503.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/49503>
+- [Year Homes Were Built in ZIP Code 49508 (Grand Rapids, MI)](year-homes-were-built-49508.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/49508>
+- [Year Homes Were Built in ZIP Code 49546 (Grand Rapids, MI)](year-homes-were-built-49546.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/49546>
+- [Year Homes Were Built in ZIP Code 50010 (Ames, IA): 13.4% Built Since 2010](year-homes-were-built-50010.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50010>
+- [Year Homes Were Built in ZIP Code 50014 (Ames, IA): 24.7% Built Since 2010](year-homes-were-built-50014.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50014>
+- [Year Homes Were Built in ZIP Code 50111 (Grimes, IA): 46.9% Built Since 2010](year-homes-were-built-50111.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50111>
+- [Year Homes Were Built in ZIP Code 50131 (Johnston, IA): 30.0% Built Since 2010](year-homes-were-built-50131.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50131>
+- [Year Homes Were Built in ZIP Code 50158 (Marshalltown, IA)](year-homes-were-built-50158.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50158>
+- [Year Homes Were Built in ZIP Code 50211 (Norwalk, IA): 31.7% Built Since 2010](year-homes-were-built-50211.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50211>
+- [Year Homes Were Built in ZIP Code 50263 (Waukee, IA): 53.7% Built Since 2010](year-homes-were-built-50263.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50263>
+- [Year Homes Were Built in ZIP Code 50310 (Des Moines, IA)](year-homes-were-built-50310.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50310>
+- [Year Homes Were Built in ZIP Code 50311 (Des Moines, IA)](year-homes-were-built-50311.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50311>
+- [Year Homes Were Built in ZIP Code 50316 (Des Moines, IA)](year-homes-were-built-50316.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50316>
+- [Year Homes Were Built in ZIP Code 50323 (Urbandale, IA)](year-homes-were-built-50323.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50323>
+- [Year Homes Were Built in ZIP Code 50327 (Pleasant Hill, IA)](year-homes-were-built-50327.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/50327>
+- [Year Homes Were Built in ZIP Code 51103 (Sioux City, IA)](year-homes-were-built-51103.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/51103>
+- [Year Homes Were Built in ZIP Code 51301 (Spencer, IA): 8.7% Built Since 2010](year-homes-were-built-51301.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/51301>
+- [Year Homes Were Built in ZIP Code 51401 (Carroll, IA): 3.2% Built Since 2010](year-homes-were-built-51401.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/51401>
+- [Year Homes Were Built in ZIP Code 51503 (Council Bluffs, IA)](year-homes-were-built-51503.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/51503>
+- [Year Homes Were Built in ZIP Code 52002 (Dubuque, IA): 19.5% Built Since 2010](year-homes-were-built-52002.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/52002>
+- [Year Homes Were Built in ZIP Code 52402 (Cedar Rapids, IA)](year-homes-were-built-52402.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/52402>
+- [Year Homes Were Built in ZIP Code 52501 (Ottumwa, IA): 1.6% Built Since 2010](year-homes-were-built-52501.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/52501>
+- [Year Homes Were Built in ZIP Code 52577 (Oskaloosa, IA): 7.1% Built Since 2010](year-homes-were-built-52577.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/52577>
+- [Year Homes Were Built in ZIP Code 52627 (Fort Madison, IA)](year-homes-were-built-52627.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/52627>
+- [Year Homes Were Built in ZIP Code 52632 (Keokuk, IA): 3.0% Built Since 2010](year-homes-were-built-52632.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/52632>
+- [Year Homes Were Built in ZIP Code 52722 (Bettendorf, IA)](year-homes-were-built-52722.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/52722>
+- [Year Homes Were Built in ZIP Code 52807 (Davenport, IA)](year-homes-were-built-52807.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/52807>
+- [Year Homes Were Built in ZIP Code 53066 (Oconomowoc, WI)](year-homes-were-built-53066.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53066>
+- [Year Homes Were Built in ZIP Code 53072 (Pewaukee, WI): 12.9% Built Since 2010](year-homes-were-built-53072.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53072>
+- [Year Homes Were Built in ZIP Code 53132 (Franklin, WI): 10.7% Built Since 2010](year-homes-were-built-53132.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53132>
+- [Year Homes Were Built in ZIP Code 53142 (Kenosha, WI): 9.0% Built Since 2010](year-homes-were-built-53142.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53142>
+- [Year Homes Were Built in ZIP Code 53151 (New Berlin, WI)](year-homes-were-built-53151.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53151>
+- [Year Homes Were Built in ZIP Code 53189 (Waukesha, WI): 7.8% Built Since 2010](year-homes-were-built-53189.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53189>
+- [Year Homes Were Built in ZIP Code 53202 (Milwaukee, WI)](year-homes-were-built-53202.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53202>
+- [Year Homes Were Built in ZIP Code 53213 (Milwaukee, WI): 5.1% Built Since 2010](year-homes-were-built-53213.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53213>
+- [Year Homes Were Built in ZIP Code 53214 (Milwaukee, WI): 4.3% Built Since 2010](year-homes-were-built-53214.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53214>
+- [Year Homes Were Built in ZIP Code 53222 (Milwaukee, WI): 3.2% Built Since 2010](year-homes-were-built-53222.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53222>
+- [Year Homes Were Built in ZIP Code 53711 (Madison, WI): 12.4% Built Since 2010](year-homes-were-built-53711.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/53711>
+- [Year Homes Were Built in ZIP Code 54016 (Hudson, WI): 14.6% Built Since 2010](year-homes-were-built-54016.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54016>
+- [Year Homes Were Built in ZIP Code 54401 (Wausau, WI): 6.4% Built Since 2010](year-homes-were-built-54401.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54401>
+- [Year Homes Were Built in ZIP Code 54403 (Wausau, WI): 5.3% Built Since 2010](year-homes-were-built-54403.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54403>
+- [Year Homes Were Built in ZIP Code 54449 (Marshfield, WI)](year-homes-were-built-54449.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54449>
+- [Year Homes Were Built in ZIP Code 54601 (La Crosse, WI): 9.4% Built Since 2010](year-homes-were-built-54601.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54601>
+- [Year Homes Were Built in ZIP Code 54650 (Onalaska, WI): 13.6% Built Since 2010](year-homes-were-built-54650.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54650>
+- [Year Homes Were Built in ZIP Code 54701 (Eau Claire, WI)](year-homes-were-built-54701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54701>
+- [Year Homes Were Built in ZIP Code 54703 (Eau Claire, WI)](year-homes-were-built-54703.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54703>
+- [Year Homes Were Built in ZIP Code 54729 (Chippewa Falls, WI)](year-homes-were-built-54729.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54729>
+- [Year Homes Were Built in ZIP Code 54911 (Appleton, WI): 2.5% Built Since 2010](year-homes-were-built-54911.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54911>
+- [Year Homes Were Built in ZIP Code 54913 (Appleton, WI): 33.5% Built Since 2010](year-homes-were-built-54913.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54913>
+- [Year Homes Were Built in ZIP Code 54952 (Menasha, WI): 10.1% Built Since 2010](year-homes-were-built-54952.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/54952>
+- [Year Homes Were Built in ZIP Code 55014 (Circle Pines, MN)](year-homes-were-built-55014.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55014>
+- [Year Homes Were Built in ZIP Code 55024 (Farmington, MN)](year-homes-were-built-55024.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55024>
+- [Year Homes Were Built in ZIP Code 55057 (Northfield, MN)](year-homes-were-built-55057.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55057>
+- [Year Homes Were Built in ZIP Code 55109 (Saint Paul, MN)](year-homes-were-built-55109.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55109>
+- [Year Homes Were Built in ZIP Code 55126 (Saint Paul, MN)](year-homes-were-built-55126.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55126>
+- [Year Homes Were Built in ZIP Code 55128 (Saint Paul, MN)](year-homes-were-built-55128.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55128>
+- [Year Homes Were Built in ZIP Code 55303 (Anoka, MN): 14.8% Built Since 2010](year-homes-were-built-55303.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55303>
+- [Year Homes Were Built in ZIP Code 55337 (Burnsville, MN)](year-homes-were-built-55337.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55337>
+- [Year Homes Were Built in ZIP Code 55372 (Prior Lake, MN)](year-homes-were-built-55372.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55372>
+- [Year Homes Were Built in ZIP Code 55404 (Minneapolis, MN)](year-homes-were-built-55404.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55404>
+- [Year Homes Were Built in ZIP Code 55407 (Minneapolis, MN)](year-homes-were-built-55407.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55407>
+- [Year Homes Were Built in ZIP Code 55408 (Minneapolis, MN)](year-homes-were-built-55408.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55408>
+- [Year Homes Were Built in ZIP Code 55418 (Minneapolis, MN)](year-homes-were-built-55418.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55418>
+- [Year Homes Were Built in ZIP Code 55419 (Minneapolis, MN)](year-homes-were-built-55419.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55419>
+- [Year Homes Were Built in ZIP Code 55421 (Minneapolis, MN)](year-homes-were-built-55421.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55421>
+- [Year Homes Were Built in ZIP Code 55422 (Minneapolis, MN)](year-homes-were-built-55422.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55422>
+- [Year Homes Were Built in ZIP Code 55423 (Minneapolis, MN)](year-homes-were-built-55423.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55423>
+- [Year Homes Were Built in ZIP Code 55428 (Minneapolis, MN)](year-homes-were-built-55428.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55428>
+- [Year Homes Were Built in ZIP Code 55429 (Minneapolis, MN)](year-homes-were-built-55429.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55429>
+- [Year Homes Were Built in ZIP Code 55432 (Minneapolis, MN)](year-homes-were-built-55432.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55432>
+- [Year Homes Were Built in ZIP Code 55434 (Minneapolis, MN)](year-homes-were-built-55434.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55434>
+- [Year Homes Were Built in ZIP Code 55449 (Minneapolis, MN)](year-homes-were-built-55449.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55449>
+- [Year Homes Were Built in ZIP Code 55902 (Rochester, MN)](year-homes-were-built-55902.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55902>
+- [Year Homes Were Built in ZIP Code 55904 (Rochester, MN)](year-homes-were-built-55904.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55904>
+- [Year Homes Were Built in ZIP Code 55912 (Austin, MN): 4.8% Built Since 2010](year-homes-were-built-55912.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/55912>
+- [Year Homes Were Built in ZIP Code 56303 (Saint Cloud, MN)](year-homes-were-built-56303.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/56303>
+- [Year Homes Were Built in ZIP Code 56601 (Bemidji, MN): 16.8% Built Since 2010](year-homes-were-built-56601.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/56601>
+- [Year Homes Were Built in ZIP Code 57003 (Baltic, SD): 22.9% Built Since 2010](year-homes-were-built-57003.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57003>
+- [Year Homes Were Built in ZIP Code 57028 (Flandreau, SD)](year-homes-were-built-57028.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57028>
+- [Year Homes Were Built in ZIP Code 57071 (Volga, SD): 21.0% Built Since 2010](year-homes-were-built-57071.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57071>
+- [Year Homes Were Built in ZIP Code 57105 (Sioux Falls, SD)](year-homes-were-built-57105.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57105>
+- [Year Homes Were Built in ZIP Code 57108 (Sioux Falls, SD)](year-homes-were-built-57108.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57108>
+- [Year Homes Were Built in ZIP Code 57212 (Arlington, SD)](year-homes-were-built-57212.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57212>
+- [Year Homes Were Built in ZIP Code 57252 (Milbank, SD): 5.5% Built Since 2010](year-homes-were-built-57252.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57252>
+- [Year Homes Were Built in ZIP Code 57350 (Huron, SD): 9.0% Built Since 2010](year-homes-were-built-57350.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57350>
+- [Year Homes Were Built in ZIP Code 57362 (Miller, SD): 4.9% Built Since 2010](year-homes-were-built-57362.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57362>
+- [Year Homes Were Built in ZIP Code 57369 (Platte, SD): 7.0% Built Since 2010](year-homes-were-built-57369.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57369>
+- [Year Homes Were Built in ZIP Code 57380 (Wagner, SD): 3.4% Built Since 2010](year-homes-were-built-57380.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57380>
+- [Year Homes Were Built in ZIP Code 57532 (Fort Pierre, SD)](year-homes-were-built-57532.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57532>
+- [Year Homes Were Built in ZIP Code 57580 (Winner, SD): 7.4% Built Since 2010](year-homes-were-built-57580.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57580>
+- [Year Homes Were Built in ZIP Code 57702 (Rapid City, SD)](year-homes-were-built-57702.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57702>
+- [Year Homes Were Built in ZIP Code 57703 (Rapid City, SD)](year-homes-were-built-57703.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57703>
+- [Year Homes Were Built in ZIP Code 57706 (Ellsworth Afb, SD)](year-homes-were-built-57706.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57706>
+- [Year Homes Were Built in ZIP Code 57719 (Box Elder, SD)](year-homes-were-built-57719.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57719>
+- [Year Homes Were Built in ZIP Code 57730 (Custer, SD): 15.4% Built Since 2010](year-homes-were-built-57730.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57730>
+- [Year Homes Were Built in ZIP Code 57745 (Hill City, SD): 9.9% Built Since 2010](year-homes-were-built-57745.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57745>
+- [Year Homes Were Built in ZIP Code 57770 (Pine Ridge, SD)](year-homes-were-built-57770.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57770>
+- [Year Homes Were Built in ZIP Code 57783 (Spearfish, SD)](year-homes-were-built-57783.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/57783>
+- [Year Homes Were Built in ZIP Code 58027 (Enderlin, ND): 2.6% Built Since 2010](year-homes-were-built-58027.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58027>
+- [Year Homes Were Built in ZIP Code 58054 (Lisbon, ND): 3.8% Built Since 2010](year-homes-were-built-58054.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58054>
+- [Year Homes Were Built in ZIP Code 58103 (Fargo, ND): 5.5% Built Since 2010](year-homes-were-built-58103.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58103>
+- [Year Homes Were Built in ZIP Code 58220 (Cavalier, ND): 2.8% Built Since 2010](year-homes-were-built-58220.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58220>
+- [Year Homes Were Built in ZIP Code 58257 (Mayville, ND): 7.0% Built Since 2010](year-homes-were-built-58257.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58257>
+- [Year Homes Were Built in ZIP Code 58270 (Park River, ND)](year-homes-were-built-58270.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58270>
+- [Year Homes Were Built in ZIP Code 58282 (Walhalla, ND): 5.2% Built Since 2010](year-homes-were-built-58282.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58282>
+- [Year Homes Were Built in ZIP Code 58301 (Devils Lake, ND)](year-homes-were-built-58301.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58301>
+- [Year Homes Were Built in ZIP Code 58316 (Belcourt, ND): 11.6% Built Since 2010](year-homes-were-built-58316.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58316>
+- [Year Homes Were Built in ZIP Code 58318 (Bottineau, ND)](year-homes-were-built-58318.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58318>
+- [Year Homes Were Built in ZIP Code 58401 (Jamestown, ND): 9.8% Built Since 2010](year-homes-were-built-58401.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58401>
+- [Year Homes Were Built in ZIP Code 58425 (Cooperstown, ND)](year-homes-were-built-58425.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58425>
+- [Year Homes Were Built in ZIP Code 58436 (Ellendale, ND): 5.8% Built Since 2010](year-homes-were-built-58436.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58436>
+- [Year Homes Were Built in ZIP Code 58474 (Oakes, ND): 4.8% Built Since 2010](year-homes-were-built-58474.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58474>
+- [Year Homes Were Built in ZIP Code 58503 (Bismarck, ND): 36.1% Built Since 2010](year-homes-were-built-58503.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58503>
+- [Year Homes Were Built in ZIP Code 58530 (Center, ND): 7.8% Built Since 2010](year-homes-were-built-58530.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58530>
+- [Year Homes Were Built in ZIP Code 58538 (Fort Yates, ND)](year-homes-were-built-58538.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58538>
+- [Year Homes Were Built in ZIP Code 58540 (Garrison, ND): 25.0% Built Since 2010](year-homes-were-built-58540.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58540>
+- [Year Homes Were Built in ZIP Code 58545 (Hazen, ND): 14.0% Built Since 2010](year-homes-were-built-58545.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58545>
+- [Year Homes Were Built in ZIP Code 58552 (Linton, ND): 8.8% Built Since 2010](year-homes-were-built-58552.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58552>
+- [Year Homes Were Built in ZIP Code 58623 (Bowman, ND): 8.0% Built Since 2010](year-homes-were-built-58623.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58623>
+- [Year Homes Were Built in ZIP Code 58652 (Richardton, ND)](year-homes-were-built-58652.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58652>
+- [Year Homes Were Built in ZIP Code 58701 (Minot, ND): 22.1% Built Since 2010](year-homes-were-built-58701.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58701>
+- [Year Homes Were Built in ZIP Code 58703 (Minot, ND): 27.5% Built Since 2010](year-homes-were-built-58703.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58703>
+- [Year Homes Were Built in ZIP Code 58730 (Crosby, ND): 12.0% Built Since 2010](year-homes-were-built-58730.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58730>
+- [Year Homes Were Built in ZIP Code 58784 (Stanley, ND): 37.8% Built Since 2010](year-homes-were-built-58784.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58784>
+- [Year Homes Were Built in ZIP Code 58785 (Surrey, ND): 38.6% Built Since 2010](year-homes-were-built-58785.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58785>
+- [Year Homes Were Built in ZIP Code 58801 (Williston, ND)](year-homes-were-built-58801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/58801>
+- [Year Homes Were Built in ZIP Code 59011 (Big Timber, MT)](year-homes-were-built-59011.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59011>
+- [Year Homes Were Built in ZIP Code 59037 (Huntley, MT): 26.3% Built Since 2010](year-homes-were-built-59037.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59037>
+- [Year Homes Were Built in ZIP Code 59072 (Roundup, MT): 8.2% Built Since 2010](year-homes-were-built-59072.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59072>
+- [Year Homes Were Built in ZIP Code 59079 (Shepherd, MT): 12.6% Built Since 2010](year-homes-were-built-59079.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59079>
+- [Year Homes Were Built in ZIP Code 59101 (Billings, MT): 13.3% Built Since 2010](year-homes-were-built-59101.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59101>
+- [Year Homes Were Built in ZIP Code 59105 (Billings, MT): 17.0% Built Since 2010](year-homes-were-built-59105.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59105>
+- [Year Homes Were Built in ZIP Code 59255 (Poplar, MT): 7.5% Built Since 2010](year-homes-were-built-59255.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59255>
+- [Year Homes Were Built in ZIP Code 59330 (Glendive, MT): 4.3% Built Since 2010](year-homes-were-built-59330.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59330>
+- [Year Homes Were Built in ZIP Code 59405 (Great Falls, MT)](year-homes-were-built-59405.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59405>
+- [Year Homes Were Built in ZIP Code 59601 (Helena, MT): 11.0% Built Since 2010](year-homes-were-built-59601.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59601>
+- [Year Homes Were Built in ZIP Code 59634 (Clancy, MT): 16.5% Built Since 2010](year-homes-were-built-59634.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59634>
+- [Year Homes Were Built in ZIP Code 59644 (Townsend, MT): 17.2% Built Since 2010](year-homes-were-built-59644.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59644>
+- [Year Homes Were Built in ZIP Code 59715 (Bozeman, MT): 13.5% Built Since 2010](year-homes-were-built-59715.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59715>
+- [Year Homes Were Built in ZIP Code 59759 (Whitehall, MT): 8.5% Built Since 2010](year-homes-were-built-59759.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59759>
+- [Year Homes Were Built in ZIP Code 59803 (Missoula, MT): 11.3% Built Since 2010](year-homes-were-built-59803.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59803>
+- [Year Homes Were Built in ZIP Code 59804 (Missoula, MT): 8.1% Built Since 2010](year-homes-were-built-59804.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59804>
+- [Year Homes Were Built in ZIP Code 59828 (Corvallis, MT)](year-homes-were-built-59828.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59828>
+- [Year Homes Were Built in ZIP Code 59833 (Florence, MT): 10.3% Built Since 2010](year-homes-were-built-59833.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59833>
+- [Year Homes Were Built in ZIP Code 59834 (Frenchtown, MT)](year-homes-were-built-59834.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59834>
+- [Year Homes Were Built in ZIP Code 59864 (Ronan, MT): 11.3% Built Since 2010](year-homes-were-built-59864.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59864>
+- [Year Homes Were Built in ZIP Code 59872 (Superior, MT): 10.4% Built Since 2010](year-homes-were-built-59872.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59872>
+- [Year Homes Were Built in ZIP Code 59875 (Victor, MT): 19.8% Built Since 2010](year-homes-were-built-59875.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59875>
+- [Year Homes Were Built in ZIP Code 59901 (Kalispell, MT)](year-homes-were-built-59901.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59901>
+- [Year Homes Were Built in ZIP Code 59922 (Lakeside, MT): 18.7% Built Since 2010](year-homes-were-built-59922.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59922>
+- [Year Homes Were Built in ZIP Code 59923 (Libby, MT): 7.2% Built Since 2010](year-homes-were-built-59923.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59923>
+- [Year Homes Were Built in ZIP Code 59937 (Whitefish, MT)](year-homes-were-built-59937.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/59937>
+- [Year Homes Were Built in ZIP Code 60014 (Crystal Lake, IL)](year-homes-were-built-60014.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60014>
+- [Year Homes Were Built in ZIP Code 60089 (Buffalo Grove, IL)](year-homes-were-built-60089.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60089>
+- [Year Homes Were Built in ZIP Code 60188 (Carol Stream, IL)](year-homes-were-built-60188.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60188>
+- [Year Homes Were Built in ZIP Code 60193 (Schaumburg, IL)](year-homes-were-built-60193.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60193>
+- [Year Homes Were Built in ZIP Code 60402 (Berwyn, IL): 1.1% Built Since 2010](year-homes-were-built-60402.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60402>
+- [Year Homes Were Built in ZIP Code 60462 (Orland Park, IL)](year-homes-were-built-60462.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60462>
+- [Year Homes Were Built in ZIP Code 60505 (Aurora, IL): 1.9% Built Since 2010](year-homes-were-built-60505.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60505>
+- [Year Homes Were Built in ZIP Code 60564 (Naperville, IL)](year-homes-were-built-60564.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60564>
+- [Year Homes Were Built in ZIP Code 60565 (Naperville, IL)](year-homes-were-built-60565.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60565>
+- [Year Homes Were Built in ZIP Code 60586 (Plainfield, IL)](year-homes-were-built-60586.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60586>
+- [Year Homes Were Built in ZIP Code 60608 (Chicago, IL): 6.2% Built Since 2010](year-homes-were-built-60608.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60608>
+- [Year Homes Were Built in ZIP Code 60609 (Chicago, IL): 5.1% Built Since 2010](year-homes-were-built-60609.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60609>
+- [Year Homes Were Built in ZIP Code 60614 (Chicago, IL): 9.5% Built Since 2010](year-homes-were-built-60614.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60614>
+- [Year Homes Were Built in ZIP Code 60616 (Chicago, IL): 6.7% Built Since 2010](year-homes-were-built-60616.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60616>
+- [Year Homes Were Built in ZIP Code 60629 (Chicago, IL): 1.3% Built Since 2010](year-homes-were-built-60629.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60629>
+- [Year Homes Were Built in ZIP Code 60634 (Chicago, IL): 1.8% Built Since 2010](year-homes-were-built-60634.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60634>
+- [Year Homes Were Built in ZIP Code 60639 (Chicago, IL): 2.4% Built Since 2010](year-homes-were-built-60639.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60639>
+- [Year Homes Were Built in ZIP Code 60644 (Chicago, IL): 1.3% Built Since 2010](year-homes-were-built-60644.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60644>
+- [Year Homes Were Built in ZIP Code 60804 (Cicero, IL): 0.6% Built Since 2010](year-homes-were-built-60804.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/60804>
+- [Year Homes Were Built in ZIP Code 61265 (Moline, IL): 3.1% Built Since 2010](year-homes-were-built-61265.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/61265>
+- [Year Homes Were Built in ZIP Code 62704 (Springfield, IL)](year-homes-were-built-62704.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/62704>
+- [Year Homes Were Built in ZIP Code 63011 (Ballwin, MO): 5.1% Built Since 2010](year-homes-were-built-63011.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63011>
+- [Year Homes Were Built in ZIP Code 63021 (Ballwin, MO): 4.5% Built Since 2010](year-homes-were-built-63021.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63021>
+- [Year Homes Were Built in ZIP Code 63033 (Florissant, MO)](year-homes-were-built-63033.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63033>
+- [Year Homes Were Built in ZIP Code 63052 (Imperial, MO): 18.2% Built Since 2010](year-homes-were-built-63052.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63052>
+- [Year Homes Were Built in ZIP Code 63118 (Saint Louis, MO)](year-homes-were-built-63118.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63118>
+- [Year Homes Were Built in ZIP Code 63125 (Saint Louis, MO)](year-homes-were-built-63125.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63125>
+- [Year Homes Were Built in ZIP Code 63304 (Saint Charles, MO)](year-homes-were-built-63304.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63304>
+- [Year Homes Were Built in ZIP Code 63366 (O Fallon, MO): 18.1% Built Since 2010](year-homes-were-built-63366.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63366>
+- [Year Homes Were Built in ZIP Code 63376 (Saint Peters, MO)](year-homes-were-built-63376.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63376>
+- [Year Homes Were Built in ZIP Code 63385 (Wentzville, MO)](year-homes-were-built-63385.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/63385>
+- [Year Homes Were Built in ZIP Code 64081 (Lees Summit, MO)](year-homes-were-built-64081.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/64081>
+- [Year Homes Were Built in ZIP Code 64086 (Lees Summit, MO)](year-homes-were-built-64086.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/64086>
+- [Year Homes Were Built in ZIP Code 64157 (Kansas City, MO)](year-homes-were-built-64157.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/64157>
+- [Year Homes Were Built in ZIP Code 64850 (Neosho, MO): 9.4% Built Since 2010](year-homes-were-built-64850.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/64850>
+- [Year Homes Were Built in ZIP Code 65101 (Jefferson City, MO)](year-homes-were-built-65101.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/65101>
+- [Year Homes Were Built in ZIP Code 65203 (Columbia, MO): 15.0% Built Since 2010](year-homes-were-built-65203.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/65203>
+- [Year Homes Were Built in ZIP Code 65401 (Rolla, MO): 13.3% Built Since 2010](year-homes-were-built-65401.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/65401>
+- [Year Homes Were Built in ZIP Code 65721 (Ozark, MO): 21.8% Built Since 2010](year-homes-were-built-65721.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/65721>
+- [Year Homes Were Built in ZIP Code 66030 (Gardner, KS): 18.8% Built Since 2010](year-homes-were-built-66030.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66030>
+- [Year Homes Were Built in ZIP Code 66046 (Lawrence, KS): 9.7% Built Since 2010](year-homes-were-built-66046.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66046>
+- [Year Homes Were Built in ZIP Code 66048 (Leavenworth, KS)](year-homes-were-built-66048.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66048>
+- [Year Homes Were Built in ZIP Code 66049 (Lawrence, KS): 25.5% Built Since 2010](year-homes-were-built-66049.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66049>
+- [Year Homes Were Built in ZIP Code 66083 (Spring Hill, KS)](year-homes-were-built-66083.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66083>
+- [Year Homes Were Built in ZIP Code 66101 (Kansas City, KS)](year-homes-were-built-66101.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66101>
+- [Year Homes Were Built in ZIP Code 66102 (Kansas City, KS)](year-homes-were-built-66102.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66102>
+- [Year Homes Were Built in ZIP Code 66112 (Kansas City, KS)](year-homes-were-built-66112.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66112>
+- [Year Homes Were Built in ZIP Code 66204 (Overland Park, KS)](year-homes-were-built-66204.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66204>
+- [Year Homes Were Built in ZIP Code 66224 (Overland Park, KS)](year-homes-were-built-66224.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66224>
+- [Year Homes Were Built in ZIP Code 66226 (Shawnee, KS): 15.9% Built Since 2010](year-homes-were-built-66226.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66226>
+- [Year Homes Were Built in ZIP Code 66442 (Fort Riley, KS)](year-homes-were-built-66442.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66442>
+- [Year Homes Were Built in ZIP Code 66605 (Topeka, KS): 4.2% Built Since 2010](year-homes-were-built-66605.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/66605>
+- [Year Homes Were Built in ZIP Code 67156 (Winfield, KS): 3.7% Built Since 2010](year-homes-were-built-67156.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/67156>
+- [Year Homes Were Built in ZIP Code 67209 (Wichita, KS): 3.1% Built Since 2010](year-homes-were-built-67209.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/67209>
+- [Year Homes Were Built in ZIP Code 67401 (Salina, KS): 3.8% Built Since 2010](year-homes-were-built-67401.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/67401>
+- [Year Homes Were Built in ZIP Code 67502 (Hutchinson, KS)](year-homes-were-built-67502.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/67502>
+- [Year Homes Were Built in ZIP Code 67530 (Great Bend, KS)](year-homes-were-built-67530.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/67530>
+- [Year Homes Were Built in ZIP Code 67801 (Dodge City, KS)](year-homes-were-built-67801.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/67801>
+- [Year Homes Were Built in ZIP Code 68008 (Blair, NE): 8.9% Built Since 2010](year-homes-were-built-68008.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68008>
+- [Year Homes Were Built in ZIP Code 68048 (Plattsmouth, NE)](year-homes-were-built-68048.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68048>
+- [Year Homes Were Built in ZIP Code 68105 (Omaha, NE): 8.1% Built Since 2010](year-homes-were-built-68105.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68105>
+- [Year Homes Were Built in ZIP Code 68107 (Omaha, NE): 2.9% Built Since 2010](year-homes-were-built-68107.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68107>
+- [Year Homes Were Built in ZIP Code 68110 (Omaha, NE): 13.2% Built Since 2010](year-homes-were-built-68110.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68110>
+- [Year Homes Were Built in ZIP Code 68112 (Omaha, NE): 3.3% Built Since 2010](year-homes-were-built-68112.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68112>
+- [Year Homes Were Built in ZIP Code 68122 (Omaha, NE): 19.4% Built Since 2010](year-homes-were-built-68122.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68122>
+- [Year Homes Were Built in ZIP Code 68131 (Omaha, NE): 17.3% Built Since 2010](year-homes-were-built-68131.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68131>
+- [Year Homes Were Built in ZIP Code 68132 (Omaha, NE): 6.3% Built Since 2010](year-homes-were-built-68132.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68132>
+- [Year Homes Were Built in ZIP Code 68136 (Omaha, NE): 38.8% Built Since 2010](year-homes-were-built-68136.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68136>
+- [Year Homes Were Built in ZIP Code 68147 (Bellevue, NE): 7.9% Built Since 2010](year-homes-were-built-68147.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68147>
+- [Year Homes Were Built in ZIP Code 68154 (Omaha, NE): 3.0% Built Since 2010](year-homes-were-built-68154.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68154>
+- [Year Homes Were Built in ZIP Code 68164 (Omaha, NE): 4.1% Built Since 2010](year-homes-were-built-68164.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68164>
+- [Year Homes Were Built in ZIP Code 68410 (Nebraska City, NE)](year-homes-were-built-68410.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68410>
+- [Year Homes Were Built in ZIP Code 68505 (Lincoln, NE): 9.7% Built Since 2010](year-homes-were-built-68505.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68505>
+- [Year Homes Were Built in ZIP Code 68516 (Lincoln, NE): 22.7% Built Since 2010](year-homes-were-built-68516.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68516>
+- [Year Homes Were Built in ZIP Code 68522 (Lincoln, NE): 13.1% Built Since 2010](year-homes-were-built-68522.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68522>
+- [Year Homes Were Built in ZIP Code 68526 (Lincoln, NE): 52.1% Built Since 2010](year-homes-were-built-68526.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/68526>
+- [Year Homes Were Built in ZIP Code 69001 (Mc Cook, NE): 3.1% Built Since 2010](year-homes-were-built-69001.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/69001>
+- [Year Homes Were Built in ZIP Code 69101 (North Platte, NE)](year-homes-were-built-69101.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/69101>
+- [Year Homes Were Built in ZIP Code 70043 (Chalmette, LA)](year-homes-were-built-70043.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70043>
+- [Year Homes Were Built in ZIP Code 70068 (La Place, LA): 3.9% Built Since 2010](year-homes-were-built-70068.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70068>
+- [Year Homes Were Built in ZIP Code 70094 (Westwego, LA): 3.0% Built Since 2010](year-homes-were-built-70094.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70094>
+- [Year Homes Were Built in ZIP Code 70115 (New Orleans, LA)](year-homes-were-built-70115.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70115>
+- [Year Homes Were Built in ZIP Code 70117 (New Orleans, LA)](year-homes-were-built-70117.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70117>
+- [Year Homes Were Built in ZIP Code 70118 (New Orleans, LA)](year-homes-were-built-70118.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70118>
+- [Year Homes Were Built in ZIP Code 70119 (New Orleans, LA)](year-homes-were-built-70119.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70119>
+- [Year Homes Were Built in ZIP Code 70127 (New Orleans, LA)](year-homes-were-built-70127.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70127>
+- [Year Homes Were Built in ZIP Code 70128 (New Orleans, LA)](year-homes-were-built-70128.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70128>
+- [Year Homes Were Built in ZIP Code 70433 (Covington, LA)](year-homes-were-built-70433.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70433>
+- [Year Homes Were Built in ZIP Code 70458 (Slidell, LA): 11.3% Built Since 2010](year-homes-were-built-70458.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70458>
+- [Year Homes Were Built in ZIP Code 70501 (Lafayette, LA): 8.7% Built Since 2010](year-homes-were-built-70501.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70501>
+- [Year Homes Were Built in ZIP Code 70601 (Lake Charles, LA)](year-homes-were-built-70601.md) — source: <https://www.aptologia.com/us/studies/year-homes-were-built/70601>

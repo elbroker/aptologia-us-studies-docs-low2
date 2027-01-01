@@ -1,0 +1,80 @@
+---
+title: "Year Homes Were Built in ZIP Code 27330 (Sanford, NC): 14.1% Built Since 2010"
+description: "In ZIP Code 27330 (Sanford, NC), 14.1% of homes were built in 2010 or later. That is 2.6 percentage points above the U.S. share (11.4%). It also stand"
+---
+
+# Year Homes Were Built in ZIP Code 27330 (Sanford, NC): 14.1% Built Since 2010
+
+In ZIP Code 27330 (Sanford, NC), 14.1% of homes were built in 2010 or later. That is 2.6 percentage points above the U.S. share (11.4%). It also stands out
+
+## Year Homes Were Built in ZIP Code 27330 (Sanford, NC)
+
+In ZIP Code 27330 (Sanford, NC), 14.1% of homes were built in 2010 or later. That is 2.6 percentage points above the U.S. share (11.4%).
+
+It also stands out on “1939 or earlier”: 4.4%, against 11.7% nationwide.
+
+ZIP 27330 has the 239th highest share of 688 North Carolina ZIP codes.
+
+## How it compares
+
+ZIP 27330 14.1% Lee County 12.9% North Carolina 16.5% United States 11.4%
+
+## The full picture in ZIP 27330
+
+The dark line marks the U.S. share.
+
+2020 or later 3.1% 2010–2019 11.0% 2000–2009 16.9% 1990–1999 15.0% 1980–1989 13.2% 1970–1979 16.2% 1960–1969 9.5% 1950–1959 7.3% 1940–1949 3.5% 1939 or earlier 4.4% Group Homes Share North Carolina U.S.
+
+2020 or later 510 3.1% 3.0% 2.0%
+
+2010–2019 1,809 11.0% 13.5% 9.4%
+
+2000–2009 2,788 16.9% 18.6% 13.6%
+
+1990–1999 2,465 15.0% 16.9% 12.4%
+
+1980–1989 2,176 13.2% 14.0% 12.9%
+
+1970–1979 2,672 16.2% 12.0% 14.2%
+
+1960–1969 1,565 9.5% 7.8% 9.9%
+
+1950–1959 1,210 7.3% 6.1% 9.5%
+
+1940–1949 569 3.5% 3.1% 4.4%
+
+1939 or earlier 724 4.4% 4.9% 11.7%
+
+## Where ZIP 27330 falls among North Carolina ZIP codes
+
+Each bar counts North Carolina ZIP codes. The purple bar is where ZIP 27330 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 626 North Carolina ZIP codes with 1,000 or more residents, those with a higher median rent tend to have a higher share of homes built since 2010 (correlation 0.60). ZIP 27330's median rent is $1,039. Going by that alone, you would expect its share of homes built since 2010 to be about 13.0%. It is 14.1%, close to what you would expect.
+
+↑ Share of homes built since 2010 (0.8% to 45.7%) Median rent ($586 to $1,947) → Each dot is one of the North Carolina ZIP codes; 209 of 626 are drawn. The purple dot is ZIP 27330. Two things moving together does not mean one causes the other.
+
+## ZIP 27330's statistical twins
+
+We compared ZIP 27330 with 690 other North Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 28092.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 27330 39,778 14.1%
+
+ZIP 28092 40,350 13.7%
+
+ZIP 27360 49,510 8.5%
+
+ZIP 28034 18,979 14.9%
+
+ZIP 28677 38,819 12.7%
+
+ZIP 28147 25,812 9.1%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/27330](https://www.aptologia.com/us/studies/year-homes-were-built/27330)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
