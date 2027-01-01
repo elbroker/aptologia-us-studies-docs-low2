@@ -1,0 +1,90 @@
+---
+title: "When Residents Moved In in Lac qui Parle County, MN: 13.9% Moved In Since 2020"
+description: "In Lac qui Parle County, MN, 13.9% of households moved in since 2020. That is 10.9 percentage points below the U.S. share (24.8%). Lac qui Parle Count"
+---
+
+# When Residents Moved In in Lac qui Parle County, MN: 13.9% Moved In Since 2020
+
+In Lac qui Parle County, MN, 13.9% of households moved in since 2020. That is 10.9 percentage points below the U.S. share (24.8%). Lac qui Parle County has
+
+## When Residents Moved In in Lac qui Parle County, MN
+
+In Lac qui Parle County, MN, 13.9% of households moved in since 2020. That is 10.9 percentage points below the U.S. share (24.8%).
+
+Lac qui Parle County has the 4th lowest share of 87 Minnesota counties.
+
+It also stands out on “1989 or earlier”: 21.4%, against 9.5% nationwide.
+
+It is lower than in about 92% of U.S. counties.
+
+## How it compares
+
+Lac qui Parle County 13.9% Minnesota 23.8% United States 24.8%
+
+## The full picture in Lac qui Parle County
+
+The dark line marks the U.S. share.
+
+2023 or later 3.4% 2020–2022 10.6% 2010–2019 34.9% 2000–2009 17.3% 1990–1999 12.5% 1989 or earlier 21.4% Group Occupied homes Share Minnesota U.S.
+
+2023 or later 98 3.4% 4.4% 4.6%
+
+2020–2022 309 10.6% 19.4% 20.2%
+
+2010–2019 1,020 34.9% 38.9% 39.6%
+
+2000–2009 505 17.3% 16.1% 16.4%
+
+1990–1999 366 12.5% 10.7% 9.6%
+
+1989 or earlier 626 21.4% 10.5% 9.5%
+
+## Where Lac qui Parle County falls among Minnesota counties
+
+Each bar counts Minnesota counties. The purple bar is where Lac qui Parle County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 87 Minnesota counties with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households that moved in since 2020 (correlation 0.73). Lac qui Parle County's share of households that rent is 17.5%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 17.5%. It is 13.9%.
+
+↑ Share of households that moved in since 2020 (12.6% to 32.1%) Share of households that rent (13.4% to 39.4%) → Each dot is one of the Minnesota counties. The purple dot is Lac qui Parle County. Two things moving together does not mean one causes the other.
+
+## Lac qui Parle County's statistical twins
+
+We compared Lac qui Parle County with 86 other Minnesota counties across up to 35 measures of housing, income, work and daily life. The closest match is Lincoln County.
+
+County Residents Share of households that moved in since 2020
+
+Lac qui Parle County 6,682 13.9%
+
+Lincoln County 5,603 20.8%
+
+Renville County 14,558 18.0%
+
+Murray County 8,097 17.1%
+
+Yellow Medicine County 9,451 15.1%
+
+Big Stone County 5,127 16.4%
+
+## What else is unusual about Lac qui Parle County
+
+Measure Lac qui Parle County Against U.S. counties
+
+Share of homes with nine or more rooms 24.8% higher than about 97%
+
+Share of residents without health insurance 3.8% lower than about 94%
+
+## Cities and towns in Lac qui Parle County
+
+City or town Residents Share of households that moved in since 2020
+
+Madison 1,550 19.9%
+
+Dawson 1,513 13.3%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/lac-qui-parle-county-mn](https://www.aptologia.com/us/studies/when-residents-moved-in/lac-qui-parle-county-mn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

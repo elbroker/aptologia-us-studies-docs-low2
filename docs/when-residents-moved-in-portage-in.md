@@ -1,0 +1,104 @@
+---
+title: "When Residents Moved In in Portage, IN: 20.6% Moved In Since 2020"
+description: "In Portage, IN, 20.6% of households moved in since 2020. That is 4.3 percentage points below the U.S. share (24.8%). Portage has the 98th lowest share"
+---
+
+# When Residents Moved In in Portage, IN: 20.6% Moved In Since 2020
+
+In Portage, IN, 20.6% of households moved in since 2020. That is 4.3 percentage points below the U.S. share (24.8%). Portage has the 98th lowest share of 3
+
+In Portage, IN, 20.6% of households moved in since 2020. That is 4.3 percentage points below the U.S. share (24.8%). Portage has the 98th lowest share of 305…
+
+## When Residents Moved In in Portage, IN
+
+In Portage, IN, 20.6% of households moved in since 2020. That is 4.3 percentage points below the U.S. share (24.8%).
+
+Portage has the 98th lowest share of 305 Indiana cities and towns.
+
+## How it compares
+
+Portage 20.6% Porter County 20.7% Indiana 23.9% United States 24.8%
+
+## The full picture in Portage
+
+The dark line marks the U.S. share.
+
+2023 or later 2.2% 2020–2022 18.4% 2010–2019 38.7% 2000–2009 19.2% 1990–1999 10.5% 1989 or earlier 11.0% Group Occupied homes Share Indiana U.S.
+
+2023 or later 325 2.2% 4.3% 4.6%
+
+2020–2022 2,747 18.4% 19.6% 20.2%
+
+2010–2019 5,776 38.7% 39.6% 39.6%
+
+2000–2009 2,871 19.2% 16.3% 16.4%
+
+1990–1999 1,574 10.5% 9.9% 9.6%
+
+1989 or earlier 1,645 11.0% 10.3% 9.5%
+
+## Where Portage falls among Indiana cities and towns
+
+Each bar counts Indiana cities and towns. The purple bar is where Portage falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 352 Indiana cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households that moved in since 2020 (correlation 0.64). Portage's share of households that rent is 27.1%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 23.0%. It is 20.6%, close to what you would expect.
+
+↑ Share of households that moved in since 2020 (9.0% to 46.1%) Share of households that rent (0.9% to 70.6%) → Each dot is one of the Indiana cities and towns; 176 of 352 are drawn. The purple dot is Portage. Two things moving together does not mean one causes the other.
+
+## Portage's statistical twins
+
+We compared Portage with 352 other Indiana cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is South Haven.
+
+City or town Residents Share of households that moved in since 2020
+
+Portage 38,082 20.6%
+
+South Haven 7,241 20.2%
+
+Hobart 29,558 25.7%
+
+Highland 23,680 16.0%
+
+New Haven 15,698 21.4%
+
+La Porte 22,449 24.8%
+
+## What else is unusual about Portage
+
+Measure Portage Against U.S. cities and towns
+
+Share of remote workers aged 25 to 44 23.5% lower than about 97%
+
+## Highest and lowest in Porter County
+
+City or town Share of households that moved in since 2020
+
+Valparaiso 29.6%
+
+Aberdeen 27.4%
+
+Porter 26.3%
+
+Chesterton 24.4%
+
+Burns Harbor 22.5%
+
+Hebron 16.4%
+
+Salt Creek Commons 15.6%
+
+Kouts 12.4%
+
+Ogden Dunes 10.2%
+
+Shorewood Forest 9.1%
+
+12 cities and towns in Porter County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/portage-in](https://www.aptologia.com/us/studies/when-residents-moved-in/portage-in)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
