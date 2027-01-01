@@ -1,0 +1,54 @@
+---
+title: "Languages Spoken at Home in ZIP Code 87375 (Yatahey, NM)"
+description: "In ZIP Code 87375 (Yatahey, NM), 52.8% of residents speak only English at home. That is 24.9 percentage points below the U.S. share (77.7%). It also s"
+---
+
+# Languages Spoken at Home in ZIP Code 87375 (Yatahey, NM)
+
+In ZIP Code 87375 (Yatahey, NM), 52.8% of residents speak only English at home. That is 24.9 percentage points below the U.S. share (77.7%). It also stands
+
+In ZIP Code 87375 (Yatahey, NM), 52.8% of residents speak only English at home. That is 24.9 percentage points below the U.S. share (77.7%).
+
+It also stands out on “Other languages”: 46.7%, against 0.8% nationwide.
+
+## How it compares
+
+ZIP 87375 52.8% McKinley County 51.1% New Mexico 68.7% United States 77.7%
+
+## The full picture in ZIP 87375
+
+The dark line marks the U.S. share.
+
+English only 52.8% Spanish 0.5% French, Haitian or Cajun 0.0% German or West Germanic 0.0% Russian, Polish or Slavic 0.0% Other Indo-European 0.0% Korean 0.0% Chinese 0.0% Vietnamese 0.0% Tagalog 0.0% Other Asian and Pacific 0.0% Arabic 0.0% Other languages 46.7% Group Residents Share New Mexico U.S.
+
+English only 2,252 52.8% 68.7% 77.7%
+
+Spanish 22 0.5% 24.5% 13.6%
+
+French, Haitian or Cajun 0 0.0% 0.2% 0.7%
+
+German or West Germanic 0 0.0% 0.3% 0.5%
+
+Russian, Polish or Slavic 0 0.0% 0.1% 0.7%
+
+Other Indo-European 0 0.0% 0.5% 2.0%
+
+Korean 0 0.0% 0.1% 0.3%
+
+Chinese 0 0.0% 0.2% 1.1%
+
+Vietnamese 0 0.0% 0.2% 0.5%
+
+Tagalog 0 0.0% 0.3% 0.6%
+
+Other Asian and Pacific 0 0.0% 0.2% 1.1%
+
+Arabic 0 0.0% 0.1% 0.5%
+
+Other languages 1,992 46.7% 4.5% 0.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/languages-spoken-at-home/87375](https://www.aptologia.com/us/studies/languages-spoken-at-home/87375)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

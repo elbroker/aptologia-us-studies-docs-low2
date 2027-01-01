@@ -1,0 +1,54 @@
+---
+title: "Languages Spoken at Home in ZIP Code 89031 (North Las Vegas, NV)"
+description: "In ZIP Code 89031 (North Las Vegas, NV), 69.1% of residents speak only English at home. That is 8.7 percentage points below the U.S. share (77.7%). It"
+---
+
+# Languages Spoken at Home in ZIP Code 89031 (North Las Vegas, NV)
+
+In ZIP Code 89031 (North Las Vegas, NV), 69.1% of residents speak only English at home. That is 8.7 percentage points below the U.S. share (77.7%). It also
+
+In ZIP Code 89031 (North Las Vegas, NV), 69.1% of residents speak only English at home. That is 8.7 percentage points below the U.S. share (77.7%).
+
+It also stands out on “Spanish”: 23.9%, against 13.6% nationwide.
+
+## How it compares
+
+ZIP 89031 69.1% Clark County 66.4% Nevada 70.5% United States 77.7%
+
+## The full picture in ZIP 89031
+
+The dark line marks the U.S. share.
+
+English only 69.1% Spanish 23.9% French, Haitian or Cajun 0.1% German or West Germanic 0.3% Russian, Polish or Slavic 0.1% Other Indo-European 0.3% Korean 0.1% Chinese 0.3% Vietnamese 0.2% Tagalog 4.0% Other Asian and Pacific 0.9% Arabic 0.1% Other languages 0.5% Group Residents Share Nevada U.S.
+
+English only 50,333 69.1% 70.5% 77.7%
+
+Spanish 17,439 23.9% 19.9% 13.6%
+
+French, Haitian or Cajun 85 0.1% 0.3% 0.7%
+
+German or West Germanic 193 0.3% 0.3% 0.5%
+
+Russian, Polish or Slavic 100 0.1% 0.5% 0.7%
+
+Other Indo-European 200 0.3% 1.3% 2.0%
+
+Korean 106 0.1% 0.4% 0.3%
+
+Chinese 226 0.3% 1.2% 1.1%
+
+Vietnamese 174 0.2% 0.4% 0.5%
+
+Tagalog 2,950 4.0% 3.0% 0.6%
+
+Other Asian and Pacific 633 0.9% 1.1% 1.1%
+
+Arabic 38 0.1% 0.2% 0.5%
+
+Other languages 383 0.5% 0.8% 0.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/languages-spoken-at-home/89031](https://www.aptologia.com/us/studies/languages-spoken-at-home/89031)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
