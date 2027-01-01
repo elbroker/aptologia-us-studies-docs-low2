@@ -1,0 +1,116 @@
+---
+title: "Rooms per Home in Westmoreland County, PA: 17.0% Have 9 or More Rooms"
+description: "In Westmoreland County, PA, 17.0% of homes have nine or more rooms. That is 4.6 percentage points above the U.S. share (12.5%). It also stands out on "
+---
+
+# Rooms per Home in Westmoreland County, PA: 17.0% Have 9 or More Rooms
+
+In Westmoreland County, PA, 17.0% of homes have nine or more rooms. That is 4.6 percentage points above the U.S. share (12.5%). It also stands out on “3…
+
+## Rooms per Home in Westmoreland County, PA
+
+In Westmoreland County, PA, 17.0% of homes have nine or more rooms. That is 4.6 percentage points above the U.S. share (12.5%).
+
+It also stands out on “3 rooms”: 4.3%, against 9.2% nationwide.
+
+Westmoreland County has the 15th highest share of 67 Pennsylvania counties.
+
+## How it compares
+
+Westmoreland County 17.0% Pennsylvania 15.5% United States 12.5%
+
+## The full picture in Westmoreland County
+
+The dark line marks the U.S. share.
+
+1–2 rooms 2.1% 3 rooms 4.3% 4 rooms 11.0% 5 rooms 16.9% 6 rooms 20.9% 7 rooms 15.3% 8 rooms 12.4% 9 or more 17.0% Group Homes Share Pennsylvania U.S.
+
+1–2 rooms 3,579 2.1% 4.5% 5.8%
+
+3 rooms 7,323 4.3% 7.2% 9.2%
+
+4 rooms 18,606 11.0% 12.1% 15.8%
+
+5 rooms 28,459 16.9% 15.3% 18.4%
+
+6 rooms 35,226 20.9% 20.3% 17.4%
+
+7 rooms 25,895 15.3% 14.2% 11.9%
+
+8 rooms 21,009 12.4% 11.0% 9.0%
+
+9 or more 28,715 17.0% 15.5% 12.5%
+
+## Where Westmoreland County falls among Pennsylvania counties
+
+Each bar counts Pennsylvania counties. The purple bar is where Westmoreland County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 67 Pennsylvania counties with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with nine or more rooms (correlation 0.82). Westmoreland County's median household income is $74,109. Going by that alone, you would expect its share of homes with nine or more rooms to be about 15.3%. It is 17.0%.
+
+↑ Share of homes with nine or more rooms (5.2% to 29.5%) Median household income ($50,573 to $127,208) → Each dot is one of the Pennsylvania counties. The purple dot is Westmoreland County. Two things moving together does not mean one causes the other.
+
+## Westmoreland County's statistical twins
+
+We compared Westmoreland County with 66 other Pennsylvania counties across up to 35 measures of housing, income, work and daily life. The closest match is Beaver County.
+
+County Residents Share of homes with nine or more rooms
+
+Westmoreland County 352,500 17.0%
+
+Beaver County 166,324 12.0%
+
+Washington County 210,042 16.2%
+
+Cambria County 131,538 15.4%
+
+Lawrence County 85,024 12.5%
+
+Armstrong County 64,622 13.0%
+
+## What else is unusual about Westmoreland County
+
+Measure Westmoreland County Against U.S. counties
+
+Share of residents without health insurance 3.0% lower than about 98%
+
+## Cities and towns in Westmoreland County
+
+City or town Residents Share of homes with nine or more rooms
+
+Murrysville 20,817 33.9%
+
+Greensburg 14,741 14.0%
+
+New Kensington 12,011 6.9%
+
+Lower Burrell 11,633 16.3%
+
+Jeannette 8,657 8.2%
+
+Latrobe 7,977 11.8%
+
+Monessen 6,780 9.1%
+
+Vandergrift 5,011 14.5%
+
+Arnold 4,704 9.6%
+
+Level Green 4,409 24.6%
+
+Scottdale 4,363 12.0%
+
+Mount Pleasant 4,199 8.5%
+
+Irwin 3,831 8.3%
+
+Manor 3,538 20.9%
+
+Loyalhanna 3,349 5.5%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rooms-per-home/westmoreland-county-pa](https://www.aptologia.com/us/studies/rooms-per-home/westmoreland-county-pa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
