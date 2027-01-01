@@ -1,0 +1,116 @@
+---
+title: "When Residents Moved In in ZIP Code 97209 (Portland, OR)"
+description: "In ZIP Code 97209 (Portland, OR), 54.2% of households moved in since 2020. That is 2.2 times the U.S. share (24.8%). ZIP 97209 has the highest share o"
+---
+
+# When Residents Moved In in ZIP Code 97209 (Portland, OR)
+
+In ZIP Code 97209 (Portland, OR), 54.2% of households moved in since 2020. That is 2.2 times the U.S. share (24.8%). ZIP 97209 has the highest share of 267
+
+In ZIP Code 97209 (Portland, OR), 54.2% of households moved in since 2020. That is 2.2 times the U.S. share (24.8%).
+
+ZIP 97209 has the highest share of 267 Oregon ZIP codes.
+
+It also stands out on “2020–2022”: 43.5%, against 20.2% nationwide.
+
+It is higher than in about 99% of U.S. ZIP codes.
+
+It is the highest of the 31 ZIP codes measured in Multnomah County.
+
+## How it compares
+
+ZIP 97209 54.2% Multnomah County 31.6% Oregon 26.8% United States 24.8%
+
+## The full picture in ZIP 97209
+
+The dark line marks the U.S. share.
+
+2023 or later 10.7% 2020–2022 43.5% 2010–2019 36.6% 2000–2009 7.9% 1990–1999 0.3% 1989 or earlier 1.0% Group Occupied homes Share Oregon U.S.
+
+2023 or later 1,584 10.7% 4.9% 4.6%
+
+2020–2022 6,418 43.5% 21.9% 20.2%
+
+2010–2019 5,407 36.6% 42.7% 39.6%
+
+2000–2009 1,163 7.9% 15.6% 16.4%
+
+1990–1999 44 0.3% 8.4% 9.6%
+
+1989 or earlier 149 1.0% 6.6% 9.5%
+
+## Where ZIP 97209 falls among Oregon ZIP codes
+
+Each bar counts Oregon ZIP codes. The purple bar is where ZIP 97209 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 275 Oregon ZIP codes with 1,000 or more residents, those with a higher share of homes in buildings with 10 or more units tend to have a higher share of households that moved in since 2020 (correlation 0.73). ZIP 97209's share of homes in buildings with 10 or more units is 89.1%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 61.5%. It is 54.2%.
+
+↑ Share of households that moved in since 2020 (5.9% to 54.2%) Share of homes in buildings with 10 or more units (0.0% to 89.1%) → Each dot is one of the Oregon ZIP codes; 138 of 275 are drawn. The purple dot is ZIP 97209. Two things moving together does not mean one causes the other.
+
+## ZIP 97209's statistical twins
+
+We compared ZIP 97209 with 276 other Oregon ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 97232.
+
+ZIP code Residents Share of households that moved in since 2020
+
+ZIP 97209 22,296 54.2%
+
+ZIP 97232 15,615 45.9%
+
+ZIP 97227 5,665 50.9%
+
+ZIP 97201 16,887 50.2%
+
+ZIP 97205 9,121 40.8%
+
+ZIP 97214 27,714 43.6%
+
+## What else is unusual about ZIP 97209
+
+Measure ZIP 97209 Against U.S. ZIP codes
+
+Share of one-person households 62.6% higher than about 99%
+
+Share of homes in buildings with 10 or more units 89.1% higher than about 99%
+
+Share of homes with four or more bedrooms 2.3% lower than about 99%
+
+Share of workers who work from home 34.1% higher than about 99%
+
+Share of remote workers aged 25 to 44 74.7% higher than about 99%
+
+Share of households without a car 31.6% higher than about 99%
+
+## Highest and lowest in Multnomah County
+
+ZIP code Share of households that moved in since 2020
+
+ZIP 97209 54.2%
+
+ZIP 97227 50.9%
+
+ZIP 97201 50.2%
+
+ZIP 97210 49.0%
+
+ZIP 97232 45.9%
+
+ZIP 97080 22.0%
+
+ZIP 97221 21.5%
+
+ZIP 97231 21.3%
+
+ZIP 97219 21.0%
+
+ZIP 97019 14.2%
+
+31 ZIP codes in Multnomah County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/97209](https://www.aptologia.com/us/studies/when-residents-moved-in/97209)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

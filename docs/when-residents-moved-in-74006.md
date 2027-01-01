@@ -1,0 +1,86 @@
+---
+title: "When Residents Moved In in ZIP Code 74006 (Bartlesville, OK)"
+description: "In ZIP Code 74006 (Bartlesville, OK), 25.4% of households moved in since 2020. That is about the same as the U.S. share (24.8%). It is the highest of "
+---
+
+# When Residents Moved In in ZIP Code 74006 (Bartlesville, OK)
+
+In ZIP Code 74006 (Bartlesville, OK), 25.4% of households moved in since 2020. That is about the same as the U.S. share (24.8%). It is the highest of the 5
+
+In ZIP Code 74006 (Bartlesville, OK), 25.4% of households moved in since 2020. That is about the same as the U.S. share (24.8%).
+
+It is the highest of the 5 ZIP codes measured in Washington County.
+
+ZIP 74006 has the 131st highest share of 363 Oklahoma ZIP codes.
+
+## How it compares
+
+ZIP 74006 25.4% Washington County 25.5% Oklahoma 27.2% United States 24.8%
+
+## The full picture in ZIP 74006
+
+The dark line marks the U.S. share.
+
+2023 or later 3.7% 2020–2022 21.7% 2010–2019 41.6% 2000–2009 19.2% 1990–1999 5.6% 1989 or earlier 8.2% Group Occupied homes Share Oklahoma U.S.
+
+2023 or later 405 3.7% 5.1% 4.6%
+
+2020–2022 2,372 21.7% 22.1% 20.2%
+
+2010–2019 4,540 41.6% 40.4% 39.6%
+
+2000–2009 2,092 19.2% 15.8% 16.4%
+
+1990–1999 613 5.6% 8.2% 9.6%
+
+1989 or earlier 900 8.2% 8.3% 9.5%
+
+## Where ZIP 74006 falls among Oklahoma ZIP codes
+
+Each bar counts Oklahoma ZIP codes. The purple bar is where ZIP 74006 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 396 Oklahoma ZIP codes with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households that moved in since 2020 (correlation 0.81). ZIP 74006's share of households that rent is 24.2%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 21.1%. It is 25.4%.
+
+↑ Share of households that moved in since 2020 (7.9% to 71.2%) Share of households that rent (4.4% to 92.6%) → Each dot is one of the Oklahoma ZIP codes; 198 of 396 are drawn. The purple dot is ZIP 74006. Two things moving together does not mean one causes the other.
+
+## ZIP 74006's statistical twins
+
+We compared ZIP 74006 with 399 other Oklahoma ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 74604.
+
+ZIP code Residents Share of households that moved in since 2020
+
+ZIP 74006 27,911 25.4%
+
+ZIP 74604 12,189 19.0%
+
+ZIP 73703 30,556 29.3%
+
+ZIP 73162 28,728 27.3%
+
+ZIP 74070 15,447 25.8%
+
+ZIP 74012 65,060 26.4%
+
+## Highest and lowest in Washington County
+
+ZIP code Share of households that moved in since 2020
+
+ZIP 74006 25.4%
+
+ZIP 74051 22.0%
+
+ZIP 74029 20.2%
+
+ZIP 74061 19.3%
+
+ZIP 74022 15.5%
+
+5 ZIP codes in Washington County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/74006](https://www.aptologia.com/us/studies/when-residents-moved-in/74006)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

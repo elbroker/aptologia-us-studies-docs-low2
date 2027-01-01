@@ -1,0 +1,100 @@
+---
+title: "When Residents Moved In in Caribou, ME: 14.5% Moved In Since 2020"
+description: "In Caribou, ME, 14.5% of households moved in since 2020. That is 10.3 percentage points below the U.S. share (24.8%). It is the lowest of the 7 cities"
+---
+
+# When Residents Moved In in Caribou, ME: 14.5% Moved In Since 2020
+
+In Caribou, ME, 14.5% of households moved in since 2020. That is 10.3 percentage points below the U.S. share (24.8%). It is the lowest of the 7 cities and…
+
+## When Residents Moved In in Caribou, ME
+
+In Caribou, ME, 14.5% of households moved in since 2020. That is 10.3 percentage points below the U.S. share (24.8%).
+
+It is the lowest of the 7 cities and towns measured in Aroostook County.
+
+It also stands out on “1990–1999”: 15.8%, against 9.6% nationwide.
+
+Caribou has the 12th lowest share of 99 Maine cities and towns.
+
+## How it compares
+
+Caribou 14.5% Aroostook County 19.4% Maine 20.5% United States 24.8%
+
+## The full picture in Caribou
+
+The dark line marks the U.S. share.
+
+2023 or later 1.6% 2020–2022 12.9% 2010–2019 37.5% 2000–2009 17.9% 1990–1999 15.8% 1989 or earlier 14.2% Group Occupied homes Share Maine U.S.
+
+2023 or later 58 1.6% 3.5% 4.6%
+
+2020–2022 456 12.9% 16.9% 20.2%
+
+2010–2019 1,330 37.5% 38.5% 39.6%
+
+2000–2009 634 17.9% 17.9% 16.4%
+
+1990–1999 561 15.8% 10.5% 9.6%
+
+1989 or earlier 503 14.2% 12.7% 9.5%
+
+## Where Caribou falls among Maine cities and towns
+
+Each bar counts Maine cities and towns. The purple bar is where Caribou falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 104 Maine cities and towns with 1,000 or more residents, those with a higher share of households that rent tend to have a higher share of households that moved in since 2020 (correlation 0.58). Caribou's share of households that rent is 27.7%. Going by that alone, you would expect its share of households that moved in since 2020 to be about 21.8%. It is 14.5%.
+
+↑ Share of households that moved in since 2020 (6.2% to 42.6%) Share of households that rent (2.3% to 65.0%) → Each dot is one of the Maine cities and towns. The purple dot is Caribou. Two things moving together does not mean one causes the other.
+
+## Caribou's statistical twins
+
+We compared Caribou with 103 other Maine cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Presque Isle.
+
+City or town Residents Share of households that moved in since 2020
+
+Caribou 7,382 14.5%
+
+Presque Isle 8,736 24.7%
+
+Fort Kent 2,398 25.1%
+
+Auburn 24,602 23.8%
+
+East Millinocket 1,495 20.2%
+
+Rockland 7,035 26.9%
+
+## What else is unusual about Caribou
+
+Measure Caribou Against U.S. cities and towns
+
+Share of remote workers aged 25 to 44 27.4% lower than about 94%
+
+## Highest and lowest in Aroostook County
+
+City or town Share of households that moved in since 2020
+
+Madawaska 30.2%
+
+Fort Fairfield 25.5%
+
+Fort Kent 25.1%
+
+Presque Isle 24.7%
+
+Houlton 22.5%
+
+Van Buren 20.6%
+
+Caribou 14.5%
+
+7 cities and towns in Aroostook County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-residents-moved-in/caribou-me](https://www.aptologia.com/us/studies/when-residents-moved-in/caribou-me)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
