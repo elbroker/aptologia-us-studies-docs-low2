@@ -1,0 +1,90 @@
+---
+title: "Renters and Homeowners in Oak Grove, SC: 19.0% Rent"
+description: "In Oak Grove, SC, 19.0% of households rent their home. That is 15.8 percentage points below the U.S. share (34.8%). It also stands out on “Own”: 81.0%"
+---
+
+# Renters and Homeowners in Oak Grove, SC: 19.0% Rent
+
+In Oak Grove, SC, 19.0% of households rent their home. That is 15.8 percentage points below the U.S. share (34.8%). It also stands out on “Own”: 81.0%…
+
+## Renters and Homeowners in Oak Grove, SC
+
+In Oak Grove, SC, 19.0% of households rent their home. That is 15.8 percentage points below the U.S. share (34.8%).
+
+It also stands out on “Own”: 81.0%, against 65.2% nationwide.
+
+Oak Grove has the 53rd lowest share of 243 South Carolina cities and towns.
+
+## How it compares
+
+Oak Grove 19.0% Lexington County 22.6% South Carolina 28.1% United States 34.8%
+
+## The full picture in Oak Grove
+
+The dark line marks the U.S. share.
+
+Own 81.0% Rent 19.0% Group Occupied homes Share South Carolina U.S.
+
+Own 4,070 81.0% 71.9% 65.2%
+
+Rent 955 19.0% 28.1% 34.8%
+
+## Where Oak Grove falls among South Carolina cities and towns
+
+Each bar counts South Carolina cities and towns. The purple bar is where Oak Grove falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 266 South Carolina cities and towns with 1,000 or more residents, those with a higher median household income tend to have a lower share of households that rent (correlation -0.56). Oak Grove's median household income is $74,554. Going by that alone, you would expect its share of households that rent to be about 29.2%. It is 19.0%.
+
+↑ Share of households that rent (1.7% to 75.0%) Median household income ($21,742 to $156,979) → Each dot is one of the South Carolina cities and towns; 133 of 266 are drawn. The purple dot is Oak Grove. Two things moving together does not mean one causes the other.
+
+## Oak Grove's statistical twins
+
+We compared Oak Grove with 267 other South Carolina cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Red Bank.
+
+City or town Residents Share of households that rent
+
+Oak Grove 12,256 19.0%
+
+Red Bank 11,314 22.9%
+
+Lugoff 9,786 12.7%
+
+Roebuck 2,902 21.4%
+
+Chapin 1,394 13.6%
+
+York 8,969 33.0%
+
+## Highest and lowest in Lexington County
+
+City or town Share of households that rent
+
+Springdale 51.4%
+
+West Columbia 44.7%
+
+Cayce 39.5%
+
+Seven Oaks 37.7%
+
+Edmund 35.8%
+
+South Congaree 28.7%
+
+Red Bank 22.9%
+
+White Knoll 20.6%
+
+Oak Grove 19.0%
+
+Chapin 13.6%
+
+13 cities and towns in Lexington County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/oak-grove-sc](https://www.aptologia.com/us/studies/renters-and-homeowners/oak-grove-sc)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
