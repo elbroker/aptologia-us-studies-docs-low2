@@ -1,0 +1,96 @@
+---
+title: "Renters and Homeowners in ZIP Code 04345 (Gardiner, ME): 22.4% Rent"
+description: "In ZIP Code 04345 (Gardiner, ME), 22.4% of households rent their home. That is 12.4 percentage points below the U.S. share (34.8%). It also stands out"
+---
+
+# Renters and Homeowners in ZIP Code 04345 (Gardiner, ME): 22.4% Rent
+
+In ZIP Code 04345 (Gardiner, ME), 22.4% of households rent their home. That is 12.4 percentage points below the U.S. share (34.8%). It also stands out on…
+
+## Renters and Homeowners in ZIP Code 04345 (Gardiner, ME)
+
+In ZIP Code 04345 (Gardiner, ME), 22.4% of households rent their home. That is 12.4 percentage points below the U.S. share (34.8%).
+
+It also stands out on “Own”: 77.6%, against 65.2% nationwide.
+
+ZIP 04345 has the 74th highest share of 256 Maine ZIP codes.
+
+## How it compares
+
+ZIP 04345 22.4% Kennebec County 26.3% Maine 25.7% United States 34.8%
+
+## The full picture in ZIP 04345
+
+The dark line marks the U.S. share.
+
+Own 77.6% Rent 22.4% Group Occupied homes Share Maine U.S.
+
+Own 3,942 77.6% 74.3% 65.2%
+
+Rent 1,141 22.4% 25.7% 34.8%
+
+## Where ZIP 04345 falls among Maine ZIP codes
+
+Each bar counts Maine ZIP codes. The purple bar is where ZIP 04345 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 269 Maine ZIP codes with 1,000 or more residents, those with a higher share of households without a car tend to have a higher share of households that rent (correlation 0.64). ZIP 04345's share of households without a car is 7.1%. Going by that alone, you would expect its share of households that rent to be about 22.2%. It is 22.4%, close to what you would expect.
+
+↑ Share of households that rent (3.2% to 49.3%) Share of households without a car (0.0% to 17.2%) → Each dot is one of the Maine ZIP codes; 135 of 269 are drawn. The purple dot is ZIP 04345. Two things moving together does not mean one causes the other.
+
+## ZIP 04345's statistical twins
+
+We compared ZIP 04345 with 269 other Maine ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 04937.
+
+ZIP code Residents Share of households that rent
+
+ZIP 04345 12,579 22.4%
+
+ZIP 04937 6,358 21.9%
+
+ZIP 04605 14,529 26.9%
+
+ZIP 04981 2,575 15.6%
+
+ZIP 04989 4,592 17.5%
+
+ZIP 04411 1,645 15.4%
+
+## What else is unusual about ZIP 04345
+
+Measure ZIP 04345 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 25.0% lower than about 96%
+
+## Highest and lowest in Kennebec County
+
+ZIP code Share of households that rent
+
+ZIP 04347 41.7%
+
+ZIP 04901 39.3%
+
+ZIP 04330 37.8%
+
+ZIP 04344 34.4%
+
+ZIP 04346 22.5%
+
+ZIP 04358 8.2%
+
+ZIP 04364 7.5%
+
+ZIP 04917 6.2%
+
+ZIP 04927 4.9%
+
+ZIP 04350 3.3%
+
+21 ZIP codes in Kennebec County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/04345](https://www.aptologia.com/us/studies/renters-and-homeowners/04345)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
