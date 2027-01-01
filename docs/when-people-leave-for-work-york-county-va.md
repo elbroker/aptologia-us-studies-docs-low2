@@ -1,0 +1,96 @@
+---
+title: "When People Leave for Work in York County, VA: 13.8% Leave Before 6 a.m."
+description: "In York County, VA, 13.8% of commuters leave home before 6 a.m.. That is about the same as the U.S. share (14.4%). York County has the 45th lowest sha"
+---
+
+# When People Leave for Work in York County, VA: 13.8% Leave Before 6 a.m.
+
+In York County, VA, 13.8% of commuters leave home before 6 a.m.. That is about the same as the U.S. share (14.4%). York County has the 45th lowest share of
+
+## When People Leave for Work in York County, VA
+
+In York County, VA, 13.8% of commuters leave home before 6 a.m.. That is about the same as the U.S. share (14.4%).
+
+York County has the 45th lowest share of 133 Virginia counties.
+
+## How it compares
+
+York County 13.8% Virginia 14.0% United States 14.4%
+
+## The full picture in York County
+
+The dark line marks the U.S. share.
+
+Midnight–4:59 a.m. 5.5% 5:00–5:59 8.3% 6:00–6:59 21.3% 7:00–7:59 28.8% 8:00–8:59 17.1% 9:00–9:59 5.3% 10 a.m.–3:59 p.m. 9.0% 4 p.m.–midnight 4.7% Group Workers Share Virginia U.S.
+
+Midnight–4:59 a.m. 1,693 5.5% 5.0% 5.5%
+
+5:00–5:59 2,533 8.3% 9.0% 8.9%
+
+6:00–6:59 6,540 21.3% 17.9% 18.1%
+
+7:00–7:59 8,831 28.8% 26.3% 26.3%
+
+8:00–8:59 5,254 17.1% 18.6% 16.9%
+
+9:00–9:59 1,612 5.3% 7.2% 6.8%
+
+10 a.m.–3:59 p.m. 2,767 9.0% 10.4% 11.4%
+
+4 p.m.–midnight 1,435 4.7% 5.7% 6.2%
+
+## Where York County falls among Virginia counties
+
+Each bar counts Virginia counties. The purple bar is where York County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 133 Virginia counties with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of commuters who leave before 6 a.m. (correlation -0.52). York County's share of adults with a bachelor's degree is 50.0%. Going by that alone, you would expect its share of commuters who leave before 6 a.m. to be about 11.8%. It is 13.8%, close to what you would expect.
+
+↑ Share of commuters who leave before 6 a.m. (4.7% to 28.6%) Share of adults with a bachelor's degree (10.1% to 77.1%) → Each dot is one of the Virginia counties. The purple dot is York County. Two things moving together does not mean one causes the other.
+
+## York County's statistical twins
+
+We compared York County with 132 other Virginia counties across up to 35 measures of housing, income, work and daily life. The closest match is James City County.
+
+County Residents Share of commuters who leave before 6 a.m.
+
+York County 71,005 13.8%
+
+James City County 81,013 11.0%
+
+Chesapeake city 252,583 16.5%
+
+Virginia Beach city 456,349 14.3%
+
+Poquoson city 12,639 15.5%
+
+Chesterfield County 377,869 10.3%
+
+## What else is unusual about York County
+
+Measure York County Against U.S. counties
+
+Share of households with only a smartphone 3.6% lower than about 99%
+
+Share of adults who are veterans 17.5% higher than about 99%
+
+Share of residents who came from another state 6.5% higher than about 99%
+
+Share of workers in management, science and arts 56.4% higher than about 99%
+
+Share of homes with four or more bedrooms 39.6% higher than about 98%
+
+Share of adults with a bachelor's degree 50.0% higher than about 97%
+
+## Cities and towns in York County
+
+City or town Residents Share of commuters who leave before 6 a.m.
+
+Bethel Manor 4,393 9.9%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-people-leave-for-work/york-county-va](https://www.aptologia.com/us/studies/when-people-leave-for-work/york-county-va)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
