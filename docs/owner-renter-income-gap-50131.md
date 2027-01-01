@@ -1,0 +1,90 @@
+---
+title: "The Owner–Renter Income Gap in ZIP Code 50131 (Johnston, IA): 2.59 times"
+description: "In ZIP Code 50131 (Johnston, IA), the typical homeowner earns 2.59 times what the typical renter earns. That is 37% above the U.S. figure (1.89 times)"
+---
+
+# The Owner–Renter Income Gap in ZIP Code 50131 (Johnston, IA): 2.59 times
+
+In ZIP Code 50131 (Johnston, IA), the typical homeowner earns 2.59 times what the typical renter earns. That is 37% above the U.S. figure (1.89 times)…
+
+## The Owner–Renter Income Gap in ZIP Code 50131 (Johnston, IA)
+
+In ZIP Code 50131 (Johnston, IA), the typical homeowner earns 2.59 times what the typical renter earns. That is 37% above the U.S. figure (1.89 times).
+
+Homeowners there have a median household income of $153,366; renters, $59,286.
+
+ZIP 50131 has the 72nd highest income gap between owners and renters of 377 Iowa ZIP codes.
+
+## How it compares
+
+ZIP 50131 2.59 times Polk County 2.15 times Iowa 2.12 times United States 1.89 times
+
+## Owners and renters
+
+Group ZIP 50131 Iowa U.S.
+
+Homeowners $153,366 $91,638 $100,009
+
+Renters $59,286 $43,297 $52,966
+
+## Where ZIP 50131 falls among Iowa ZIP codes
+
+Each bar counts Iowa ZIP codes. The purple bar is where ZIP 50131 falls. The ends group the lowest and highest 1%.
+
+## ZIP 50131's statistical twins
+
+We compared ZIP 50131 with 464 other Iowa ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 52722.
+
+ZIP code Residents Income gap between owners and renters
+
+ZIP 50131 24,583 2.59 times
+
+ZIP 52722 41,264 2.28 times
+
+ZIP 50021 30,283 1.84 times
+
+ZIP 52317 23,097 1.82 times
+
+ZIP 50124 4,859 2.17 times
+
+ZIP 50325 19,012 2.92 times
+
+## What else is unusual about ZIP 50131
+
+Measure ZIP 50131 Against U.S. ZIP codes
+
+Share of homes built since 2010 30.0% higher than about 97%
+
+Share of commuters traveling an hour or more 1.4% lower than about 96%
+
+## Highest and lowest in Polk County
+
+ZIP code Income gap between owners and renters
+
+ZIP 50244 3.29 times
+
+ZIP 50109 3.24 times
+
+ZIP 50325 2.92 times
+
+ZIP 50321 2.89 times
+
+ZIP 50314 2.75 times
+
+ZIP 50035 1.79 times
+
+ZIP 50317 1.63 times
+
+ZIP 50111 1.62 times
+
+ZIP 50316 1.53 times
+
+ZIP 50237 0.62 times
+
+28 ZIP codes in Polk County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/owner-renter-income-gap/50131](https://www.aptologia.com/us/studies/owner-renter-income-gap/50131)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
