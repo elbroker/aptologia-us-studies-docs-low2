@@ -1,0 +1,98 @@
+---
+title: "Rent Price Distribution in Franklin County, MO: 1.5% Pay $2,000 or More"
+description: "In Franklin County, MO, 1.5% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”: "
+---
+
+# Rent Price Distribution in Franklin County, MO: 1.5% Pay $2,000 or More
+
+In Franklin County, MO, 1.5% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$500–$999”: 58.4%
+
+## Rent Price Distribution in Franklin County, MO
+
+In Franklin County, MO, 1.5% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+It also stands out on “$500–$999”: 58.4%, against 20.2% nationwide.
+
+Franklin County has the 38th highest share of 96 Missouri counties.
+
+## How it compares
+
+Franklin County 1.5% Missouri 5.9% United States 24.3%
+
+## The full picture in Franklin County
+
+The dark line marks the U.S. share.
+
+Under $500 6.0% $500–$999 58.4% $1,000–$1,499 29.5% $1,500–$1,999 4.5% $2,000–$2,499 0.4% $2,500–$2,999 0.0% $3,000 or more 1.2% Group Renter homes Share Missouri U.S.
+
+Under $500 577 6.0% 8.3% 6.3%
+
+$500–$999 5,579 58.4% 38.8% 20.2%
+
+$1,000–$1,499 2,814 29.5% 34.6% 28.1%
+
+$1,500–$1,999 434 4.5% 12.3% 21.1%
+
+$2,000–$2,499 36 0.4% 3.7% 12.0%
+
+$2,500–$2,999 0 0.0% 1.0% 5.5%
+
+$3,000 or more 112 1.2% 1.2% 6.8%
+
+## Where Franklin County falls among Missouri counties
+
+Each bar counts Missouri counties. The purple bar is where Franklin County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 115 Missouri counties with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of renters paying $2,000 or more (correlation 0.75). Franklin County's share of households earning $200,000 or more is 7.3%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 3.8%. It is 1.5%.
+
+↑ Share of renters paying $2,000 or more (0.0% to 13.9%) Share of households earning $200,000 or more (1.2% to 15.7%) → Each dot is one of the Missouri counties. The purple dot is Franklin County. Two things moving together does not mean one causes the other.
+
+## Franklin County's statistical twins
+
+We compared Franklin County with 114 other Missouri counties across up to 35 measures of housing, income, work and daily life. The closest match is Jefferson County.
+
+County Residents Share of renters paying $2,000 or more
+
+Franklin County 105,950 1.5%
+
+Jefferson County 229,458 2.9%
+
+Callaway County 44,741 2.4%
+
+Lincoln County 63,057 0.9%
+
+Newton County 60,118 0.1%
+
+Cooper County 16,824 0.9%
+
+## Cities and towns in Franklin County
+
+City or town Residents Share of renters paying $2,000 or more
+
+Washington 15,130 0.0%
+
+Union 12,781 0.0%
+
+Pacific 7,475 1.9%
+
+Sullivan 6,310 0.8%
+
+St. Clair 4,789 5.0%
+
+New Haven 3,302 2.6%
+
+Gray Summit 2,991 3.6%
+
+Villa Ridge 2,835 4.1%
+
+Gerald 1,368 1.9%
+
+Parkway 624 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/franklin-county-mo](https://www.aptologia.com/us/studies/rent-price-distribution/franklin-county-mo)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

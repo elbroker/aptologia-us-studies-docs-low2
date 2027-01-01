@@ -1,0 +1,88 @@
+---
+title: "Rent Price Distribution in Saratoga Springs, NY: 28.4% Pay $2,000 or More"
+description: "In Saratoga Springs, NY, 28.4% of renters pay $2,000 or more a month. That is 4.1 percentage points above the U.S. share (24.3%). It also stands out o"
+---
+
+# Rent Price Distribution in Saratoga Springs, NY: 28.4% Pay $2,000 or More
+
+In Saratoga Springs, NY, 28.4% of renters pay $2,000 or more a month. That is 4.1 percentage points above the U.S. share (24.3%). It also stands out on…
+
+## Rent Price Distribution in Saratoga Springs, NY
+
+In Saratoga Springs, NY, 28.4% of renters pay $2,000 or more a month. That is 4.1 percentage points above the U.S. share (24.3%).
+
+It also stands out on “$2,000–$2,499”: 18.2%, against 12.0% nationwide.
+
+Saratoga Springs has the 150th highest share of 333 New York cities and towns.
+
+## How it compares
+
+Saratoga Springs 28.4% Saratoga County 18.0% New York 35.0% United States 24.3%
+
+## The full picture in Saratoga Springs
+
+The dark line marks the U.S. share.
+
+Under $500 7.1% $500–$999 13.8% $1,000–$1,499 31.3% $1,500–$1,999 19.3% $2,000–$2,499 18.2% $2,500–$2,999 6.8% $3,000 or more 3.4% Group Renter homes Share New York U.S.
+
+Under $500 384 7.1% 7.8% 6.3%
+
+$500–$999 751 13.8% 15.2% 20.2%
+
+$1,000–$1,499 1,697 31.3% 22.2% 28.1%
+
+$1,500–$1,999 1,049 19.3% 19.8% 21.1%
+
+$2,000–$2,499 989 18.2% 14.3% 12.0%
+
+$2,500–$2,999 371 6.8% 7.6% 5.5%
+
+$3,000 or more 182 3.4% 13.2% 6.8%
+
+## Where Saratoga Springs falls among New York cities and towns
+
+Each bar counts New York cities and towns. The purple bar is where Saratoga Springs falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 697 New York cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of renters paying $2,000 or more (correlation 0.76). Saratoga Springs's share of households earning $200,000 or more is 19.7%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 34.3%. It is 28.4%, close to what you would expect.
+
+↑ Share of renters paying $2,000 or more (0.0% to 100.0%) Share of households earning $200,000 or more (0.0% to 57.5%) → Each dot is one of the New York cities and towns; 233 of 697 are drawn. The purple dot is Saratoga Springs. Two things moving together does not mean one causes the other.
+
+## Saratoga Springs's statistical twins
+
+We compared Saratoga Springs with 856 other New York cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Latham.
+
+City or town Residents Share of renters paying $2,000 or more
+
+Saratoga Springs 28,631 28.4%
+
+Latham 13,802 23.8%
+
+Harris Hill 6,069 33.1%
+
+Liverpool 2,695 3.9%
+
+Baldwinsville 7,715 9.3%
+
+Honeoye Falls 2,765 12.7%
+
+## Highest and lowest in Saratoga County
+
+City or town Share of renters paying $2,000 or more
+
+Saratoga Springs 28.4%
+
+South Glens Falls 1.5%
+
+Mechanicville 0.4%
+
+Ballston Spa 0.0%
+
+4 cities and towns in Saratoga County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/saratoga-springs-ny](https://www.aptologia.com/us/studies/rent-price-distribution/saratoga-springs-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
