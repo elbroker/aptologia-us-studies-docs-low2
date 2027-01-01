@@ -33001,3 +33001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Rent Burden in ZIP Code 19701 (Bear, DE): 49.0% Spend 30% or More](rent-burden-19701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19701>
 - [Rent Burden in ZIP Code 19703 (Claymont, DE): 41.7% Spend 30% or More](rent-burden-19703.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19703>
 - [Rent Burden in ZIP Code 19707 (Hockessin, DE): 39.8% Spend 30% or More](rent-burden-19707.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19707>
+- [Rent Burden in ZIP Code 19711 (Newark, DE): 53.2% Spend 30% or More](rent-burden-19711.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19711>
+- [Rent Burden in ZIP Code 19802 (Wilmington, DE): 60.6% Spend 30% or More](rent-burden-19802.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19802>
+- [Rent Burden in ZIP Code 19805 (Wilmington, DE): 53.0% Spend 30% or More](rent-burden-19805.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19805>
+- [Rent Burden in ZIP Code 19807 (Wilmington, DE): 25.8% Spend 30% or More](rent-burden-19807.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19807>
+- [Rent Burden in ZIP Code 19934 (Camden Wyoming, DE): 57.9% Spend 30% or More](rent-burden-19934.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19934>
+- [Rent Burden in ZIP Code 19947 (Georgetown, DE): 58.5% Spend 30% or More](rent-burden-19947.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19947>
+- [Rent Burden in ZIP Code 19950 (Greenwood, DE): 56.3% Spend 30% or More](rent-burden-19950.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19950>
+- [Rent Burden in ZIP Code 19962 (Magnolia, DE): 57.1% Spend 30% or More](rent-burden-19962.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19962>
+- [Rent Burden in ZIP Code 19963 (Milford, DE): 49.9% Spend 30% or More](rent-burden-19963.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19963>
+- [Rent Burden in ZIP Code 19971 (Rehoboth Beach, DE): 60.0% Spend 30% or More](rent-burden-19971.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19971>
+- [Rent Burden in ZIP Code 19977 (Smyrna, DE): 45.3% Spend 30% or More](rent-burden-19977.md) — source: <https://www.aptologia.com/us/studies/rent-burden/19977>
+- [Rent Burden in ZIP Code 20001 (Washington, DC): 43.7% Spend 30% or More](rent-burden-20001.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20001>
+- [Rent Burden in ZIP Code 20004 (Washington, DC): 37.6% Spend 30% or More](rent-burden-20004.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20004>
+- [Rent Burden in ZIP Code 20007 (Washington, DC): 46.3% Spend 30% or More](rent-burden-20007.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20007>
+- [Rent Burden in ZIP Code 20010 (Washington, DC): 40.3% Spend 30% or More](rent-burden-20010.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20010>
+- [Rent Burden in ZIP Code 20017 (Washington, DC): 52.4% Spend 30% or More](rent-burden-20017.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20017>
+- [Rent Burden in ZIP Code 20019 (Washington, DC): 60.5% Spend 30% or More](rent-burden-20019.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20019>
+- [Rent Burden in ZIP Code 20037 (Washington, DC): 54.3% Spend 30% or More](rent-burden-20037.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20037>
+- [Rent Burden in ZIP Code 20111 (Manassas, VA): 38.6% Spend 30% or More](rent-burden-20111.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20111>
+- [Rent Burden in ZIP Code 20120 (Centreville, VA): 49.2% Spend 30% or More](rent-burden-20120.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20120>
+- [Rent Burden in ZIP Code 20147 (Ashburn, VA): 44.9% Spend 30% or More](rent-burden-20147.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20147>
+- [Rent Burden in ZIP Code 20170 (Herndon, VA): 38.9% Spend 30% or More](rent-burden-20170.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20170>
+- [Rent Burden in ZIP Code 20721 (Bowie, MD): 43.5% Spend 30% or More](rent-burden-20721.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20721>
+- [Rent Burden in ZIP Code 20744 (Fort Washington, MD): 48.1% Spend 30% or More](rent-burden-20744.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20744>
+- [Rent Burden in ZIP Code 20772 (Upper Marlboro, MD): 43.5% Spend 30% or More](rent-burden-20772.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20772>
+- [Rent Burden in ZIP Code 20814 (Bethesda, MD): 45.2% Spend 30% or More](rent-burden-20814.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20814>
+- [Rent Burden in ZIP Code 20817 (Bethesda, MD): 42.4% Spend 30% or More](rent-burden-20817.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20817>
+- [Rent Burden in ZIP Code 20852 (Rockville, MD): 44.6% Spend 30% or More](rent-burden-20852.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20852>
+- [Rent Burden in ZIP Code 20853 (Rockville, MD): 40.7% Spend 30% or More](rent-burden-20853.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20853>
+- [Rent Burden in ZIP Code 20854 (Potomac, MD): 45.3% Spend 30% or More](rent-burden-20854.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20854>
+- [Rent Burden in ZIP Code 20877 (Gaithersburg, MD): 58.5% Spend 30% or More](rent-burden-20877.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20877>
+- [Rent Burden in ZIP Code 20878 (Gaithersburg, MD): 41.7% Spend 30% or More](rent-burden-20878.md) — source: <https://www.aptologia.com/us/studies/rent-burden/20878>
+- [Rent Burden in ZIP Code 21009 (Abingdon, MD): 38.9% Spend 30% or More](rent-burden-21009.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21009>
+- [Rent Burden in ZIP Code 21061 (Glen Burnie, MD): 46.3% Spend 30% or More](rent-burden-21061.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21061>
+- [Rent Burden in ZIP Code 21113 (Odenton, MD): 53.1% Spend 30% or More](rent-burden-21113.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21113>
+- [Rent Burden in ZIP Code 21136 (Reisterstown, MD): 65.2% Spend 30% or More](rent-burden-21136.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21136>
+- [Rent Burden in ZIP Code 21207 (Gwynn Oak, MD): 59.6% Spend 30% or More](rent-burden-21207.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21207>
+- [Rent Burden in ZIP Code 21208 (Pikesville, MD): 52.6% Spend 30% or More](rent-burden-21208.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21208>
+- [Rent Burden in ZIP Code 21212 (Baltimore, MD): 44.2% Spend 30% or More](rent-burden-21212.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21212>
+- [Rent Burden in ZIP Code 21215 (Baltimore, MD): 63.9% Spend 30% or More](rent-burden-21215.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21215>
+- [Rent Burden in ZIP Code 21218 (Baltimore, MD): 57.0% Spend 30% or More](rent-burden-21218.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21218>
+- [Rent Burden in ZIP Code 21222 (Dundalk, MD): 59.9% Spend 30% or More](rent-burden-21222.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21222>
+- [Rent Burden in ZIP Code 21401 (Annapolis, MD): 46.2% Spend 30% or More](rent-burden-21401.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21401>
+- [Rent Burden in ZIP Code 21701 (Frederick, MD): 43.4% Spend 30% or More](rent-burden-21701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21701>
+- [Rent Burden in ZIP Code 21771 (Mount Airy, MD): 47.8% Spend 30% or More](rent-burden-21771.md) — source: <https://www.aptologia.com/us/studies/rent-burden/21771>
+- [Rent Burden in ZIP Code 22003 (Annandale, VA): 56.3% Spend 30% or More](rent-burden-22003.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22003>
+- [Rent Burden in ZIP Code 22033 (Fairfax, VA): 43.3% Spend 30% or More](rent-burden-22033.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22033>
+- [Rent Burden in ZIP Code 22193 (Woodbridge, VA): 54.3% Spend 30% or More](rent-burden-22193.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22193>
+- [Rent Burden in ZIP Code 22201 (Arlington, VA): 33.8% Spend 30% or More](rent-burden-22201.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22201>
+- [Rent Burden in ZIP Code 22207 (Arlington, VA): 51.1% Spend 30% or More](rent-burden-22207.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22207>
+- [Rent Burden in ZIP Code 22304 (Alexandria, VA): 53.3% Spend 30% or More](rent-burden-22304.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22304>
+- [Rent Burden in ZIP Code 22309 (Alexandria, VA): 65.6% Spend 30% or More](rent-burden-22309.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22309>
+- [Rent Burden in ZIP Code 22407 (Fredericksburg, VA): 51.3% Spend 30% or More](rent-burden-22407.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22407>
+- [Rent Burden in ZIP Code 22554 (Stafford, VA): 42.4% Spend 30% or More](rent-burden-22554.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22554>
+- [Rent Burden in ZIP Code 22901 (Charlottesville, VA): 55.2% Spend 30% or More](rent-burden-22901.md) — source: <https://www.aptologia.com/us/studies/rent-burden/22901>
+- [Rent Burden in ZIP Code 23111 (Mechanicsville, VA): 49.0% Spend 30% or More](rent-burden-23111.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23111>
+- [Rent Burden in ZIP Code 23112 (Midlothian, VA): 52.8% Spend 30% or More](rent-burden-23112.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23112>
+- [Rent Burden in ZIP Code 23224 (Richmond, VA): 53.2% Spend 30% or More](rent-burden-23224.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23224>
+- [Rent Burden in ZIP Code 23234 (Richmond, VA): 54.6% Spend 30% or More](rent-burden-23234.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23234>
+- [Rent Burden in ZIP Code 23322 (Chesapeake, VA): 49.2% Spend 30% or More](rent-burden-23322.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23322>
+- [Rent Burden in ZIP Code 23435 (Suffolk, VA): 61.0% Spend 30% or More](rent-burden-23435.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23435>
+- [Rent Burden in ZIP Code 23451 (Virginia Beach, VA): 52.7% Spend 30% or More](rent-burden-23451.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23451>
+- [Rent Burden in ZIP Code 23453 (Virginia Beach, VA): 42.2% Spend 30% or More](rent-burden-23453.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23453>
+- [Rent Burden in ZIP Code 23454 (Virginia Beach, VA): 50.0% Spend 30% or More](rent-burden-23454.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23454>
+- [Rent Burden in ZIP Code 23455 (Virginia Beach, VA): 53.4% Spend 30% or More](rent-burden-23455.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23455>
+- [Rent Burden in ZIP Code 23462 (Virginia Beach, VA): 62.4% Spend 30% or More](rent-burden-23462.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23462>
+- [Rent Burden in ZIP Code 23803 (Petersburg, VA): 49.6% Spend 30% or More](rent-burden-23803.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23803>
+- [Rent Burden in ZIP Code 23831 (Chester, VA): 50.9% Spend 30% or More](rent-burden-23831.md) — source: <https://www.aptologia.com/us/studies/rent-burden/23831>
+- [Rent Burden in ZIP Code 24401 (Staunton, VA): 48.0% Spend 30% or More](rent-burden-24401.md) — source: <https://www.aptologia.com/us/studies/rent-burden/24401>
+- [Rent Burden in ZIP Code 24701 (Bluefield, WV): 41.6% Spend 30% or More](rent-burden-24701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/24701>
+- [Rent Burden in ZIP Code 25064 (Dunbar, WV): 43.1% Spend 30% or More](rent-burden-25064.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25064>
+- [Rent Burden in ZIP Code 25271 (Ripley, WV): 53.6% Spend 30% or More](rent-burden-25271.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25271>
+- [Rent Burden in ZIP Code 25301 (Charleston, WV): 47.7% Spend 30% or More](rent-burden-25301.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25301>
+- [Rent Burden in ZIP Code 25303 (South Charleston, WV): 59.8% Spend 30% or More](rent-burden-25303.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25303>
+- [Rent Burden in ZIP Code 25311 (Charleston, WV): 36.1% Spend 30% or More](rent-burden-25311.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25311>
+- [Rent Burden in ZIP Code 25387 (Charleston, WV): 51.1% Spend 30% or More](rent-burden-25387.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25387>
+- [Rent Burden in ZIP Code 25401 (Martinsburg, WV): 57.3% Spend 30% or More](rent-burden-25401.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25401>
+- [Rent Burden in ZIP Code 25403 (Martinsburg, WV): 48.7% Spend 30% or More](rent-burden-25403.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25403>
+- [Rent Burden in ZIP Code 25405 (Martinsburg, WV): 36.2% Spend 30% or More](rent-burden-25405.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25405>
+- [Rent Burden in ZIP Code 25411 (Berkeley Springs, WV): 39.4% Spend 30% or More](rent-burden-25411.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25411>
+- [Rent Burden in ZIP Code 25526 (Hurricane, WV): 30.2% Spend 30% or More](rent-burden-25526.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25526>
+- [Rent Burden in ZIP Code 25541 (Milton, WV): 50.9% Spend 30% or More](rent-burden-25541.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25541>
+- [Rent Burden in ZIP Code 25705 (Huntington, WV): 48.3% Spend 30% or More](rent-burden-25705.md) — source: <https://www.aptologia.com/us/studies/rent-burden/25705>
+- [Rent Burden in ZIP Code 26037 (Follansbee, WV): 21.5% Spend 30% or More](rent-burden-26037.md) — source: <https://www.aptologia.com/us/studies/rent-burden/26037>
+- [Rent Burden in ZIP Code 26062 (Weirton, WV): 48.6% Spend 30% or More](rent-burden-26062.md) — source: <https://www.aptologia.com/us/studies/rent-burden/26062>
+- [Rent Burden in ZIP Code 26201 (Buckhannon, WV): 48.0% Spend 30% or More](rent-burden-26201.md) — source: <https://www.aptologia.com/us/studies/rent-burden/26201>
+- [Rent Burden in ZIP Code 26501 (Morgantown, WV): 42.3% Spend 30% or More](rent-burden-26501.md) — source: <https://www.aptologia.com/us/studies/rent-burden/26501>
+- [Rent Burden in ZIP Code 26651 (Summersville, WV): 39.7% Spend 30% or More](rent-burden-26651.md) — source: <https://www.aptologia.com/us/studies/rent-burden/26651>
+- [Rent Burden in ZIP Code 26726 (Keyser, WV): 53.3% Spend 30% or More](rent-burden-26726.md) — source: <https://www.aptologia.com/us/studies/rent-burden/26726>
+- [Rent Burden in ZIP Code 26836 (Moorefield, WV): 32.5% Spend 30% or More](rent-burden-26836.md) — source: <https://www.aptologia.com/us/studies/rent-burden/26836>
+- [Rent Burden in ZIP Code 27215 (Burlington, NC): 43.6% Spend 30% or More](rent-burden-27215.md) — source: <https://www.aptologia.com/us/studies/rent-burden/27215>
+- [Rent Burden in ZIP Code 27217 (Burlington, NC): 48.4% Spend 30% or More](rent-burden-27217.md) — source: <https://www.aptologia.com/us/studies/rent-burden/27217>
+- [Rent Burden in ZIP Code 27295 (Lexington, NC): 48.5% Spend 30% or More](rent-burden-27295.md) — source: <https://www.aptologia.com/us/studies/rent-burden/27295>
+- [Rent Burden in ZIP Code 27330 (Sanford, NC): 43.5% Spend 30% or More](rent-burden-27330.md) — source: <https://www.aptologia.com/us/studies/rent-burden/27330>
+- [Rent Burden in ZIP Code 27513 (Cary, NC): 38.8% Spend 30% or More](rent-burden-27513.md) — source: <https://www.aptologia.com/us/studies/rent-burden/27513>
+- [Rent Burden in ZIP Code 27540 (Holly Springs, NC): 49.3% Spend 30% or More](rent-burden-27540.md) — source: <https://www.aptologia.com/us/studies/rent-burden/27540>
+- [Rent Burden in ZIP Code 27603 (Raleigh, NC): 45.9% Spend 30% or More](rent-burden-27603.md) — source: <https://www.aptologia.com/us/studies/rent-burden/27603>
+- [Rent Burden in ZIP Code 27604 (Raleigh, NC): 54.7% Spend 30% or More](rent-burden-27604.md) — source: <https://www.aptologia.com/us/studies/rent-burden/27604>
+- [Rent Burden in ZIP Code 27615 (Raleigh, NC): 45.2% Spend 30% or More](rent-burden-27615.md) — source: <https://www.aptologia.com/us/studies/rent-burden/27615>
+- [Rent Burden in ZIP Code 28027 (Concord, NC): 51.4% Spend 30% or More](rent-burden-28027.md) — source: <https://www.aptologia.com/us/studies/rent-burden/28027>
+- [Rent Burden in ZIP Code 28079 (Indian Trail, NC): 53.1% Spend 30% or More](rent-burden-28079.md) — source: <https://www.aptologia.com/us/studies/rent-burden/28079>
+- [Rent Burden in ZIP Code 28208 (Charlotte, NC): 52.9% Spend 30% or More](rent-burden-28208.md) — source: <https://www.aptologia.com/us/studies/rent-burden/28208>
+- [Rent Burden in ZIP Code 28226 (Charlotte, NC): 53.5% Spend 30% or More](rent-burden-28226.md) — source: <https://www.aptologia.com/us/studies/rent-burden/28226>
+- [Rent Burden in ZIP Code 28262 (Charlotte, NC): 47.8% Spend 30% or More](rent-burden-28262.md) — source: <https://www.aptologia.com/us/studies/rent-burden/28262>
+- [Rent Burden in ZIP Code 28273 (Charlotte, NC): 48.2% Spend 30% or More](rent-burden-28273.md) — source: <https://www.aptologia.com/us/studies/rent-burden/28273>
+- [Rent Burden in ZIP Code 28376 (Raeford, NC): 51.0% Spend 30% or More](rent-burden-28376.md) — source: <https://www.aptologia.com/us/studies/rent-burden/28376>
+- [Rent Burden in ZIP Code 28540 (Jacksonville, NC): 46.3% Spend 30% or More](rent-burden-28540.md) — source: <https://www.aptologia.com/us/studies/rent-burden/28540>
+- [Rent Burden in ZIP Code 28645 (Lenoir, NC): 37.5% Spend 30% or More](rent-burden-28645.md) — source: <https://www.aptologia.com/us/studies/rent-burden/28645>
+- [Rent Burden in ZIP Code 29150 (Sumter, SC): 54.8% Spend 30% or More](rent-burden-29150.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29150>
+- [Rent Burden in ZIP Code 29154 (Sumter, SC): 44.0% Spend 30% or More](rent-burden-29154.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29154>
+- [Rent Burden in ZIP Code 29223 (Columbia, SC): 61.8% Spend 30% or More](rent-burden-29223.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29223>
+- [Rent Burden in ZIP Code 29418 (North Charleston, SC): 40.6% Spend 30% or More](rent-burden-29418.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29418>
+- [Rent Burden in ZIP Code 29420 (North Charleston, SC): 64.5% Spend 30% or More](rent-burden-29420.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29420>
+- [Rent Burden in ZIP Code 29445 (Goose Creek, SC): 44.2% Spend 30% or More](rent-burden-29445.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29445>
+- [Rent Burden in ZIP Code 29456 (Ladson, SC): 48.2% Spend 30% or More](rent-burden-29456.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29456>
+- [Rent Burden in ZIP Code 29461 (Moncks Corner, SC): 55.5% Spend 30% or More](rent-burden-29461.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29461>
+- [Rent Burden in ZIP Code 29466 (Mount Pleasant, SC): 69.0% Spend 30% or More](rent-burden-29466.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29466>
+- [Rent Burden in ZIP Code 29485 (Summerville, SC): 52.3% Spend 30% or More](rent-burden-29485.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29485>
+- [Rent Burden in ZIP Code 29527 (Conway, SC): 52.0% Spend 30% or More](rent-burden-29527.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29527>
+- [Rent Burden in ZIP Code 29550 (Hartsville, SC): 57.4% Spend 30% or More](rent-burden-29550.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29550>
+- [Rent Burden in ZIP Code 29607 (Greenville, SC): 45.0% Spend 30% or More](rent-burden-29607.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29607>
+- [Rent Burden in ZIP Code 29640 (Easley, SC): 53.9% Spend 30% or More](rent-burden-29640.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29640>
+- [Rent Burden in ZIP Code 29642 (Easley, SC): 60.7% Spend 30% or More](rent-burden-29642.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29642>
+- [Rent Burden in ZIP Code 29649 (Greenwood, SC): 44.6% Spend 30% or More](rent-burden-29649.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29649>
+- [Rent Burden in ZIP Code 29681 (Simpsonville, SC): 43.5% Spend 30% or More](rent-burden-29681.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29681>
+- [Rent Burden in ZIP Code 29715 (Fort Mill, SC): 56.7% Spend 30% or More](rent-burden-29715.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29715>
+- [Rent Burden in ZIP Code 29745 (York, SC): 42.3% Spend 30% or More](rent-burden-29745.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29745>
+- [Rent Burden in ZIP Code 29801 (Aiken, SC): 50.8% Spend 30% or More](rent-burden-29801.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29801>
+- [Rent Burden in ZIP Code 29803 (Aiken, SC): 49.1% Spend 30% or More](rent-burden-29803.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29803>
+- [Rent Burden in ZIP Code 29841 (North Augusta, SC): 44.6% Spend 30% or More](rent-burden-29841.md) — source: <https://www.aptologia.com/us/studies/rent-burden/29841>
+- [Rent Burden in ZIP Code 30005 (Alpharetta, GA): 35.4% Spend 30% or More](rent-burden-30005.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30005>
+- [Rent Burden in ZIP Code 30022 (Alpharetta, GA): 50.8% Spend 30% or More](rent-burden-30022.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30022>
+- [Rent Burden in ZIP Code 30024 (Suwanee, GA): 49.1% Spend 30% or More](rent-burden-30024.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30024>
+- [Rent Burden in ZIP Code 30032 (Decatur, GA): 61.9% Spend 30% or More](rent-burden-30032.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30032>
+- [Rent Burden in ZIP Code 30066 (Marietta, GA): 47.5% Spend 30% or More](rent-burden-30066.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30066>
+- [Rent Burden in ZIP Code 30075 (Roswell, GA): 50.7% Spend 30% or More](rent-burden-30075.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30075>
+- [Rent Burden in ZIP Code 30076 (Roswell, GA): 56.0% Spend 30% or More](rent-burden-30076.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30076>
+- [Rent Burden in ZIP Code 30083 (Stone Mountain, GA): 69.7% Spend 30% or More](rent-burden-30083.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30083>
+- [Rent Burden in ZIP Code 30097 (Duluth, GA): 51.9% Spend 30% or More](rent-burden-30097.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30097>
+- [Rent Burden in ZIP Code 30102 (Acworth, GA): 55.8% Spend 30% or More](rent-burden-30102.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30102>
+- [Rent Burden in ZIP Code 30115 (Canton, GA): 62.0% Spend 30% or More](rent-burden-30115.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30115>
+- [Rent Burden in ZIP Code 30120 (Cartersville, GA): 44.9% Spend 30% or More](rent-burden-30120.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30120>
+- [Rent Burden in ZIP Code 30126 (Mableton, GA): 57.3% Spend 30% or More](rent-burden-30126.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30126>
+- [Rent Burden in ZIP Code 30134 (Douglasville, GA): 57.6% Spend 30% or More](rent-burden-30134.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30134>
+- [Rent Burden in ZIP Code 30144 (Kennesaw, GA): 56.5% Spend 30% or More](rent-burden-30144.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30144>
+- [Rent Burden in ZIP Code 30188 (Woodstock, GA): 59.7% Spend 30% or More](rent-burden-30188.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30188>
+- [Rent Burden in ZIP Code 30252 (Mcdonough, GA): 57.9% Spend 30% or More](rent-burden-30252.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30252>
+- [Rent Burden in ZIP Code 30253 (Mcdonough, GA): 65.1% Spend 30% or More](rent-burden-30253.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30253>
+- [Rent Burden in ZIP Code 30294 (Ellenwood, GA): 61.6% Spend 30% or More](rent-burden-30294.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30294>
+- [Rent Burden in ZIP Code 30318 (Atlanta, GA): 50.3% Spend 30% or More](rent-burden-30318.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30318>
+- [Rent Burden in ZIP Code 30458 (Statesboro, GA): 47.8% Spend 30% or More](rent-burden-30458.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30458>
+- [Rent Burden in ZIP Code 30721 (Dalton, GA): 44.7% Spend 30% or More](rent-burden-30721.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30721>
+- [Rent Burden in ZIP Code 30906 (Augusta, GA): 62.7% Spend 30% or More](rent-burden-30906.md) — source: <https://www.aptologia.com/us/studies/rent-burden/30906>
+- [Rent Burden in ZIP Code 32092 (Saint Augustine, FL): 69.9% Spend 30% or More](rent-burden-32092.md) — source: <https://www.aptologia.com/us/studies/rent-burden/32092>
+- [Rent Burden in ZIP Code 32174 (Ormond Beach, FL): 60.7% Spend 30% or More](rent-burden-32174.md) — source: <https://www.aptologia.com/us/studies/rent-burden/32174>
+- [Rent Burden in ZIP Code 32210 (Jacksonville, FL): 62.1% Spend 30% or More](rent-burden-32210.md) — source: <https://www.aptologia.com/us/studies/rent-burden/32210>
+- [Rent Burden in ZIP Code 32256 (Jacksonville, FL): 51.9% Spend 30% or More](rent-burden-32256.md) — source: <https://www.aptologia.com/us/studies/rent-burden/32256>
+- [Rent Burden in ZIP Code 32712 (Apopka, FL): 57.4% Spend 30% or More](rent-burden-32712.md) — source: <https://www.aptologia.com/us/studies/rent-burden/32712>
+- [Rent Burden in ZIP Code 32771 (Sanford, FL): 63.3% Spend 30% or More](rent-burden-32771.md) — source: <https://www.aptologia.com/us/studies/rent-burden/32771>
+- [Rent Burden in ZIP Code 32792 (Winter Park, FL): 66.4% Spend 30% or More](rent-burden-32792.md) — source: <https://www.aptologia.com/us/studies/rent-burden/32792>
+- [Rent Burden in ZIP Code 32822 (Orlando, FL): 68.4% Spend 30% or More](rent-burden-32822.md) — source: <https://www.aptologia.com/us/studies/rent-burden/32822>
+- [Rent Burden in ZIP Code 32839 (Orlando, FL): 67.5% Spend 30% or More](rent-burden-32839.md) — source: <https://www.aptologia.com/us/studies/rent-burden/32839>
+- [Rent Burden in ZIP Code 33015 (Hialeah, FL): 65.1% Spend 30% or More](rent-burden-33015.md) — source: <https://www.aptologia.com/us/studies/rent-burden/33015>
+- [Rent Burden in ZIP Code 33032 (Homestead, FL): 64.1% Spend 30% or More](rent-burden-33032.md) — source: <https://www.aptologia.com/us/studies/rent-burden/33032>
+- [Rent Burden in ZIP Code 33142 (Miami, FL): 67.7% Spend 30% or More](rent-burden-33142.md) — source: <https://www.aptologia.com/us/studies/rent-burden/33142>
+- [Rent Burden in ZIP Code 33178 (Miami, FL): 70.5% Spend 30% or More](rent-burden-33178.md) — source: <https://www.aptologia.com/us/studies/rent-burden/33178>
+- [Rent Burden in ZIP Code 33179 (Miami, FL): 70.7% Spend 30% or More](rent-burden-33179.md) — source: <https://www.aptologia.com/us/studies/rent-burden/33179>
+- [Rent Burden in ZIP Code 33196 (Miami, FL): 72.1% Spend 30% or More](rent-burden-33196.md) — source: <https://www.aptologia.com/us/studies/rent-burden/33196>
+- [Rent Burden in ZIP Code 33324 (Fort Lauderdale, FL): 63.0% Spend 30% or More](rent-burden-33324.md) — source: <https://www.aptologia.com/us/studies/rent-burden/33324>
+- [Rent Burden in ZIP Code 33414 (Wellington, FL): 62.1% Spend 30% or More](rent-burden-33414.md) — source: <https://www.aptologia.com/us/studies/rent-burden/33414>
+- [Rent Burden in ZIP Code 33458 (Jupiter, FL): 61.3% Spend 30% or More](rent-burden-33458.md) — source: <https://www.aptologia.com/us/studies/rent-burden/33458>
+- [Rent Burden in ZIP Code 34655 (New Port Richey, FL): 60.7% Spend 30% or More](rent-burden-34655.md) — source: <https://www.aptologia.com/us/studies/rent-burden/34655>
+- [Rent Burden in ZIP Code 34711 (Clermont, FL): 62.1% Spend 30% or More](rent-burden-34711.md) — source: <https://www.aptologia.com/us/studies/rent-burden/34711>
+- [Rent Burden in ZIP Code 35023 (Bessemer, AL): 51.5% Spend 30% or More](rent-burden-35023.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35023>
+- [Rent Burden in ZIP Code 35040 (Calera, AL): 44.2% Spend 30% or More](rent-burden-35040.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35040>
+- [Rent Burden in ZIP Code 35055 (Cullman, AL): 39.0% Spend 30% or More](rent-burden-35055.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35055>
+- [Rent Burden in ZIP Code 35124 (Pelham, AL): 49.6% Spend 30% or More](rent-burden-35124.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35124>
+- [Rent Burden in ZIP Code 35173 (Trussville, AL): 25.2% Spend 30% or More](rent-burden-35173.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35173>
+- [Rent Burden in ZIP Code 35205 (Birmingham, AL): 52.8% Spend 30% or More](rent-burden-35205.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35205>
+- [Rent Burden in ZIP Code 35211 (Birmingham, AL): 61.3% Spend 30% or More](rent-burden-35211.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35211>
+- [Rent Burden in ZIP Code 35226 (Birmingham, AL): 49.2% Spend 30% or More](rent-burden-35226.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35226>
+- [Rent Burden in ZIP Code 35244 (Birmingham, AL): 45.3% Spend 30% or More](rent-burden-35244.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35244>
+- [Rent Burden in ZIP Code 35404 (Tuscaloosa, AL): 54.0% Spend 30% or More](rent-burden-35404.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35404>
+- [Rent Burden in ZIP Code 35603 (Decatur, AL): 35.3% Spend 30% or More](rent-burden-35603.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35603>
+- [Rent Burden in ZIP Code 35630 (Florence, AL): 40.5% Spend 30% or More](rent-burden-35630.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35630>
+- [Rent Burden in ZIP Code 35749 (Harvest, AL): 43.0% Spend 30% or More](rent-burden-35749.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35749>
+- [Rent Burden in ZIP Code 35758 (Madison, AL): 36.0% Spend 30% or More](rent-burden-35758.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35758>
+- [Rent Burden in ZIP Code 35801 (Huntsville, AL): 33.3% Spend 30% or More](rent-burden-35801.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35801>
+- [Rent Burden in ZIP Code 35803 (Huntsville, AL): 49.5% Spend 30% or More](rent-burden-35803.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35803>
+- [Rent Burden in ZIP Code 35806 (Huntsville, AL): 39.7% Spend 30% or More](rent-burden-35806.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35806>
+- [Rent Burden in ZIP Code 35810 (Huntsville, AL): 56.6% Spend 30% or More](rent-burden-35810.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35810>
+- [Rent Burden in ZIP Code 35811 (Huntsville, AL): 47.0% Spend 30% or More](rent-burden-35811.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35811>
+- [Rent Burden in ZIP Code 35901 (Gadsden, AL): 50.8% Spend 30% or More](rent-burden-35901.md) — source: <https://www.aptologia.com/us/studies/rent-burden/35901>
+- [Rent Burden in ZIP Code 36066 (Prattville, AL): 34.7% Spend 30% or More](rent-burden-36066.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36066>
+- [Rent Burden in ZIP Code 36092 (Wetumpka, AL): 49.1% Spend 30% or More](rent-burden-36092.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36092>
+- [Rent Burden in ZIP Code 36116 (Montgomery, AL): 54.9% Spend 30% or More](rent-burden-36116.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36116>
+- [Rent Burden in ZIP Code 36207 (Anniston, AL): 53.0% Spend 30% or More](rent-burden-36207.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36207>
+- [Rent Burden in ZIP Code 36265 (Jacksonville, AL): 42.3% Spend 30% or More](rent-burden-36265.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36265>
+- [Rent Burden in ZIP Code 36330 (Enterprise, AL): 41.0% Spend 30% or More](rent-burden-36330.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36330>
+- [Rent Burden in ZIP Code 36575 (Semmes, AL): 36.7% Spend 30% or More](rent-burden-36575.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36575>
+- [Rent Burden in ZIP Code 36582 (Theodore, AL): 44.6% Spend 30% or More](rent-burden-36582.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36582>
+- [Rent Burden in ZIP Code 36606 (Mobile, AL): 54.3% Spend 30% or More](rent-burden-36606.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36606>
+- [Rent Burden in ZIP Code 36609 (Mobile, AL): 50.6% Spend 30% or More](rent-burden-36609.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36609>
+- [Rent Burden in ZIP Code 36695 (Mobile, AL): 57.0% Spend 30% or More](rent-burden-36695.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36695>
+- [Rent Burden in ZIP Code 36701 (Selma, AL): 70.1% Spend 30% or More](rent-burden-36701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36701>
+- [Rent Burden in ZIP Code 36869 (Phenix City, AL): 52.8% Spend 30% or More](rent-burden-36869.md) — source: <https://www.aptologia.com/us/studies/rent-burden/36869>
+- [Rent Burden in ZIP Code 37042 (Clarksville, TN): 46.1% Spend 30% or More](rent-burden-37042.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37042>
+- [Rent Burden in ZIP Code 37072 (Goodlettsville, TN): 52.3% Spend 30% or More](rent-burden-37072.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37072>
+- [Rent Burden in ZIP Code 37075 (Hendersonville, TN): 45.5% Spend 30% or More](rent-burden-37075.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37075>
+- [Rent Burden in ZIP Code 37110 (Mcminnville, TN): 47.3% Spend 30% or More](rent-burden-37110.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37110>
+- [Rent Burden in ZIP Code 37128 (Murfreesboro, TN): 52.5% Spend 30% or More](rent-burden-37128.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37128>
+- [Rent Burden in ZIP Code 37129 (Murfreesboro, TN): 49.9% Spend 30% or More](rent-burden-37129.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37129>
+- [Rent Burden in ZIP Code 37167 (Smyrna, TN): 49.7% Spend 30% or More](rent-burden-37167.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37167>
+- [Rent Burden in ZIP Code 37172 (Springfield, TN): 45.1% Spend 30% or More](rent-burden-37172.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37172>
+- [Rent Burden in ZIP Code 37174 (Spring Hill, TN): 42.1% Spend 30% or More](rent-burden-37174.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37174>
+- [Rent Burden in ZIP Code 37311 (Cleveland, TN): 49.1% Spend 30% or More](rent-burden-37311.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37311>
+- [Rent Burden in ZIP Code 37421 (Chattanooga, TN): 42.2% Spend 30% or More](rent-burden-37421.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37421>
+- [Rent Burden in ZIP Code 37643 (Elizabethton, TN): 32.1% Spend 30% or More](rent-burden-37643.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37643>
+- [Rent Burden in ZIP Code 37659 (Jonesborough, TN): 46.3% Spend 30% or More](rent-burden-37659.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37659>
+- [Rent Burden in ZIP Code 37803 (Maryville, TN): 43.3% Spend 30% or More](rent-burden-37803.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37803>
+- [Rent Burden in ZIP Code 37849 (Powell, TN): 49.8% Spend 30% or More](rent-burden-37849.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37849>
+- [Rent Burden in ZIP Code 37934 (Knoxville, TN): 40.3% Spend 30% or More](rent-burden-37934.md) — source: <https://www.aptologia.com/us/studies/rent-burden/37934>
+- [Rent Burden in ZIP Code 38017 (Collierville, TN): 33.0% Spend 30% or More](rent-burden-38017.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38017>
+- [Rent Burden in ZIP Code 38115 (Memphis, TN): 59.2% Spend 30% or More](rent-burden-38115.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38115>
+- [Rent Burden in ZIP Code 38116 (Memphis, TN): 65.9% Spend 30% or More](rent-burden-38116.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38116>
+- [Rent Burden in ZIP Code 38134 (Memphis, TN): 47.6% Spend 30% or More](rent-burden-38134.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38134>
+- [Rent Burden in ZIP Code 38305 (Jackson, TN): 55.3% Spend 30% or More](rent-burden-38305.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38305>
+- [Rent Burden in ZIP Code 38401 (Columbia, TN): 50.1% Spend 30% or More](rent-burden-38401.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38401>
+- [Rent Burden in ZIP Code 38501 (Cookeville, TN): 51.0% Spend 30% or More](rent-burden-38501.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38501>
+- [Rent Burden in ZIP Code 38506 (Cookeville, TN): 41.8% Spend 30% or More](rent-burden-38506.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38506>
+- [Rent Burden in ZIP Code 38606 (Batesville, MS): 65.0% Spend 30% or More](rent-burden-38606.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38606>
+- [Rent Burden in ZIP Code 38635 (Holly Springs, MS): 58.0% Spend 30% or More](rent-burden-38635.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38635>
+- [Rent Burden in ZIP Code 38652 (New Albany, MS): 46.2% Spend 30% or More](rent-burden-38652.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38652>
+- [Rent Burden in ZIP Code 38668 (Senatobia, MS): 49.3% Spend 30% or More](rent-burden-38668.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38668>
+- [Rent Burden in ZIP Code 38671 (Southaven, MS): 54.7% Spend 30% or More](rent-burden-38671.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38671>
+- [Rent Burden in ZIP Code 38672 (Southaven, MS): 15.2% Spend 30% or More](rent-burden-38672.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38672>
+- [Rent Burden in ZIP Code 38801 (Tupelo, MS): 57.3% Spend 30% or More](rent-burden-38801.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38801>
+- [Rent Burden in ZIP Code 38804 (Tupelo, MS): 59.5% Spend 30% or More](rent-burden-38804.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38804>
+- [Rent Burden in ZIP Code 38829 (Booneville, MS): 24.5% Spend 30% or More](rent-burden-38829.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38829>
+- [Rent Burden in ZIP Code 38901 (Grenada, MS): 50.1% Spend 30% or More](rent-burden-38901.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38901>
+- [Rent Burden in ZIP Code 38930 (Greenwood, MS): 51.7% Spend 30% or More](rent-burden-38930.md) — source: <https://www.aptologia.com/us/studies/rent-burden/38930>
+- [Rent Burden in ZIP Code 39042 (Brandon, MS): 34.2% Spend 30% or More](rent-burden-39042.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39042>
+- [Rent Burden in ZIP Code 39047 (Brandon, MS): 46.2% Spend 30% or More](rent-burden-39047.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39047>
+- [Rent Burden in ZIP Code 39051 (Carthage, MS): 43.9% Spend 30% or More](rent-burden-39051.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39051>
+- [Rent Burden in ZIP Code 39110 (Madison, MS): 37.0% Spend 30% or More](rent-burden-39110.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39110>
+- [Rent Burden in ZIP Code 39157 (Ridgeland, MS): 53.4% Spend 30% or More](rent-burden-39157.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39157>
+- [Rent Burden in ZIP Code 39183 (Vicksburg, MS): 50.5% Spend 30% or More](rent-burden-39183.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39183>
+- [Rent Burden in ZIP Code 39194 (Yazoo City, MS): 58.5% Spend 30% or More](rent-burden-39194.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39194>
+- [Rent Burden in ZIP Code 39204 (Jackson, MS): 61.6% Spend 30% or More](rent-burden-39204.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39204>
+- [Rent Burden in ZIP Code 39209 (Jackson, MS): 61.8% Spend 30% or More](rent-burden-39209.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39209>
+- [Rent Burden in ZIP Code 39272 (Byram, MS): 40.6% Spend 30% or More](rent-burden-39272.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39272>
+- [Rent Burden in ZIP Code 39307 (Meridian, MS): 63.8% Spend 30% or More](rent-burden-39307.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39307>
+- [Rent Burden in ZIP Code 39437 (Ellisville, MS): 58.9% Spend 30% or More](rent-burden-39437.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39437>
+- [Rent Burden in ZIP Code 39443 (Laurel, MS): 47.4% Spend 30% or More](rent-burden-39443.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39443>
+- [Rent Burden in ZIP Code 39452 (Lucedale, MS): 30.7% Spend 30% or More](rent-burden-39452.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39452>
+- [Rent Burden in ZIP Code 39475 (Purvis, MS): 53.7% Spend 30% or More](rent-burden-39475.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39475>
+- [Rent Burden in ZIP Code 39503 (Gulfport, MS): 52.3% Spend 30% or More](rent-burden-39503.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39503>
+- [Rent Burden in ZIP Code 39520 (Bay Saint Louis, MS): 53.5% Spend 30% or More](rent-burden-39520.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39520>
+- [Rent Burden in ZIP Code 39540 (Diberville, MS): 37.4% Spend 30% or More](rent-burden-39540.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39540>
+- [Rent Burden in ZIP Code 39759 (Starkville, MS): 61.5% Spend 30% or More](rent-burden-39759.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39759>
+- [Rent Burden in ZIP Code 39773 (West Point, MS): 55.9% Spend 30% or More](rent-burden-39773.md) — source: <https://www.aptologia.com/us/studies/rent-burden/39773>
+- [Rent Burden in ZIP Code 40004 (Bardstown, KY): 52.2% Spend 30% or More](rent-burden-40004.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40004>
+- [Rent Burden in ZIP Code 40160 (Radcliff, KY): 33.5% Spend 30% or More](rent-burden-40160.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40160>
+- [Rent Burden in ZIP Code 40205 (Louisville, KY): 42.9% Spend 30% or More](rent-burden-40205.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40205>
+- [Rent Burden in ZIP Code 40214 (Louisville, KY): 51.7% Spend 30% or More](rent-burden-40214.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40214>
+- [Rent Burden in ZIP Code 40215 (Louisville, KY): 44.5% Spend 30% or More](rent-burden-40215.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40215>
+- [Rent Burden in ZIP Code 40216 (Louisville, KY): 49.7% Spend 30% or More](rent-burden-40216.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40216>
+- [Rent Burden in ZIP Code 40218 (Louisville, KY): 51.1% Spend 30% or More](rent-burden-40218.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40218>
+- [Rent Burden in ZIP Code 40219 (Louisville, KY): 46.5% Spend 30% or More](rent-burden-40219.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40219>
+- [Rent Burden in ZIP Code 40222 (Louisville, KY): 39.9% Spend 30% or More](rent-burden-40222.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40222>
+- [Rent Burden in ZIP Code 40258 (Louisville, KY): 48.1% Spend 30% or More](rent-burden-40258.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40258>
+- [Rent Burden in ZIP Code 40291 (Louisville, KY): 48.1% Spend 30% or More](rent-burden-40291.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40291>
+- [Rent Burden in ZIP Code 40299 (Louisville, KY): 38.1% Spend 30% or More](rent-burden-40299.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40299>
+- [Rent Burden in ZIP Code 40330 (Harrodsburg, KY): 38.5% Spend 30% or More](rent-burden-40330.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40330>
+- [Rent Burden in ZIP Code 40351 (Morehead, KY): 48.5% Spend 30% or More](rent-burden-40351.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40351>
+- [Rent Burden in ZIP Code 40353 (Mount Sterling, KY): 28.4% Spend 30% or More](rent-burden-40353.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40353>
+- [Rent Burden in ZIP Code 40356 (Nicholasville, KY): 43.1% Spend 30% or More](rent-burden-40356.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40356>
+- [Rent Burden in ZIP Code 40391 (Winchester, KY): 51.4% Spend 30% or More](rent-burden-40391.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40391>
+- [Rent Burden in ZIP Code 40502 (Lexington, KY): 46.4% Spend 30% or More](rent-burden-40502.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40502>
+- [Rent Burden in ZIP Code 40508 (Lexington, KY): 61.6% Spend 30% or More](rent-burden-40508.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40508>
+- [Rent Burden in ZIP Code 40515 (Lexington, KY): 43.5% Spend 30% or More](rent-burden-40515.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40515>
+- [Rent Burden in ZIP Code 40744 (London, KY): 30.8% Spend 30% or More](rent-burden-40744.md) — source: <https://www.aptologia.com/us/studies/rent-burden/40744>
+- [Rent Burden in ZIP Code 41015 (Latonia, KY): 39.1% Spend 30% or More](rent-burden-41015.md) — source: <https://www.aptologia.com/us/studies/rent-burden/41015>
+- [Rent Burden in ZIP Code 41091 (Union, KY): 28.6% Spend 30% or More](rent-burden-41091.md) — source: <https://www.aptologia.com/us/studies/rent-burden/41091>
+- [Rent Burden in ZIP Code 41501 (Pikeville, KY): 49.5% Spend 30% or More](rent-burden-41501.md) — source: <https://www.aptologia.com/us/studies/rent-burden/41501>
+- [Rent Burden in ZIP Code 42141 (Glasgow, KY): 51.6% Spend 30% or More](rent-burden-42141.md) — source: <https://www.aptologia.com/us/studies/rent-burden/42141>
+- [Rent Burden in ZIP Code 42240 (Hopkinsville, KY): 43.5% Spend 30% or More](rent-burden-42240.md) — source: <https://www.aptologia.com/us/studies/rent-burden/42240>
+- [Rent Burden in ZIP Code 42303 (Owensboro, KY): 40.7% Spend 30% or More](rent-burden-42303.md) — source: <https://www.aptologia.com/us/studies/rent-burden/42303>
+- [Rent Burden in ZIP Code 42503 (Somerset, KY): 44.1% Spend 30% or More](rent-burden-42503.md) — source: <https://www.aptologia.com/us/studies/rent-burden/42503>
+- [Rent Burden in ZIP Code 43016 (Dublin, OH): 35.6% Spend 30% or More](rent-burden-43016.md) — source: <https://www.aptologia.com/us/studies/rent-burden/43016>
+- [Rent Burden in ZIP Code 43035 (Lewis Center, OH): 39.3% Spend 30% or More](rent-burden-43035.md) — source: <https://www.aptologia.com/us/studies/rent-burden/43035>
+- [Rent Burden in ZIP Code 43065 (Powell, OH): 43.6% Spend 30% or More](rent-burden-43065.md) — source: <https://www.aptologia.com/us/studies/rent-burden/43065>
+- [Rent Burden in ZIP Code 43081 (Westerville, OH): 46.3% Spend 30% or More](rent-burden-43081.md) — source: <https://www.aptologia.com/us/studies/rent-burden/43081>
+- [Rent Burden in ZIP Code 43130 (Lancaster, OH): 48.7% Spend 30% or More](rent-burden-43130.md) — source: <https://www.aptologia.com/us/studies/rent-burden/43130>
+- [Rent Burden in ZIP Code 43207 (Columbus, OH): 46.9% Spend 30% or More](rent-burden-43207.md) — source: <https://www.aptologia.com/us/studies/rent-burden/43207>
+- [Rent Burden in ZIP Code 43213 (Columbus, OH): 54.1% Spend 30% or More](rent-burden-43213.md) — source: <https://www.aptologia.com/us/studies/rent-burden/43213>
+- [Rent Burden in ZIP Code 43302 (Marion, OH): 48.0% Spend 30% or More](rent-burden-43302.md) — source: <https://www.aptologia.com/us/studies/rent-burden/43302>
+- [Rent Burden in ZIP Code 43701 (Zanesville, OH): 46.1% Spend 30% or More](rent-burden-43701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/43701>
+- [Rent Burden in ZIP Code 44094 (Willoughby, OH): 45.5% Spend 30% or More](rent-burden-44094.md) — source: <https://www.aptologia.com/us/studies/rent-burden/44094>
+- [Rent Burden in ZIP Code 44203 (Barberton, OH): 40.3% Spend 30% or More](rent-burden-44203.md) — source: <https://www.aptologia.com/us/studies/rent-burden/44203>
+- [Rent Burden in ZIP Code 44212 (Brunswick, OH): 47.1% Spend 30% or More](rent-burden-44212.md) — source: <https://www.aptologia.com/us/studies/rent-burden/44212>
+- [Rent Burden in ZIP Code 44646 (Massillon, OH): 41.9% Spend 30% or More](rent-burden-44646.md) — source: <https://www.aptologia.com/us/studies/rent-burden/44646>
+- [Rent Burden in ZIP Code 44720 (North Canton, OH): 38.6% Spend 30% or More](rent-burden-44720.md) — source: <https://www.aptologia.com/us/studies/rent-burden/44720>
+- [Rent Burden in ZIP Code 44870 (Sandusky, OH): 43.9% Spend 30% or More](rent-burden-44870.md) — source: <https://www.aptologia.com/us/studies/rent-burden/44870>
+- [Rent Burden in ZIP Code 45013 (Hamilton, OH): 38.8% Spend 30% or More](rent-burden-45013.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45013>
+- [Rent Burden in ZIP Code 45014 (Fairfield, OH): 48.3% Spend 30% or More](rent-burden-45014.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45014>
+- [Rent Burden in ZIP Code 45103 (Batavia, OH): 36.6% Spend 30% or More](rent-burden-45103.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45103>
+- [Rent Burden in ZIP Code 45140 (Loveland, OH): 35.9% Spend 30% or More](rent-burden-45140.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45140>
+- [Rent Burden in ZIP Code 45150 (Milford, OH): 46.0% Spend 30% or More](rent-burden-45150.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45150>
+- [Rent Burden in ZIP Code 45231 (Cincinnati, OH): 51.7% Spend 30% or More](rent-burden-45231.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45231>
+- [Rent Burden in ZIP Code 45324 (Fairborn, OH): 42.5% Spend 30% or More](rent-burden-45324.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45324>
+- [Rent Burden in ZIP Code 45342 (Miamisburg, OH): 39.3% Spend 30% or More](rent-burden-45342.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45342>
+- [Rent Burden in ZIP Code 45373 (Troy, OH): 42.6% Spend 30% or More](rent-burden-45373.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45373>
+- [Rent Burden in ZIP Code 45601 (Chillicothe, OH): 49.8% Spend 30% or More](rent-burden-45601.md) — source: <https://www.aptologia.com/us/studies/rent-burden/45601>
+- [Rent Burden in ZIP Code 46038 (Fishers, IN): 41.4% Spend 30% or More](rent-burden-46038.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46038>
+- [Rent Burden in ZIP Code 46112 (Brownsburg, IN): 50.2% Spend 30% or More](rent-burden-46112.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46112>
+- [Rent Burden in ZIP Code 46123 (Avon, IN): 48.7% Spend 30% or More](rent-burden-46123.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46123>
+- [Rent Burden in ZIP Code 46140 (Greenfield, IN): 48.2% Spend 30% or More](rent-burden-46140.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46140>
+- [Rent Burden in ZIP Code 46176 (Shelbyville, IN): 40.8% Spend 30% or More](rent-burden-46176.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46176>
+- [Rent Burden in ZIP Code 46201 (Indianapolis, IN): 52.6% Spend 30% or More](rent-burden-46201.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46201>
+- [Rent Burden in ZIP Code 46218 (Indianapolis, IN): 70.5% Spend 30% or More](rent-burden-46218.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46218>
+- [Rent Burden in ZIP Code 46227 (Indianapolis, IN): 56.9% Spend 30% or More](rent-burden-46227.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46227>
+- [Rent Burden in ZIP Code 46237 (Indianapolis, IN): 48.8% Spend 30% or More](rent-burden-46237.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46237>
+- [Rent Burden in ZIP Code 46239 (Indianapolis, IN): 44.0% Spend 30% or More](rent-burden-46239.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46239>
+- [Rent Burden in ZIP Code 46260 (Indianapolis, IN): 50.9% Spend 30% or More](rent-burden-46260.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46260>
+- [Rent Burden in ZIP Code 46350 (La Porte, IN): 44.0% Spend 30% or More](rent-burden-46350.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46350>
+- [Rent Burden in ZIP Code 46360 (Michigan City, IN): 49.1% Spend 30% or More](rent-burden-46360.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46360>
+- [Rent Burden in ZIP Code 46368 (Portage, IN): 55.3% Spend 30% or More](rent-burden-46368.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46368>
+- [Rent Burden in ZIP Code 46516 (Elkhart, IN): 46.8% Spend 30% or More](rent-burden-46516.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46516>
+- [Rent Burden in ZIP Code 46815 (Fort Wayne, IN): 48.1% Spend 30% or More](rent-burden-46815.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46815>
+- [Rent Burden in ZIP Code 46845 (Fort Wayne, IN): 37.8% Spend 30% or More](rent-burden-46845.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46845>
+- [Rent Burden in ZIP Code 46902 (Kokomo, IN): 50.4% Spend 30% or More](rent-burden-46902.md) — source: <https://www.aptologia.com/us/studies/rent-burden/46902>
+- [Rent Burden in ZIP Code 47304 (Muncie, IN): 44.8% Spend 30% or More](rent-burden-47304.md) — source: <https://www.aptologia.com/us/studies/rent-burden/47304>
+- [Rent Burden in ZIP Code 47374 (Richmond, IN): 52.5% Spend 30% or More](rent-burden-47374.md) — source: <https://www.aptologia.com/us/studies/rent-burden/47374>
+- [Rent Burden in ZIP Code 47403 (Bloomington, IN): 46.2% Spend 30% or More](rent-burden-47403.md) — source: <https://www.aptologia.com/us/studies/rent-burden/47403>
+- [Rent Burden in ZIP Code 47421 (Bedford, IN): 50.0% Spend 30% or More](rent-burden-47421.md) — source: <https://www.aptologia.com/us/studies/rent-burden/47421>
+- [Rent Burden in ZIP Code 47630 (Newburgh, IN): 40.8% Spend 30% or More](rent-burden-47630.md) — source: <https://www.aptologia.com/us/studies/rent-burden/47630>
+- [Rent Burden in ZIP Code 47714 (Evansville, IN): 53.3% Spend 30% or More](rent-burden-47714.md) — source: <https://www.aptologia.com/us/studies/rent-burden/47714>
+- [Rent Burden in ZIP Code 47715 (Evansville, IN): 44.5% Spend 30% or More](rent-burden-47715.md) — source: <https://www.aptologia.com/us/studies/rent-burden/47715>
+- [Rent Burden in ZIP Code 47933 (Crawfordsville, IN): 43.0% Spend 30% or More](rent-burden-47933.md) — source: <https://www.aptologia.com/us/studies/rent-burden/47933>
+- [Rent Burden in ZIP Code 48035 (Clinton Township, MI): 44.9% Spend 30% or More](rent-burden-48035.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48035>
+- [Rent Burden in ZIP Code 48038 (Clinton Township, MI): 44.1% Spend 30% or More](rent-burden-48038.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48038>
+- [Rent Burden in ZIP Code 48044 (Macomb, MI): 40.7% Spend 30% or More](rent-burden-48044.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48044>
+- [Rent Burden in ZIP Code 48066 (Roseville, MI): 54.4% Spend 30% or More](rent-burden-48066.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48066>
+- [Rent Burden in ZIP Code 48103 (Ann Arbor, MI): 47.7% Spend 30% or More](rent-burden-48103.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48103>
+- [Rent Burden in ZIP Code 48124 (Dearborn, MI): 54.8% Spend 30% or More](rent-burden-48124.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48124>
+- [Rent Burden in ZIP Code 48170 (Plymouth, MI): 38.7% Spend 30% or More](rent-burden-48170.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48170>
+- [Rent Burden in ZIP Code 48174 (Romulus, MI): 46.6% Spend 30% or More](rent-burden-48174.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48174>
+- [Rent Burden in ZIP Code 48180 (Taylor, MI): 44.7% Spend 30% or More](rent-burden-48180.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48180>
+- [Rent Burden in ZIP Code 48185 (Westland, MI): 47.5% Spend 30% or More](rent-burden-48185.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48185>
+- [Rent Burden in ZIP Code 48187 (Canton, MI): 38.2% Spend 30% or More](rent-burden-48187.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48187>
+- [Rent Burden in ZIP Code 48197 (Ypsilanti, MI): 54.7% Spend 30% or More](rent-burden-48197.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48197>
+- [Rent Burden in ZIP Code 48198 (Ypsilanti, MI): 53.8% Spend 30% or More](rent-burden-48198.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48198>
+- [Rent Burden in ZIP Code 48212 (Hamtramck, MI): 53.2% Spend 30% or More](rent-burden-48212.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48212>
+- [Rent Burden in ZIP Code 48224 (Detroit, MI): 69.5% Spend 30% or More](rent-burden-48224.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48224>
+- [Rent Burden in ZIP Code 48234 (Detroit, MI): 65.1% Spend 30% or More](rent-burden-48234.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48234>
+- [Rent Burden in ZIP Code 48236 (Grosse Pointe, MI): 49.0% Spend 30% or More](rent-burden-48236.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48236>
+- [Rent Burden in ZIP Code 48307 (Rochester, MI): 38.7% Spend 30% or More](rent-burden-48307.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48307>
+- [Rent Burden in ZIP Code 48322 (West Bloomfield, MI): 58.3% Spend 30% or More](rent-burden-48322.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48322>
+- [Rent Burden in ZIP Code 48640 (Midland, MI): 45.4% Spend 30% or More](rent-burden-48640.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48640>
+- [Rent Burden in ZIP Code 48642 (Midland, MI): 52.8% Spend 30% or More](rent-burden-48642.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48642>
+- [Rent Burden in ZIP Code 48858 (Mount Pleasant, MI): 52.0% Spend 30% or More](rent-burden-48858.md) — source: <https://www.aptologia.com/us/studies/rent-burden/48858>
+- [Rent Burden in ZIP Code 49120 (Niles, MI): 46.9% Spend 30% or More](rent-burden-49120.md) — source: <https://www.aptologia.com/us/studies/rent-burden/49120>
+- [Rent Burden in ZIP Code 49417 (Grand Haven, MI): 45.9% Spend 30% or More](rent-burden-49417.md) — source: <https://www.aptologia.com/us/studies/rent-burden/49417>
+- [Rent Burden in ZIP Code 49418 (Grandville, MI): 51.5% Spend 30% or More](rent-burden-49418.md) — source: <https://www.aptologia.com/us/studies/rent-burden/49418>
+- [Rent Burden in ZIP Code 49507 (Grand Rapids, MI): 57.8% Spend 30% or More](rent-burden-49507.md) — source: <https://www.aptologia.com/us/studies/rent-burden/49507>
+- [Rent Burden in ZIP Code 49548 (Grand Rapids, MI): 45.3% Spend 30% or More](rent-burden-49548.md) — source: <https://www.aptologia.com/us/studies/rent-burden/49548>
+- [Rent Burden in ZIP Code 50131 (Johnston, IA): 46.1% Spend 30% or More](rent-burden-50131.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50131>
+- [Rent Burden in ZIP Code 50138 (Knoxville, IA): 42.6% Spend 30% or More](rent-burden-50138.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50138>
+- [Rent Burden in ZIP Code 50219 (Pella, IA): 39.6% Spend 30% or More](rent-burden-50219.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50219>
+- [Rent Burden in ZIP Code 50266 (West Des Moines, IA): 40.0% Spend 30% or More](rent-burden-50266.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50266>
+- [Rent Burden in ZIP Code 50310 (Des Moines, IA): 47.6% Spend 30% or More](rent-burden-50310.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50310>
+- [Rent Burden in ZIP Code 50311 (Des Moines, IA): 51.3% Spend 30% or More](rent-burden-50311.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50311>
+- [Rent Burden in ZIP Code 50317 (Des Moines, IA): 49.4% Spend 30% or More](rent-burden-50317.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50317>
+- [Rent Burden in ZIP Code 50325 (Clive, IA): 41.5% Spend 30% or More](rent-burden-50325.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50325>
+- [Rent Burden in ZIP Code 50588 (Storm Lake, IA): 27.7% Spend 30% or More](rent-burden-50588.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50588>
+- [Rent Burden in ZIP Code 50703 (Waterloo, IA): 52.7% Spend 30% or More](rent-burden-50703.md) — source: <https://www.aptologia.com/us/studies/rent-burden/50703>
+- [Rent Burden in ZIP Code 51103 (Sioux City, IA): 44.0% Spend 30% or More](rent-burden-51103.md) — source: <https://www.aptologia.com/us/studies/rent-burden/51103>
+- [Rent Burden in ZIP Code 51104 (Sioux City, IA): 39.8% Spend 30% or More](rent-burden-51104.md) — source: <https://www.aptologia.com/us/studies/rent-burden/51104>
+- [Rent Burden in ZIP Code 51401 (Carroll, IA): 40.6% Spend 30% or More](rent-burden-51401.md) — source: <https://www.aptologia.com/us/studies/rent-burden/51401>
+- [Rent Burden in ZIP Code 52241 (Coralville, IA): 55.1% Spend 30% or More](rent-burden-52241.md) — source: <https://www.aptologia.com/us/studies/rent-burden/52241>
+- [Rent Burden in ZIP Code 52302 (Marion, IA): 53.5% Spend 30% or More](rent-burden-52302.md) — source: <https://www.aptologia.com/us/studies/rent-burden/52302>
+- [Rent Burden in ZIP Code 52404 (Cedar Rapids, IA): 43.0% Spend 30% or More](rent-burden-52404.md) — source: <https://www.aptologia.com/us/studies/rent-burden/52404>
+- [Rent Burden in ZIP Code 52501 (Ottumwa, IA): 47.5% Spend 30% or More](rent-burden-52501.md) — source: <https://www.aptologia.com/us/studies/rent-burden/52501>
+- [Rent Burden in ZIP Code 52632 (Keokuk, IA): 52.7% Spend 30% or More](rent-burden-52632.md) — source: <https://www.aptologia.com/us/studies/rent-burden/52632>
+- [Rent Burden in ZIP Code 52641 (Mount Pleasant, IA): 42.1% Spend 30% or More](rent-burden-52641.md) — source: <https://www.aptologia.com/us/studies/rent-burden/52641>
+- [Rent Burden in ZIP Code 52803 (Davenport, IA): 51.7% Spend 30% or More](rent-burden-52803.md) — source: <https://www.aptologia.com/us/studies/rent-burden/52803>
+- [Rent Burden in ZIP Code 52804 (Davenport, IA): 49.6% Spend 30% or More](rent-burden-52804.md) — source: <https://www.aptologia.com/us/studies/rent-burden/52804>
+- [Rent Burden in ZIP Code 52807 (Davenport, IA): 48.9% Spend 30% or More](rent-burden-52807.md) — source: <https://www.aptologia.com/us/studies/rent-burden/52807>
+- [Rent Burden in ZIP Code 53105 (Burlington, WI): 31.5% Spend 30% or More](rent-burden-53105.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53105>
+- [Rent Burden in ZIP Code 53140 (Kenosha, WI): 52.7% Spend 30% or More](rent-burden-53140.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53140>
+- [Rent Burden in ZIP Code 53142 (Kenosha, WI): 43.7% Spend 30% or More](rent-burden-53142.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53142>
+- [Rent Burden in ZIP Code 53150 (Muskego, WI): 50.2% Spend 30% or More](rent-burden-53150.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53150>
+- [Rent Burden in ZIP Code 53154 (Oak Creek, WI): 34.3% Spend 30% or More](rent-burden-53154.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53154>
+- [Rent Burden in ZIP Code 53188 (Waukesha, WI): 56.2% Spend 30% or More](rent-burden-53188.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53188>
+- [Rent Burden in ZIP Code 53189 (Waukesha, WI): 32.1% Spend 30% or More](rent-burden-53189.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53189>
+- [Rent Burden in ZIP Code 53209 (Milwaukee, WI): 58.6% Spend 30% or More](rent-burden-53209.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53209>
+- [Rent Burden in ZIP Code 53212 (Milwaukee, WI): 52.2% Spend 30% or More](rent-burden-53212.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53212>
+- [Rent Burden in ZIP Code 53213 (Milwaukee, WI): 39.6% Spend 30% or More](rent-burden-53213.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53213>
+- [Rent Burden in ZIP Code 53214 (Milwaukee, WI): 40.1% Spend 30% or More](rent-burden-53214.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53214>
+- [Rent Burden in ZIP Code 53216 (Milwaukee, WI): 56.3% Spend 30% or More](rent-burden-53216.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53216>
+- [Rent Burden in ZIP Code 53218 (Milwaukee, WI): 57.2% Spend 30% or More](rent-burden-53218.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53218>
+- [Rent Burden in ZIP Code 53219 (Milwaukee, WI): 44.8% Spend 30% or More](rent-burden-53219.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53219>
+- [Rent Burden in ZIP Code 53220 (Milwaukee, WI): 36.5% Spend 30% or More](rent-burden-53220.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53220>
+- [Rent Burden in ZIP Code 53511 (Beloit, WI): 48.6% Spend 30% or More](rent-burden-53511.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53511>
+- [Rent Burden in ZIP Code 53704 (Madison, WI): 50.3% Spend 30% or More](rent-burden-53704.md) — source: <https://www.aptologia.com/us/studies/rent-burden/53704>
+- [Rent Burden in ZIP Code 54304 (Green Bay, WI): 46.4% Spend 30% or More](rent-burden-54304.md) — source: <https://www.aptologia.com/us/studies/rent-burden/54304>
+- [Rent Burden in ZIP Code 54449 (Marshfield, WI): 33.1% Spend 30% or More](rent-burden-54449.md) — source: <https://www.aptologia.com/us/studies/rent-burden/54449>
+- [Rent Burden in ZIP Code 54601 (La Crosse, WI): 47.1% Spend 30% or More](rent-burden-54601.md) — source: <https://www.aptologia.com/us/studies/rent-burden/54601>
+- [Rent Burden in ZIP Code 54914 (Appleton, WI): 33.8% Spend 30% or More](rent-burden-54914.md) — source: <https://www.aptologia.com/us/studies/rent-burden/54914>
+- [Rent Burden in ZIP Code 55014 (Circle Pines, MN): 50.4% Spend 30% or More](rent-burden-55014.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55014>
+- [Rent Burden in ZIP Code 55044 (Lakeville, MN): 58.2% Spend 30% or More](rent-burden-55044.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55044>
+- [Rent Burden in ZIP Code 55057 (Northfield, MN): 36.2% Spend 30% or More](rent-burden-55057.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55057>
+- [Rent Burden in ZIP Code 55060 (Owatonna, MN): 63.8% Spend 30% or More](rent-burden-55060.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55060>
+- [Rent Burden in ZIP Code 55082 (Stillwater, MN): 50.7% Spend 30% or More](rent-burden-55082.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55082>
+- [Rent Burden in ZIP Code 55104 (Saint Paul, MN): 50.4% Spend 30% or More](rent-burden-55104.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55104>
+- [Rent Burden in ZIP Code 55105 (Saint Paul, MN): 42.2% Spend 30% or More](rent-burden-55105.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55105>
+- [Rent Burden in ZIP Code 55109 (Saint Paul, MN): 60.0% Spend 30% or More](rent-burden-55109.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55109>
+- [Rent Burden in ZIP Code 55110 (Saint Paul, MN): 52.3% Spend 30% or More](rent-burden-55110.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55110>
+- [Rent Burden in ZIP Code 55112 (Saint Paul, MN): 53.0% Spend 30% or More](rent-burden-55112.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55112>
+- [Rent Burden in ZIP Code 55113 (Saint Paul, MN): 55.1% Spend 30% or More](rent-burden-55113.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55113>
+- [Rent Burden in ZIP Code 55116 (Saint Paul, MN): 49.5% Spend 30% or More](rent-burden-55116.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55116>
+- [Rent Burden in ZIP Code 55117 (Saint Paul, MN): 51.1% Spend 30% or More](rent-burden-55117.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55117>
+- [Rent Burden in ZIP Code 55118 (Saint Paul, MN): 59.8% Spend 30% or More](rent-burden-55118.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55118>
+- [Rent Burden in ZIP Code 55122 (Saint Paul, MN): 50.2% Spend 30% or More](rent-burden-55122.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55122>
+- [Rent Burden in ZIP Code 55125 (Saint Paul, MN): 46.7% Spend 30% or More](rent-burden-55125.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55125>
+- [Rent Burden in ZIP Code 55126 (Saint Paul, MN): 53.2% Spend 30% or More](rent-burden-55126.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55126>
+- [Rent Burden in ZIP Code 55303 (Anoka, MN): 50.9% Spend 30% or More](rent-burden-55303.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55303>
+- [Rent Burden in ZIP Code 55311 (Maple Grove, MN): 53.0% Spend 30% or More](rent-burden-55311.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55311>
+- [Rent Burden in ZIP Code 55347 (Eden Prairie, MN): 49.0% Spend 30% or More](rent-burden-55347.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55347>
+- [Rent Burden in ZIP Code 55369 (Osseo, MN): 43.8% Spend 30% or More](rent-burden-55369.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55369>
+- [Rent Burden in ZIP Code 55404 (Minneapolis, MN): 53.8% Spend 30% or More](rent-burden-55404.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55404>
+- [Rent Burden in ZIP Code 55414 (Minneapolis, MN): 59.7% Spend 30% or More](rent-burden-55414.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55414>
+- [Rent Burden in ZIP Code 55417 (Minneapolis, MN): 34.6% Spend 30% or More](rent-burden-55417.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55417>
+- [Rent Burden in ZIP Code 55433 (Minneapolis, MN): 58.8% Spend 30% or More](rent-burden-55433.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55433>
+- [Rent Burden in ZIP Code 55446 (Minneapolis, MN): 38.8% Spend 30% or More](rent-burden-55446.md) — source: <https://www.aptologia.com/us/studies/rent-burden/55446>
+- [Rent Burden in ZIP Code 56001 (Mankato, MN): 49.2% Spend 30% or More](rent-burden-56001.md) — source: <https://www.aptologia.com/us/studies/rent-burden/56001>
+- [Rent Burden in ZIP Code 56201 (Willmar, MN): 43.6% Spend 30% or More](rent-burden-56201.md) — source: <https://www.aptologia.com/us/studies/rent-burden/56201>
+- [Rent Burden in ZIP Code 56301 (Saint Cloud, MN): 48.5% Spend 30% or More](rent-burden-56301.md) — source: <https://www.aptologia.com/us/studies/rent-burden/56301>
+- [Rent Burden in ZIP Code 56308 (Alexandria, MN): 43.7% Spend 30% or More](rent-burden-56308.md) — source: <https://www.aptologia.com/us/studies/rent-burden/56308>
+- [Rent Burden in ZIP Code 56601 (Bemidji, MN): 43.1% Spend 30% or More](rent-burden-56601.md) — source: <https://www.aptologia.com/us/studies/rent-burden/56601>
+- [Rent Burden in ZIP Code 57049 (North Sioux City, SD): 42.0% Spend 30% or More](rent-burden-57049.md) — source: <https://www.aptologia.com/us/studies/rent-burden/57049>
+- [Rent Burden in ZIP Code 57262 (Sisseton, SD): 28.5% Spend 30% or More](rent-burden-57262.md) — source: <https://www.aptologia.com/us/studies/rent-burden/57262>
+- [Rent Burden in ZIP Code 57703 (Rapid City, SD): 44.0% Spend 30% or More](rent-burden-57703.md) — source: <https://www.aptologia.com/us/studies/rent-burden/57703>
+- [Rent Burden in ZIP Code 57717 (Belle Fourche, SD): 45.0% Spend 30% or More](rent-burden-57717.md) — source: <https://www.aptologia.com/us/studies/rent-burden/57717>
+- [Rent Burden in ZIP Code 58103 (Fargo, ND): 39.5% Spend 30% or More](rent-burden-58103.md) — source: <https://www.aptologia.com/us/studies/rent-burden/58103>
+- [Rent Burden in ZIP Code 58201 (Grand Forks, ND): 43.9% Spend 30% or More](rent-burden-58201.md) — source: <https://www.aptologia.com/us/studies/rent-burden/58201>
+- [Rent Burden in ZIP Code 58316 (Belcourt, ND): 24.1% Spend 30% or More](rent-burden-58316.md) — source: <https://www.aptologia.com/us/studies/rent-burden/58316>
+- [Rent Burden in ZIP Code 58501 (Bismarck, ND): 38.5% Spend 30% or More](rent-burden-58501.md) — source: <https://www.aptologia.com/us/studies/rent-burden/58501>
+- [Rent Burden in ZIP Code 58504 (Bismarck, ND): 35.7% Spend 30% or More](rent-burden-58504.md) — source: <https://www.aptologia.com/us/studies/rent-burden/58504>
+- [Rent Burden in ZIP Code 58701 (Minot, ND): 40.9% Spend 30% or More](rent-burden-58701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/58701>
+- [Rent Burden in ZIP Code 58703 (Minot, ND): 31.8% Spend 30% or More](rent-burden-58703.md) — source: <https://www.aptologia.com/us/studies/rent-burden/58703>
+- [Rent Burden in ZIP Code 58763 (New Town, ND): 28.4% Spend 30% or More](rent-burden-58763.md) — source: <https://www.aptologia.com/us/studies/rent-burden/58763>
+- [Rent Burden in ZIP Code 59047 (Livingston, MT): 53.9% Spend 30% or More](rent-burden-59047.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59047>
+- [Rent Burden in ZIP Code 59201 (Wolf Point, MT): 38.5% Spend 30% or More](rent-burden-59201.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59201>
+- [Rent Burden in ZIP Code 59457 (Lewistown, MT): 40.7% Spend 30% or More](rent-burden-59457.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59457>
+- [Rent Burden in ZIP Code 59601 (Helena, MT): 40.4% Spend 30% or More](rent-burden-59601.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59601>
+- [Rent Burden in ZIP Code 59711 (Anaconda, MT): 35.2% Spend 30% or More](rent-burden-59711.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59711>
+- [Rent Burden in ZIP Code 59803 (Missoula, MT): 30.4% Spend 30% or More](rent-burden-59803.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59803>
+- [Rent Burden in ZIP Code 59864 (Ronan, MT): 41.2% Spend 30% or More](rent-burden-59864.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59864>
+- [Rent Burden in ZIP Code 59870 (Stevensville, MT): 30.6% Spend 30% or More](rent-burden-59870.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59870>
+- [Rent Burden in ZIP Code 59901 (Kalispell, MT): 50.4% Spend 30% or More](rent-burden-59901.md) — source: <https://www.aptologia.com/us/studies/rent-burden/59901>
+- [Rent Burden in ZIP Code 60004 (Arlington Heights, IL): 44.1% Spend 30% or More](rent-burden-60004.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60004>
+- [Rent Burden in ZIP Code 60014 (Crystal Lake, IL): 53.7% Spend 30% or More](rent-burden-60014.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60014>
+- [Rent Burden in ZIP Code 60073 (Round Lake, IL): 49.5% Spend 30% or More](rent-burden-60073.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60073>
+- [Rent Burden in ZIP Code 60085 (Waukegan, IL): 49.7% Spend 30% or More](rent-burden-60085.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60085>
+- [Rent Burden in ZIP Code 60103 (Bartlett, IL): 51.0% Spend 30% or More](rent-burden-60103.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60103>
+- [Rent Burden in ZIP Code 60115 (Dekalb, IL): 66.8% Spend 30% or More](rent-burden-60115.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60115>
+- [Rent Burden in ZIP Code 60123 (Elgin, IL): 50.5% Spend 30% or More](rent-burden-60123.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60123>
+- [Rent Burden in ZIP Code 60188 (Carol Stream, IL): 41.2% Spend 30% or More](rent-burden-60188.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60188>
+- [Rent Burden in ZIP Code 60193 (Schaumburg, IL): 40.8% Spend 30% or More](rent-burden-60193.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60193>
+- [Rent Burden in ZIP Code 60402 (Berwyn, IL): 54.3% Spend 30% or More](rent-burden-60402.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60402>
+- [Rent Burden in ZIP Code 60411 (Chicago Heights, IL): 52.3% Spend 30% or More](rent-burden-60411.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60411>
+- [Rent Burden in ZIP Code 60435 (Joliet, IL): 54.7% Spend 30% or More](rent-burden-60435.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60435>
+- [Rent Burden in ZIP Code 60462 (Orland Park, IL): 60.6% Spend 30% or More](rent-burden-60462.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60462>
+- [Rent Burden in ZIP Code 60563 (Naperville, IL): 42.7% Spend 30% or More](rent-burden-60563.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60563>
+- [Rent Burden in ZIP Code 60608 (Chicago, IL): 40.7% Spend 30% or More](rent-burden-60608.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60608>
+- [Rent Burden in ZIP Code 60609 (Chicago, IL): 51.4% Spend 30% or More](rent-burden-60609.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60609>
+- [Rent Burden in ZIP Code 60610 (Chicago, IL): 40.9% Spend 30% or More](rent-burden-60610.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60610>
+- [Rent Burden in ZIP Code 60615 (Chicago, IL): 58.9% Spend 30% or More](rent-burden-60615.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60615>
+- [Rent Burden in ZIP Code 60623 (Chicago, IL): 54.9% Spend 30% or More](rent-burden-60623.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60623>
+- [Rent Burden in ZIP Code 60625 (Chicago, IL): 43.9% Spend 30% or More](rent-burden-60625.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60625>
+- [Rent Burden in ZIP Code 60630 (Chicago, IL): 43.2% Spend 30% or More](rent-burden-60630.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60630>
+- [Rent Burden in ZIP Code 60634 (Chicago, IL): 49.3% Spend 30% or More](rent-burden-60634.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60634>
+- [Rent Burden in ZIP Code 60637 (Chicago, IL): 55.6% Spend 30% or More](rent-burden-60637.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60637>
+- [Rent Burden in ZIP Code 60641 (Chicago, IL): 48.0% Spend 30% or More](rent-burden-60641.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60641>
+- [Rent Burden in ZIP Code 60643 (Chicago, IL): 58.5% Spend 30% or More](rent-burden-60643.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60643>
+- [Rent Burden in ZIP Code 60645 (Chicago, IL): 53.4% Spend 30% or More](rent-burden-60645.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60645>
+- [Rent Burden in ZIP Code 60649 (Chicago, IL): 53.8% Spend 30% or More](rent-burden-60649.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60649>
+- [Rent Burden in ZIP Code 60651 (Chicago, IL): 61.4% Spend 30% or More](rent-burden-60651.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60651>
+- [Rent Burden in ZIP Code 60652 (Chicago, IL): 62.6% Spend 30% or More](rent-burden-60652.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60652>
+- [Rent Burden in ZIP Code 60657 (Chicago, IL): 38.8% Spend 30% or More](rent-burden-60657.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60657>
+- [Rent Burden in ZIP Code 60659 (Chicago, IL): 49.6% Spend 30% or More](rent-burden-60659.md) — source: <https://www.aptologia.com/us/studies/rent-burden/60659>
+- [Rent Burden in ZIP Code 61554 (Pekin, IL): 37.7% Spend 30% or More](rent-burden-61554.md) — source: <https://www.aptologia.com/us/studies/rent-burden/61554>
+- [Rent Burden in ZIP Code 62040 (Granite City, IL): 45.3% Spend 30% or More](rent-burden-62040.md) — source: <https://www.aptologia.com/us/studies/rent-burden/62040>
+- [Rent Burden in ZIP Code 63010 (Arnold, MO): 37.5% Spend 30% or More](rent-burden-63010.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63010>
+- [Rent Burden in ZIP Code 63011 (Ballwin, MO): 52.1% Spend 30% or More](rent-burden-63011.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63011>
+- [Rent Burden in ZIP Code 63026 (Fenton, MO): 39.4% Spend 30% or More](rent-burden-63026.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63026>
+- [Rent Burden in ZIP Code 63109 (Saint Louis, MO): 36.0% Spend 30% or More](rent-burden-63109.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63109>
+- [Rent Burden in ZIP Code 63114 (Saint Louis, MO): 47.6% Spend 30% or More](rent-burden-63114.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63114>
+- [Rent Burden in ZIP Code 63130 (Saint Louis, MO): 42.2% Spend 30% or More](rent-burden-63130.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63130>
+- [Rent Burden in ZIP Code 63136 (Saint Louis, MO): 66.4% Spend 30% or More](rent-burden-63136.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63136>
+- [Rent Burden in ZIP Code 63303 (Saint Charles, MO): 35.3% Spend 30% or More](rent-burden-63303.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63303>
+- [Rent Burden in ZIP Code 63367 (Lake Saint Louis, MO): 29.8% Spend 30% or More](rent-burden-63367.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63367>
+- [Rent Burden in ZIP Code 63385 (Wentzville, MO): 53.8% Spend 30% or More](rent-burden-63385.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63385>
+- [Rent Burden in ZIP Code 63701 (Cape Girardeau, MO): 45.0% Spend 30% or More](rent-burden-63701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63701>
+- [Rent Burden in ZIP Code 63901 (Poplar Bluff, MO): 49.3% Spend 30% or More](rent-burden-63901.md) — source: <https://www.aptologia.com/us/studies/rent-burden/63901>
+- [Rent Burden in ZIP Code 64014 (Blue Springs, MO): 37.9% Spend 30% or More](rent-burden-64014.md) — source: <https://www.aptologia.com/us/studies/rent-burden/64014>
+- [Rent Burden in ZIP Code 64081 (Lees Summit, MO): 64.8% Spend 30% or More](rent-burden-64081.md) — source: <https://www.aptologia.com/us/studies/rent-burden/64081>
+- [Rent Burden in ZIP Code 64114 (Kansas City, MO): 50.1% Spend 30% or More](rent-burden-64114.md) — source: <https://www.aptologia.com/us/studies/rent-burden/64114>
+- [Rent Burden in ZIP Code 64118 (Kansas City, MO): 46.9% Spend 30% or More](rent-burden-64118.md) — source: <https://www.aptologia.com/us/studies/rent-burden/64118>
+- [Rent Burden in ZIP Code 64119 (Kansas City, MO): 40.3% Spend 30% or More](rent-burden-64119.md) — source: <https://www.aptologia.com/us/studies/rent-burden/64119>
+- [Rent Burden in ZIP Code 64133 (Kansas City, MO): 50.2% Spend 30% or More](rent-burden-64133.md) — source: <https://www.aptologia.com/us/studies/rent-burden/64133>
+- [Rent Burden in ZIP Code 64134 (Kansas City, MO): 48.1% Spend 30% or More](rent-burden-64134.md) — source: <https://www.aptologia.com/us/studies/rent-burden/64134>
+- [Rent Burden in ZIP Code 64157 (Kansas City, MO): 43.2% Spend 30% or More](rent-burden-64157.md) — source: <https://www.aptologia.com/us/studies/rent-burden/64157>
+- [Rent Burden in ZIP Code 64801 (Joplin, MO): 50.8% Spend 30% or More](rent-burden-64801.md) — source: <https://www.aptologia.com/us/studies/rent-burden/64801>
+- [Rent Burden in ZIP Code 65201 (Columbia, MO): 58.4% Spend 30% or More](rent-burden-65201.md) — source: <https://www.aptologia.com/us/studies/rent-burden/65201>
+- [Rent Burden in ZIP Code 65616 (Branson, MO): 43.0% Spend 30% or More](rent-burden-65616.md) — source: <https://www.aptologia.com/us/studies/rent-burden/65616>
+- [Rent Burden in ZIP Code 65721 (Ozark, MO): 38.9% Spend 30% or More](rent-burden-65721.md) — source: <https://www.aptologia.com/us/studies/rent-burden/65721>
+- [Rent Burden in ZIP Code 65775 (West Plains, MO): 47.2% Spend 30% or More](rent-burden-65775.md) — source: <https://www.aptologia.com/us/studies/rent-burden/65775>
+- [Rent Burden in ZIP Code 65803 (Springfield, MO): 47.8% Spend 30% or More](rent-burden-65803.md) — source: <https://www.aptologia.com/us/studies/rent-burden/65803>
+- [Rent Burden in ZIP Code 65807 (Springfield, MO): 47.7% Spend 30% or More](rent-burden-65807.md) — source: <https://www.aptologia.com/us/studies/rent-burden/65807>
+- [Rent Burden in ZIP Code 65810 (Springfield, MO): 38.5% Spend 30% or More](rent-burden-65810.md) — source: <https://www.aptologia.com/us/studies/rent-burden/65810>
+- [Rent Burden in ZIP Code 66046 (Lawrence, KS): 47.4% Spend 30% or More](rent-burden-66046.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66046>
+- [Rent Burden in ZIP Code 66061 (Olathe, KS): 45.3% Spend 30% or More](rent-burden-66061.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66061>
+- [Rent Burden in ZIP Code 66106 (Kansas City, KS): 39.6% Spend 30% or More](rent-burden-66106.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66106>
+- [Rent Burden in ZIP Code 66208 (Prairie Village, KS): 45.3% Spend 30% or More](rent-burden-66208.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66208>
+- [Rent Burden in ZIP Code 66213 (Overland Park, KS): 41.6% Spend 30% or More](rent-burden-66213.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66213>
+- [Rent Burden in ZIP Code 66216 (Shawnee, KS): 42.0% Spend 30% or More](rent-burden-66216.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66216>
+- [Rent Burden in ZIP Code 66219 (Lenexa, KS): 31.9% Spend 30% or More](rent-burden-66219.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66219>
+- [Rent Burden in ZIP Code 66221 (Overland Park, KS): 47.0% Spend 30% or More](rent-burden-66221.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66221>
+- [Rent Burden in ZIP Code 66223 (Overland Park, KS): 39.5% Spend 30% or More](rent-burden-66223.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66223>
+- [Rent Burden in ZIP Code 66226 (Shawnee, KS): 28.6% Spend 30% or More](rent-burden-66226.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66226>
+- [Rent Burden in ZIP Code 66605 (Topeka, KS): 37.3% Spend 30% or More](rent-burden-66605.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66605>
+- [Rent Burden in ZIP Code 66762 (Pittsburg, KS): 52.7% Spend 30% or More](rent-burden-66762.md) — source: <https://www.aptologia.com/us/studies/rent-burden/66762>
+- [Rent Burden in ZIP Code 67002 (Andover, KS): 30.3% Spend 30% or More](rent-burden-67002.md) — source: <https://www.aptologia.com/us/studies/rent-burden/67002>
+- [Rent Burden in ZIP Code 67010 (Augusta, KS): 54.9% Spend 30% or More](rent-burden-67010.md) — source: <https://www.aptologia.com/us/studies/rent-burden/67010>
+- [Rent Burden in ZIP Code 67037 (Derby, KS): 43.5% Spend 30% or More](rent-burden-67037.md) — source: <https://www.aptologia.com/us/studies/rent-burden/67037>
+- [Rent Burden in ZIP Code 67042 (El Dorado, KS): 40.9% Spend 30% or More](rent-burden-67042.md) — source: <https://www.aptologia.com/us/studies/rent-burden/67042>
+- [Rent Burden in ZIP Code 67114 (Newton, KS): 43.6% Spend 30% or More](rent-burden-67114.md) — source: <https://www.aptologia.com/us/studies/rent-burden/67114>
+- [Rent Burden in ZIP Code 67217 (Wichita, KS): 43.3% Spend 30% or More](rent-burden-67217.md) — source: <https://www.aptologia.com/us/studies/rent-burden/67217>
+- [Rent Burden in ZIP Code 67220 (Wichita, KS): 53.9% Spend 30% or More](rent-burden-67220.md) — source: <https://www.aptologia.com/us/studies/rent-burden/67220>
+- [Rent Burden in ZIP Code 67502 (Hutchinson, KS): 49.9% Spend 30% or More](rent-burden-67502.md) — source: <https://www.aptologia.com/us/studies/rent-burden/67502>
+- [Rent Burden in ZIP Code 68022 (Elkhorn, NE): 42.5% Spend 30% or More](rent-burden-68022.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68022>
+- [Rent Burden in ZIP Code 68046 (Papillion, NE): 40.6% Spend 30% or More](rent-burden-68046.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68046>
+- [Rent Burden in ZIP Code 68102 (Omaha, NE): 45.1% Spend 30% or More](rent-burden-68102.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68102>
+- [Rent Burden in ZIP Code 68104 (Omaha, NE): 52.5% Spend 30% or More](rent-burden-68104.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68104>
+- [Rent Burden in ZIP Code 68118 (Omaha, NE): 55.9% Spend 30% or More](rent-burden-68118.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68118>
+- [Rent Burden in ZIP Code 68122 (Omaha, NE): 66.6% Spend 30% or More](rent-burden-68122.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68122>
+- [Rent Burden in ZIP Code 68127 (Omaha, NE): 46.5% Spend 30% or More](rent-burden-68127.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68127>
+- [Rent Burden in ZIP Code 68130 (Omaha, NE): 47.2% Spend 30% or More](rent-burden-68130.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68130>
+- [Rent Burden in ZIP Code 68144 (Omaha, NE): 59.4% Spend 30% or More](rent-burden-68144.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68144>
+- [Rent Burden in ZIP Code 68147 (Bellevue, NE): 55.5% Spend 30% or More](rent-burden-68147.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68147>
+- [Rent Burden in ZIP Code 68164 (Omaha, NE): 50.3% Spend 30% or More](rent-burden-68164.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68164>
+- [Rent Burden in ZIP Code 68333 (Crete, NE): 41.4% Spend 30% or More](rent-burden-68333.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68333>
+- [Rent Burden in ZIP Code 68434 (Seward, NE): 45.3% Spend 30% or More](rent-burden-68434.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68434>
+- [Rent Burden in ZIP Code 68505 (Lincoln, NE): 42.3% Spend 30% or More](rent-burden-68505.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68505>
+- [Rent Burden in ZIP Code 68522 (Lincoln, NE): 50.9% Spend 30% or More](rent-burden-68522.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68522>
+- [Rent Burden in ZIP Code 68524 (Lincoln, NE): 31.5% Spend 30% or More](rent-burden-68524.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68524>
+- [Rent Burden in ZIP Code 68526 (Lincoln, NE): 70.9% Spend 30% or More](rent-burden-68526.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68526>
+- [Rent Burden in ZIP Code 68601 (Columbus, NE): 40.7% Spend 30% or More](rent-burden-68601.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68601>
+- [Rent Burden in ZIP Code 68776 (South Sioux City, NE): 46.2% Spend 30% or More](rent-burden-68776.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68776>
+- [Rent Burden in ZIP Code 68787 (Wayne, NE): 50.6% Spend 30% or More](rent-burden-68787.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68787>
+- [Rent Burden in ZIP Code 68803 (Grand Island, NE): 50.7% Spend 30% or More](rent-burden-68803.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68803>
+- [Rent Burden in ZIP Code 68845 (Kearney, NE): 44.2% Spend 30% or More](rent-burden-68845.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68845>
+- [Rent Burden in ZIP Code 68847 (Kearney, NE): 39.7% Spend 30% or More](rent-burden-68847.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68847>
+- [Rent Burden in ZIP Code 68949 (Holdrege, NE): 45.3% Spend 30% or More](rent-burden-68949.md) — source: <https://www.aptologia.com/us/studies/rent-burden/68949>
+- [Rent Burden in ZIP Code 69162 (Sidney, NE): 43.0% Spend 30% or More](rent-burden-69162.md) — source: <https://www.aptologia.com/us/studies/rent-burden/69162>
+- [Rent Burden in ZIP Code 69341 (Gering, NE): 48.6% Spend 30% or More](rent-burden-69341.md) — source: <https://www.aptologia.com/us/studies/rent-burden/69341>
+- [Rent Burden in ZIP Code 69361 (Scottsbluff, NE): 52.3% Spend 30% or More](rent-burden-69361.md) — source: <https://www.aptologia.com/us/studies/rent-burden/69361>
+- [Rent Burden in ZIP Code 70001 (Metairie, LA): 50.1% Spend 30% or More](rent-burden-70001.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70001>
+- [Rent Burden in ZIP Code 70058 (Harvey, LA): 64.1% Spend 30% or More](rent-burden-70058.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70058>
+- [Rent Burden in ZIP Code 70068 (La Place, LA): 61.5% Spend 30% or More](rent-burden-70068.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70068>
+- [Rent Burden in ZIP Code 70126 (New Orleans, LA): 63.0% Spend 30% or More](rent-burden-70126.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70126>
+- [Rent Burden in ZIP Code 70360 (Houma, LA): 39.6% Spend 30% or More](rent-burden-70360.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70360>
+- [Rent Burden in ZIP Code 70435 (Covington, LA): 54.3% Spend 30% or More](rent-burden-70435.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70435>
+- [Rent Burden in ZIP Code 70458 (Slidell, LA): 57.4% Spend 30% or More](rent-burden-70458.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70458>
+- [Rent Burden in ZIP Code 70461 (Slidell, LA): 52.3% Spend 30% or More](rent-burden-70461.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70461>
+- [Rent Burden in ZIP Code 70501 (Lafayette, LA): 61.7% Spend 30% or More](rent-burden-70501.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70501>
+- [Rent Burden in ZIP Code 70506 (Lafayette, LA): 47.6% Spend 30% or More](rent-burden-70506.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70506>
+- [Rent Burden in ZIP Code 70560 (New Iberia, LA): 54.7% Spend 30% or More](rent-burden-70560.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70560>
+- [Rent Burden in ZIP Code 70570 (Opelousas, LA): 47.6% Spend 30% or More](rent-burden-70570.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70570>
+- [Rent Burden in ZIP Code 70634 (Deridder, LA): 41.5% Spend 30% or More](rent-burden-70634.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70634>
+- [Rent Burden in ZIP Code 70737 (Gonzales, LA): 45.9% Spend 30% or More](rent-burden-70737.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70737>
+- [Rent Burden in ZIP Code 70769 (Prairieville, LA): 48.9% Spend 30% or More](rent-burden-70769.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70769>
+- [Rent Burden in ZIP Code 70791 (Zachary, LA): 53.8% Spend 30% or More](rent-burden-70791.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70791>
+- [Rent Burden in ZIP Code 70805 (Baton Rouge, LA): 67.0% Spend 30% or More](rent-burden-70805.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70805>
+- [Rent Burden in ZIP Code 70809 (Baton Rouge, LA): 52.5% Spend 30% or More](rent-burden-70809.md) — source: <https://www.aptologia.com/us/studies/rent-burden/70809>
+- [Rent Burden in ZIP Code 71106 (Shreveport, LA): 57.6% Spend 30% or More](rent-burden-71106.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71106>
+- [Rent Burden in ZIP Code 71111 (Bossier City, LA): 51.1% Spend 30% or More](rent-burden-71111.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71111>
+- [Rent Burden in ZIP Code 71112 (Bossier City, LA): 51.0% Spend 30% or More](rent-burden-71112.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71112>
+- [Rent Burden in ZIP Code 71291 (West Monroe, LA): 45.4% Spend 30% or More](rent-burden-71291.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71291>
+- [Rent Burden in ZIP Code 71360 (Pineville, LA): 55.4% Spend 30% or More](rent-burden-71360.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71360>
+- [Rent Burden in ZIP Code 71601 (Pine Bluff, AR): 47.7% Spend 30% or More](rent-burden-71601.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71601>
+- [Rent Burden in ZIP Code 71854 (Texarkana, AR): 53.3% Spend 30% or More](rent-burden-71854.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71854>
+- [Rent Burden in ZIP Code 71901 (Hot Springs National Park, AR)](rent-burden-71901.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71901>
+- [Rent Burden in ZIP Code 71909 (Hot Springs Village, AR)](rent-burden-71909.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71909>
+- [Rent Burden in ZIP Code 71913 (Hot Springs National Park, AR)](rent-burden-71913.md) — source: <https://www.aptologia.com/us/studies/rent-burden/71913>
+- [Rent Burden in ZIP Code 72022 (Bryant, AR): 29.2% Spend 30% or More](rent-burden-72022.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72022>
+- [Rent Burden in ZIP Code 72032 (Conway, AR): 45.2% Spend 30% or More](rent-burden-72032.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72032>
+- [Rent Burden in ZIP Code 72086 (Lonoke, AR): 36.2% Spend 30% or More](rent-burden-72086.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72086>
+- [Rent Burden in ZIP Code 72116 (North Little Rock, AR): 42.7% Spend 30% or More](rent-burden-72116.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72116>
+- [Rent Burden in ZIP Code 72117 (North Little Rock, AR): 66.1% Spend 30% or More](rent-burden-72117.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72117>
+- [Rent Burden in ZIP Code 72118 (North Little Rock, AR): 48.7% Spend 30% or More](rent-burden-72118.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72118>
+- [Rent Burden in ZIP Code 72143 (Searcy, AR): 49.4% Spend 30% or More](rent-burden-72143.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72143>
+- [Rent Burden in ZIP Code 72204 (Little Rock, AR): 61.4% Spend 30% or More](rent-burden-72204.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72204>
+- [Rent Burden in ZIP Code 72205 (Little Rock, AR): 43.3% Spend 30% or More](rent-burden-72205.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72205>
+- [Rent Burden in ZIP Code 72206 (Little Rock, AR): 52.1% Spend 30% or More](rent-burden-72206.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72206>
+- [Rent Burden in ZIP Code 72211 (Little Rock, AR): 44.7% Spend 30% or More](rent-burden-72211.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72211>
+- [Rent Burden in ZIP Code 72364 (Marion, AR): 34.1% Spend 30% or More](rent-burden-72364.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72364>
+- [Rent Burden in ZIP Code 72396 (Wynne, AR): 47.0% Spend 30% or More](rent-burden-72396.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72396>
+- [Rent Burden in ZIP Code 72401 (Jonesboro, AR): 58.3% Spend 30% or More](rent-burden-72401.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72401>
+- [Rent Burden in ZIP Code 72543 (Heber Springs, AR): 41.3% Spend 30% or More](rent-burden-72543.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72543>
+- [Rent Burden in ZIP Code 72601 (Harrison, AR): 43.1% Spend 30% or More](rent-burden-72601.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72601>
+- [Rent Burden in ZIP Code 72713 (Bentonville, AR): 22.3% Spend 30% or More](rent-burden-72713.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72713>
+- [Rent Burden in ZIP Code 72715 (Bella Vista, AR): 30.3% Spend 30% or More](rent-burden-72715.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72715>
+- [Rent Burden in ZIP Code 72762 (Springdale, AR): 38.2% Spend 30% or More](rent-burden-72762.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72762>
+- [Rent Burden in ZIP Code 72801 (Russellville, AR): 41.0% Spend 30% or More](rent-burden-72801.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72801>
+- [Rent Burden in ZIP Code 72904 (Fort Smith, AR): 47.6% Spend 30% or More](rent-burden-72904.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72904>
+- [Rent Burden in ZIP Code 72908 (Fort Smith, AR): 42.5% Spend 30% or More](rent-burden-72908.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72908>
+- [Rent Burden in ZIP Code 72921 (Alma, AR): 36.1% Spend 30% or More](rent-burden-72921.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72921>
+- [Rent Burden in ZIP Code 72936 (Greenwood, AR): 47.2% Spend 30% or More](rent-burden-72936.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72936>
+- [Rent Burden in ZIP Code 72956 (Van Buren, AR): 42.5% Spend 30% or More](rent-burden-72956.md) — source: <https://www.aptologia.com/us/studies/rent-burden/72956>
+- [Rent Burden in ZIP Code 73010 (Blanchard, OK): 40.4% Spend 30% or More](rent-burden-73010.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73010>
+- [Rent Burden in ZIP Code 73012 (Edmond, OK): 47.4% Spend 30% or More](rent-burden-73012.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73012>
+- [Rent Burden in ZIP Code 73020 (Choctaw, OK): 42.6% Spend 30% or More](rent-burden-73020.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73020>
+- [Rent Burden in ZIP Code 73064 (Mustang, OK): 42.7% Spend 30% or More](rent-burden-73064.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73064>
+- [Rent Burden in ZIP Code 73071 (Norman, OK): 43.5% Spend 30% or More](rent-burden-73071.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73071>
+- [Rent Burden in ZIP Code 73099 (Yukon, OK): 45.3% Spend 30% or More](rent-burden-73099.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73099>
+- [Rent Burden in ZIP Code 73107 (Oklahoma City, OK): 47.6% Spend 30% or More](rent-burden-73107.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73107>
+- [Rent Burden in ZIP Code 73110 (Oklahoma City, OK): 45.9% Spend 30% or More](rent-burden-73110.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73110>
+- [Rent Burden in ZIP Code 73112 (Oklahoma City, OK): 48.4% Spend 30% or More](rent-burden-73112.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73112>
+- [Rent Burden in ZIP Code 73119 (Oklahoma City, OK): 44.8% Spend 30% or More](rent-burden-73119.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73119>
+- [Rent Burden in ZIP Code 73130 (Oklahoma City, OK): 48.0% Spend 30% or More](rent-burden-73130.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73130>
+- [Rent Burden in ZIP Code 73159 (Oklahoma City, OK): 49.9% Spend 30% or More](rent-burden-73159.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73159>
+- [Rent Burden in ZIP Code 73162 (Oklahoma City, OK): 53.8% Spend 30% or More](rent-burden-73162.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73162>
+- [Rent Burden in ZIP Code 73170 (Oklahoma City, OK): 48.4% Spend 30% or More](rent-burden-73170.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73170>
+- [Rent Burden in ZIP Code 73505 (Lawton, OK): 45.2% Spend 30% or More](rent-burden-73505.md) — source: <https://www.aptologia.com/us/studies/rent-burden/73505>
+- [Rent Burden in ZIP Code 74019 (Claremore, OK): 44.3% Spend 30% or More](rent-burden-74019.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74019>
+- [Rent Burden in ZIP Code 74037 (Jenks, OK): 29.8% Spend 30% or More](rent-burden-74037.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74037>
+- [Rent Burden in ZIP Code 74074 (Stillwater, OK): 64.7% Spend 30% or More](rent-burden-74074.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74074>
+- [Rent Burden in ZIP Code 74112 (Tulsa, OK): 43.0% Spend 30% or More](rent-burden-74112.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74112>
+- [Rent Burden in ZIP Code 74134 (Tulsa, OK): 46.5% Spend 30% or More](rent-burden-74134.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74134>
+- [Rent Burden in ZIP Code 74145 (Tulsa, OK): 48.3% Spend 30% or More](rent-burden-74145.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74145>
+- [Rent Burden in ZIP Code 74403 (Muskogee, OK): 44.8% Spend 30% or More](rent-burden-74403.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74403>
+- [Rent Burden in ZIP Code 74429 (Coweta, OK): 44.9% Spend 30% or More](rent-burden-74429.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74429>
+- [Rent Burden in ZIP Code 74601 (Ponca City, OK): 38.9% Spend 30% or More](rent-burden-74601.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74601>
+- [Rent Burden in ZIP Code 74701 (Durant, OK): 49.1% Spend 30% or More](rent-burden-74701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74701>
+- [Rent Burden in ZIP Code 74804 (Shawnee, OK): 41.0% Spend 30% or More](rent-burden-74804.md) — source: <https://www.aptologia.com/us/studies/rent-burden/74804>
+- [Rent Burden in ZIP Code 75126 (Forney, TX): 61.6% Spend 30% or More](rent-burden-75126.md) — source: <https://www.aptologia.com/us/studies/rent-burden/75126>
+- [Rent Burden in ZIP Code 76028 (Burleson, TX): 46.5% Spend 30% or More](rent-burden-76028.md) — source: <https://www.aptologia.com/us/studies/rent-burden/76028>
+- [Rent Burden in ZIP Code 76137 (Fort Worth, TX): 51.7% Spend 30% or More](rent-burden-76137.md) — source: <https://www.aptologia.com/us/studies/rent-burden/76137>
+- [Rent Burden in ZIP Code 76179 (Fort Worth, TX): 48.4% Spend 30% or More](rent-burden-76179.md) — source: <https://www.aptologia.com/us/studies/rent-burden/76179>
+- [Rent Burden in ZIP Code 77082 (Houston, TX): 56.8% Spend 30% or More](rent-burden-77082.md) — source: <https://www.aptologia.com/us/studies/rent-burden/77082>
+- [Rent Burden in ZIP Code 77083 (Houston, TX): 63.0% Spend 30% or More](rent-burden-77083.md) — source: <https://www.aptologia.com/us/studies/rent-burden/77083>
+- [Rent Burden in ZIP Code 77095 (Houston, TX): 53.3% Spend 30% or More](rent-burden-77095.md) — source: <https://www.aptologia.com/us/studies/rent-burden/77095>
+- [Rent Burden in ZIP Code 77406 (Richmond, TX): 33.3% Spend 30% or More](rent-burden-77406.md) — source: <https://www.aptologia.com/us/studies/rent-burden/77406>
+- [Rent Burden in ZIP Code 77407 (Richmond, TX): 68.8% Spend 30% or More](rent-burden-77407.md) — source: <https://www.aptologia.com/us/studies/rent-burden/77407>
+- [Rent Burden in ZIP Code 77494 (Katy, TX): 52.9% Spend 30% or More](rent-burden-77494.md) — source: <https://www.aptologia.com/us/studies/rent-burden/77494>
+- [Rent Burden in ZIP Code 77584 (Pearland, TX): 50.2% Spend 30% or More](rent-burden-77584.md) — source: <https://www.aptologia.com/us/studies/rent-burden/77584>
+- [Rent Burden in ZIP Code 78109 (Converse, TX): 59.9% Spend 30% or More](rent-burden-78109.md) — source: <https://www.aptologia.com/us/studies/rent-burden/78109>
+- [Rent Burden in ZIP Code 78251 (San Antonio, TX): 51.0% Spend 30% or More](rent-burden-78251.md) — source: <https://www.aptologia.com/us/studies/rent-burden/78251>
+- [Rent Burden in ZIP Code 78254 (San Antonio, TX): 40.8% Spend 30% or More](rent-burden-78254.md) — source: <https://www.aptologia.com/us/studies/rent-burden/78254>
+- [Rent Burden in ZIP Code 78521 (Brownsville, TX): 48.4% Spend 30% or More](rent-burden-78521.md) — source: <https://www.aptologia.com/us/studies/rent-burden/78521>
+- [Rent Burden in ZIP Code 78640 (Kyle, TX): 57.6% Spend 30% or More](rent-burden-78640.md) — source: <https://www.aptologia.com/us/studies/rent-burden/78640>
+- [Rent Burden in ZIP Code 78745 (Austin, TX): 45.8% Spend 30% or More](rent-burden-78745.md) — source: <https://www.aptologia.com/us/studies/rent-burden/78745>
+- [Rent Burden in ZIP Code 79924 (El Paso, TX): 50.2% Spend 30% or More](rent-burden-79924.md) — source: <https://www.aptologia.com/us/studies/rent-burden/79924>
+- [Rent Burden in ZIP Code 80017 (Aurora, CO): 59.8% Spend 30% or More](rent-burden-80017.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80017>
+- [Rent Burden in ZIP Code 80020 (Broomfield, CO): 49.2% Spend 30% or More](rent-burden-80020.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80020>
+- [Rent Burden in ZIP Code 80022 (Commerce City, CO): 56.4% Spend 30% or More](rent-burden-80022.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80022>
+- [Rent Burden in ZIP Code 80031 (Westminster, CO): 50.0% Spend 30% or More](rent-burden-80031.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80031>
+- [Rent Burden in ZIP Code 80108 (Castle Rock, CO): 61.1% Spend 30% or More](rent-burden-80108.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80108>
+- [Rent Burden in ZIP Code 80112 (Englewood, CO): 47.8% Spend 30% or More](rent-burden-80112.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80112>
+- [Rent Burden in ZIP Code 80122 (Littleton, CO): 45.9% Spend 30% or More](rent-burden-80122.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80122>
+- [Rent Burden in ZIP Code 80123 (Littleton, CO): 59.5% Spend 30% or More](rent-burden-80123.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80123>
+- [Rent Burden in ZIP Code 80138 (Parker, CO): 66.9% Spend 30% or More](rent-burden-80138.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80138>
+- [Rent Burden in ZIP Code 80204 (Denver, CO): 48.0% Spend 30% or More](rent-burden-80204.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80204>
+- [Rent Burden in ZIP Code 80211 (Denver, CO): 34.2% Spend 30% or More](rent-burden-80211.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80211>
+- [Rent Burden in ZIP Code 80238 (Denver, CO): 51.4% Spend 30% or More](rent-burden-80238.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80238>
+- [Rent Burden in ZIP Code 80504 (Longmont, CO): 49.9% Spend 30% or More](rent-burden-80504.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80504>
+- [Rent Burden in ZIP Code 80521 (Fort Collins, CO): 62.0% Spend 30% or More](rent-burden-80521.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80521>
+- [Rent Burden in ZIP Code 80524 (Fort Collins, CO): 53.7% Spend 30% or More](rent-burden-80524.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80524>
+- [Rent Burden in ZIP Code 80525 (Fort Collins, CO): 58.2% Spend 30% or More](rent-burden-80525.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80525>
+- [Rent Burden in ZIP Code 80550 (Windsor, CO): 60.8% Spend 30% or More](rent-burden-80550.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80550>
+- [Rent Burden in ZIP Code 80634 (Greeley, CO): 60.9% Spend 30% or More](rent-burden-80634.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80634>
+- [Rent Burden in ZIP Code 80911 (Colorado Springs, CO): 58.4% Spend 30% or More](rent-burden-80911.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80911>
+- [Rent Burden in ZIP Code 80920 (Colorado Springs, CO): 44.4% Spend 30% or More](rent-burden-80920.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80920>
+- [Rent Burden in ZIP Code 80923 (Colorado Springs, CO): 51.6% Spend 30% or More](rent-burden-80923.md) — source: <https://www.aptologia.com/us/studies/rent-burden/80923>
+- [Rent Burden in ZIP Code 81001 (Pueblo, CO): 54.8% Spend 30% or More](rent-burden-81001.md) — source: <https://www.aptologia.com/us/studies/rent-burden/81001>
+- [Rent Burden in ZIP Code 81212 (Canon City, CO): 44.9% Spend 30% or More](rent-burden-81212.md) — source: <https://www.aptologia.com/us/studies/rent-burden/81212>
+- [Rent Burden in ZIP Code 82001 (Cheyenne, WY): 45.6% Spend 30% or More](rent-burden-82001.md) — source: <https://www.aptologia.com/us/studies/rent-burden/82001>
+- [Rent Burden in ZIP Code 82009 (Cheyenne, WY): 50.0% Spend 30% or More](rent-burden-82009.md) — source: <https://www.aptologia.com/us/studies/rent-burden/82009>
+- [Rent Burden in ZIP Code 82072 (Laramie, WY): 51.0% Spend 30% or More](rent-burden-82072.md) — source: <https://www.aptologia.com/us/studies/rent-burden/82072>
+- [Rent Burden in ZIP Code 82301 (Rawlins, WY): 36.0% Spend 30% or More](rent-burden-82301.md) — source: <https://www.aptologia.com/us/studies/rent-burden/82301>
+- [Rent Burden in ZIP Code 82401 (Worland, WY): 47.5% Spend 30% or More](rent-burden-82401.md) — source: <https://www.aptologia.com/us/studies/rent-burden/82401>
+- [Rent Burden in ZIP Code 82604 (Casper, WY): 46.9% Spend 30% or More](rent-burden-82604.md) — source: <https://www.aptologia.com/us/studies/rent-burden/82604>
+- [Rent Burden in ZIP Code 82901 (Rock Springs, WY): 42.4% Spend 30% or More](rent-burden-82901.md) — source: <https://www.aptologia.com/us/studies/rent-burden/82901>
+- [Rent Burden in ZIP Code 83221 (Blackfoot, ID): 40.5% Spend 30% or More](rent-burden-83221.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83221>
+- [Rent Burden in ZIP Code 83263 (Preston, ID): 31.7% Spend 30% or More](rent-burden-83263.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83263>
+- [Rent Burden in ZIP Code 83301 (Twin Falls, ID): 53.9% Spend 30% or More](rent-burden-83301.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83301>
+- [Rent Burden in ZIP Code 83318 (Burley, ID): 48.0% Spend 30% or More](rent-burden-83318.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83318>
+- [Rent Burden in ZIP Code 83338 (Jerome, ID): 37.1% Spend 30% or More](rent-burden-83338.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83338>
+- [Rent Burden in ZIP Code 83406 (Idaho Falls, ID): 41.3% Spend 30% or More](rent-burden-83406.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83406>
+- [Rent Burden in ZIP Code 83445 (Saint Anthony, ID): 41.3% Spend 30% or More](rent-burden-83445.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83445>
+- [Rent Burden in ZIP Code 83501 (Lewiston, ID): 44.4% Spend 30% or More](rent-burden-83501.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83501>
+- [Rent Burden in ZIP Code 83605 (Caldwell, ID): 46.9% Spend 30% or More](rent-burden-83605.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83605>
+- [Rent Burden in ZIP Code 83607 (Caldwell, ID): 50.6% Spend 30% or More](rent-burden-83607.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83607>
+- [Rent Burden in ZIP Code 83617 (Emmett, ID): 41.6% Spend 30% or More](rent-burden-83617.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83617>
+- [Rent Burden in ZIP Code 83619 (Fruitland, ID): 39.1% Spend 30% or More](rent-burden-83619.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83619>
+- [Rent Burden in ZIP Code 83669 (Star, ID): 45.0% Spend 30% or More](rent-burden-83669.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83669>
+- [Rent Burden in ZIP Code 83705 (Boise, ID): 58.5% Spend 30% or More](rent-burden-83705.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83705>
+- [Rent Burden in ZIP Code 83712 (Boise, ID): 42.4% Spend 30% or More](rent-burden-83712.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83712>
+- [Rent Burden in ZIP Code 83713 (Boise, ID): 59.8% Spend 30% or More](rent-burden-83713.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83713>
+- [Rent Burden in ZIP Code 83805 (Bonners Ferry, ID): 39.6% Spend 30% or More](rent-burden-83805.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83805>
+- [Rent Burden in ZIP Code 83814 (Coeur d'Alene, ID): 56.2% Spend 30% or More](rent-burden-83814.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83814>
+- [Rent Burden in ZIP Code 83835 (Hayden, ID): 46.4% Spend 30% or More](rent-burden-83835.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83835>
+- [Rent Burden in ZIP Code 83854 (Post Falls, ID): 51.9% Spend 30% or More](rent-burden-83854.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83854>
+- [Rent Burden in ZIP Code 83858 (Rathdrum, ID): 47.6% Spend 30% or More](rent-burden-83858.md) — source: <https://www.aptologia.com/us/studies/rent-burden/83858>
+- [Rent Burden in ZIP Code 84009 (South Jordan, UT): 32.1% Spend 30% or More](rent-burden-84009.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84009>
+- [Rent Burden in ZIP Code 84015 (Clearfield, UT): 47.7% Spend 30% or More](rent-burden-84015.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84015>
+- [Rent Burden in ZIP Code 84025 (Farmington, UT): 37.2% Spend 30% or More](rent-burden-84025.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84025>
+- [Rent Burden in ZIP Code 84040 (Layton, UT): 37.3% Spend 30% or More](rent-burden-84040.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84040>
+- [Rent Burden in ZIP Code 84043 (Lehi, UT): 35.6% Spend 30% or More](rent-burden-84043.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84043>
+- [Rent Burden in ZIP Code 84047 (Midvale, UT): 51.0% Spend 30% or More](rent-burden-84047.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84047>
+- [Rent Burden in ZIP Code 84067 (Roy, UT): 48.3% Spend 30% or More](rent-burden-84067.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84067>
+- [Rent Burden in ZIP Code 84094 (Sandy, UT): 47.1% Spend 30% or More](rent-burden-84094.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84094>
+- [Rent Burden in ZIP Code 84095 (South Jordan, UT): 49.5% Spend 30% or More](rent-burden-84095.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84095>
+- [Rent Burden in ZIP Code 84104 (Salt Lake City, UT): 62.5% Spend 30% or More](rent-burden-84104.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84104>
+- [Rent Burden in ZIP Code 84105 (Salt Lake City, UT): 39.4% Spend 30% or More](rent-burden-84105.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84105>
+- [Rent Burden in ZIP Code 84108 (Salt Lake City, UT): 45.8% Spend 30% or More](rent-burden-84108.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84108>
+- [Rent Burden in ZIP Code 84109 (Salt Lake City, UT): 41.6% Spend 30% or More](rent-burden-84109.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84109>
+- [Rent Burden in ZIP Code 84119 (West Valley City, UT): 50.3% Spend 30% or More](rent-burden-84119.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84119>
+- [Rent Burden in ZIP Code 84124 (Salt Lake City, UT): 36.3% Spend 30% or More](rent-burden-84124.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84124>
+- [Rent Burden in ZIP Code 84128 (West Valley City, UT): 46.4% Spend 30% or More](rent-burden-84128.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84128>
+- [Rent Burden in ZIP Code 84302 (Brigham City, UT): 42.0% Spend 30% or More](rent-burden-84302.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84302>
+- [Rent Burden in ZIP Code 84341 (Logan, UT): 51.7% Spend 30% or More](rent-burden-84341.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84341>
+- [Rent Burden in ZIP Code 84403 (Ogden, UT): 46.1% Spend 30% or More](rent-burden-84403.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84403>
+- [Rent Burden in ZIP Code 84405 (Ogden, UT): 50.9% Spend 30% or More](rent-burden-84405.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84405>
+- [Rent Burden in ZIP Code 84604 (Provo, UT): 50.4% Spend 30% or More](rent-burden-84604.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84604>
+- [Rent Burden in ZIP Code 84606 (Provo, UT): 49.1% Spend 30% or More](rent-burden-84606.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84606>
+- [Rent Burden in ZIP Code 84651 (Payson, UT): 42.6% Spend 30% or More](rent-burden-84651.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84651>
+- [Rent Burden in ZIP Code 84720 (Cedar City, UT): 48.8% Spend 30% or More](rent-burden-84720.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84720>
+- [Rent Burden in ZIP Code 84737 (Hurricane, UT): 60.1% Spend 30% or More](rent-burden-84737.md) — source: <https://www.aptologia.com/us/studies/rent-burden/84737>
+- [Rent Burden in ZIP Code 85009 (Phoenix, AZ): 56.7% Spend 30% or More](rent-burden-85009.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85009>
+- [Rent Burden in ZIP Code 85015 (Phoenix, AZ): 57.6% Spend 30% or More](rent-burden-85015.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85015>
+- [Rent Burden in ZIP Code 85022 (Phoenix, AZ): 58.5% Spend 30% or More](rent-burden-85022.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85022>
+- [Rent Burden in ZIP Code 85027 (Phoenix, AZ): 43.5% Spend 30% or More](rent-burden-85027.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85027>
+- [Rent Burden in ZIP Code 85029 (Phoenix, AZ): 55.5% Spend 30% or More](rent-burden-85029.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85029>
+- [Rent Burden in ZIP Code 85032 (Phoenix, AZ): 47.2% Spend 30% or More](rent-burden-85032.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85032>
+- [Rent Burden in ZIP Code 85037 (Phoenix, AZ): 46.8% Spend 30% or More](rent-burden-85037.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85037>
+- [Rent Burden in ZIP Code 85041 (Phoenix, AZ): 45.4% Spend 30% or More](rent-burden-85041.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85041>
+- [Rent Burden in ZIP Code 85042 (Phoenix, AZ): 58.4% Spend 30% or More](rent-burden-85042.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85042>
+- [Rent Burden in ZIP Code 85086 (Phoenix, AZ): 60.0% Spend 30% or More](rent-burden-85086.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85086>
+- [Rent Burden in ZIP Code 85132 (Florence, AZ): 28.4% Spend 30% or More](rent-burden-85132.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85132>
+- [Rent Burden in ZIP Code 85138 (Maricopa, AZ): 46.6% Spend 30% or More](rent-burden-85138.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85138>
+- [Rent Burden in ZIP Code 85226 (Chandler, AZ): 42.1% Spend 30% or More](rent-burden-85226.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85226>
+- [Rent Burden in ZIP Code 85255 (Scottsdale, AZ): 46.1% Spend 30% or More](rent-burden-85255.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85255>
+- [Rent Burden in ZIP Code 85260 (Scottsdale, AZ): 56.4% Spend 30% or More](rent-burden-85260.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85260>
+- [Rent Burden in ZIP Code 85282 (Tempe, AZ): 57.5% Spend 30% or More](rent-burden-85282.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85282>
+- [Rent Burden in ZIP Code 85283 (Tempe, AZ): 51.7% Spend 30% or More](rent-burden-85283.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85283>
+- [Rent Burden in ZIP Code 85296 (Gilbert, AZ): 38.1% Spend 30% or More](rent-burden-85296.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85296>
+- [Rent Burden in ZIP Code 85323 (Avondale, AZ): 53.9% Spend 30% or More](rent-burden-85323.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85323>
+- [Rent Burden in ZIP Code 85338 (Goodyear, AZ): 65.1% Spend 30% or More](rent-burden-85338.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85338>
+- [Rent Burden in ZIP Code 85339 (Laveen, AZ): 44.6% Spend 30% or More](rent-burden-85339.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85339>
+- [Rent Burden in ZIP Code 85374 (Surprise, AZ): 60.3% Spend 30% or More](rent-burden-85374.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85374>
+- [Rent Burden in ZIP Code 85382 (Peoria, AZ): 59.3% Spend 30% or More](rent-burden-85382.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85382>
+- [Rent Burden in ZIP Code 85395 (Goodyear, AZ): 61.9% Spend 30% or More](rent-burden-85395.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85395>
+- [Rent Burden in ZIP Code 85396 (Buckeye, AZ): 56.8% Spend 30% or More](rent-burden-85396.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85396>
+- [Rent Burden in ZIP Code 85710 (Tucson, AZ): 60.4% Spend 30% or More](rent-burden-85710.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85710>
+- [Rent Burden in ZIP Code 85713 (Tucson, AZ): 56.1% Spend 30% or More](rent-burden-85713.md) — source: <https://www.aptologia.com/us/studies/rent-burden/85713>
+- [Rent Burden in ZIP Code 86314 (Prescott Valley, AZ): 54.2% Spend 30% or More](rent-burden-86314.md) — source: <https://www.aptologia.com/us/studies/rent-burden/86314>
+- [Rent Burden in ZIP Code 87105 (Albuquerque, NM): 55.4% Spend 30% or More](rent-burden-87105.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87105>
+- [Rent Burden in ZIP Code 87106 (Albuquerque, NM): 60.0% Spend 30% or More](rent-burden-87106.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87106>
+- [Rent Burden in ZIP Code 87108 (Albuquerque, NM): 57.4% Spend 30% or More](rent-burden-87108.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87108>
+- [Rent Burden in ZIP Code 87111 (Albuquerque, NM): 47.9% Spend 30% or More](rent-burden-87111.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87111>
+- [Rent Burden in ZIP Code 87112 (Albuquerque, NM): 39.2% Spend 30% or More](rent-burden-87112.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87112>
+- [Rent Burden in ZIP Code 87123 (Albuquerque, NM): 52.2% Spend 30% or More](rent-burden-87123.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87123>
+- [Rent Burden in ZIP Code 87401 (Farmington, NM): 42.6% Spend 30% or More](rent-burden-87401.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87401>
+- [Rent Burden in ZIP Code 87505 (Santa Fe, NM): 49.3% Spend 30% or More](rent-burden-87505.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87505>
+- [Rent Burden in ZIP Code 87701 (Las Vegas, NM): 55.8% Spend 30% or More](rent-burden-87701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87701>
+- [Rent Burden in ZIP Code 87740 (Raton, NM): 47.1% Spend 30% or More](rent-burden-87740.md) — source: <https://www.aptologia.com/us/studies/rent-burden/87740>
+- [Rent Burden in ZIP Code 88008 (Santa Teresa, NM): 57.2% Spend 30% or More](rent-burden-88008.md) — source: <https://www.aptologia.com/us/studies/rent-burden/88008>
+- [Rent Burden in ZIP Code 88011 (Las Cruces, NM): 48.6% Spend 30% or More](rent-burden-88011.md) — source: <https://www.aptologia.com/us/studies/rent-burden/88011>
+- [Rent Burden in ZIP Code 88081 (Chaparral, NM): 40.8% Spend 30% or More](rent-burden-88081.md) — source: <https://www.aptologia.com/us/studies/rent-burden/88081>
+- [Rent Burden in ZIP Code 88130 (Portales, NM): 45.7% Spend 30% or More](rent-burden-88130.md) — source: <https://www.aptologia.com/us/studies/rent-burden/88130>
+- [Rent Burden in ZIP Code 88203 (Roswell, NM): 50.2% Spend 30% or More](rent-burden-88203.md) — source: <https://www.aptologia.com/us/studies/rent-burden/88203>
+- [Rent Burden in ZIP Code 88210 (Artesia, NM): 45.0% Spend 30% or More](rent-burden-88210.md) — source: <https://www.aptologia.com/us/studies/rent-burden/88210>
+- [Rent Burden in ZIP Code 88220 (Carlsbad, NM): 32.4% Spend 30% or More](rent-burden-88220.md) — source: <https://www.aptologia.com/us/studies/rent-burden/88220>
+- [Rent Burden in ZIP Code 88345 (Ruidoso, NM): 44.0% Spend 30% or More](rent-burden-88345.md) — source: <https://www.aptologia.com/us/studies/rent-burden/88345>
+- [Rent Burden in ZIP Code 89015 (Henderson, NV): 57.6% Spend 30% or More](rent-burden-89015.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89015>
+- [Rent Burden in ZIP Code 89030 (North Las Vegas, NV): 56.1% Spend 30% or More](rent-burden-89030.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89030>
+- [Rent Burden in ZIP Code 89031 (North Las Vegas, NV): 57.1% Spend 30% or More](rent-burden-89031.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89031>
+- [Rent Burden in ZIP Code 89032 (North Las Vegas, NV): 61.5% Spend 30% or More](rent-burden-89032.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89032>
+- [Rent Burden in ZIP Code 89084 (North Las Vegas, NV): 52.5% Spend 30% or More](rent-burden-89084.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89084>
+- [Rent Burden in ZIP Code 89113 (Las Vegas, NV): 51.9% Spend 30% or More](rent-burden-89113.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89113>
+- [Rent Burden in ZIP Code 89115 (Las Vegas, NV): 65.4% Spend 30% or More](rent-burden-89115.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89115>
+- [Rent Burden in ZIP Code 89119 (Las Vegas, NV): 60.8% Spend 30% or More](rent-burden-89119.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89119>
+- [Rent Burden in ZIP Code 89122 (Las Vegas, NV): 55.7% Spend 30% or More](rent-burden-89122.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89122>
+- [Rent Burden in ZIP Code 89128 (Las Vegas, NV): 61.7% Spend 30% or More](rent-burden-89128.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89128>
+- [Rent Burden in ZIP Code 89134 (Las Vegas, NV): 53.0% Spend 30% or More](rent-burden-89134.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89134>
+- [Rent Burden in ZIP Code 89138 (Las Vegas, NV): 48.3% Spend 30% or More](rent-burden-89138.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89138>
+- [Rent Burden in ZIP Code 89142 (Las Vegas, NV): 57.8% Spend 30% or More](rent-burden-89142.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89142>
+- [Rent Burden in ZIP Code 89144 (Las Vegas, NV): 51.2% Spend 30% or More](rent-burden-89144.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89144>
+- [Rent Burden in ZIP Code 89166 (Las Vegas, NV): 47.9% Spend 30% or More](rent-burden-89166.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89166>
+- [Rent Burden in ZIP Code 89433 (Sun Valley, NV): 52.8% Spend 30% or More](rent-burden-89433.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89433>
+- [Rent Burden in ZIP Code 89506 (Reno, NV): 53.3% Spend 30% or More](rent-burden-89506.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89506>
+- [Rent Burden in ZIP Code 89509 (Reno, NV): 50.9% Spend 30% or More](rent-burden-89509.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89509>
+- [Rent Burden in ZIP Code 89511 (Reno, NV): 50.0% Spend 30% or More](rent-burden-89511.md) — source: <https://www.aptologia.com/us/studies/rent-burden/89511>
+- [Rent Burden in ZIP Code 90003 (Los Angeles, CA): 62.2% Spend 30% or More](rent-burden-90003.md) — source: <https://www.aptologia.com/us/studies/rent-burden/90003>
+- [Rent Burden in ZIP Code 90011 (Los Angeles, CA): 62.4% Spend 30% or More](rent-burden-90011.md) — source: <https://www.aptologia.com/us/studies/rent-burden/90011>
+- [Rent Burden in ZIP Code 90044 (Los Angeles, CA): 67.7% Spend 30% or More](rent-burden-90044.md) — source: <https://www.aptologia.com/us/studies/rent-burden/90044>
+- [Rent Burden in ZIP Code 90631 (La Habra, CA): 52.1% Spend 30% or More](rent-burden-90631.md) — source: <https://www.aptologia.com/us/studies/rent-burden/90631>
+- [Rent Burden in ZIP Code 91335 (Reseda, CA): 64.7% Spend 30% or More](rent-burden-91335.md) — source: <https://www.aptologia.com/us/studies/rent-burden/91335>
+- [Rent Burden in ZIP Code 91710 (Chino, CA): 56.3% Spend 30% or More](rent-burden-91710.md) — source: <https://www.aptologia.com/us/studies/rent-burden/91710>
+- [Rent Burden in ZIP Code 91744 (La Puente, CA): 52.7% Spend 30% or More](rent-burden-91744.md) — source: <https://www.aptologia.com/us/studies/rent-burden/91744>
+- [Rent Burden in ZIP Code 92105 (San Diego, CA): 61.3% Spend 30% or More](rent-burden-92105.md) — source: <https://www.aptologia.com/us/studies/rent-burden/92105>
+- [Rent Burden in ZIP Code 92154 (San Diego, CA): 61.4% Spend 30% or More](rent-burden-92154.md) — source: <https://www.aptologia.com/us/studies/rent-burden/92154>
+- [Rent Burden in ZIP Code 92335 (Fontana, CA): 56.4% Spend 30% or More](rent-burden-92335.md) — source: <https://www.aptologia.com/us/studies/rent-burden/92335>
+- [Rent Burden in ZIP Code 92376 (Rialto, CA): 58.2% Spend 30% or More](rent-burden-92376.md) — source: <https://www.aptologia.com/us/studies/rent-burden/92376>
+- [Rent Burden in ZIP Code 92503 (Riverside, CA): 61.2% Spend 30% or More](rent-burden-92503.md) — source: <https://www.aptologia.com/us/studies/rent-burden/92503>
+- [Rent Burden in ZIP Code 92563 (Murrieta, CA): 50.1% Spend 30% or More](rent-burden-92563.md) — source: <https://www.aptologia.com/us/studies/rent-burden/92563>
+- [Rent Burden in ZIP Code 92630 (Lake Forest, CA): 64.5% Spend 30% or More](rent-burden-92630.md) — source: <https://www.aptologia.com/us/studies/rent-burden/92630>
+- [Rent Burden in ZIP Code 92882 (Corona, CA): 61.4% Spend 30% or More](rent-burden-92882.md) — source: <https://www.aptologia.com/us/studies/rent-burden/92882>
+- [Rent Burden in ZIP Code 93065 (Simi Valley, CA): 68.9% Spend 30% or More](rent-burden-93065.md) — source: <https://www.aptologia.com/us/studies/rent-burden/93065>
+- [Rent Burden in ZIP Code 93230 (Hanford, CA): 47.3% Spend 30% or More](rent-burden-93230.md) — source: <https://www.aptologia.com/us/studies/rent-burden/93230>
+- [Rent Burden in ZIP Code 93274 (Tulare, CA): 52.9% Spend 30% or More](rent-burden-93274.md) — source: <https://www.aptologia.com/us/studies/rent-burden/93274>
+- [Rent Burden in ZIP Code 93535 (Lancaster, CA): 62.6% Spend 30% or More](rent-burden-93535.md) — source: <https://www.aptologia.com/us/studies/rent-burden/93535>
+- [Rent Burden in ZIP Code 94509 (Antioch, CA): 64.0% Spend 30% or More](rent-burden-94509.md) — source: <https://www.aptologia.com/us/studies/rent-burden/94509>
+- [Rent Burden in ZIP Code 94513 (Brentwood, CA): 58.0% Spend 30% or More](rent-burden-94513.md) — source: <https://www.aptologia.com/us/studies/rent-burden/94513>
+- [Rent Burden in ZIP Code 94533 (Fairfield, CA): 64.6% Spend 30% or More](rent-burden-94533.md) — source: <https://www.aptologia.com/us/studies/rent-burden/94533>
+- [Rent Burden in ZIP Code 94544 (Hayward, CA): 54.9% Spend 30% or More](rent-burden-94544.md) — source: <https://www.aptologia.com/us/studies/rent-burden/94544>
+- [Rent Burden in ZIP Code 95123 (San Jose, CA): 56.5% Spend 30% or More](rent-burden-95123.md) — source: <https://www.aptologia.com/us/studies/rent-burden/95123>
+- [Rent Burden in ZIP Code 95747 (Roseville, CA): 57.0% Spend 30% or More](rent-burden-95747.md) — source: <https://www.aptologia.com/us/studies/rent-burden/95747>
+- [Rent Burden in ZIP Code 96701 (Aiea, HI): 44.7% Spend 30% or More](rent-burden-96701.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96701>
+- [Rent Burden in ZIP Code 96708 (Haiku, HI): 72.8% Spend 30% or More](rent-burden-96708.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96708>
+- [Rent Burden in ZIP Code 96717 (Hauula, HI): 72.9% Spend 30% or More](rent-burden-96717.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96717>
+- [Rent Burden in ZIP Code 96720 (Hilo, HI): 54.1% Spend 30% or More](rent-burden-96720.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96720>
+- [Rent Burden in ZIP Code 96732 (Kahului, HI): 44.6% Spend 30% or More](rent-burden-96732.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96732>
+- [Rent Burden in ZIP Code 96734 (Kailua, HI): 61.6% Spend 30% or More](rent-burden-96734.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96734>
+- [Rent Burden in ZIP Code 96746 (Kapaa, HI): 61.2% Spend 30% or More](rent-burden-96746.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96746>
+- [Rent Burden in ZIP Code 96753 (Kihei, HI): 62.7% Spend 30% or More](rent-burden-96753.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96753>
+- [Rent Burden in ZIP Code 96762 (Laie, HI): 46.2% Spend 30% or More](rent-burden-96762.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96762>
+- [Rent Burden in ZIP Code 96763 (Lanai City, HI): 5.3% Spend 30% or More](rent-burden-96763.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96763>
+- [Rent Burden in ZIP Code 96782 (Pearl City, HI): 57.2% Spend 30% or More](rent-burden-96782.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96782>
+- [Rent Burden in ZIP Code 96786 (Wahiawa, HI): 74.7% Spend 30% or More](rent-burden-96786.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96786>
+- [Rent Burden in ZIP Code 96789 (Mililani, HI): 54.3% Spend 30% or More](rent-burden-96789.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96789>
+- [Rent Burden in ZIP Code 96790 (Kula, HI): 51.2% Spend 30% or More](rent-burden-96790.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96790>
+- [Rent Burden in ZIP Code 96814 (Honolulu, HI): 53.7% Spend 30% or More](rent-burden-96814.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96814>
+- [Rent Burden in ZIP Code 96815 (Honolulu, HI): 57.9% Spend 30% or More](rent-burden-96815.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96815>
+- [Rent Burden in ZIP Code 96825 (Honolulu, HI): 63.7% Spend 30% or More](rent-burden-96825.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96825>
+- [Rent Burden in ZIP Code 96826 (Honolulu, HI): 53.1% Spend 30% or More](rent-burden-96826.md) — source: <https://www.aptologia.com/us/studies/rent-burden/96826>
+- [Rent Burden in ZIP Code 97013 (Canby, OR): 42.6% Spend 30% or More](rent-burden-97013.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97013>
+- [Rent Burden in ZIP Code 97045 (Oregon City, OR): 52.8% Spend 30% or More](rent-burden-97045.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97045>
+- [Rent Burden in ZIP Code 97062 (Tualatin, OR): 52.3% Spend 30% or More](rent-burden-97062.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97062>
+- [Rent Burden in ZIP Code 97070 (Wilsonville, OR): 53.4% Spend 30% or More](rent-burden-97070.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97070>
+- [Rent Burden in ZIP Code 97086 (Happy Valley, OR): 58.0% Spend 30% or More](rent-burden-97086.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97086>
+- [Rent Burden in ZIP Code 97116 (Forest Grove, OR): 56.0% Spend 30% or More](rent-burden-97116.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97116>
+- [Rent Burden in ZIP Code 97128 (Mcminnville, OR): 58.7% Spend 30% or More](rent-burden-97128.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97128>
+- [Rent Burden in ZIP Code 97206 (Portland, OR): 49.5% Spend 30% or More](rent-burden-97206.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97206>
+- [Rent Burden in ZIP Code 97211 (Portland, OR): 50.1% Spend 30% or More](rent-burden-97211.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97211>
+- [Rent Burden in ZIP Code 97217 (Portland, OR): 47.5% Spend 30% or More](rent-burden-97217.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97217>
+- [Rent Burden in ZIP Code 97219 (Portland, OR): 52.7% Spend 30% or More](rent-burden-97219.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97219>
+- [Rent Burden in ZIP Code 97222 (Portland, OR): 57.7% Spend 30% or More](rent-burden-97222.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97222>
+- [Rent Burden in ZIP Code 97301 (Salem, OR): 57.2% Spend 30% or More](rent-burden-97301.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97301>
+- [Rent Burden in ZIP Code 97303 (Salem, OR): 50.2% Spend 30% or More](rent-burden-97303.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97303>
+- [Rent Burden in ZIP Code 97321 (Albany, OR): 53.7% Spend 30% or More](rent-burden-97321.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97321>
+- [Rent Burden in ZIP Code 97333 (Corvallis, OR): 64.5% Spend 30% or More](rent-burden-97333.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97333>
+- [Rent Burden in ZIP Code 97420 (Coos Bay, OR): 49.7% Spend 30% or More](rent-burden-97420.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97420>
+- [Rent Burden in ZIP Code 97471 (Roseburg, OR): 50.5% Spend 30% or More](rent-burden-97471.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97471>
+- [Rent Burden in ZIP Code 97477 (Springfield, OR): 52.1% Spend 30% or More](rent-burden-97477.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97477>
+- [Rent Burden in ZIP Code 97501 (Medford, OR): 51.9% Spend 30% or More](rent-burden-97501.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97501>
+- [Rent Burden in ZIP Code 97603 (Klamath Falls, OR): 52.1% Spend 30% or More](rent-burden-97603.md) — source: <https://www.aptologia.com/us/studies/rent-burden/97603>
+- [Rent Burden in ZIP Code 98012 (Bothell, WA): 46.1% Spend 30% or More](rent-burden-98012.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98012>
+- [Rent Burden in ZIP Code 98031 (Kent, WA): 49.8% Spend 30% or More](rent-burden-98031.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98031>
+- [Rent Burden in ZIP Code 98032 (Kent, WA): 58.5% Spend 30% or More](rent-burden-98032.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98032>
+- [Rent Burden in ZIP Code 98034 (Kirkland, WA): 44.7% Spend 30% or More](rent-burden-98034.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98034>
+- [Rent Burden in ZIP Code 98056 (Renton, WA): 51.7% Spend 30% or More](rent-burden-98056.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98056>
+- [Rent Burden in ZIP Code 98092 (Auburn, WA): 47.2% Spend 30% or More](rent-burden-98092.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98092>
+- [Rent Burden in ZIP Code 98117 (Seattle, WA): 28.9% Spend 30% or More](rent-burden-98117.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98117>
+- [Rent Burden in ZIP Code 98118 (Seattle, WA): 53.9% Spend 30% or More](rent-burden-98118.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98118>
+- [Rent Burden in ZIP Code 98125 (Seattle, WA): 53.8% Spend 30% or More](rent-burden-98125.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98125>
+- [Rent Burden in ZIP Code 98133 (Seattle, WA): 54.0% Spend 30% or More](rent-burden-98133.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98133>
+- [Rent Burden in ZIP Code 98155 (Seattle, WA): 55.0% Spend 30% or More](rent-burden-98155.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98155>
+- [Rent Burden in ZIP Code 98203 (Everett, WA): 47.8% Spend 30% or More](rent-burden-98203.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98203>
+- [Rent Burden in ZIP Code 98208 (Everett, WA): 59.8% Spend 30% or More](rent-burden-98208.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98208>
+- [Rent Burden in ZIP Code 98223 (Arlington, WA): 57.5% Spend 30% or More](rent-burden-98223.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98223>
+- [Rent Burden in ZIP Code 98225 (Bellingham, WA): 65.6% Spend 30% or More](rent-burden-98225.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98225>
+- [Rent Burden in ZIP Code 98290 (Snohomish, WA): 51.7% Spend 30% or More](rent-burden-98290.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98290>
+- [Rent Burden in ZIP Code 98374 (Puyallup, WA): 53.3% Spend 30% or More](rent-burden-98374.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98374>
+- [Rent Burden in ZIP Code 98387 (Spanaway, WA): 44.4% Spend 30% or More](rent-burden-98387.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98387>
+- [Rent Burden in ZIP Code 98404 (Tacoma, WA): 60.0% Spend 30% or More](rent-burden-98404.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98404>
+- [Rent Burden in ZIP Code 98502 (Olympia, WA): 61.9% Spend 30% or More](rent-burden-98502.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98502>
+- [Rent Burden in ZIP Code 98513 (Olympia, WA): 46.0% Spend 30% or More](rent-burden-98513.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98513>
+- [Rent Burden in ZIP Code 98584 (Shelton, WA): 50.0% Spend 30% or More](rent-burden-98584.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98584>
+- [Rent Burden in ZIP Code 98684 (Vancouver, WA): 50.3% Spend 30% or More](rent-burden-98684.md) — source: <https://www.aptologia.com/us/studies/rent-burden/98684>
+- [Rent Burden in ZIP Code 99223 (Spokane, WA): 51.8% Spend 30% or More](rent-burden-99223.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99223>
+- [Rent Burden in ZIP Code 99301 (Pasco, WA): 50.1% Spend 30% or More](rent-burden-99301.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99301>
+- [Rent Burden in ZIP Code 99352 (Richland, WA): 42.3% Spend 30% or More](rent-burden-99352.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99352>
+- [Rent Burden in ZIP Code 99501 (Anchorage, AK): 42.5% Spend 30% or More](rent-burden-99501.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99501>
+- [Rent Burden in ZIP Code 99502 (Anchorage, AK): 33.5% Spend 30% or More](rent-burden-99502.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99502>
+- [Rent Burden in ZIP Code 99515 (Anchorage, AK): 51.8% Spend 30% or More](rent-burden-99515.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99515>
+- [Rent Burden in ZIP Code 99517 (Anchorage, AK): 40.0% Spend 30% or More](rent-burden-99517.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99517>
+- [Rent Burden in ZIP Code 99559 (Bethel, AK): 20.9% Spend 30% or More](rent-burden-99559.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99559>
+- [Rent Burden in ZIP Code 99603 (Homer, AK): 53.0% Spend 30% or More](rent-burden-99603.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99603>
+- [Rent Burden in ZIP Code 99615 (Kodiak, AK): 37.7% Spend 30% or More](rent-burden-99615.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99615>
+- [Rent Burden in ZIP Code 99623 (Wasilla, AK): 51.9% Spend 30% or More](rent-burden-99623.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99623>
+- [Rent Burden in ZIP Code 99645 (Palmer, AK): 49.6% Spend 30% or More](rent-burden-99645.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99645>
+- [Rent Burden in ZIP Code 99654 (Wasilla, AK): 53.3% Spend 30% or More](rent-burden-99654.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99654>
+- [Rent Burden in ZIP Code 99664 (Seward, AK): 62.5% Spend 30% or More](rent-burden-99664.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99664>
+- [Rent Burden in ZIP Code 99702 (Eielson Afb, AK): 66.1% Spend 30% or More](rent-burden-99702.md) — source: <https://www.aptologia.com/us/studies/rent-burden/99702>
+- [Rent Burden in Aberdeen, SD: 45.8% Spend 30% or More](rent-burden-aberdeen-sd.md) — source: <https://www.aptologia.com/us/studies/rent-burden/aberdeen-sd>
+- [Rent Burden in Ada County, ID: 49.0% Spend 30% or More](rent-burden-ada-county-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ada-county-id>
+- [Rent Burden in Adair County, MO: 40.3% Spend 30% or More](rent-burden-adair-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/adair-county-mo>
+- [Rent Burden in Adair County, OK: 39.2% Spend 30% or More](rent-burden-adair-county-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/adair-county-ok>
+- [Rent Burden in Adams, MA: 64.4% Spend 30% or More](rent-burden-adams-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/adams-ma>
+- [Rent Burden in Agawam Town, MA: 39.8% Spend 30% or More](rent-burden-agawam-town-ma.md) — source: <https://www.aptologia.com/us/studies/rent-burden/agawam-town-ma>
+- [Rent Burden in Aitkin County, MN: 47.3% Spend 30% or More](rent-burden-aitkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/aitkin-county-mn>
+- [Rent Burden in Akron, OH: 53.8% Spend 30% or More](rent-burden-akron-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/akron-oh>
+- [Rent Burden in Alabaster, AL: 54.0% Spend 30% or More](rent-burden-alabaster-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/alabaster-al>
+- [Rent Burden in Alafaya, FL: 51.1% Spend 30% or More](rent-burden-alafaya-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/alafaya-fl>
+- [Rent Burden in Alameda County, CA: 50.4% Spend 30% or More](rent-burden-alameda-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/alameda-county-ca>
+- [Rent Burden in Alamosa County, CO: 37.2% Spend 30% or More](rent-burden-alamosa-county-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/alamosa-county-co>
+- [Rent Burden in Albany, GA: 49.4% Spend 30% or More](rent-burden-albany-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/albany-ga>
+- [Rent Burden in Alexander City, AL: 41.1% Spend 30% or More](rent-burden-alexander-city-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/alexander-city-al>
+- [Rent Burden in Alexandria city, VA: 45.3% Spend 30% or More](rent-burden-alexandria-city-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/alexandria-city-va>
+- [Rent Burden in Allegan County, MI: 45.8% Spend 30% or More](rent-burden-allegan-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/allegan-county-mi>
+- [Rent Burden in Allegany County, MD: 43.6% Spend 30% or More](rent-burden-allegany-county-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/allegany-county-md>
+- [Rent Burden in Allegany County, NY: 46.0% Spend 30% or More](rent-burden-allegany-county-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/allegany-county-ny>
+- [Rent Burden in Alleghany County, VA: 43.2% Spend 30% or More](rent-burden-alleghany-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/alleghany-county-va>
+- [Rent Burden in Allegheny County, PA: 46.2% Spend 30% or More](rent-burden-allegheny-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/allegheny-county-pa>
+- [Rent Burden in Allen County, IN: 46.4% Spend 30% or More](rent-burden-allen-county-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/allen-county-in>
+- [Rent Burden in Allen County, KY: 42.1% Spend 30% or More](rent-burden-allen-county-ky.md) — source: <https://www.aptologia.com/us/studies/rent-burden/allen-county-ky>
+- [Rent Burden in Allen County, OH: 41.0% Spend 30% or More](rent-burden-allen-county-oh.md) — source: <https://www.aptologia.com/us/studies/rent-burden/allen-county-oh>
+- [Rent Burden in Allen, TX: 53.9% Spend 30% or More](rent-burden-allen-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/allen-tx>
+- [Rent Burden in Allison Park, PA: 39.4% Spend 30% or More](rent-burden-allison-park-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/allison-park-pa>
+- [Rent Burden in Amador County, CA: 45.6% Spend 30% or More](rent-burden-amador-county-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/amador-county-ca>
+- [Rent Burden in Amite County, MS: 54.4% Spend 30% or More](rent-burden-amite-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/amite-county-ms>
+- [Rent Burden in Ammon, ID: 42.2% Spend 30% or More](rent-burden-ammon-id.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ammon-id>
+- [Rent Burden in Anaheim, CA: 60.5% Spend 30% or More](rent-burden-anaheim-ca.md) — source: <https://www.aptologia.com/us/studies/rent-burden/anaheim-ca>
+- [Rent Burden in Anchorage, AK: 46.3% Spend 30% or More](rent-burden-anchorage-ak.md) — source: <https://www.aptologia.com/us/studies/rent-burden/anchorage-ak>
+- [Rent Burden in Anchorage Municipality, AK: 46.3% Spend 30% or More](rent-burden-anchorage-municipality-ak.md) — source: <https://www.aptologia.com/us/studies/rent-burden/anchorage-municipality-ak>
+- [Rent Burden in Anderson County, KS: 50.9% Spend 30% or More](rent-burden-anderson-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/anderson-county-ks>
+- [Rent Burden in Anderson County, TX: 55.3% Spend 30% or More](rent-burden-anderson-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/anderson-county-tx>
+- [Rent Burden in Andrews County, TX: 37.6% Spend 30% or More](rent-burden-andrews-county-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/andrews-county-tx>
+- [Rent Burden in Ann Arbor, MI: 60.4% Spend 30% or More](rent-burden-ann-arbor-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ann-arbor-mi>
+- [Rent Burden in Anniston, AL: 59.7% Spend 30% or More](rent-burden-anniston-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/anniston-al>
+- [Rent Burden in Apache County, AZ: 24.1% Spend 30% or More](rent-burden-apache-county-az.md) — source: <https://www.aptologia.com/us/studies/rent-burden/apache-county-az>
+- [Rent Burden in Appanoose County, IA: 46.5% Spend 30% or More](rent-burden-appanoose-county-ia.md) — source: <https://www.aptologia.com/us/studies/rent-burden/appanoose-county-ia>
+- [Rent Burden in Appleton, WI: 38.9% Spend 30% or More](rent-burden-appleton-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/appleton-wi>
+- [Rent Burden in Arenac County, MI: 41.5% Spend 30% or More](rent-burden-arenac-county-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/arenac-county-mi>
+- [Rent Burden in Arkadelphia, AR: 50.3% Spend 30% or More](rent-burden-arkadelphia-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/arkadelphia-ar>
+- [Rent Burden in Arkansas City, KS: 55.9% Spend 30% or More](rent-burden-arkansas-city-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/arkansas-city-ks>
+- [Rent Burden in Arlington, TX: 59.6% Spend 30% or More](rent-burden-arlington-tx.md) — source: <https://www.aptologia.com/us/studies/rent-burden/arlington-tx>
+- [Rent Burden in Armstrong County, PA: 43.3% Spend 30% or More](rent-burden-armstrong-county-pa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/armstrong-county-pa>
+- [Rent Burden in Arnold, MO: 36.2% Spend 30% or More](rent-burden-arnold-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/arnold-mo>
+- [Rent Burden in Arvada, CO: 51.9% Spend 30% or More](rent-burden-arvada-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/arvada-co>
+- [Rent Burden in Ascension Parish, LA: 50.7% Spend 30% or More](rent-burden-ascension-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ascension-parish-la>
+- [Rent Burden in Ashburn, VA: 50.4% Spend 30% or More](rent-burden-ashburn-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ashburn-va>
+- [Rent Burden in Ashe County, NC: 41.4% Spend 30% or More](rent-burden-ashe-county-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ashe-county-nc>
+- [Rent Burden in Asheboro, NC: 47.1% Spend 30% or More](rent-burden-asheboro-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/asheboro-nc>
+- [Rent Burden in Asheville, NC: 54.1% Spend 30% or More](rent-burden-asheville-nc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/asheville-nc>
+- [Rent Burden in Ashland County, WI: 37.0% Spend 30% or More](rent-burden-ashland-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ashland-county-wi>
+- [Rent Burden in Ashwaubenon, WI: 50.9% Spend 30% or More](rent-burden-ashwaubenon-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ashwaubenon-wi>
+- [Rent Burden in Atkinson County, GA: 43.6% Spend 30% or More](rent-burden-atkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/rent-burden/atkinson-county-ga>
+- [Rent Burden in Atlantic County, NJ: 56.9% Spend 30% or More](rent-burden-atlantic-county-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/atlantic-county-nj>
+- [Rent Burden in Attala County, MS: 56.3% Spend 30% or More](rent-burden-attala-county-ms.md) — source: <https://www.aptologia.com/us/studies/rent-burden/attala-county-ms>
+- [Rent Burden in Auburn, ME: 53.4% Spend 30% or More](rent-burden-auburn-me.md) — source: <https://www.aptologia.com/us/studies/rent-burden/auburn-me>
+- [Rent Burden in Auburn, NY: 55.0% Spend 30% or More](rent-burden-auburn-ny.md) — source: <https://www.aptologia.com/us/studies/rent-burden/auburn-ny>
+- [Rent Burden in Auburn, WA: 55.9% Spend 30% or More](rent-burden-auburn-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/auburn-wa>
+- [Rent Burden in Augusta County, VA: 44.1% Spend 30% or More](rent-burden-augusta-county-va.md) — source: <https://www.aptologia.com/us/studies/rent-burden/augusta-county-va>
+- [Rent Burden in Aurora, CO: 60.3% Spend 30% or More](rent-burden-aurora-co.md) — source: <https://www.aptologia.com/us/studies/rent-burden/aurora-co>
+- [Rent Burden in Austin, MN: 44.5% Spend 30% or More](rent-burden-austin-mn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/austin-mn>
+- [Rent Burden in Autauga County, AL: 34.6% Spend 30% or More](rent-burden-autauga-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/autauga-county-al>
+- [Rent Burden in Azalea Park, FL: 75.4% Spend 30% or More](rent-burden-azalea-park-fl.md) — source: <https://www.aptologia.com/us/studies/rent-burden/azalea-park-fl>
+- [Rent Burden in Bainbridge Island, WA: 42.0% Spend 30% or More](rent-burden-bainbridge-island-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bainbridge-island-wa>
+- [Rent Burden in Baker County, OR: 42.2% Spend 30% or More](rent-burden-baker-county-or.md) — source: <https://www.aptologia.com/us/studies/rent-burden/baker-county-or>
+- [Rent Burden in Baldwin County, AL: 47.2% Spend 30% or More](rent-burden-baldwin-county-al.md) — source: <https://www.aptologia.com/us/studies/rent-burden/baldwin-county-al>
+- [Rent Burden in Ballwin, MO: 42.9% Spend 30% or More](rent-burden-ballwin-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/ballwin-mo>
+- [Rent Burden in Baltimore city, MD: 53.7% Spend 30% or More](rent-burden-baltimore-city-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/baltimore-city-md>
+- [Rent Burden in Baltimore, MD: 53.7% Spend 30% or More](rent-burden-baltimore-md.md) — source: <https://www.aptologia.com/us/studies/rent-burden/baltimore-md>
+- [Rent Burden in Barnwell County, SC: 47.1% Spend 30% or More](rent-burden-barnwell-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/barnwell-county-sc>
+- [Rent Burden in Barre, VT: 34.4% Spend 30% or More](rent-burden-barre-vt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/barre-vt>
+- [Rent Burden in Barron County, WI: 44.8% Spend 30% or More](rent-burden-barron-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/barron-county-wi>
+- [Rent Burden in Barry County, MO: 42.9% Spend 30% or More](rent-burden-barry-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/barry-county-mo>
+- [Rent Burden in Bartlesville, OK: 52.0% Spend 30% or More](rent-burden-bartlesville-ok.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bartlesville-ok>
+- [Rent Burden in Bartlett, IL: 50.9% Spend 30% or More](rent-burden-bartlett-il.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bartlett-il>
+- [Rent Burden in Bartlett, TN: 44.0% Spend 30% or More](rent-burden-bartlett-tn.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bartlett-tn>
+- [Rent Burden in Barton County, KS: 37.9% Spend 30% or More](rent-burden-barton-county-ks.md) — source: <https://www.aptologia.com/us/studies/rent-burden/barton-county-ks>
+- [Rent Burden in Barton County, MO: 47.5% Spend 30% or More](rent-burden-barton-county-mo.md) — source: <https://www.aptologia.com/us/studies/rent-burden/barton-county-mo>
+- [Rent Burden in Batesville, AR: 37.9% Spend 30% or More](rent-burden-batesville-ar.md) — source: <https://www.aptologia.com/us/studies/rent-burden/batesville-ar>
+- [Rent Burden in Battle Creek, MI: 52.9% Spend 30% or More](rent-burden-battle-creek-mi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/battle-creek-mi>
+- [Rent Burden in Battle Ground, WA: 40.4% Spend 30% or More](rent-burden-battle-ground-wa.md) — source: <https://www.aptologia.com/us/studies/rent-burden/battle-ground-wa>
+- [Rent Burden in Bayfield County, WI: 40.8% Spend 30% or More](rent-burden-bayfield-county-wi.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bayfield-county-wi>
+- [Rent Burden in Bayonne, NJ: 46.7% Spend 30% or More](rent-burden-bayonne-nj.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bayonne-nj>
+- [Rent Burden in Bayou Cane, LA: 24.3% Spend 30% or More](rent-burden-bayou-cane-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bayou-cane-la>
+- [Rent Burden in Bear, DE: 43.6% Spend 30% or More](rent-burden-bear-de.md) — source: <https://www.aptologia.com/us/studies/rent-burden/bear-de>
+- [Rent Burden in Beaufort County, SC: 52.9% Spend 30% or More](rent-burden-beaufort-county-sc.md) — source: <https://www.aptologia.com/us/studies/rent-burden/beaufort-county-sc>
+- [Rent Burden in Beauregard Parish, LA: 45.1% Spend 30% or More](rent-burden-beauregard-parish-la.md) — source: <https://www.aptologia.com/us/studies/rent-burden/beauregard-parish-la>
+- [Rent Burden in Beaverhead County, MT: 39.5% Spend 30% or More](rent-burden-beaverhead-county-mt.md) — source: <https://www.aptologia.com/us/studies/rent-burden/beaverhead-county-mt>
+- [Rent Burden in Beech Grove, IN: 61.8% Spend 30% or More](rent-burden-beech-grove-in.md) — source: <https://www.aptologia.com/us/studies/rent-burden/beech-grove-in>

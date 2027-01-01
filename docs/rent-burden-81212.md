@@ -1,0 +1,72 @@
+---
+title: "Rent Burden in ZIP Code 81212 (Canon City, CO): 44.9% Spend 30% or More"
+description: "In ZIP Code 81212 (Canon City, CO), 44.9% of renters spend 30% or more of income on rent. That is 6.2 percentage points below the U.S. share (51.1%). "
+---
+
+# Rent Burden in ZIP Code 81212 (Canon City, CO): 44.9% Spend 30% or More
+
+In ZIP Code 81212 (Canon City, CO), 44.9% of renters spend 30% or more of income on rent. That is 6.2 percentage points below the U.S. share (51.1%). It al
+
+In ZIP Code 81212 (Canon City, CO), 44.9% of renters spend 30% or more of income on rent. That is 6.2 percentage points below the U.S. share (51.1%). It also…
+
+## Rent Burden in ZIP Code 81212 (Canon City, CO)
+
+In ZIP Code 81212 (Canon City, CO), 44.9% of renters spend 30% or more of income on rent. That is 6.2 percentage points below the U.S. share (51.1%).
+
+It also stands out on “Under 20% of income”: 32.0%, against 24.8% nationwide.
+
+ZIP 81212 has the 40th lowest share of 201 Colorado ZIP codes.
+
+## How it compares
+
+ZIP 81212 44.9% Fremont County 45.1% Colorado 52.9% United States 51.1%
+
+## The full picture in ZIP 81212
+
+The dark line marks the U.S. share.
+
+Under 20% of income 32.0% 20–29.9% 23.1% 30–34.9% 8.1% 35–49.9% 10.6% 50% or more 26.2% Group Renter households Share Colorado U.S.
+
+Under 20% of income 953 32.0% 21.0% 24.8%
+
+20–29.9% 687 23.1% 26.1% 24.1%
+
+30–34.9% 240 8.1% 10.1% 9.2%
+
+35–49.9% 317 10.6% 17.0% 16.0%
+
+50% or more 780 26.2% 25.8% 25.9%
+
+## Where ZIP 81212 falls among Colorado ZIP codes
+
+Each bar counts Colorado ZIP codes. The purple bar is where ZIP 81212 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 275 Colorado ZIP codes with 1,000 or more residents, those with a higher income gap between owners and renters tend to have a higher share of renters spending 30% or more on rent (correlation 0.55). ZIP 81212's income gap between owners and renters is 1.82 times. Going by that alone, you would expect its share of renters spending 30% or more on rent to be about 50.2%. It is 44.9%, close to what you would expect.
+
+↑ Share of renters spending 30% or more on rent (12.5% to 81.7%) Income gap between owners and renters (0.70 times to 4.36 times) → Each dot is one of the Colorado ZIP codes; 138 of 275 are drawn. The purple dot is ZIP 81212. Two things moving together does not mean one causes the other.
+
+## ZIP 81212's statistical twins
+
+We compared ZIP 81212 with 340 other Colorado ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 81082.
+
+ZIP code Residents Share of renters spending 30% or more on rent
+
+ZIP 81212 32,292 44.9%
+
+ZIP 81082 11,842 51.8%
+
+ZIP 80751 16,936 50.1%
+
+ZIP 81226 7,459 43.0%
+
+ZIP 81321 14,236 59.7%
+
+ZIP 81006 11,029 57.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/81212](https://www.aptologia.com/us/studies/rent-burden/81212)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
