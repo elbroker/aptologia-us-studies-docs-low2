@@ -1,0 +1,92 @@
+---
+title: "Mortgage-Free Homes in ZIP Code 30815 (Hephzibah, GA): 37.9% Have No Mortgage"
+description: "In ZIP Code 30815 (Hephzibah, GA), 37.9% of owner-occupied homes have no mortgage. That is about the same as the U.S. share (39.4%). It also stands ou"
+---
+
+# Mortgage-Free Homes in ZIP Code 30815 (Hephzibah, GA): 37.9% Have No Mortgage
+
+In ZIP Code 30815 (Hephzibah, GA), 37.9% of owner-occupied homes have no mortgage. That is about the same as the U.S. share (39.4%). It also stands out on…
+
+## Mortgage-Free Homes in ZIP Code 30815 (Hephzibah, GA)
+
+In ZIP Code 30815 (Hephzibah, GA), 37.9% of owner-occupied homes have no mortgage. That is about the same as the U.S. share (39.4%).
+
+It also stands out on “Mortgage plus second loan”: 1.7%, against 6.1% nationwide.
+
+ZIP 30815 has the 211th lowest share of 555 Georgia ZIP codes.
+
+## How it compares
+
+ZIP 30815 37.9% Richmond County 40.4% Georgia 36.6% United States 39.4%
+
+## The full picture in ZIP 30815
+
+The dark line marks the U.S. share.
+
+No mortgage 37.9% One mortgage only 58.6% Mortgage plus second loan 1.7% Home equity loan only 1.8% Group Owner-occupied homes Share Georgia U.S.
+
+No mortgage 3,871 37.9% 36.6% 39.4%
+
+One mortgage only 5,996 58.6% 56.9% 52.8%
+
+Mortgage plus second loan 175 1.7% 5.3% 6.1%
+
+Home equity loan only 183 1.8% 1.2% 1.7%
+
+## Where ZIP 30815 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 30815 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 564 Georgia ZIP codes with 1,000 or more residents, those with a higher median rent tend to have a lower share of homeowners with no mortgage (correlation -0.73). ZIP 30815's median rent is $1,179. Going by that alone, you would expect its share of homeowners with no mortgage to be about 44.3%. It is 37.9%.
+
+↑ Share of homeowners with no mortgage (19.4% to 78.1%) Median rent ($463 to $2,099) → Each dot is one of the Georgia ZIP codes; 188 of 564 are drawn. The purple dot is ZIP 30815. Two things moving together does not mean one causes the other.
+
+## ZIP 30815's statistical twins
+
+We compared ZIP 30815 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 31907.
+
+ZIP code Residents Share of homeowners with no mortgage
+
+ZIP 30815 44,109 37.9%
+
+ZIP 31907 59,110 35.9%
+
+ZIP 31216 16,328 34.5%
+
+ZIP 31088 58,585 32.7%
+
+ZIP 30224 28,414 34.1%
+
+ZIP 30907 46,975 39.7%
+
+## What else is unusual about ZIP 30815
+
+Measure ZIP 30815 Against U.S. ZIP codes
+
+Share of adults who are veterans 16.4% higher than about 98%
+
+## Highest and lowest in Richmond County
+
+ZIP code Share of homeowners with no mortgage
+
+ZIP 30901 60.9%
+
+ZIP 30805 56.2%
+
+ZIP 30906 46.2%
+
+ZIP 30904 46.1%
+
+ZIP 30815 37.9%
+
+ZIP 30909 33.6%
+
+6 ZIP codes in Richmond County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/mortgage-free-homes/30815](https://www.aptologia.com/us/studies/mortgage-free-homes/30815)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
