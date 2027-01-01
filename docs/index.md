@@ -45001,3 +45001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Veterans in ZIP Code 21701 (Frederick, MD): 7.7% Are Veterans](veterans-21701.md) — source: <https://www.aptologia.com/us/studies/veterans/21701>
 - [Veterans in ZIP Code 21703 (Frederick, MD): 6.5% Are Veterans](veterans-21703.md) — source: <https://www.aptologia.com/us/studies/veterans/21703>
 - [Veterans in ZIP Code 21771 (Mount Airy, MD): 6.8% Are Veterans](veterans-21771.md) — source: <https://www.aptologia.com/us/studies/veterans/21771>
+- [Veterans in ZIP Code 21804 (Salisbury, MD): 4.8% Are Veterans](veterans-21804.md) — source: <https://www.aptologia.com/us/studies/veterans/21804>
+- [Veterans in ZIP Code 22015 (Burke, VA): 9.6% Are Veterans](veterans-22015.md) — source: <https://www.aptologia.com/us/studies/veterans/22015>
+- [Veterans in ZIP Code 22033 (Fairfax, VA): 6.5% Are Veterans](veterans-22033.md) — source: <https://www.aptologia.com/us/studies/veterans/22033>
+- [Veterans in ZIP Code 22191 (Woodbridge, VA): 11.9% Are Veterans](veterans-22191.md) — source: <https://www.aptologia.com/us/studies/veterans/22191>
+- [Veterans in ZIP Code 22201 (Arlington, VA): 4.4% Are Veterans](veterans-22201.md) — source: <https://www.aptologia.com/us/studies/veterans/22201>
+- [Veterans in ZIP Code 22309 (Alexandria, VA): 8.9% Are Veterans](veterans-22309.md) — source: <https://www.aptologia.com/us/studies/veterans/22309>
+- [Veterans in ZIP Code 22405 (Fredericksburg, VA): 13.8% Are Veterans](veterans-22405.md) — source: <https://www.aptologia.com/us/studies/veterans/22405>
+- [Veterans in ZIP Code 22801 (Harrisonburg, VA): 4.1% Are Veterans](veterans-22801.md) — source: <https://www.aptologia.com/us/studies/veterans/22801>
+- [Veterans in ZIP Code 22903 (Charlottesville, VA): 2.9% Are Veterans](veterans-22903.md) — source: <https://www.aptologia.com/us/studies/veterans/22903>
+- [Veterans in ZIP Code 23185 (Williamsburg, VA): 10.8% Are Veterans](veterans-23185.md) — source: <https://www.aptologia.com/us/studies/veterans/23185>
+- [Veterans in ZIP Code 23320 (Chesapeake, VA): 16.8% Are Veterans](veterans-23320.md) — source: <https://www.aptologia.com/us/studies/veterans/23320>
+- [Veterans in ZIP Code 23454 (Virginia Beach, VA): 13.9% Are Veterans](veterans-23454.md) — source: <https://www.aptologia.com/us/studies/veterans/23454>
+- [Veterans in ZIP Code 23455 (Virginia Beach, VA): 15.7% Are Veterans](veterans-23455.md) — source: <https://www.aptologia.com/us/studies/veterans/23455>
+- [Veterans in ZIP Code 23462 (Virginia Beach, VA): 16.1% Are Veterans](veterans-23462.md) — source: <https://www.aptologia.com/us/studies/veterans/23462>
+- [Veterans in ZIP Code 23464 (Virginia Beach, VA): 17.0% Are Veterans](veterans-23464.md) — source: <https://www.aptologia.com/us/studies/veterans/23464>
+- [Veterans in ZIP Code 23602 (Newport News, VA): 14.3% Are Veterans](veterans-23602.md) — source: <https://www.aptologia.com/us/studies/veterans/23602>
+- [Veterans in ZIP Code 23666 (Hampton, VA): 19.1% Are Veterans](veterans-23666.md) — source: <https://www.aptologia.com/us/studies/veterans/23666>
+- [Veterans in ZIP Code 23832 (Chesterfield, VA): 9.5% Are Veterans](veterans-23832.md) — source: <https://www.aptologia.com/us/studies/veterans/23832>
+- [Veterans in ZIP Code 24739 (Princeton, WV): 8.1% Are Veterans](veterans-24739.md) — source: <https://www.aptologia.com/us/studies/veterans/24739>
+- [Veterans in ZIP Code 24740 (Princeton, WV): 9.4% Are Veterans](veterans-24740.md) — source: <https://www.aptologia.com/us/studies/veterans/24740>
+- [Veterans in ZIP Code 25071 (Elkview, WV): 7.2% Are Veterans](veterans-25071.md) — source: <https://www.aptologia.com/us/studies/veterans/25071>
+- [Veterans in ZIP Code 25177 (Saint Albans, WV): 7.3% Are Veterans](veterans-25177.md) — source: <https://www.aptologia.com/us/studies/veterans/25177>
+- [Veterans in ZIP Code 25302 (Charleston, WV): 9.5% Are Veterans](veterans-25302.md) — source: <https://www.aptologia.com/us/studies/veterans/25302>
+- [Veterans in ZIP Code 25313 (Charleston, WV): 8.2% Are Veterans](veterans-25313.md) — source: <https://www.aptologia.com/us/studies/veterans/25313>
+- [Veterans in ZIP Code 25427 (Hedgesville, WV): 11.4% Are Veterans](veterans-25427.md) — source: <https://www.aptologia.com/us/studies/veterans/25427>
+- [Veterans in ZIP Code 25438 (Ranson, WV): 7.4% Are Veterans](veterans-25438.md) — source: <https://www.aptologia.com/us/studies/veterans/25438>
+- [Veterans in ZIP Code 25530 (Kenova, WV): 7.4% Are Veterans](veterans-25530.md) — source: <https://www.aptologia.com/us/studies/veterans/25530>
+- [Veterans in ZIP Code 25560 (Scott Depot, WV): 7.0% Are Veterans](veterans-25560.md) — source: <https://www.aptologia.com/us/studies/veterans/25560>
+- [Veterans in ZIP Code 25570 (Wayne, WV): 8.4% Are Veterans](veterans-25570.md) — source: <https://www.aptologia.com/us/studies/veterans/25570>
+- [Veterans in ZIP Code 25704 (Huntington, WV): 8.6% Are Veterans](veterans-25704.md) — source: <https://www.aptologia.com/us/studies/veterans/25704>
+- [Veterans in ZIP Code 25813 (Beaver, WV): 3.6% Are Veterans](veterans-25813.md) — source: <https://www.aptologia.com/us/studies/veterans/25813>
+- [Veterans in ZIP Code 25840 (Fayetteville, WV): 11.0% Are Veterans](veterans-25840.md) — source: <https://www.aptologia.com/us/studies/veterans/25840>
+- [Veterans in ZIP Code 26070 (Wellsburg, WV): 7.3% Are Veterans](veterans-26070.md) — source: <https://www.aptologia.com/us/studies/veterans/26070>
+- [Veterans in ZIP Code 26101 (Parkersburg, WV): 9.0% Are Veterans](veterans-26101.md) — source: <https://www.aptologia.com/us/studies/veterans/26101>
+- [Veterans in ZIP Code 26155 (New Martinsville, WV): 9.2% Are Veterans](veterans-26155.md) — source: <https://www.aptologia.com/us/studies/veterans/26155>
+- [Veterans in ZIP Code 26164 (Ravenswood, WV): 8.1% Are Veterans](veterans-26164.md) — source: <https://www.aptologia.com/us/studies/veterans/26164>
+- [Veterans in ZIP Code 26181 (Washington, WV): 7.6% Are Veterans](veterans-26181.md) — source: <https://www.aptologia.com/us/studies/veterans/26181>
+- [Veterans in ZIP Code 26431 (Shinnston, WV): 7.4% Are Veterans](veterans-26431.md) — source: <https://www.aptologia.com/us/studies/veterans/26431>
+- [Veterans in ZIP Code 26452 (Weston, WV): 7.5% Are Veterans](veterans-26452.md) — source: <https://www.aptologia.com/us/studies/veterans/26452>
+- [Veterans in ZIP Code 26525 (Bruceton Mills, WV): 6.7% Are Veterans](veterans-26525.md) — source: <https://www.aptologia.com/us/studies/veterans/26525>
+- [Veterans in ZIP Code 26757 (Romney, WV): 7.9% Are Veterans](veterans-26757.md) — source: <https://www.aptologia.com/us/studies/veterans/26757>
+- [Veterans in ZIP Code 27265 (High Point, NC): 7.4% Are Veterans](veterans-27265.md) — source: <https://www.aptologia.com/us/studies/veterans/27265>
+- [Veterans in ZIP Code 27295 (Lexington, NC): 6.9% Are Veterans](veterans-27295.md) — source: <https://www.aptologia.com/us/studies/veterans/27295>
+- [Veterans in ZIP Code 27330 (Sanford, NC): 5.7% Are Veterans](veterans-27330.md) — source: <https://www.aptologia.com/us/studies/veterans/27330>
+- [Veterans in ZIP Code 27405 (Greensboro, NC): 4.3% Are Veterans](veterans-27405.md) — source: <https://www.aptologia.com/us/studies/veterans/27405>
+- [Veterans in ZIP Code 27406 (Greensboro, NC): 6.4% Are Veterans](veterans-27406.md) — source: <https://www.aptologia.com/us/studies/veterans/27406>
+- [Veterans in ZIP Code 27410 (Greensboro, NC): 6.3% Are Veterans](veterans-27410.md) — source: <https://www.aptologia.com/us/studies/veterans/27410>
+- [Veterans in ZIP Code 27513 (Cary, NC): 4.4% Are Veterans](veterans-27513.md) — source: <https://www.aptologia.com/us/studies/veterans/27513>
+- [Veterans in ZIP Code 27516 (Chapel Hill, NC): 4.1% Are Veterans](veterans-27516.md) — source: <https://www.aptologia.com/us/studies/veterans/27516>
+- [Veterans in ZIP Code 27540 (Holly Springs, NC): 6.5% Are Veterans](veterans-27540.md) — source: <https://www.aptologia.com/us/studies/veterans/27540>
+- [Veterans in ZIP Code 27604 (Raleigh, NC): 5.3% Are Veterans](veterans-27604.md) — source: <https://www.aptologia.com/us/studies/veterans/27604>
+- [Veterans in ZIP Code 27606 (Raleigh, NC): 3.4% Are Veterans](veterans-27606.md) — source: <https://www.aptologia.com/us/studies/veterans/27606>
+- [Veterans in ZIP Code 27613 (Raleigh, NC): 4.9% Are Veterans](veterans-27613.md) — source: <https://www.aptologia.com/us/studies/veterans/27613>
+- [Veterans in ZIP Code 27704 (Durham, NC): 5.6% Are Veterans](veterans-27704.md) — source: <https://www.aptologia.com/us/studies/veterans/27704>
+- [Veterans in ZIP Code 27713 (Durham, NC): 4.9% Are Veterans](veterans-27713.md) — source: <https://www.aptologia.com/us/studies/veterans/27713>
+- [Veterans in ZIP Code 27834 (Greenville, NC): 6.8% Are Veterans](veterans-27834.md) — source: <https://www.aptologia.com/us/studies/veterans/27834>
+- [Veterans in ZIP Code 28025 (Concord, NC): 5.0% Are Veterans](veterans-28025.md) — source: <https://www.aptologia.com/us/studies/veterans/28025>
+- [Veterans in ZIP Code 28054 (Gastonia, NC): 7.4% Are Veterans](veterans-28054.md) — source: <https://www.aptologia.com/us/studies/veterans/28054>
+- [Veterans in ZIP Code 28173 (Waxhaw, NC): 6.2% Are Veterans](veterans-28173.md) — source: <https://www.aptologia.com/us/studies/veterans/28173>
+- [Veterans in ZIP Code 28212 (Charlotte, NC): 4.6% Are Veterans](veterans-28212.md) — source: <https://www.aptologia.com/us/studies/veterans/28212>
+- [Veterans in ZIP Code 28216 (Charlotte, NC): 6.2% Are Veterans](veterans-28216.md) — source: <https://www.aptologia.com/us/studies/veterans/28216>
+- [Veterans in ZIP Code 28227 (Charlotte, NC): 5.6% Are Veterans](veterans-28227.md) — source: <https://www.aptologia.com/us/studies/veterans/28227>
+- [Veterans in ZIP Code 28262 (Charlotte, NC): 5.2% Are Veterans](veterans-28262.md) — source: <https://www.aptologia.com/us/studies/veterans/28262>
+- [Veterans in ZIP Code 28451 (Leland, NC): 10.1% Are Veterans](veterans-28451.md) — source: <https://www.aptologia.com/us/studies/veterans/28451>
+- [Veterans in ZIP Code 28601 (Hickory, NC): 6.6% Are Veterans](veterans-28601.md) — source: <https://www.aptologia.com/us/studies/veterans/28601>
+- [Veterans in ZIP Code 28645 (Lenoir, NC): 7.1% Are Veterans](veterans-28645.md) — source: <https://www.aptologia.com/us/studies/veterans/28645>
+- [Veterans in ZIP Code 29063 (Irmo, SC): 7.5% Are Veterans](veterans-29063.md) — source: <https://www.aptologia.com/us/studies/veterans/29063>
+- [Veterans in ZIP Code 29115 (Orangeburg, SC): 5.6% Are Veterans](veterans-29115.md) — source: <https://www.aptologia.com/us/studies/veterans/29115>
+- [Veterans in ZIP Code 29223 (Columbia, SC): 9.8% Are Veterans](veterans-29223.md) — source: <https://www.aptologia.com/us/studies/veterans/29223>
+- [Veterans in ZIP Code 29229 (Columbia, SC): 16.2% Are Veterans](veterans-29229.md) — source: <https://www.aptologia.com/us/studies/veterans/29229>
+- [Veterans in ZIP Code 29301 (Spartanburg, SC): 7.8% Are Veterans](veterans-29301.md) — source: <https://www.aptologia.com/us/studies/veterans/29301>
+- [Veterans in ZIP Code 29414 (Charleston, SC): 7.6% Are Veterans](veterans-29414.md) — source: <https://www.aptologia.com/us/studies/veterans/29414>
+- [Veterans in ZIP Code 29418 (North Charleston, SC): 9.3% Are Veterans](veterans-29418.md) — source: <https://www.aptologia.com/us/studies/veterans/29418>
+- [Veterans in ZIP Code 29445 (Goose Creek, SC): 15.7% Are Veterans](veterans-29445.md) — source: <https://www.aptologia.com/us/studies/veterans/29445>
+- [Veterans in ZIP Code 29461 (Moncks Corner, SC): 12.3% Are Veterans](veterans-29461.md) — source: <https://www.aptologia.com/us/studies/veterans/29461>
+- [Veterans in ZIP Code 29466 (Mount Pleasant, SC): 8.1% Are Veterans](veterans-29466.md) — source: <https://www.aptologia.com/us/studies/veterans/29466>
+- [Veterans in ZIP Code 29483 (Summerville, SC): 12.2% Are Veterans](veterans-29483.md) — source: <https://www.aptologia.com/us/studies/veterans/29483>
+- [Veterans in ZIP Code 29550 (Hartsville, SC): 5.5% Are Veterans](veterans-29550.md) — source: <https://www.aptologia.com/us/studies/veterans/29550>
+- [Veterans in ZIP Code 29625 (Anderson, SC): 8.1% Are Veterans](veterans-29625.md) — source: <https://www.aptologia.com/us/studies/veterans/29625>
+- [Veterans in ZIP Code 29640 (Easley, SC): 6.2% Are Veterans](veterans-29640.md) — source: <https://www.aptologia.com/us/studies/veterans/29640>
+- [Veterans in ZIP Code 29642 (Easley, SC): 8.2% Are Veterans](veterans-29642.md) — source: <https://www.aptologia.com/us/studies/veterans/29642>
+- [Veterans in ZIP Code 29646 (Greenwood, SC): 6.4% Are Veterans](veterans-29646.md) — source: <https://www.aptologia.com/us/studies/veterans/29646>
+- [Veterans in ZIP Code 29651 (Greer, SC): 7.1% Are Veterans](veterans-29651.md) — source: <https://www.aptologia.com/us/studies/veterans/29651>
+- [Veterans in ZIP Code 29680 (Simpsonville, SC): 8.5% Are Veterans](veterans-29680.md) — source: <https://www.aptologia.com/us/studies/veterans/29680>
+- [Veterans in ZIP Code 29715 (Fort Mill, SC): 6.0% Are Veterans](veterans-29715.md) — source: <https://www.aptologia.com/us/studies/veterans/29715>
+- [Veterans in ZIP Code 29730 (Rock Hill, SC): 8.2% Are Veterans](veterans-29730.md) — source: <https://www.aptologia.com/us/studies/veterans/29730>
+- [Veterans in ZIP Code 29909 (Okatie, SC): 12.2% Are Veterans](veterans-29909.md) — source: <https://www.aptologia.com/us/studies/veterans/29909>
+- [Veterans in ZIP Code 29910 (Bluffton, SC): 9.7% Are Veterans](veterans-29910.md) — source: <https://www.aptologia.com/us/studies/veterans/29910>
+- [Veterans in ZIP Code 30016 (Covington, GA): 9.6% Are Veterans](veterans-30016.md) — source: <https://www.aptologia.com/us/studies/veterans/30016>
+- [Veterans in ZIP Code 30040 (Cumming, GA): 4.6% Are Veterans](veterans-30040.md) — source: <https://www.aptologia.com/us/studies/veterans/30040>
+- [Veterans in ZIP Code 30044 (Lawrenceville, GA): 4.3% Are Veterans](veterans-30044.md) — source: <https://www.aptologia.com/us/studies/veterans/30044>
+- [Veterans in ZIP Code 30046 (Lawrenceville, GA): 4.0% Are Veterans](veterans-30046.md) — source: <https://www.aptologia.com/us/studies/veterans/30046>
+- [Veterans in ZIP Code 30062 (Marietta, GA): 5.4% Are Veterans](veterans-30062.md) — source: <https://www.aptologia.com/us/studies/veterans/30062>
+- [Veterans in ZIP Code 30078 (Snellville, GA): 6.3% Are Veterans](veterans-30078.md) — source: <https://www.aptologia.com/us/studies/veterans/30078>
+- [Veterans in ZIP Code 30097 (Duluth, GA): 3.4% Are Veterans](veterans-30097.md) — source: <https://www.aptologia.com/us/studies/veterans/30097>
+- [Veterans in ZIP Code 30102 (Acworth, GA): 7.1% Are Veterans](veterans-30102.md) — source: <https://www.aptologia.com/us/studies/veterans/30102>
+- [Veterans in ZIP Code 30127 (Powder Springs, GA): 8.4% Are Veterans](veterans-30127.md) — source: <https://www.aptologia.com/us/studies/veterans/30127>
+- [Veterans in ZIP Code 30165 (Rome, GA): 5.7% Are Veterans](veterans-30165.md) — source: <https://www.aptologia.com/us/studies/veterans/30165>
+- [Veterans in ZIP Code 30188 (Woodstock, GA): 6.2% Are Veterans](veterans-30188.md) — source: <https://www.aptologia.com/us/studies/veterans/30188>
+- [Veterans in ZIP Code 30228 (Hampton, GA): 9.5% Are Veterans](veterans-30228.md) — source: <https://www.aptologia.com/us/studies/veterans/30228>
+- [Veterans in ZIP Code 30236 (Jonesboro, GA): 8.7% Are Veterans](veterans-30236.md) — source: <https://www.aptologia.com/us/studies/veterans/30236>
+- [Veterans in ZIP Code 30281 (Stockbridge, GA): 8.9% Are Veterans](veterans-30281.md) — source: <https://www.aptologia.com/us/studies/veterans/30281>
+- [Veterans in ZIP Code 30606 (Athens, GA): 4.5% Are Veterans](veterans-30606.md) — source: <https://www.aptologia.com/us/studies/veterans/30606>
+- [Veterans in ZIP Code 30680 (Winder, GA): 5.6% Are Veterans](veterans-30680.md) — source: <https://www.aptologia.com/us/studies/veterans/30680>
+- [Veterans in ZIP Code 30813 (Grovetown, GA): 17.0% Are Veterans](veterans-30813.md) — source: <https://www.aptologia.com/us/studies/veterans/30813>
+- [Veterans in ZIP Code 30909 (Augusta, GA): 10.9% Are Veterans](veterans-30909.md) — source: <https://www.aptologia.com/us/studies/veterans/30909>
+- [Veterans in ZIP Code 32068 (Middleburg, FL): 14.6% Are Veterans](veterans-32068.md) — source: <https://www.aptologia.com/us/studies/veterans/32068>
+- [Veterans in ZIP Code 32092 (Saint Augustine, FL): 11.6% Are Veterans](veterans-32092.md) — source: <https://www.aptologia.com/us/studies/veterans/32092>
+- [Veterans in ZIP Code 32162 (The Villages, FL): 16.9% Are Veterans](veterans-32162.md) — source: <https://www.aptologia.com/us/studies/veterans/32162>
+- [Veterans in ZIP Code 32164 (Palm Coast, FL): 10.1% Are Veterans](veterans-32164.md) — source: <https://www.aptologia.com/us/studies/veterans/32164>
+- [Veterans in ZIP Code 32218 (Jacksonville, FL): 13.4% Are Veterans](veterans-32218.md) — source: <https://www.aptologia.com/us/studies/veterans/32218>
+- [Veterans in ZIP Code 32225 (Jacksonville, FL): 14.9% Are Veterans](veterans-32225.md) — source: <https://www.aptologia.com/us/studies/veterans/32225>
+- [Veterans in ZIP Code 32608 (Gainesville, FL): 4.7% Are Veterans](veterans-32608.md) — source: <https://www.aptologia.com/us/studies/veterans/32608>
+- [Veterans in ZIP Code 32703 (Apopka, FL): 5.5% Are Veterans](veterans-32703.md) — source: <https://www.aptologia.com/us/studies/veterans/32703>
+- [Veterans in ZIP Code 32828 (Orlando, FL): 6.4% Are Veterans](veterans-32828.md) — source: <https://www.aptologia.com/us/studies/veterans/32828>
+- [Veterans in ZIP Code 32837 (Orlando, FL): 5.1% Are Veterans](veterans-32837.md) — source: <https://www.aptologia.com/us/studies/veterans/32837>
+- [Veterans in ZIP Code 32839 (Orlando, FL): 4.2% Are Veterans](veterans-32839.md) — source: <https://www.aptologia.com/us/studies/veterans/32839>
+- [Veterans in ZIP Code 32940 (Melbourne, FL): 17.1% Are Veterans](veterans-32940.md) — source: <https://www.aptologia.com/us/studies/veterans/32940>
+- [Veterans in ZIP Code 33024 (Hollywood, FL): 3.3% Are Veterans](veterans-33024.md) — source: <https://www.aptologia.com/us/studies/veterans/33024>
+- [Veterans in ZIP Code 33027 (Hollywood, FL): 3.5% Are Veterans](veterans-33027.md) — source: <https://www.aptologia.com/us/studies/veterans/33027>
+- [Veterans in ZIP Code 33032 (Homestead, FL): 2.0% Are Veterans](veterans-33032.md) — source: <https://www.aptologia.com/us/studies/veterans/33032>
+- [Veterans in ZIP Code 33033 (Homestead, FL): 2.6% Are Veterans](veterans-33033.md) — source: <https://www.aptologia.com/us/studies/veterans/33033>
+- [Veterans in ZIP Code 33068 (Pompano Beach, FL): 2.7% Are Veterans](veterans-33068.md) — source: <https://www.aptologia.com/us/studies/veterans/33068>
+- [Veterans in ZIP Code 33142 (Miami, FL): 2.2% Are Veterans](veterans-33142.md) — source: <https://www.aptologia.com/us/studies/veterans/33142>
+- [Veterans in ZIP Code 33179 (Miami, FL): 2.1% Are Veterans](veterans-33179.md) — source: <https://www.aptologia.com/us/studies/veterans/33179>
+- [Veterans in ZIP Code 33186 (Miami, FL): 1.6% Are Veterans](veterans-33186.md) — source: <https://www.aptologia.com/us/studies/veterans/33186>
+- [Veterans in ZIP Code 33196 (Miami, FL): 1.8% Are Veterans](veterans-33196.md) — source: <https://www.aptologia.com/us/studies/veterans/33196>
+- [Veterans in ZIP Code 33313 (Fort Lauderdale, FL): 2.3% Are Veterans](veterans-33313.md) — source: <https://www.aptologia.com/us/studies/veterans/33313>
+- [Veterans in ZIP Code 33321 (Fort Lauderdale, FL): 5.6% Are Veterans](veterans-33321.md) — source: <https://www.aptologia.com/us/studies/veterans/33321>
+- [Veterans in ZIP Code 33411 (West Palm Beach, FL): 5.3% Are Veterans](veterans-33411.md) — source: <https://www.aptologia.com/us/studies/veterans/33411>
+- [Veterans in ZIP Code 33414 (Wellington, FL): 4.8% Are Veterans](veterans-33414.md) — source: <https://www.aptologia.com/us/studies/veterans/33414>
+- [Veterans in ZIP Code 33511 (Brandon, FL): 7.8% Are Veterans](veterans-33511.md) — source: <https://www.aptologia.com/us/studies/veterans/33511>
+- [Veterans in ZIP Code 34221 (Palmetto, FL): 11.8% Are Veterans](veterans-34221.md) — source: <https://www.aptologia.com/us/studies/veterans/34221>
+- [Veterans in ZIP Code 34293 (Venice, FL): 10.6% Are Veterans](veterans-34293.md) — source: <https://www.aptologia.com/us/studies/veterans/34293>
+- [Veterans in ZIP Code 34655 (New Port Richey, FL): 9.1% Are Veterans](veterans-34655.md) — source: <https://www.aptologia.com/us/studies/veterans/34655>
+- [Veterans in ZIP Code 34711 (Clermont, FL): 7.6% Are Veterans](veterans-34711.md) — source: <https://www.aptologia.com/us/studies/veterans/34711>
+- [Veterans in ZIP Code 34741 (Kissimmee, FL): 3.8% Are Veterans](veterans-34741.md) — source: <https://www.aptologia.com/us/studies/veterans/34741>
+- [Veterans in ZIP Code 34787 (Winter Garden, FL): 4.2% Are Veterans](veterans-34787.md) — source: <https://www.aptologia.com/us/studies/veterans/34787>
+- [Veterans in ZIP Code 34953 (Port Saint Lucie, FL): 8.4% Are Veterans](veterans-34953.md) — source: <https://www.aptologia.com/us/studies/veterans/34953>
+- [Veterans in ZIP Code 35007 (Alabaster, AL): 6.0% Are Veterans](veterans-35007.md) — source: <https://www.aptologia.com/us/studies/veterans/35007>
+- [Veterans in ZIP Code 35020 (Bessemer, AL): 5.7% Are Veterans](veterans-35020.md) — source: <https://www.aptologia.com/us/studies/veterans/35020>
+- [Veterans in ZIP Code 35111 (Mc Calla, AL): 9.4% Are Veterans](veterans-35111.md) — source: <https://www.aptologia.com/us/studies/veterans/35111>
+- [Veterans in ZIP Code 35126 (Pinson, AL): 4.6% Are Veterans](veterans-35126.md) — source: <https://www.aptologia.com/us/studies/veterans/35126>
+- [Veterans in ZIP Code 35173 (Trussville, AL): 6.1% Are Veterans](veterans-35173.md) — source: <https://www.aptologia.com/us/studies/veterans/35173>
+- [Veterans in ZIP Code 35209 (Birmingham, AL): 3.4% Are Veterans](veterans-35209.md) — source: <https://www.aptologia.com/us/studies/veterans/35209>
+- [Veterans in ZIP Code 35226 (Birmingham, AL): 4.6% Are Veterans](veterans-35226.md) — source: <https://www.aptologia.com/us/studies/veterans/35226>
+- [Veterans in ZIP Code 35235 (Birmingham, AL): 5.5% Are Veterans](veterans-35235.md) — source: <https://www.aptologia.com/us/studies/veterans/35235>
+- [Veterans in ZIP Code 35475 (Northport, AL): 5.8% Are Veterans](veterans-35475.md) — source: <https://www.aptologia.com/us/studies/veterans/35475>
+- [Veterans in ZIP Code 35601 (Decatur, AL): 5.9% Are Veterans](veterans-35601.md) — source: <https://www.aptologia.com/us/studies/veterans/35601>
+- [Veterans in ZIP Code 35603 (Decatur, AL): 9.4% Are Veterans](veterans-35603.md) — source: <https://www.aptologia.com/us/studies/veterans/35603>
+- [Veterans in ZIP Code 35633 (Florence, AL): 6.8% Are Veterans](veterans-35633.md) — source: <https://www.aptologia.com/us/studies/veterans/35633>
+- [Veterans in ZIP Code 35674 (Tuscumbia, AL): 6.4% Are Veterans](veterans-35674.md) — source: <https://www.aptologia.com/us/studies/veterans/35674>
+- [Veterans in ZIP Code 35801 (Huntsville, AL): 7.6% Are Veterans](veterans-35801.md) — source: <https://www.aptologia.com/us/studies/veterans/35801>
+- [Veterans in ZIP Code 35805 (Huntsville, AL): 7.2% Are Veterans](veterans-35805.md) — source: <https://www.aptologia.com/us/studies/veterans/35805>
+- [Veterans in ZIP Code 35811 (Huntsville, AL): 9.6% Are Veterans](veterans-35811.md) — source: <https://www.aptologia.com/us/studies/veterans/35811>
+- [Veterans in ZIP Code 36092 (Wetumpka, AL): 9.2% Are Veterans](veterans-36092.md) — source: <https://www.aptologia.com/us/studies/veterans/36092>
+- [Veterans in ZIP Code 36117 (Montgomery, AL): 9.4% Are Veterans](veterans-36117.md) — source: <https://www.aptologia.com/us/studies/veterans/36117>
+- [Veterans in ZIP Code 36527 (Spanish Fort, AL): 10.9% Are Veterans](veterans-36527.md) — source: <https://www.aptologia.com/us/studies/veterans/36527>
+- [Veterans in ZIP Code 36535 (Foley, AL): 11.1% Are Veterans](veterans-36535.md) — source: <https://www.aptologia.com/us/studies/veterans/36535>
+- [Veterans in ZIP Code 36542 (Gulf Shores, AL): 9.5% Are Veterans](veterans-36542.md) — source: <https://www.aptologia.com/us/studies/veterans/36542>
+- [Veterans in ZIP Code 36582 (Theodore, AL): 9.7% Are Veterans](veterans-36582.md) — source: <https://www.aptologia.com/us/studies/veterans/36582>
+- [Veterans in ZIP Code 36830 (Auburn, AL): 4.3% Are Veterans](veterans-36830.md) — source: <https://www.aptologia.com/us/studies/veterans/36830>
+- [Veterans in ZIP Code 36867 (Phenix City, AL): 12.1% Are Veterans](veterans-36867.md) — source: <https://www.aptologia.com/us/studies/veterans/36867>
+- [Veterans in ZIP Code 37027 (Brentwood, TN): 5.1% Are Veterans](veterans-37027.md) — source: <https://www.aptologia.com/us/studies/veterans/37027>
+- [Veterans in ZIP Code 37043 (Clarksville, TN): 15.0% Are Veterans](veterans-37043.md) — source: <https://www.aptologia.com/us/studies/veterans/37043>
+- [Veterans in ZIP Code 37064 (Franklin, TN): 4.5% Are Veterans](veterans-37064.md) — source: <https://www.aptologia.com/us/studies/veterans/37064>
+- [Veterans in ZIP Code 37076 (Hermitage, TN): 7.2% Are Veterans](veterans-37076.md) — source: <https://www.aptologia.com/us/studies/veterans/37076>
+- [Veterans in ZIP Code 37128 (Murfreesboro, TN): 5.9% Are Veterans](veterans-37128.md) — source: <https://www.aptologia.com/us/studies/veterans/37128>
+- [Veterans in ZIP Code 37129 (Murfreesboro, TN): 7.3% Are Veterans](veterans-37129.md) — source: <https://www.aptologia.com/us/studies/veterans/37129>
+- [Veterans in ZIP Code 37167 (Smyrna, TN): 6.2% Are Veterans](veterans-37167.md) — source: <https://www.aptologia.com/us/studies/veterans/37167>
+- [Veterans in ZIP Code 37172 (Springfield, TN): 6.4% Are Veterans](veterans-37172.md) — source: <https://www.aptologia.com/us/studies/veterans/37172>
+- [Veterans in ZIP Code 37174 (Spring Hill, TN): 7.3% Are Veterans](veterans-37174.md) — source: <https://www.aptologia.com/us/studies/veterans/37174>
+- [Veterans in ZIP Code 37206 (Nashville, TN): 3.8% Are Veterans](veterans-37206.md) — source: <https://www.aptologia.com/us/studies/veterans/37206>
+- [Veterans in ZIP Code 37211 (Nashville, TN): 3.3% Are Veterans](veterans-37211.md) — source: <https://www.aptologia.com/us/studies/veterans/37211>
+- [Veterans in ZIP Code 37214 (Nashville, TN): 5.2% Are Veterans](veterans-37214.md) — source: <https://www.aptologia.com/us/studies/veterans/37214>
+- [Veterans in ZIP Code 37355 (Manchester, TN): 9.3% Are Veterans](veterans-37355.md) — source: <https://www.aptologia.com/us/studies/veterans/37355>
+- [Veterans in ZIP Code 37379 (Soddy Daisy, TN): 7.8% Are Veterans](veterans-37379.md) — source: <https://www.aptologia.com/us/studies/veterans/37379>
+- [Veterans in ZIP Code 37388 (Tullahoma, TN): 10.4% Are Veterans](veterans-37388.md) — source: <https://www.aptologia.com/us/studies/veterans/37388>
+- [Veterans in ZIP Code 37601 (Johnson City, TN): 8.4% Are Veterans](veterans-37601.md) — source: <https://www.aptologia.com/us/studies/veterans/37601>
+- [Veterans in ZIP Code 37660 (Kingsport, TN): 8.9% Are Veterans](veterans-37660.md) — source: <https://www.aptologia.com/us/studies/veterans/37660>
+- [Veterans in ZIP Code 37801 (Maryville, TN): 9.1% Are Veterans](veterans-37801.md) — source: <https://www.aptologia.com/us/studies/veterans/37801>
+- [Veterans in ZIP Code 37918 (Knoxville, TN): 6.7% Are Veterans](veterans-37918.md) — source: <https://www.aptologia.com/us/studies/veterans/37918>
+- [Veterans in ZIP Code 37922 (Knoxville, TN): 9.6% Are Veterans](veterans-37922.md) — source: <https://www.aptologia.com/us/studies/veterans/37922>
+- [Veterans in ZIP Code 38115 (Memphis, TN): 3.7% Are Veterans](veterans-38115.md) — source: <https://www.aptologia.com/us/studies/veterans/38115>
+- [Veterans in ZIP Code 38125 (Memphis, TN): 5.9% Are Veterans](veterans-38125.md) — source: <https://www.aptologia.com/us/studies/veterans/38125>
+- [Veterans in ZIP Code 38127 (Memphis, TN): 4.7% Are Veterans](veterans-38127.md) — source: <https://www.aptologia.com/us/studies/veterans/38127>
+- [Veterans in ZIP Code 38128 (Memphis, TN): 5.9% Are Veterans](veterans-38128.md) — source: <https://www.aptologia.com/us/studies/veterans/38128>
+- [Veterans in ZIP Code 38134 (Memphis, TN): 5.0% Are Veterans](veterans-38134.md) — source: <https://www.aptologia.com/us/studies/veterans/38134>
+- [Veterans in ZIP Code 38611 (Byhalia, MS): 4.5% Are Veterans](veterans-38611.md) — source: <https://www.aptologia.com/us/studies/veterans/38611>
+- [Veterans in ZIP Code 38635 (Holly Springs, MS): 5.0% Are Veterans](veterans-38635.md) — source: <https://www.aptologia.com/us/studies/veterans/38635>
+- [Veterans in ZIP Code 38637 (Horn Lake, MS): 6.6% Are Veterans](veterans-38637.md) — source: <https://www.aptologia.com/us/studies/veterans/38637>
+- [Veterans in ZIP Code 38671 (Southaven, MS): 6.2% Are Veterans](veterans-38671.md) — source: <https://www.aptologia.com/us/studies/veterans/38671>
+- [Veterans in ZIP Code 38672 (Southaven, MS): 12.4% Are Veterans](veterans-38672.md) — source: <https://www.aptologia.com/us/studies/veterans/38672>
+- [Veterans in ZIP Code 38863 (Pontotoc, MS): 5.3% Are Veterans](veterans-38863.md) — source: <https://www.aptologia.com/us/studies/veterans/38863>
+- [Veterans in ZIP Code 38930 (Greenwood, MS): 3.0% Are Veterans](veterans-38930.md) — source: <https://www.aptologia.com/us/studies/veterans/38930>
+- [Veterans in ZIP Code 39042 (Brandon, MS): 8.1% Are Veterans](veterans-39042.md) — source: <https://www.aptologia.com/us/studies/veterans/39042>
+- [Veterans in ZIP Code 39046 (Canton, MS): 3.7% Are Veterans](veterans-39046.md) — source: <https://www.aptologia.com/us/studies/veterans/39046>
+- [Veterans in ZIP Code 39047 (Brandon, MS): 6.8% Are Veterans](veterans-39047.md) — source: <https://www.aptologia.com/us/studies/veterans/39047>
+- [Veterans in ZIP Code 39051 (Carthage, MS): 7.1% Are Veterans](veterans-39051.md) — source: <https://www.aptologia.com/us/studies/veterans/39051>
+- [Veterans in ZIP Code 39074 (Forest, MS): 7.2% Are Veterans](veterans-39074.md) — source: <https://www.aptologia.com/us/studies/veterans/39074>
+- [Veterans in ZIP Code 39110 (Madison, MS): 5.3% Are Veterans](veterans-39110.md) — source: <https://www.aptologia.com/us/studies/veterans/39110>
+- [Veterans in ZIP Code 39157 (Ridgeland, MS): 4.2% Are Veterans](veterans-39157.md) — source: <https://www.aptologia.com/us/studies/veterans/39157>
+- [Veterans in ZIP Code 39211 (Jackson, MS): 3.8% Are Veterans](veterans-39211.md) — source: <https://www.aptologia.com/us/studies/veterans/39211>
+- [Veterans in ZIP Code 39212 (Jackson, MS): 5.5% Are Veterans](veterans-39212.md) — source: <https://www.aptologia.com/us/studies/veterans/39212>
+- [Veterans in ZIP Code 39350 (Philadelphia, MS): 6.5% Are Veterans](veterans-39350.md) — source: <https://www.aptologia.com/us/studies/veterans/39350>
+- [Veterans in ZIP Code 39401 (Hattiesburg, MS): 6.0% Are Veterans](veterans-39401.md) — source: <https://www.aptologia.com/us/studies/veterans/39401>
+- [Veterans in ZIP Code 39429 (Columbia, MS): 7.0% Are Veterans](veterans-39429.md) — source: <https://www.aptologia.com/us/studies/veterans/39429>
+- [Veterans in ZIP Code 39440 (Laurel, MS): 5.1% Are Veterans](veterans-39440.md) — source: <https://www.aptologia.com/us/studies/veterans/39440>
+- [Veterans in ZIP Code 39443 (Laurel, MS): 6.0% Are Veterans](veterans-39443.md) — source: <https://www.aptologia.com/us/studies/veterans/39443>
+- [Veterans in ZIP Code 39466 (Picayune, MS): 7.3% Are Veterans](veterans-39466.md) — source: <https://www.aptologia.com/us/studies/veterans/39466>
+- [Veterans in ZIP Code 39470 (Poplarville, MS): 8.0% Are Veterans](veterans-39470.md) — source: <https://www.aptologia.com/us/studies/veterans/39470>
+- [Veterans in ZIP Code 39475 (Purvis, MS): 7.1% Are Veterans](veterans-39475.md) — source: <https://www.aptologia.com/us/studies/veterans/39475>
+- [Veterans in ZIP Code 39507 (Gulfport, MS): 13.4% Are Veterans](veterans-39507.md) — source: <https://www.aptologia.com/us/studies/veterans/39507>
+- [Veterans in ZIP Code 39540 (Diberville, MS): 14.7% Are Veterans](veterans-39540.md) — source: <https://www.aptologia.com/us/studies/veterans/39540>
+- [Veterans in ZIP Code 39564 (Ocean Springs, MS): 12.0% Are Veterans](veterans-39564.md) — source: <https://www.aptologia.com/us/studies/veterans/39564>
+- [Veterans in ZIP Code 39702 (Columbus, MS): 6.3% Are Veterans](veterans-39702.md) — source: <https://www.aptologia.com/us/studies/veterans/39702>
+- [Veterans in ZIP Code 40047 (Mount Washington, KY): 7.4% Are Veterans](veterans-40047.md) — source: <https://www.aptologia.com/us/studies/veterans/40047>
+- [Veterans in ZIP Code 40219 (Louisville, KY): 5.1% Are Veterans](veterans-40219.md) — source: <https://www.aptologia.com/us/studies/veterans/40219>
+- [Veterans in ZIP Code 40223 (Louisville, KY): 7.9% Are Veterans](veterans-40223.md) — source: <https://www.aptologia.com/us/studies/veterans/40223>
+- [Veterans in ZIP Code 40229 (Louisville, KY): 8.9% Are Veterans](veterans-40229.md) — source: <https://www.aptologia.com/us/studies/veterans/40229>
+- [Veterans in ZIP Code 40245 (Louisville, KY): 6.4% Are Veterans](veterans-40245.md) — source: <https://www.aptologia.com/us/studies/veterans/40245>
+- [Veterans in ZIP Code 40330 (Harrodsburg, KY): 7.4% Are Veterans](veterans-40330.md) — source: <https://www.aptologia.com/us/studies/veterans/40330>
+- [Veterans in ZIP Code 40342 (Lawrenceburg, KY): 7.3% Are Veterans](veterans-40342.md) — source: <https://www.aptologia.com/us/studies/veterans/40342>
+- [Veterans in ZIP Code 40351 (Morehead, KY): 4.3% Are Veterans](veterans-40351.md) — source: <https://www.aptologia.com/us/studies/veterans/40351>
+- [Veterans in ZIP Code 40356 (Nicholasville, KY): 6.2% Are Veterans](veterans-40356.md) — source: <https://www.aptologia.com/us/studies/veterans/40356>
+- [Veterans in ZIP Code 40391 (Winchester, KY): 7.2% Are Veterans](veterans-40391.md) — source: <https://www.aptologia.com/us/studies/veterans/40391>
+- [Veterans in ZIP Code 40504 (Lexington, KY): 3.5% Are Veterans](veterans-40504.md) — source: <https://www.aptologia.com/us/studies/veterans/40504>
+- [Veterans in ZIP Code 40508 (Lexington, KY): 3.2% Are Veterans](veterans-40508.md) — source: <https://www.aptologia.com/us/studies/veterans/40508>
+- [Veterans in ZIP Code 40509 (Lexington, KY): 4.5% Are Veterans](veterans-40509.md) — source: <https://www.aptologia.com/us/studies/veterans/40509>
+- [Veterans in ZIP Code 40517 (Lexington, KY): 6.3% Are Veterans](veterans-40517.md) — source: <https://www.aptologia.com/us/studies/veterans/40517>
+- [Veterans in ZIP Code 40741 (London, KY): 5.8% Are Veterans](veterans-40741.md) — source: <https://www.aptologia.com/us/studies/veterans/40741>
+- [Veterans in ZIP Code 41005 (Burlington, KY): 6.5% Are Veterans](veterans-41005.md) — source: <https://www.aptologia.com/us/studies/veterans/41005>
+- [Veterans in ZIP Code 41017 (Ft Mitchell, KY): 4.6% Are Veterans](veterans-41017.md) — source: <https://www.aptologia.com/us/studies/veterans/41017>
+- [Veterans in ZIP Code 41051 (Independence, KY): 7.4% Are Veterans](veterans-41051.md) — source: <https://www.aptologia.com/us/studies/veterans/41051>
+- [Veterans in ZIP Code 41102 (Ashland, KY): 9.5% Are Veterans](veterans-41102.md) — source: <https://www.aptologia.com/us/studies/veterans/41102>
+- [Veterans in ZIP Code 42003 (Paducah, KY): 7.4% Are Veterans](veterans-42003.md) — source: <https://www.aptologia.com/us/studies/veterans/42003>
+- [Veterans in ZIP Code 42066 (Mayfield, KY): 6.3% Are Veterans](veterans-42066.md) — source: <https://www.aptologia.com/us/studies/veterans/42066>
+- [Veterans in ZIP Code 42134 (Franklin, KY): 6.7% Are Veterans](veterans-42134.md) — source: <https://www.aptologia.com/us/studies/veterans/42134>
+- [Veterans in ZIP Code 42503 (Somerset, KY): 6.5% Are Veterans](veterans-42503.md) — source: <https://www.aptologia.com/us/studies/veterans/42503>
+- [Veterans in ZIP Code 42718 (Campbellsville, KY): 7.7% Are Veterans](veterans-42718.md) — source: <https://www.aptologia.com/us/studies/veterans/42718>
+- [Veterans in ZIP Code 43015 (Delaware, OH): 5.8% Are Veterans](veterans-43015.md) — source: <https://www.aptologia.com/us/studies/veterans/43015>
+- [Veterans in ZIP Code 43016 (Dublin, OH): 4.6% Are Veterans](veterans-43016.md) — source: <https://www.aptologia.com/us/studies/veterans/43016>
+- [Veterans in ZIP Code 43035 (Lewis Center, OH): 4.5% Are Veterans](veterans-43035.md) — source: <https://www.aptologia.com/us/studies/veterans/43035>
+- [Veterans in ZIP Code 43068 (Reynoldsburg, OH): 6.0% Are Veterans](veterans-43068.md) — source: <https://www.aptologia.com/us/studies/veterans/43068>
+- [Veterans in ZIP Code 43082 (Westerville, OH): 7.4% Are Veterans](veterans-43082.md) — source: <https://www.aptologia.com/us/studies/veterans/43082>
+- [Veterans in ZIP Code 43110 (Canal Winchester, OH): 6.9% Are Veterans](veterans-43110.md) — source: <https://www.aptologia.com/us/studies/veterans/43110>
+- [Veterans in ZIP Code 43123 (Grove City, OH): 7.9% Are Veterans](veterans-43123.md) — source: <https://www.aptologia.com/us/studies/veterans/43123>
+- [Veterans in ZIP Code 43147 (Pickerington, OH): 6.0% Are Veterans](veterans-43147.md) — source: <https://www.aptologia.com/us/studies/veterans/43147>
+- [Veterans in ZIP Code 43213 (Columbus, OH): 6.1% Are Veterans](veterans-43213.md) — source: <https://www.aptologia.com/us/studies/veterans/43213>
+- [Veterans in ZIP Code 43229 (Columbus, OH): 4.5% Are Veterans](veterans-43229.md) — source: <https://www.aptologia.com/us/studies/veterans/43229>
+- [Veterans in ZIP Code 43235 (Columbus, OH): 4.4% Are Veterans](veterans-43235.md) — source: <https://www.aptologia.com/us/studies/veterans/43235>
+- [Veterans in ZIP Code 44039 (North Ridgeville, OH): 8.0% Are Veterans](veterans-44039.md) — source: <https://www.aptologia.com/us/studies/veterans/44039>
+- [Veterans in ZIP Code 44060 (Mentor, OH): 7.2% Are Veterans](veterans-44060.md) — source: <https://www.aptologia.com/us/studies/veterans/44060>
+- [Veterans in ZIP Code 44077 (Painesville, OH): 6.0% Are Veterans](veterans-44077.md) — source: <https://www.aptologia.com/us/studies/veterans/44077>
+- [Veterans in ZIP Code 44120 (Cleveland, OH): 4.6% Are Veterans](veterans-44120.md) — source: <https://www.aptologia.com/us/studies/veterans/44120>
+- [Veterans in ZIP Code 44124 (Cleveland, OH): 4.7% Are Veterans](veterans-44124.md) — source: <https://www.aptologia.com/us/studies/veterans/44124>
+- [Veterans in ZIP Code 44130 (Cleveland, OH): 6.8% Are Veterans](veterans-44130.md) — source: <https://www.aptologia.com/us/studies/veterans/44130>
+- [Veterans in ZIP Code 44281 (Wadsworth, OH): 5.7% Are Veterans](veterans-44281.md) — source: <https://www.aptologia.com/us/studies/veterans/44281>
+- [Veterans in ZIP Code 45011 (Hamilton, OH): 5.3% Are Veterans](veterans-45011.md) — source: <https://www.aptologia.com/us/studies/veterans/45011>
+- [Veterans in ZIP Code 45014 (Fairfield, OH): 5.2% Are Veterans](veterans-45014.md) — source: <https://www.aptologia.com/us/studies/veterans/45014>
+- [Veterans in ZIP Code 45036 (Lebanon, OH): 6.9% Are Veterans](veterans-45036.md) — source: <https://www.aptologia.com/us/studies/veterans/45036>
+- [Veterans in ZIP Code 45103 (Batavia, OH): 8.1% Are Veterans](veterans-45103.md) — source: <https://www.aptologia.com/us/studies/veterans/45103>
+- [Veterans in ZIP Code 45140 (Loveland, OH): 5.7% Are Veterans](veterans-45140.md) — source: <https://www.aptologia.com/us/studies/veterans/45140>
+- [Veterans in ZIP Code 45238 (Cincinnati, OH): 5.8% Are Veterans](veterans-45238.md) — source: <https://www.aptologia.com/us/studies/veterans/45238>
+- [Veterans in ZIP Code 45373 (Troy, OH): 6.3% Are Veterans](veterans-45373.md) — source: <https://www.aptologia.com/us/studies/veterans/45373>
+- [Veterans in ZIP Code 45424 (Dayton, OH): 13.8% Are Veterans](veterans-45424.md) — source: <https://www.aptologia.com/us/studies/veterans/45424>
+- [Veterans in ZIP Code 45840 (Findlay, OH): 6.5% Are Veterans](veterans-45840.md) — source: <https://www.aptologia.com/us/studies/veterans/45840>
+- [Veterans in ZIP Code 46037 (Fishers, IN): 5.6% Are Veterans](veterans-46037.md) — source: <https://www.aptologia.com/us/studies/veterans/46037>
+- [Veterans in ZIP Code 46060 (Noblesville, IN): 5.8% Are Veterans](veterans-46060.md) — source: <https://www.aptologia.com/us/studies/veterans/46060>
+- [Veterans in ZIP Code 46142 (Greenwood, IN): 7.0% Are Veterans](veterans-46142.md) — source: <https://www.aptologia.com/us/studies/veterans/46142>
+- [Veterans in ZIP Code 46176 (Shelbyville, IN): 6.9% Are Veterans](veterans-46176.md) — source: <https://www.aptologia.com/us/studies/veterans/46176>
+- [Veterans in ZIP Code 46222 (Indianapolis, IN): 4.6% Are Veterans](veterans-46222.md) — source: <https://www.aptologia.com/us/studies/veterans/46222>
+- [Veterans in ZIP Code 46224 (Indianapolis, IN): 4.7% Are Veterans](veterans-46224.md) — source: <https://www.aptologia.com/us/studies/veterans/46224>
+- [Veterans in ZIP Code 46226 (Indianapolis, IN): 6.7% Are Veterans](veterans-46226.md) — source: <https://www.aptologia.com/us/studies/veterans/46226>
+- [Veterans in ZIP Code 46234 (Indianapolis, IN): 6.6% Are Veterans](veterans-46234.md) — source: <https://www.aptologia.com/us/studies/veterans/46234>
+- [Veterans in ZIP Code 46235 (Indianapolis, IN): 4.5% Are Veterans](veterans-46235.md) — source: <https://www.aptologia.com/us/studies/veterans/46235>
+- [Veterans in ZIP Code 46241 (Indianapolis, IN): 4.8% Are Veterans](veterans-46241.md) — source: <https://www.aptologia.com/us/studies/veterans/46241>
+- [Veterans in ZIP Code 46260 (Indianapolis, IN): 5.9% Are Veterans](veterans-46260.md) — source: <https://www.aptologia.com/us/studies/veterans/46260>
+- [Veterans in ZIP Code 46304 (Chesterton, IN): 6.8% Are Veterans](veterans-46304.md) — source: <https://www.aptologia.com/us/studies/veterans/46304>
+- [Veterans in ZIP Code 46350 (La Porte, IN): 8.8% Are Veterans](veterans-46350.md) — source: <https://www.aptologia.com/us/studies/veterans/46350>
+- [Veterans in ZIP Code 46750 (Huntington, IN): 6.4% Are Veterans](veterans-46750.md) — source: <https://www.aptologia.com/us/studies/veterans/46750>
+- [Veterans in ZIP Code 46845 (Fort Wayne, IN): 6.5% Are Veterans](veterans-46845.md) — source: <https://www.aptologia.com/us/studies/veterans/46845>
+- [Veterans in ZIP Code 46947 (Logansport, IN): 6.8% Are Veterans](veterans-46947.md) — source: <https://www.aptologia.com/us/studies/veterans/46947>
+- [Veterans in ZIP Code 47374 (Richmond, IN): 7.5% Are Veterans](veterans-47374.md) — source: <https://www.aptologia.com/us/studies/veterans/47374>
+- [Veterans in ZIP Code 47715 (Evansville, IN): 7.3% Are Veterans](veterans-47715.md) — source: <https://www.aptologia.com/us/studies/veterans/47715>
+- [Veterans in ZIP Code 47802 (Terre Haute, IN): 6.9% Are Veterans](veterans-47802.md) — source: <https://www.aptologia.com/us/studies/veterans/47802>
+- [Veterans in ZIP Code 48021 (Eastpointe, MI): 5.5% Are Veterans](veterans-48021.md) — source: <https://www.aptologia.com/us/studies/veterans/48021>
+- [Veterans in ZIP Code 48038 (Clinton Township, MI): 4.2% Are Veterans](veterans-48038.md) — source: <https://www.aptologia.com/us/studies/veterans/48038>
+- [Veterans in ZIP Code 48060 (Port Huron, MI): 7.2% Are Veterans](veterans-48060.md) — source: <https://www.aptologia.com/us/studies/veterans/48060>
+- [Veterans in ZIP Code 48066 (Roseville, MI): 4.4% Are Veterans](veterans-48066.md) — source: <https://www.aptologia.com/us/studies/veterans/48066>
+- [Veterans in ZIP Code 48124 (Dearborn, MI): 5.6% Are Veterans](veterans-48124.md) — source: <https://www.aptologia.com/us/studies/veterans/48124>
+- [Veterans in ZIP Code 48170 (Plymouth, MI): 5.4% Are Veterans](veterans-48170.md) — source: <https://www.aptologia.com/us/studies/veterans/48170>
+- [Veterans in ZIP Code 48174 (Romulus, MI): 3.9% Are Veterans](veterans-48174.md) — source: <https://www.aptologia.com/us/studies/veterans/48174>
+- [Veterans in ZIP Code 48180 (Taylor, MI): 6.1% Are Veterans](veterans-48180.md) — source: <https://www.aptologia.com/us/studies/veterans/48180>
+- [Veterans in ZIP Code 48183 (Trenton, MI): 6.0% Are Veterans](veterans-48183.md) — source: <https://www.aptologia.com/us/studies/veterans/48183>
+- [Veterans in ZIP Code 48187 (Canton, MI): 5.8% Are Veterans](veterans-48187.md) — source: <https://www.aptologia.com/us/studies/veterans/48187>
+- [Veterans in ZIP Code 48188 (Canton, MI): 4.0% Are Veterans](veterans-48188.md) — source: <https://www.aptologia.com/us/studies/veterans/48188>
+- [Veterans in ZIP Code 48219 (Detroit, MI): 4.5% Are Veterans](veterans-48219.md) — source: <https://www.aptologia.com/us/studies/veterans/48219>
+- [Veterans in ZIP Code 48224 (Detroit, MI): 3.4% Are Veterans](veterans-48224.md) — source: <https://www.aptologia.com/us/studies/veterans/48224>
+- [Veterans in ZIP Code 48228 (Detroit, MI): 3.0% Are Veterans](veterans-48228.md) — source: <https://www.aptologia.com/us/studies/veterans/48228>
+- [Veterans in ZIP Code 48234 (Detroit, MI): 4.2% Are Veterans](veterans-48234.md) — source: <https://www.aptologia.com/us/studies/veterans/48234>
+- [Veterans in ZIP Code 48235 (Detroit, MI): 4.6% Are Veterans](veterans-48235.md) — source: <https://www.aptologia.com/us/studies/veterans/48235>
+- [Veterans in ZIP Code 48310 (Sterling Heights, MI): 3.4% Are Veterans](veterans-48310.md) — source: <https://www.aptologia.com/us/studies/veterans/48310>
+- [Veterans in ZIP Code 48312 (Sterling Heights, MI): 3.1% Are Veterans](veterans-48312.md) — source: <https://www.aptologia.com/us/studies/veterans/48312>
+- [Veterans in ZIP Code 48322 (West Bloomfield, MI): 4.5% Are Veterans](veterans-48322.md) — source: <https://www.aptologia.com/us/studies/veterans/48322>
+- [Veterans in ZIP Code 48706 (Bay City, MI): 6.7% Are Veterans](veterans-48706.md) — source: <https://www.aptologia.com/us/studies/veterans/48706>
+- [Veterans in ZIP Code 48843 (Howell, MI): 6.0% Are Veterans](veterans-48843.md) — source: <https://www.aptologia.com/us/studies/veterans/48843>
+- [Veterans in ZIP Code 48858 (Mount Pleasant, MI): 4.8% Are Veterans](veterans-48858.md) — source: <https://www.aptologia.com/us/studies/veterans/48858>
+- [Veterans in ZIP Code 48917 (Lansing, MI): 7.0% Are Veterans](veterans-48917.md) — source: <https://www.aptologia.com/us/studies/veterans/48917>
+- [Veterans in ZIP Code 49009 (Kalamazoo, MI): 5.3% Are Veterans](veterans-49009.md) — source: <https://www.aptologia.com/us/studies/veterans/49009>
+- [Veterans in ZIP Code 49201 (Jackson, MI): 6.8% Are Veterans](veterans-49201.md) — source: <https://www.aptologia.com/us/studies/veterans/49201>
+- [Veterans in ZIP Code 49203 (Jackson, MI): 6.1% Are Veterans](veterans-49203.md) — source: <https://www.aptologia.com/us/studies/veterans/49203>
+- [Veterans in ZIP Code 49423 (Holland, MI): 5.2% Are Veterans](veterans-49423.md) — source: <https://www.aptologia.com/us/studies/veterans/49423>
+- [Veterans in ZIP Code 49424 (Holland, MI): 4.4% Are Veterans](veterans-49424.md) — source: <https://www.aptologia.com/us/studies/veterans/49424>
+- [Veterans in ZIP Code 49441 (Muskegon, MI): 7.2% Are Veterans](veterans-49441.md) — source: <https://www.aptologia.com/us/studies/veterans/49441>
+- [Veterans in ZIP Code 49508 (Grand Rapids, MI): 5.4% Are Veterans](veterans-49508.md) — source: <https://www.aptologia.com/us/studies/veterans/49508>
+- [Veterans in ZIP Code 50010 (Ames, IA): 4.3% Are Veterans](veterans-50010.md) — source: <https://www.aptologia.com/us/studies/veterans/50010>
+- [Veterans in ZIP Code 50023 (Ankeny, IA): 4.4% Are Veterans](veterans-50023.md) — source: <https://www.aptologia.com/us/studies/veterans/50023>
+- [Veterans in ZIP Code 50036 (Boone, IA): 5.3% Are Veterans](veterans-50036.md) — source: <https://www.aptologia.com/us/studies/veterans/50036>
+- [Veterans in ZIP Code 50111 (Grimes, IA): 4.2% Are Veterans](veterans-50111.md) — source: <https://www.aptologia.com/us/studies/veterans/50111>
+- [Veterans in ZIP Code 50158 (Marshalltown, IA): 8.9% Are Veterans](veterans-50158.md) — source: <https://www.aptologia.com/us/studies/veterans/50158>
+- [Veterans in ZIP Code 50208 (Newton, IA): 8.1% Are Veterans](veterans-50208.md) — source: <https://www.aptologia.com/us/studies/veterans/50208>
+- [Veterans in ZIP Code 50312 (Des Moines, IA): 5.7% Are Veterans](veterans-50312.md) — source: <https://www.aptologia.com/us/studies/veterans/50312>
+- [Veterans in ZIP Code 50313 (Des Moines, IA): 6.3% Are Veterans](veterans-50313.md) — source: <https://www.aptologia.com/us/studies/veterans/50313>
+- [Veterans in ZIP Code 50317 (Des Moines, IA): 6.6% Are Veterans](veterans-50317.md) — source: <https://www.aptologia.com/us/studies/veterans/50317>
+- [Veterans in ZIP Code 50323 (Urbandale, IA): 6.5% Are Veterans](veterans-50323.md) — source: <https://www.aptologia.com/us/studies/veterans/50323>
+- [Veterans in ZIP Code 50401 (Mason City, IA): 8.5% Are Veterans](veterans-50401.md) — source: <https://www.aptologia.com/us/studies/veterans/50401>
+- [Veterans in ZIP Code 50613 (Cedar Falls, IA): 4.9% Are Veterans](veterans-50613.md) — source: <https://www.aptologia.com/us/studies/veterans/50613>
+- [Veterans in ZIP Code 50677 (Waverly, IA): 5.4% Are Veterans](veterans-50677.md) — source: <https://www.aptologia.com/us/studies/veterans/50677>
+- [Veterans in ZIP Code 50702 (Waterloo, IA): 5.2% Are Veterans](veterans-50702.md) — source: <https://www.aptologia.com/us/studies/veterans/50702>
+- [Veterans in ZIP Code 51031 (Le Mars, IA): 5.6% Are Veterans](veterans-51031.md) — source: <https://www.aptologia.com/us/studies/veterans/51031>
+- [Veterans in ZIP Code 51103 (Sioux City, IA): 5.1% Are Veterans](veterans-51103.md) — source: <https://www.aptologia.com/us/studies/veterans/51103>
+- [Veterans in ZIP Code 51104 (Sioux City, IA): 5.1% Are Veterans](veterans-51104.md) — source: <https://www.aptologia.com/us/studies/veterans/51104>
+- [Veterans in ZIP Code 51250 (Sioux Center, IA): 3.1% Are Veterans](veterans-51250.md) — source: <https://www.aptologia.com/us/studies/veterans/51250>
+- [Veterans in ZIP Code 51301 (Spencer, IA): 7.0% Are Veterans](veterans-51301.md) — source: <https://www.aptologia.com/us/studies/veterans/51301>
+- [Veterans in ZIP Code 51501 (Council Bluffs, IA): 7.8% Are Veterans](veterans-51501.md) — source: <https://www.aptologia.com/us/studies/veterans/51501>
+- [Veterans in ZIP Code 52001 (Dubuque, IA): 5.8% Are Veterans](veterans-52001.md) — source: <https://www.aptologia.com/us/studies/veterans/52001>
+- [Veterans in ZIP Code 52002 (Dubuque, IA): 7.6% Are Veterans](veterans-52002.md) — source: <https://www.aptologia.com/us/studies/veterans/52002>
+- [Veterans in ZIP Code 52101 (Decorah, IA): 6.9% Are Veterans](veterans-52101.md) — source: <https://www.aptologia.com/us/studies/veterans/52101>
+- [Veterans in ZIP Code 52405 (Cedar Rapids, IA): 8.5% Are Veterans](veterans-52405.md) — source: <https://www.aptologia.com/us/studies/veterans/52405>
+- [Veterans in ZIP Code 52556 (Fairfield, IA): 8.1% Are Veterans](veterans-52556.md) — source: <https://www.aptologia.com/us/studies/veterans/52556>
+- [Veterans in ZIP Code 52577 (Oskaloosa, IA): 5.7% Are Veterans](veterans-52577.md) — source: <https://www.aptologia.com/us/studies/veterans/52577>
+- [Veterans in ZIP Code 53095 (West Bend, WI): 6.5% Are Veterans](veterans-53095.md) — source: <https://www.aptologia.com/us/studies/veterans/53095>
+- [Veterans in ZIP Code 53142 (Kenosha, WI): 7.9% Are Veterans](veterans-53142.md) — source: <https://www.aptologia.com/us/studies/veterans/53142>
+- [Veterans in ZIP Code 53144 (Kenosha, WI): 4.4% Are Veterans](veterans-53144.md) — source: <https://www.aptologia.com/us/studies/veterans/53144>
+- [Veterans in ZIP Code 53154 (Oak Creek, WI): 4.7% Are Veterans](veterans-53154.md) — source: <https://www.aptologia.com/us/studies/veterans/53154>
+- [Veterans in ZIP Code 53188 (Waukesha, WI): 4.8% Are Veterans](veterans-53188.md) — source: <https://www.aptologia.com/us/studies/veterans/53188>
+- [Veterans in ZIP Code 53207 (Milwaukee, WI): 4.1% Are Veterans](veterans-53207.md) — source: <https://www.aptologia.com/us/studies/veterans/53207>
+- [Veterans in ZIP Code 53209 (Milwaukee, WI): 3.8% Are Veterans](veterans-53209.md) — source: <https://www.aptologia.com/us/studies/veterans/53209>
+- [Veterans in ZIP Code 53214 (Milwaukee, WI): 6.9% Are Veterans](veterans-53214.md) — source: <https://www.aptologia.com/us/studies/veterans/53214>
+- [Veterans in ZIP Code 53219 (Milwaukee, WI): 5.2% Are Veterans](veterans-53219.md) — source: <https://www.aptologia.com/us/studies/veterans/53219>
+- [Veterans in ZIP Code 53403 (Racine, WI): 5.5% Are Veterans](veterans-53403.md) — source: <https://www.aptologia.com/us/studies/veterans/53403>
+- [Veterans in ZIP Code 53405 (Racine, WI): 6.5% Are Veterans](veterans-53405.md) — source: <https://www.aptologia.com/us/studies/veterans/53405>
+- [Veterans in ZIP Code 53406 (Racine, WI): 6.3% Are Veterans](veterans-53406.md) — source: <https://www.aptologia.com/us/studies/veterans/53406>
+- [Veterans in ZIP Code 53545 (Janesville, WI): 6.3% Are Veterans](veterans-53545.md) — source: <https://www.aptologia.com/us/studies/veterans/53545>
+- [Veterans in ZIP Code 54115 (De Pere, WI): 5.0% Are Veterans](veterans-54115.md) — source: <https://www.aptologia.com/us/studies/veterans/54115>
+- [Veterans in ZIP Code 54220 (Manitowoc, WI): 7.8% Are Veterans](veterans-54220.md) — source: <https://www.aptologia.com/us/studies/veterans/54220>
+- [Veterans in ZIP Code 54311 (Green Bay, WI): 6.8% Are Veterans](veterans-54311.md) — source: <https://www.aptologia.com/us/studies/veterans/54311>
+- [Veterans in ZIP Code 54494 (Wisconsin Rapids, WI): 10.6% Are Veterans](veterans-54494.md) — source: <https://www.aptologia.com/us/studies/veterans/54494>
+- [Veterans in ZIP Code 54601 (La Crosse, WI): 6.2% Are Veterans](veterans-54601.md) — source: <https://www.aptologia.com/us/studies/veterans/54601>
+- [Veterans in ZIP Code 54911 (Appleton, WI): 4.6% Are Veterans](veterans-54911.md) — source: <https://www.aptologia.com/us/studies/veterans/54911>
+- [Veterans in ZIP Code 54913 (Appleton, WI): 7.5% Are Veterans](veterans-54913.md) — source: <https://www.aptologia.com/us/studies/veterans/54913>
+- [Veterans in ZIP Code 54915 (Appleton, WI): 6.9% Are Veterans](veterans-54915.md) — source: <https://www.aptologia.com/us/studies/veterans/54915>
+- [Veterans in ZIP Code 55016 (Cottage Grove, MN): 5.2% Are Veterans](veterans-55016.md) — source: <https://www.aptologia.com/us/studies/veterans/55016>
+- [Veterans in ZIP Code 55025 (Forest Lake, MN): 5.1% Are Veterans](veterans-55025.md) — source: <https://www.aptologia.com/us/studies/veterans/55025>
+- [Veterans in ZIP Code 55044 (Lakeville, MN): 5.5% Are Veterans](veterans-55044.md) — source: <https://www.aptologia.com/us/studies/veterans/55044>
+- [Veterans in ZIP Code 55104 (Saint Paul, MN): 3.9% Are Veterans](veterans-55104.md) — source: <https://www.aptologia.com/us/studies/veterans/55104>
+- [Veterans in ZIP Code 55105 (Saint Paul, MN): 2.4% Are Veterans](veterans-55105.md) — source: <https://www.aptologia.com/us/studies/veterans/55105>
+- [Veterans in ZIP Code 55116 (Saint Paul, MN): 5.1% Are Veterans](veterans-55116.md) — source: <https://www.aptologia.com/us/studies/veterans/55116>
+- [Veterans in ZIP Code 55119 (Saint Paul, MN): 3.9% Are Veterans](veterans-55119.md) — source: <https://www.aptologia.com/us/studies/veterans/55119>
+- [Veterans in ZIP Code 55125 (Saint Paul, MN): 5.8% Are Veterans](veterans-55125.md) — source: <https://www.aptologia.com/us/studies/veterans/55125>
+- [Veterans in ZIP Code 55304 (Andover, MN): 7.1% Are Veterans](veterans-55304.md) — source: <https://www.aptologia.com/us/studies/veterans/55304>
+- [Veterans in ZIP Code 55311 (Maple Grove, MN): 5.9% Are Veterans](veterans-55311.md) — source: <https://www.aptologia.com/us/studies/veterans/55311>
+- [Veterans in ZIP Code 55313 (Buffalo, MN): 7.1% Are Veterans](veterans-55313.md) — source: <https://www.aptologia.com/us/studies/veterans/55313>
+- [Veterans in ZIP Code 55318 (Chaska, MN): 4.6% Are Veterans](veterans-55318.md) — source: <https://www.aptologia.com/us/studies/veterans/55318>
+- [Veterans in ZIP Code 55347 (Eden Prairie, MN): 4.1% Are Veterans](veterans-55347.md) — source: <https://www.aptologia.com/us/studies/veterans/55347>
+- [Veterans in ZIP Code 55414 (Minneapolis, MN): 1.5% Are Veterans](veterans-55414.md) — source: <https://www.aptologia.com/us/studies/veterans/55414>
+- [Veterans in ZIP Code 55419 (Minneapolis, MN): 4.1% Are Veterans](veterans-55419.md) — source: <https://www.aptologia.com/us/studies/veterans/55419>
+- [Veterans in ZIP Code 55422 (Minneapolis, MN): 4.9% Are Veterans](veterans-55422.md) — source: <https://www.aptologia.com/us/studies/veterans/55422>
+- [Veterans in ZIP Code 55426 (Minneapolis, MN): 5.6% Are Veterans](veterans-55426.md) — source: <https://www.aptologia.com/us/studies/veterans/55426>
+- [Veterans in ZIP Code 55433 (Minneapolis, MN): 6.6% Are Veterans](veterans-55433.md) — source: <https://www.aptologia.com/us/studies/veterans/55433>
+- [Veterans in ZIP Code 55443 (Minneapolis, MN): 4.2% Are Veterans](veterans-55443.md) — source: <https://www.aptologia.com/us/studies/veterans/55443>
+- [Veterans in ZIP Code 55449 (Minneapolis, MN): 4.5% Are Veterans](veterans-55449.md) — source: <https://www.aptologia.com/us/studies/veterans/55449>
+- [Veterans in ZIP Code 55902 (Rochester, MN): 5.4% Are Veterans](veterans-55902.md) — source: <https://www.aptologia.com/us/studies/veterans/55902>
+- [Veterans in ZIP Code 56001 (Mankato, MN): 3.8% Are Veterans](veterans-56001.md) — source: <https://www.aptologia.com/us/studies/veterans/56001>
+- [Veterans in ZIP Code 56301 (Saint Cloud, MN): 4.1% Are Veterans](veterans-56301.md) — source: <https://www.aptologia.com/us/studies/veterans/56301>
+- [Veterans in ZIP Code 57025 (Elk Point, SD): 10.1% Are Veterans](veterans-57025.md) — source: <https://www.aptologia.com/us/studies/veterans/57025>
+- [Veterans in ZIP Code 57029 (Freeman, SD): 6.2% Are Veterans](veterans-57029.md) — source: <https://www.aptologia.com/us/studies/veterans/57029>
+- [Veterans in ZIP Code 57030 (Garretson, SD): 6.1% Are Veterans](veterans-57030.md) — source: <https://www.aptologia.com/us/studies/veterans/57030>
+- [Veterans in ZIP Code 57039 (Lennox, SD): 3.9% Are Veterans](veterans-57039.md) — source: <https://www.aptologia.com/us/studies/veterans/57039>
+- [Veterans in ZIP Code 57071 (Volga, SD): 5.6% Are Veterans](veterans-57071.md) — source: <https://www.aptologia.com/us/studies/veterans/57071>
+- [Veterans in ZIP Code 57078 (Yankton, SD): 7.9% Are Veterans](veterans-57078.md) — source: <https://www.aptologia.com/us/studies/veterans/57078>
+- [Veterans in ZIP Code 57252 (Milbank, SD): 8.2% Are Veterans](veterans-57252.md) — source: <https://www.aptologia.com/us/studies/veterans/57252>
+- [Veterans in ZIP Code 57262 (Sisseton, SD): 6.8% Are Veterans](veterans-57262.md) — source: <https://www.aptologia.com/us/studies/veterans/57262>
+- [Veterans in ZIP Code 57350 (Huron, SD): 6.2% Are Veterans](veterans-57350.md) — source: <https://www.aptologia.com/us/studies/veterans/57350>
+- [Veterans in ZIP Code 57369 (Platte, SD): 5.4% Are Veterans](veterans-57369.md) — source: <https://www.aptologia.com/us/studies/veterans/57369>
+- [Veterans in ZIP Code 57430 (Britton, SD): 8.8% Are Veterans](veterans-57430.md) — source: <https://www.aptologia.com/us/studies/veterans/57430>
+- [Veterans in ZIP Code 57532 (Fort Pierre, SD): 6.0% Are Veterans](veterans-57532.md) — source: <https://www.aptologia.com/us/studies/veterans/57532>
+- [Veterans in ZIP Code 57717 (Belle Fourche, SD): 7.2% Are Veterans](veterans-57717.md) — source: <https://www.aptologia.com/us/studies/veterans/57717>
+- [Veterans in ZIP Code 57772 (Porcupine, SD): 3.2% Are Veterans](veterans-57772.md) — source: <https://www.aptologia.com/us/studies/veterans/57772>
+- [Veterans in ZIP Code 58012 (Casselton, ND): 8.2% Are Veterans](veterans-58012.md) — source: <https://www.aptologia.com/us/studies/veterans/58012>
+- [Veterans in ZIP Code 58042 (Harwood, ND): 9.2% Are Veterans](veterans-58042.md) — source: <https://www.aptologia.com/us/studies/veterans/58042>
+- [Veterans in ZIP Code 58047 (Horace, ND): 3.0% Are Veterans](veterans-58047.md) — source: <https://www.aptologia.com/us/studies/veterans/58047>
+- [Veterans in ZIP Code 58054 (Lisbon, ND): 12.1% Are Veterans](veterans-58054.md) — source: <https://www.aptologia.com/us/studies/veterans/58054>
+- [Veterans in ZIP Code 58059 (Mapleton, ND): 4.9% Are Veterans](veterans-58059.md) — source: <https://www.aptologia.com/us/studies/veterans/58059>
+- [Veterans in ZIP Code 58075 (Wahpeton, ND): 7.5% Are Veterans](veterans-58075.md) — source: <https://www.aptologia.com/us/studies/veterans/58075>
+- [Veterans in ZIP Code 58102 (Fargo, ND): 5.5% Are Veterans](veterans-58102.md) — source: <https://www.aptologia.com/us/studies/veterans/58102>
+- [Veterans in ZIP Code 58104 (Fargo, ND): 5.7% Are Veterans](veterans-58104.md) — source: <https://www.aptologia.com/us/studies/veterans/58104>
+- [Veterans in ZIP Code 58201 (Grand Forks, ND): 7.2% Are Veterans](veterans-58201.md) — source: <https://www.aptologia.com/us/studies/veterans/58201>
+- [Veterans in ZIP Code 58203 (Grand Forks, ND): 6.8% Are Veterans](veterans-58203.md) — source: <https://www.aptologia.com/us/studies/veterans/58203>
+- [Veterans in ZIP Code 58249 (Langdon, ND): 8.9% Are Veterans](veterans-58249.md) — source: <https://www.aptologia.com/us/studies/veterans/58249>
+- [Veterans in ZIP Code 58261 (Minto, ND): 6.0% Are Veterans](veterans-58261.md) — source: <https://www.aptologia.com/us/studies/veterans/58261>
+- [Veterans in ZIP Code 58270 (Park River, ND): 7.9% Are Veterans](veterans-58270.md) — source: <https://www.aptologia.com/us/studies/veterans/58270>
+- [Veterans in ZIP Code 58316 (Belcourt, ND): 4.3% Are Veterans](veterans-58316.md) — source: <https://www.aptologia.com/us/studies/veterans/58316>
+- [Veterans in ZIP Code 58324 (Cando, ND): 2.5% Are Veterans](veterans-58324.md) — source: <https://www.aptologia.com/us/studies/veterans/58324>
+- [Veterans in ZIP Code 58329 (Dunseith, ND): 5.2% Are Veterans](veterans-58329.md) — source: <https://www.aptologia.com/us/studies/veterans/58329>
+- [Veterans in ZIP Code 58341 (Harvey, ND): 6.0% Are Veterans](veterans-58341.md) — source: <https://www.aptologia.com/us/studies/veterans/58341>
+- [Veterans in ZIP Code 58421 (Carrington, ND): 4.9% Are Veterans](veterans-58421.md) — source: <https://www.aptologia.com/us/studies/veterans/58421>
+- [Veterans in ZIP Code 58433 (Edgeley, ND): 7.3% Are Veterans](veterans-58433.md) — source: <https://www.aptologia.com/us/studies/veterans/58433>
+- [Veterans in ZIP Code 58474 (Oakes, ND): 8.3% Are Veterans](veterans-58474.md) — source: <https://www.aptologia.com/us/studies/veterans/58474>
+- [Veterans in ZIP Code 58501 (Bismarck, ND): 6.7% Are Veterans](veterans-58501.md) — source: <https://www.aptologia.com/us/studies/veterans/58501>
+- [Veterans in ZIP Code 58503 (Bismarck, ND): 6.7% Are Veterans](veterans-58503.md) — source: <https://www.aptologia.com/us/studies/veterans/58503>
+- [Veterans in ZIP Code 58538 (Fort Yates, ND): 4.9% Are Veterans](veterans-58538.md) — source: <https://www.aptologia.com/us/studies/veterans/58538>
+- [Veterans in ZIP Code 58540 (Garrison, ND): 10.5% Are Veterans](veterans-58540.md) — source: <https://www.aptologia.com/us/studies/veterans/58540>
+- [Veterans in ZIP Code 58552 (Linton, ND): 8.4% Are Veterans](veterans-58552.md) — source: <https://www.aptologia.com/us/studies/veterans/58552>
+- [Veterans in ZIP Code 58622 (Belfield, ND): 9.1% Are Veterans](veterans-58622.md) — source: <https://www.aptologia.com/us/studies/veterans/58622>
+- [Veterans in ZIP Code 58640 (Killdeer, ND): 11.2% Are Veterans](veterans-58640.md) — source: <https://www.aptologia.com/us/studies/veterans/58640>
+- [Veterans in ZIP Code 58701 (Minot, ND): 9.3% Are Veterans](veterans-58701.md) — source: <https://www.aptologia.com/us/studies/veterans/58701>
+- [Veterans in ZIP Code 58790 (Velva, ND): 10.1% Are Veterans](veterans-58790.md) — source: <https://www.aptologia.com/us/studies/veterans/58790>
+- [Veterans in ZIP Code 59034 (Hardin, MT): 6.4% Are Veterans](veterans-59034.md) — source: <https://www.aptologia.com/us/studies/veterans/59034>
+- [Veterans in ZIP Code 59037 (Huntley, MT): 1.9% Are Veterans](veterans-59037.md) — source: <https://www.aptologia.com/us/studies/veterans/59037>
+- [Veterans in ZIP Code 59047 (Livingston, MT): 9.0% Are Veterans](veterans-59047.md) — source: <https://www.aptologia.com/us/studies/veterans/59047>
+- [Veterans in ZIP Code 59079 (Shepherd, MT): 9.5% Are Veterans](veterans-59079.md) — source: <https://www.aptologia.com/us/studies/veterans/59079>
+- [Veterans in ZIP Code 59401 (Great Falls, MT): 11.3% Are Veterans](veterans-59401.md) — source: <https://www.aptologia.com/us/studies/veterans/59401>
+- [Veterans in ZIP Code 59422 (Choteau, MT): 7.8% Are Veterans](veterans-59422.md) — source: <https://www.aptologia.com/us/studies/veterans/59422>
+- [Veterans in ZIP Code 59457 (Lewistown, MT): 12.9% Are Veterans](veterans-59457.md) — source: <https://www.aptologia.com/us/studies/veterans/59457>
+- [Veterans in ZIP Code 59538 (Malta, MT): 5.7% Are Veterans](veterans-59538.md) — source: <https://www.aptologia.com/us/studies/veterans/59538>
+- [Veterans in ZIP Code 59711 (Anaconda, MT): 11.8% Are Veterans](veterans-59711.md) — source: <https://www.aptologia.com/us/studies/veterans/59711>
+- [Veterans in ZIP Code 59714 (Belgrade, MT): 8.6% Are Veterans](veterans-59714.md) — source: <https://www.aptologia.com/us/studies/veterans/59714>
+- [Veterans in ZIP Code 59722 (Deer Lodge, MT): 12.1% Are Veterans](veterans-59722.md) — source: <https://www.aptologia.com/us/studies/veterans/59722>
+- [Veterans in ZIP Code 59729 (Ennis, MT): 12.2% Are Veterans](veterans-59729.md) — source: <https://www.aptologia.com/us/studies/veterans/59729>
+- [Veterans in ZIP Code 59741 (Manhattan, MT): 7.1% Are Veterans](veterans-59741.md) — source: <https://www.aptologia.com/us/studies/veterans/59741>
+- [Veterans in ZIP Code 59752 (Three Forks, MT): 6.6% Are Veterans](veterans-59752.md) — source: <https://www.aptologia.com/us/studies/veterans/59752>
+- [Veterans in ZIP Code 59801 (Missoula, MT): 5.5% Are Veterans](veterans-59801.md) — source: <https://www.aptologia.com/us/studies/veterans/59801>
+- [Veterans in ZIP Code 59804 (Missoula, MT): 10.1% Are Veterans](veterans-59804.md) — source: <https://www.aptologia.com/us/studies/veterans/59804>
+- [Veterans in ZIP Code 59834 (Frenchtown, MT): 14.0% Are Veterans](veterans-59834.md) — source: <https://www.aptologia.com/us/studies/veterans/59834>
+- [Veterans in ZIP Code 59859 (Plains, MT): 13.7% Are Veterans](veterans-59859.md) — source: <https://www.aptologia.com/us/studies/veterans/59859>
+- [Veterans in ZIP Code 59864 (Ronan, MT): 6.5% Are Veterans](veterans-59864.md) — source: <https://www.aptologia.com/us/studies/veterans/59864>
+- [Veterans in ZIP Code 59872 (Superior, MT): 13.2% Are Veterans](veterans-59872.md) — source: <https://www.aptologia.com/us/studies/veterans/59872>
+- [Veterans in ZIP Code 59912 (Columbia Falls, MT): 8.7% Are Veterans](veterans-59912.md) — source: <https://www.aptologia.com/us/studies/veterans/59912>
+- [Veterans in ZIP Code 59922 (Lakeside, MT): 12.1% Are Veterans](veterans-59922.md) — source: <https://www.aptologia.com/us/studies/veterans/59922>
+- [Veterans in ZIP Code 60010 (Barrington, IL): 3.6% Are Veterans](veterans-60010.md) — source: <https://www.aptologia.com/us/studies/veterans/60010>
+- [Veterans in ZIP Code 60056 (Mount Prospect, IL): 4.1% Are Veterans](veterans-60056.md) — source: <https://www.aptologia.com/us/studies/veterans/60056>
+- [Veterans in ZIP Code 60073 (Round Lake, IL): 4.6% Are Veterans](veterans-60073.md) — source: <https://www.aptologia.com/us/studies/veterans/60073>
+- [Veterans in ZIP Code 60103 (Bartlett, IL): 4.2% Are Veterans](veterans-60103.md) — source: <https://www.aptologia.com/us/studies/veterans/60103>
+- [Veterans in ZIP Code 60120 (Elgin, IL): 3.0% Are Veterans](veterans-60120.md) — source: <https://www.aptologia.com/us/studies/veterans/60120>
+- [Veterans in ZIP Code 60148 (Lombard, IL): 4.0% Are Veterans](veterans-60148.md) — source: <https://www.aptologia.com/us/studies/veterans/60148>
+- [Veterans in ZIP Code 60193 (Schaumburg, IL): 5.2% Are Veterans](veterans-60193.md) — source: <https://www.aptologia.com/us/studies/veterans/60193>
+- [Veterans in ZIP Code 60504 (Aurora, IL): 2.9% Are Veterans](veterans-60504.md) — source: <https://www.aptologia.com/us/studies/veterans/60504>
+- [Veterans in ZIP Code 60506 (Aurora, IL): 4.8% Are Veterans](veterans-60506.md) — source: <https://www.aptologia.com/us/studies/veterans/60506>
+- [Veterans in ZIP Code 60543 (Oswego, IL): 4.9% Are Veterans](veterans-60543.md) — source: <https://www.aptologia.com/us/studies/veterans/60543>
+- [Veterans in ZIP Code 60608 (Chicago, IL): 2.2% Are Veterans](veterans-60608.md) — source: <https://www.aptologia.com/us/studies/veterans/60608>
+- [Veterans in ZIP Code 60610 (Chicago, IL): 1.5% Are Veterans](veterans-60610.md) — source: <https://www.aptologia.com/us/studies/veterans/60610>
+- [Veterans in ZIP Code 60620 (Chicago, IL): 4.5% Are Veterans](veterans-60620.md) — source: <https://www.aptologia.com/us/studies/veterans/60620>
+- [Veterans in ZIP Code 60625 (Chicago, IL): 1.8% Are Veterans](veterans-60625.md) — source: <https://www.aptologia.com/us/studies/veterans/60625>
+- [Veterans in ZIP Code 60629 (Chicago, IL): 2.3% Are Veterans](veterans-60629.md) — source: <https://www.aptologia.com/us/studies/veterans/60629>
+- [Veterans in ZIP Code 60630 (Chicago, IL): 2.7% Are Veterans](veterans-60630.md) — source: <https://www.aptologia.com/us/studies/veterans/60630>
+- [Veterans in ZIP Code 60632 (Chicago, IL): 2.5% Are Veterans](veterans-60632.md) — source: <https://www.aptologia.com/us/studies/veterans/60632>
+- [Veterans in ZIP Code 60634 (Chicago, IL): 3.0% Are Veterans](veterans-60634.md) — source: <https://www.aptologia.com/us/studies/veterans/60634>
+- [Veterans in ZIP Code 60637 (Chicago, IL): 3.0% Are Veterans](veterans-60637.md) — source: <https://www.aptologia.com/us/studies/veterans/60637>
+- [Veterans in ZIP Code 60638 (Chicago, IL): 4.5% Are Veterans](veterans-60638.md) — source: <https://www.aptologia.com/us/studies/veterans/60638>
+- [Veterans in ZIP Code 60649 (Chicago, IL): 4.7% Are Veterans](veterans-60649.md) — source: <https://www.aptologia.com/us/studies/veterans/60649>
+- [Veterans in ZIP Code 60651 (Chicago, IL): 2.7% Are Veterans](veterans-60651.md) — source: <https://www.aptologia.com/us/studies/veterans/60651>
+- [Veterans in ZIP Code 60657 (Chicago, IL): 1.9% Are Veterans](veterans-60657.md) — source: <https://www.aptologia.com/us/studies/veterans/60657>
+- [Veterans in ZIP Code 60707 (Elmwood Park, IL): 2.9% Are Veterans](veterans-60707.md) — source: <https://www.aptologia.com/us/studies/veterans/60707>
+- [Veterans in ZIP Code 60804 (Cicero, IL): 1.7% Are Veterans](veterans-60804.md) — source: <https://www.aptologia.com/us/studies/veterans/60804>
+- [Veterans in ZIP Code 61820 (Champaign, IL): 1.0% Are Veterans](veterans-61820.md) — source: <https://www.aptologia.com/us/studies/veterans/61820>
+- [Veterans in ZIP Code 63028 (Festus, MO): 8.6% Are Veterans](veterans-63028.md) — source: <https://www.aptologia.com/us/studies/veterans/63028>
+- [Veterans in ZIP Code 63031 (Florissant, MO): 6.5% Are Veterans](veterans-63031.md) — source: <https://www.aptologia.com/us/studies/veterans/63031>
+- [Veterans in ZIP Code 63119 (Saint Louis, MO): 4.7% Are Veterans](veterans-63119.md) — source: <https://www.aptologia.com/us/studies/veterans/63119>
+- [Veterans in ZIP Code 63136 (Saint Louis, MO): 7.2% Are Veterans](veterans-63136.md) — source: <https://www.aptologia.com/us/studies/veterans/63136>
+- [Veterans in ZIP Code 63303 (Saint Charles, MO): 6.4% Are Veterans](veterans-63303.md) — source: <https://www.aptologia.com/us/studies/veterans/63303>
+- [Veterans in ZIP Code 63304 (Saint Charles, MO): 5.4% Are Veterans](veterans-63304.md) — source: <https://www.aptologia.com/us/studies/veterans/63304>
+- [Veterans in ZIP Code 63366 (O Fallon, MO): 7.1% Are Veterans](veterans-63366.md) — source: <https://www.aptologia.com/us/studies/veterans/63366>
+- [Veterans in ZIP Code 63367 (Lake Saint Louis, MO): 7.2% Are Veterans](veterans-63367.md) — source: <https://www.aptologia.com/us/studies/veterans/63367>
+- [Veterans in ZIP Code 63376 (Saint Peters, MO): 6.8% Are Veterans](veterans-63376.md) — source: <https://www.aptologia.com/us/studies/veterans/63376>
+- [Veterans in ZIP Code 63385 (Wentzville, MO): 6.4% Are Veterans](veterans-63385.md) — source: <https://www.aptologia.com/us/studies/veterans/63385>
+- [Veterans in ZIP Code 63640 (Farmington, MO): 8.9% Are Veterans](veterans-63640.md) — source: <https://www.aptologia.com/us/studies/veterans/63640>
+- [Veterans in ZIP Code 63701 (Cape Girardeau, MO): 5.8% Are Veterans](veterans-63701.md) — source: <https://www.aptologia.com/us/studies/veterans/63701>
+- [Veterans in ZIP Code 63755 (Jackson, MO): 6.3% Are Veterans](veterans-63755.md) — source: <https://www.aptologia.com/us/studies/veterans/63755>
+- [Veterans in ZIP Code 64086 (Lees Summit, MO): 7.7% Are Veterans](veterans-64086.md) — source: <https://www.aptologia.com/us/studies/veterans/64086>
+- [Veterans in ZIP Code 64134 (Kansas City, MO): 7.7% Are Veterans](veterans-64134.md) — source: <https://www.aptologia.com/us/studies/veterans/64134>
+- [Veterans in ZIP Code 64138 (Kansas City, MO): 6.8% Are Veterans](veterans-64138.md) — source: <https://www.aptologia.com/us/studies/veterans/64138>
+- [Veterans in ZIP Code 65101 (Jefferson City, MO): 5.5% Are Veterans](veterans-65101.md) — source: <https://www.aptologia.com/us/studies/veterans/65101>
+- [Veterans in ZIP Code 65109 (Jefferson City, MO): 8.5% Are Veterans](veterans-65109.md) — source: <https://www.aptologia.com/us/studies/veterans/65109>
+- [Veterans in ZIP Code 66046 (Lawrence, KS): 3.9% Are Veterans](veterans-66046.md) — source: <https://www.aptologia.com/us/studies/veterans/66046>
+- [Veterans in ZIP Code 66061 (Olathe, KS): 4.6% Are Veterans](veterans-66061.md) — source: <https://www.aptologia.com/us/studies/veterans/66061>
+- [Veterans in ZIP Code 66062 (Olathe, KS): 5.5% Are Veterans](veterans-66062.md) — source: <https://www.aptologia.com/us/studies/veterans/66062>
+- [Veterans in ZIP Code 66103 (Kansas City, KS): 3.1% Are Veterans](veterans-66103.md) — source: <https://www.aptologia.com/us/studies/veterans/66103>
+- [Veterans in ZIP Code 66106 (Kansas City, KS): 4.3% Are Veterans](veterans-66106.md) — source: <https://www.aptologia.com/us/studies/veterans/66106>
+- [Veterans in ZIP Code 66109 (Kansas City, KS): 6.0% Are Veterans](veterans-66109.md) — source: <https://www.aptologia.com/us/studies/veterans/66109>
+- [Veterans in ZIP Code 66208 (Prairie Village, KS): 6.8% Are Veterans](veterans-66208.md) — source: <https://www.aptologia.com/us/studies/veterans/66208>
+- [Veterans in ZIP Code 66219 (Lenexa, KS): 5.7% Are Veterans](veterans-66219.md) — source: <https://www.aptologia.com/us/studies/veterans/66219>
+- [Veterans in ZIP Code 66223 (Overland Park, KS): 4.4% Are Veterans](veterans-66223.md) — source: <https://www.aptologia.com/us/studies/veterans/66223>
+- [Veterans in ZIP Code 66442 (Fort Riley, KS): 15.9% Are Veterans](veterans-66442.md) — source: <https://www.aptologia.com/us/studies/veterans/66442>
+- [Veterans in ZIP Code 66762 (Pittsburg, KS): 4.0% Are Veterans](veterans-66762.md) — source: <https://www.aptologia.com/us/studies/veterans/66762>
+- [Veterans in ZIP Code 67002 (Andover, KS): 9.1% Are Veterans](veterans-67002.md) — source: <https://www.aptologia.com/us/studies/veterans/67002>
+- [Veterans in ZIP Code 67156 (Winfield, KS): 8.4% Are Veterans](veterans-67156.md) — source: <https://www.aptologia.com/us/studies/veterans/67156>
+- [Veterans in ZIP Code 67203 (Wichita, KS): 6.4% Are Veterans](veterans-67203.md) — source: <https://www.aptologia.com/us/studies/veterans/67203>
+- [Veterans in ZIP Code 67206 (Wichita, KS): 7.5% Are Veterans](veterans-67206.md) — source: <https://www.aptologia.com/us/studies/veterans/67206>
+- [Veterans in ZIP Code 67211 (Wichita, KS): 8.1% Are Veterans](veterans-67211.md) — source: <https://www.aptologia.com/us/studies/veterans/67211>
+- [Veterans in ZIP Code 67216 (Wichita, KS): 7.0% Are Veterans](veterans-67216.md) — source: <https://www.aptologia.com/us/studies/veterans/67216>
+- [Veterans in ZIP Code 67217 (Wichita, KS): 8.1% Are Veterans](veterans-67217.md) — source: <https://www.aptologia.com/us/studies/veterans/67217>
+- [Veterans in ZIP Code 67219 (Wichita, KS): 4.5% Are Veterans](veterans-67219.md) — source: <https://www.aptologia.com/us/studies/veterans/67219>
+- [Veterans in ZIP Code 67226 (Wichita, KS): 5.7% Are Veterans](veterans-67226.md) — source: <https://www.aptologia.com/us/studies/veterans/67226>
+- [Veterans in ZIP Code 67501 (Hutchinson, KS): 6.7% Are Veterans](veterans-67501.md) — source: <https://www.aptologia.com/us/studies/veterans/67501>
+- [Veterans in ZIP Code 67530 (Great Bend, KS): 7.1% Are Veterans](veterans-67530.md) — source: <https://www.aptologia.com/us/studies/veterans/67530>
+- [Veterans in ZIP Code 67601 (Hays, KS): 3.4% Are Veterans](veterans-67601.md) — source: <https://www.aptologia.com/us/studies/veterans/67601>
+- [Veterans in ZIP Code 68028 (Gretna, NE): 8.2% Are Veterans](veterans-68028.md) — source: <https://www.aptologia.com/us/studies/veterans/68028>
+- [Veterans in ZIP Code 68104 (Omaha, NE): 6.2% Are Veterans](veterans-68104.md) — source: <https://www.aptologia.com/us/studies/veterans/68104>
+- [Veterans in ZIP Code 68105 (Omaha, NE): 4.5% Are Veterans](veterans-68105.md) — source: <https://www.aptologia.com/us/studies/veterans/68105>
+- [Veterans in ZIP Code 68106 (Omaha, NE): 4.8% Are Veterans](veterans-68106.md) — source: <https://www.aptologia.com/us/studies/veterans/68106>
+- [Veterans in ZIP Code 68107 (Omaha, NE): 3.0% Are Veterans](veterans-68107.md) — source: <https://www.aptologia.com/us/studies/veterans/68107>
+- [Veterans in ZIP Code 68108 (Omaha, NE): 4.3% Are Veterans](veterans-68108.md) — source: <https://www.aptologia.com/us/studies/veterans/68108>
+- [Veterans in ZIP Code 68112 (Omaha, NE): 6.9% Are Veterans](veterans-68112.md) — source: <https://www.aptologia.com/us/studies/veterans/68112>
+- [Veterans in ZIP Code 68116 (Omaha, NE): 5.6% Are Veterans](veterans-68116.md) — source: <https://www.aptologia.com/us/studies/veterans/68116>
+- [Veterans in ZIP Code 68117 (Omaha, NE): 6.8% Are Veterans](veterans-68117.md) — source: <https://www.aptologia.com/us/studies/veterans/68117>
+- [Veterans in ZIP Code 68131 (Omaha, NE): 5.5% Are Veterans](veterans-68131.md) — source: <https://www.aptologia.com/us/studies/veterans/68131>
+- [Veterans in ZIP Code 68134 (Omaha, NE): 6.9% Are Veterans](veterans-68134.md) — source: <https://www.aptologia.com/us/studies/veterans/68134>
+- [Veterans in ZIP Code 68136 (Omaha, NE): 7.0% Are Veterans](veterans-68136.md) — source: <https://www.aptologia.com/us/studies/veterans/68136>
+- [Veterans in ZIP Code 68137 (Omaha, NE): 7.5% Are Veterans](veterans-68137.md) — source: <https://www.aptologia.com/us/studies/veterans/68137>
+- [Veterans in ZIP Code 68164 (Omaha, NE): 7.9% Are Veterans](veterans-68164.md) — source: <https://www.aptologia.com/us/studies/veterans/68164>
+- [Veterans in ZIP Code 68434 (Seward, NE): 5.9% Are Veterans](veterans-68434.md) — source: <https://www.aptologia.com/us/studies/veterans/68434>
+- [Veterans in ZIP Code 68502 (Lincoln, NE): 3.7% Are Veterans](veterans-68502.md) — source: <https://www.aptologia.com/us/studies/veterans/68502>
+- [Veterans in ZIP Code 68504 (Lincoln, NE): 8.2% Are Veterans](veterans-68504.md) — source: <https://www.aptologia.com/us/studies/veterans/68504>
+- [Veterans in ZIP Code 68506 (Lincoln, NE): 6.0% Are Veterans](veterans-68506.md) — source: <https://www.aptologia.com/us/studies/veterans/68506>
+- [Veterans in ZIP Code 68516 (Lincoln, NE): 6.2% Are Veterans](veterans-68516.md) — source: <https://www.aptologia.com/us/studies/veterans/68516>
+- [Veterans in ZIP Code 68661 (Schuyler, NE): 6.2% Are Veterans](veterans-68661.md) — source: <https://www.aptologia.com/us/studies/veterans/68661>
+- [Veterans in ZIP Code 68776 (South Sioux City, NE): 3.6% Are Veterans](veterans-68776.md) — source: <https://www.aptologia.com/us/studies/veterans/68776>
+- [Veterans in ZIP Code 68787 (Wayne, NE): 3.1% Are Veterans](veterans-68787.md) — source: <https://www.aptologia.com/us/studies/veterans/68787>
+- [Veterans in ZIP Code 68845 (Kearney, NE): 5.7% Are Veterans](veterans-68845.md) — source: <https://www.aptologia.com/us/studies/veterans/68845>
+- [Veterans in ZIP Code 68949 (Holdrege, NE): 8.0% Are Veterans](veterans-68949.md) — source: <https://www.aptologia.com/us/studies/veterans/68949>
+- [Veterans in ZIP Code 69101 (North Platte, NE): 8.3% Are Veterans](veterans-69101.md) — source: <https://www.aptologia.com/us/studies/veterans/69101>
+- [Veterans in ZIP Code 69341 (Gering, NE): 7.4% Are Veterans](veterans-69341.md) — source: <https://www.aptologia.com/us/studies/veterans/69341>
+- [Veterans in ZIP Code 70056 (Gretna, LA): 5.6% Are Veterans](veterans-70056.md) — source: <https://www.aptologia.com/us/studies/veterans/70056>
+- [Veterans in ZIP Code 70058 (Harvey, LA): 6.6% Are Veterans](veterans-70058.md) — source: <https://www.aptologia.com/us/studies/veterans/70058>
+- [Veterans in ZIP Code 70117 (New Orleans, LA): 4.7% Are Veterans](veterans-70117.md) — source: <https://www.aptologia.com/us/studies/veterans/70117>
+- [Veterans in ZIP Code 70119 (New Orleans, LA): 3.0% Are Veterans](veterans-70119.md) — source: <https://www.aptologia.com/us/studies/veterans/70119>
+- [Veterans in ZIP Code 70131 (New Orleans, LA): 6.4% Are Veterans](veterans-70131.md) — source: <https://www.aptologia.com/us/studies/veterans/70131>
+- [Veterans in ZIP Code 70363 (Houma, LA): 5.0% Are Veterans](veterans-70363.md) — source: <https://www.aptologia.com/us/studies/veterans/70363>
+- [Veterans in ZIP Code 70433 (Covington, LA): 5.8% Are Veterans](veterans-70433.md) — source: <https://www.aptologia.com/us/studies/veterans/70433>
+- [Veterans in ZIP Code 70461 (Slidell, LA): 7.4% Are Veterans](veterans-70461.md) — source: <https://www.aptologia.com/us/studies/veterans/70461>
+- [Veterans in ZIP Code 70471 (Mandeville, LA): 4.6% Are Veterans](veterans-70471.md) — source: <https://www.aptologia.com/us/studies/veterans/70471>
+- [Veterans in ZIP Code 70501 (Lafayette, LA): 3.1% Are Veterans](veterans-70501.md) — source: <https://www.aptologia.com/us/studies/veterans/70501>
+- [Veterans in ZIP Code 70510 (Abbeville, LA): 4.8% Are Veterans](veterans-70510.md) — source: <https://www.aptologia.com/us/studies/veterans/70510>
+- [Veterans in ZIP Code 70601 (Lake Charles, LA): 8.1% Are Veterans](veterans-70601.md) — source: <https://www.aptologia.com/us/studies/veterans/70601>
+- [Veterans in ZIP Code 70726 (Denham Springs, LA): 7.4% Are Veterans](veterans-70726.md) — source: <https://www.aptologia.com/us/studies/veterans/70726>
+- [Veterans in ZIP Code 70809 (Baton Rouge, LA): 4.7% Are Veterans](veterans-70809.md) — source: <https://www.aptologia.com/us/studies/veterans/70809>
+- [Veterans in ZIP Code 70815 (Baton Rouge, LA): 3.5% Are Veterans](veterans-70815.md) — source: <https://www.aptologia.com/us/studies/veterans/70815>
+- [Veterans in ZIP Code 70820 (Baton Rouge, LA): 1.1% Are Veterans](veterans-70820.md) — source: <https://www.aptologia.com/us/studies/veterans/70820>
+- [Veterans in ZIP Code 71203 (Monroe, LA): 6.7% Are Veterans](veterans-71203.md) — source: <https://www.aptologia.com/us/studies/veterans/71203>
+- [Veterans in ZIP Code 71360 (Pineville, LA): 7.2% Are Veterans](veterans-71360.md) — source: <https://www.aptologia.com/us/studies/veterans/71360>
+- [Veterans in ZIP Code 71602 (White Hall, AR): 7.7% Are Veterans](veterans-71602.md) — source: <https://www.aptologia.com/us/studies/veterans/71602>
+- [Veterans in ZIP Code 71655 (Monticello, AR): 5.1% Are Veterans](veterans-71655.md) — source: <https://www.aptologia.com/us/studies/veterans/71655>
+- [Veterans in ZIP Code 71753 (Magnolia, AR): 5.1% Are Veterans](veterans-71753.md) — source: <https://www.aptologia.com/us/studies/veterans/71753>
+- [Veterans in ZIP Code 71854 (Texarkana, AR): 6.4% Are Veterans](veterans-71854.md) — source: <https://www.aptologia.com/us/studies/veterans/71854>
+- [Veterans in ZIP Code 71923 (Arkadelphia, AR): 6.3% Are Veterans](veterans-71923.md) — source: <https://www.aptologia.com/us/studies/veterans/71923>
+- [Veterans in ZIP Code 72002 (Alexander, AR): 6.2% Are Veterans](veterans-72002.md) — source: <https://www.aptologia.com/us/studies/veterans/72002>
+- [Veterans in ZIP Code 72015 (Benton, AR): 9.8% Are Veterans](veterans-72015.md) — source: <https://www.aptologia.com/us/studies/veterans/72015>
+- [Veterans in ZIP Code 72032 (Conway, AR): 5.7% Are Veterans](veterans-72032.md) — source: <https://www.aptologia.com/us/studies/veterans/72032>
+- [Veterans in ZIP Code 72034 (Conway, AR): 4.4% Are Veterans](veterans-72034.md) — source: <https://www.aptologia.com/us/studies/veterans/72034>
+- [Veterans in ZIP Code 72058 (Greenbrier, AR): 6.4% Are Veterans](veterans-72058.md) — source: <https://www.aptologia.com/us/studies/veterans/72058>
+- [Veterans in ZIP Code 72103 (Mabelvale, AR): 7.4% Are Veterans](veterans-72103.md) — source: <https://www.aptologia.com/us/studies/veterans/72103>
+- [Veterans in ZIP Code 72113 (Maumelle, AR): 6.7% Are Veterans](veterans-72113.md) — source: <https://www.aptologia.com/us/studies/veterans/72113>
+- [Veterans in ZIP Code 72117 (North Little Rock, AR): 9.3% Are Veterans](veterans-72117.md) — source: <https://www.aptologia.com/us/studies/veterans/72117>
+- [Veterans in ZIP Code 72206 (Little Rock, AR): 7.2% Are Veterans](veterans-72206.md) — source: <https://www.aptologia.com/us/studies/veterans/72206>
+- [Veterans in ZIP Code 72211 (Little Rock, AR): 7.1% Are Veterans](veterans-72211.md) — source: <https://www.aptologia.com/us/studies/veterans/72211>
+- [Veterans in ZIP Code 72301 (West Memphis, AR): 4.8% Are Veterans](veterans-72301.md) — source: <https://www.aptologia.com/us/studies/veterans/72301>
+- [Veterans in ZIP Code 72315 (Blytheville, AR): 6.1% Are Veterans](veterans-72315.md) — source: <https://www.aptologia.com/us/studies/veterans/72315>
+- [Veterans in ZIP Code 72405 (Jonesboro, AR): 5.5% Are Veterans](veterans-72405.md) — source: <https://www.aptologia.com/us/studies/veterans/72405>
+- [Veterans in ZIP Code 72501 (Batesville, AR): 5.8% Are Veterans](veterans-72501.md) — source: <https://www.aptologia.com/us/studies/veterans/72501>
+- [Veterans in ZIP Code 72703 (Fayetteville, AR): 6.8% Are Veterans](veterans-72703.md) — source: <https://www.aptologia.com/us/studies/veterans/72703>
+- [Veterans in ZIP Code 72713 (Bentonville, AR): 2.5% Are Veterans](veterans-72713.md) — source: <https://www.aptologia.com/us/studies/veterans/72713>
+- [Veterans in ZIP Code 72714 (Bella Vista, AR): 11.1% Are Veterans](veterans-72714.md) — source: <https://www.aptologia.com/us/studies/veterans/72714>
+- [Veterans in ZIP Code 72756 (Rogers, AR): 6.9% Are Veterans](veterans-72756.md) — source: <https://www.aptologia.com/us/studies/veterans/72756>
+- [Veterans in ZIP Code 72761 (Siloam Springs, AR): 6.5% Are Veterans](veterans-72761.md) — source: <https://www.aptologia.com/us/studies/veterans/72761>
+- [Veterans in ZIP Code 72802 (Russellville, AR): 6.4% Are Veterans](veterans-72802.md) — source: <https://www.aptologia.com/us/studies/veterans/72802>
+- [Veterans in ZIP Code 72901 (Fort Smith, AR): 7.6% Are Veterans](veterans-72901.md) — source: <https://www.aptologia.com/us/studies/veterans/72901>
+- [Veterans in ZIP Code 72908 (Fort Smith, AR): 9.1% Are Veterans](veterans-72908.md) — source: <https://www.aptologia.com/us/studies/veterans/72908>
+- [Veterans in ZIP Code 72956 (Van Buren, AR): 9.4% Are Veterans](veterans-72956.md) — source: <https://www.aptologia.com/us/studies/veterans/72956>
+- [Veterans in ZIP Code 73003 (Edmond, OK): 7.8% Are Veterans](veterans-73003.md) — source: <https://www.aptologia.com/us/studies/veterans/73003>
+- [Veterans in ZIP Code 73013 (Edmond, OK): 6.7% Are Veterans](veterans-73013.md) — source: <https://www.aptologia.com/us/studies/veterans/73013>
+- [Veterans in ZIP Code 73018 (Chickasha, OK): 5.4% Are Veterans](veterans-73018.md) — source: <https://www.aptologia.com/us/studies/veterans/73018>
+- [Veterans in ZIP Code 73020 (Choctaw, OK): 15.0% Are Veterans](veterans-73020.md) — source: <https://www.aptologia.com/us/studies/veterans/73020>
+- [Veterans in ZIP Code 73064 (Mustang, OK): 8.7% Are Veterans](veterans-73064.md) — source: <https://www.aptologia.com/us/studies/veterans/73064>
+- [Veterans in ZIP Code 73071 (Norman, OK): 6.8% Are Veterans](veterans-73071.md) — source: <https://www.aptologia.com/us/studies/veterans/73071>
+- [Veterans in ZIP Code 73072 (Norman, OK): 6.2% Are Veterans](veterans-73072.md) — source: <https://www.aptologia.com/us/studies/veterans/73072>
+- [Veterans in ZIP Code 73109 (Oklahoma City, OK): 4.6% Are Veterans](veterans-73109.md) — source: <https://www.aptologia.com/us/studies/veterans/73109>
+- [Veterans in ZIP Code 73110 (Oklahoma City, OK): 10.7% Are Veterans](veterans-73110.md) — source: <https://www.aptologia.com/us/studies/veterans/73110>
+- [Veterans in ZIP Code 73114 (Oklahoma City, OK): 7.2% Are Veterans](veterans-73114.md) — source: <https://www.aptologia.com/us/studies/veterans/73114>
+- [Veterans in ZIP Code 73120 (Oklahoma City, OK): 6.9% Are Veterans](veterans-73120.md) — source: <https://www.aptologia.com/us/studies/veterans/73120>
+- [Veterans in ZIP Code 73129 (Oklahoma City, OK): 3.3% Are Veterans](veterans-73129.md) — source: <https://www.aptologia.com/us/studies/veterans/73129>
+- [Veterans in ZIP Code 73132 (Oklahoma City, OK): 6.6% Are Veterans](veterans-73132.md) — source: <https://www.aptologia.com/us/studies/veterans/73132>
+- [Veterans in ZIP Code 73135 (Oklahoma City, OK): 12.1% Are Veterans](veterans-73135.md) — source: <https://www.aptologia.com/us/studies/veterans/73135>
+- [Veterans in ZIP Code 73142 (Oklahoma City, OK): 8.5% Are Veterans](veterans-73142.md) — source: <https://www.aptologia.com/us/studies/veterans/73142>
+- [Veterans in ZIP Code 73507 (Lawton, OK): 18.5% Are Veterans](veterans-73507.md) — source: <https://www.aptologia.com/us/studies/veterans/73507>
+- [Veterans in ZIP Code 73703 (Enid, OK): 10.1% Are Veterans](veterans-73703.md) — source: <https://www.aptologia.com/us/studies/veterans/73703>
+- [Veterans in ZIP Code 74011 (Broken Arrow, OK): 8.2% Are Veterans](veterans-74011.md) — source: <https://www.aptologia.com/us/studies/veterans/74011>
+- [Veterans in ZIP Code 74105 (Tulsa, OK): 5.8% Are Veterans](veterans-74105.md) — source: <https://www.aptologia.com/us/studies/veterans/74105>
+- [Veterans in ZIP Code 74115 (Tulsa, OK): 4.6% Are Veterans](veterans-74115.md) — source: <https://www.aptologia.com/us/studies/veterans/74115>
+- [Veterans in ZIP Code 74129 (Tulsa, OK): 5.1% Are Veterans](veterans-74129.md) — source: <https://www.aptologia.com/us/studies/veterans/74129>
+- [Veterans in ZIP Code 74403 (Muskogee, OK): 7.5% Are Veterans](veterans-74403.md) — source: <https://www.aptologia.com/us/studies/veterans/74403>
+- [Veterans in ZIP Code 74464 (Tahlequah, OK): 5.6% Are Veterans](veterans-74464.md) — source: <https://www.aptologia.com/us/studies/veterans/74464>
+- [Veterans in ZIP Code 74501 (Mcalester, OK): 9.7% Are Veterans](veterans-74501.md) — source: <https://www.aptologia.com/us/studies/veterans/74501>
+- [Veterans in ZIP Code 74701 (Durant, OK): 5.8% Are Veterans](veterans-74701.md) — source: <https://www.aptologia.com/us/studies/veterans/74701>
+- [Veterans in ZIP Code 74820 (Ada, OK): 6.5% Are Veterans](veterans-74820.md) — source: <https://www.aptologia.com/us/studies/veterans/74820>
+- [Veterans in ZIP Code 75035 (Frisco, TX): 3.6% Are Veterans](veterans-75035.md) — source: <https://www.aptologia.com/us/studies/veterans/75035>
+- [Veterans in ZIP Code 75070 (Mckinney, TX): 4.6% Are Veterans](veterans-75070.md) — source: <https://www.aptologia.com/us/studies/veterans/75070>
+- [Veterans in ZIP Code 75243 (Dallas, TX): 3.5% Are Veterans](veterans-75243.md) — source: <https://www.aptologia.com/us/studies/veterans/75243>
+- [Veterans in ZIP Code 76179 (Fort Worth, TX): 8.6% Are Veterans](veterans-76179.md) — source: <https://www.aptologia.com/us/studies/veterans/76179>
+- [Veterans in ZIP Code 76227 (Aubrey, TX): 6.7% Are Veterans](veterans-76227.md) — source: <https://www.aptologia.com/us/studies/veterans/76227>
+- [Veterans in ZIP Code 76244 (Keller, TX): 7.2% Are Veterans](veterans-76244.md) — source: <https://www.aptologia.com/us/studies/veterans/76244>
+- [Veterans in ZIP Code 77084 (Houston, TX): 5.2% Are Veterans](veterans-77084.md) — source: <https://www.aptologia.com/us/studies/veterans/77084>
+- [Veterans in ZIP Code 77095 (Houston, TX): 3.7% Are Veterans](veterans-77095.md) — source: <https://www.aptologia.com/us/studies/veterans/77095>
+- [Veterans in ZIP Code 77396 (Humble, TX): 5.3% Are Veterans](veterans-77396.md) — source: <https://www.aptologia.com/us/studies/veterans/77396>
+- [Veterans in ZIP Code 77469 (Richmond, TX): 4.8% Are Veterans](veterans-77469.md) — source: <https://www.aptologia.com/us/studies/veterans/77469>
+- [Veterans in ZIP Code 77493 (Katy, TX): 6.6% Are Veterans](veterans-77493.md) — source: <https://www.aptologia.com/us/studies/veterans/77493>
+- [Veterans in ZIP Code 77494 (Katy, TX): 3.6% Are Veterans](veterans-77494.md) — source: <https://www.aptologia.com/us/studies/veterans/77494>
+- [Veterans in ZIP Code 77521 (Baytown, TX): 5.7% Are Veterans](veterans-77521.md) — source: <https://www.aptologia.com/us/studies/veterans/77521>
+- [Veterans in ZIP Code 77573 (League City, TX): 7.6% Are Veterans](veterans-77573.md) — source: <https://www.aptologia.com/us/studies/veterans/77573>
+- [Veterans in ZIP Code 77584 (Pearland, TX): 4.6% Are Veterans](veterans-77584.md) — source: <https://www.aptologia.com/us/studies/veterans/77584>
+- [Veterans in ZIP Code 78109 (Converse, TX): 15.2% Are Veterans](veterans-78109.md) — source: <https://www.aptologia.com/us/studies/veterans/78109>
+- [Veterans in ZIP Code 78130 (New Braunfels, TX): 9.4% Are Veterans](veterans-78130.md) — source: <https://www.aptologia.com/us/studies/veterans/78130>
+- [Veterans in ZIP Code 78254 (San Antonio, TX): 14.5% Are Veterans](veterans-78254.md) — source: <https://www.aptologia.com/us/studies/veterans/78254>
+- [Veterans in ZIP Code 78504 (Mcallen, TX): 4.3% Are Veterans](veterans-78504.md) — source: <https://www.aptologia.com/us/studies/veterans/78504>
+- [Veterans in ZIP Code 78520 (Brownsville, TX): 2.9% Are Veterans](veterans-78520.md) — source: <https://www.aptologia.com/us/studies/veterans/78520>
+- [Veterans in ZIP Code 78526 (Brownsville, TX): 3.7% Are Veterans](veterans-78526.md) — source: <https://www.aptologia.com/us/studies/veterans/78526>
+- [Veterans in ZIP Code 78574 (Mission, TX): 2.1% Are Veterans](veterans-78574.md) — source: <https://www.aptologia.com/us/studies/veterans/78574>
+- [Veterans in ZIP Code 78664 (Round Rock, TX): 6.8% Are Veterans](veterans-78664.md) — source: <https://www.aptologia.com/us/studies/veterans/78664>
+- [Veterans in ZIP Code 79912 (El Paso, TX): 7.6% Are Veterans](veterans-79912.md) — source: <https://www.aptologia.com/us/studies/veterans/79912>
+- [Veterans in ZIP Code 80003 (Arvada, CO): 5.9% Are Veterans](veterans-80003.md) — source: <https://www.aptologia.com/us/studies/veterans/80003>
+- [Veterans in ZIP Code 80012 (Aurora, CO): 6.3% Are Veterans](veterans-80012.md) — source: <https://www.aptologia.com/us/studies/veterans/80012>
+- [Veterans in ZIP Code 80015 (Aurora, CO): 9.0% Are Veterans](veterans-80015.md) — source: <https://www.aptologia.com/us/studies/veterans/80015>
+- [Veterans in ZIP Code 80021 (Broomfield, CO): 5.3% Are Veterans](veterans-80021.md) — source: <https://www.aptologia.com/us/studies/veterans/80021>
+- [Veterans in ZIP Code 80026 (Lafayette, CO): 3.1% Are Veterans](veterans-80026.md) — source: <https://www.aptologia.com/us/studies/veterans/80026>
+- [Veterans in ZIP Code 80027 (Louisville, CO): 4.3% Are Veterans](veterans-80027.md) — source: <https://www.aptologia.com/us/studies/veterans/80027>
+- [Veterans in ZIP Code 80031 (Westminster, CO): 6.2% Are Veterans](veterans-80031.md) — source: <https://www.aptologia.com/us/studies/veterans/80031>
+- [Veterans in ZIP Code 80104 (Castle Rock, CO): 8.0% Are Veterans](veterans-80104.md) — source: <https://www.aptologia.com/us/studies/veterans/80104>
+- [Veterans in ZIP Code 80122 (Littleton, CO): 6.9% Are Veterans](veterans-80122.md) — source: <https://www.aptologia.com/us/studies/veterans/80122>
+- [Veterans in ZIP Code 80123 (Littleton, CO): 7.2% Are Veterans](veterans-80123.md) — source: <https://www.aptologia.com/us/studies/veterans/80123>
+- [Veterans in ZIP Code 80129 (Littleton, CO): 6.9% Are Veterans](veterans-80129.md) — source: <https://www.aptologia.com/us/studies/veterans/80129>
+- [Veterans in ZIP Code 80138 (Parker, CO): 7.1% Are Veterans](veterans-80138.md) — source: <https://www.aptologia.com/us/studies/veterans/80138>
+- [Veterans in ZIP Code 80204 (Denver, CO): 3.8% Are Veterans](veterans-80204.md) — source: <https://www.aptologia.com/us/studies/veterans/80204>
+- [Veterans in ZIP Code 80211 (Denver, CO): 2.6% Are Veterans](veterans-80211.md) — source: <https://www.aptologia.com/us/studies/veterans/80211>
+- [Veterans in ZIP Code 80219 (Denver, CO): 3.4% Are Veterans](veterans-80219.md) — source: <https://www.aptologia.com/us/studies/veterans/80219>
+- [Veterans in ZIP Code 80220 (Denver, CO): 3.2% Are Veterans](veterans-80220.md) — source: <https://www.aptologia.com/us/studies/veterans/80220>
+- [Veterans in ZIP Code 80229 (Denver, CO): 4.0% Are Veterans](veterans-80229.md) — source: <https://www.aptologia.com/us/studies/veterans/80229>
+- [Veterans in ZIP Code 80238 (Denver, CO): 3.4% Are Veterans](veterans-80238.md) — source: <https://www.aptologia.com/us/studies/veterans/80238>
+- [Veterans in ZIP Code 80249 (Denver, CO): 4.9% Are Veterans](veterans-80249.md) — source: <https://www.aptologia.com/us/studies/veterans/80249>
+- [Veterans in ZIP Code 80401 (Golden, CO): 6.0% Are Veterans](veterans-80401.md) — source: <https://www.aptologia.com/us/studies/veterans/80401>
+- [Veterans in ZIP Code 80501 (Longmont, CO): 6.0% Are Veterans](veterans-80501.md) — source: <https://www.aptologia.com/us/studies/veterans/80501>
+- [Veterans in ZIP Code 80538 (Loveland, CO): 6.8% Are Veterans](veterans-80538.md) — source: <https://www.aptologia.com/us/studies/veterans/80538>
+- [Veterans in ZIP Code 80602 (Brighton, CO): 6.3% Are Veterans](veterans-80602.md) — source: <https://www.aptologia.com/us/studies/veterans/80602>
+- [Veterans in ZIP Code 80817 (Fountain, CO): 21.2% Are Veterans](veterans-80817.md) — source: <https://www.aptologia.com/us/studies/veterans/80817>
+- [Veterans in ZIP Code 80831 (Peyton, CO): 19.5% Are Veterans](veterans-80831.md) — source: <https://www.aptologia.com/us/studies/veterans/80831>
+- [Veterans in ZIP Code 80911 (Colorado Springs, CO): 17.4% Are Veterans](veterans-80911.md) — source: <https://www.aptologia.com/us/studies/veterans/80911>
+- [Veterans in ZIP Code 80916 (Colorado Springs, CO): 11.9% Are Veterans](veterans-80916.md) — source: <https://www.aptologia.com/us/studies/veterans/80916>
+- [Veterans in ZIP Code 80923 (Colorado Springs, CO): 18.6% Are Veterans](veterans-80923.md) — source: <https://www.aptologia.com/us/studies/veterans/80923>
+- [Veterans in ZIP Code 81001 (Pueblo, CO): 8.6% Are Veterans](veterans-81001.md) — source: <https://www.aptologia.com/us/studies/veterans/81001>
+- [Veterans in ZIP Code 81212 (Canon City, CO): 9.5% Are Veterans](veterans-81212.md) — source: <https://www.aptologia.com/us/studies/veterans/81212>
+- [Veterans in ZIP Code 81504 (Grand Junction, CO): 10.3% Are Veterans](veterans-81504.md) — source: <https://www.aptologia.com/us/studies/veterans/81504>
+- [Veterans in ZIP Code 82007 (Cheyenne, WY): 10.4% Are Veterans](veterans-82007.md) — source: <https://www.aptologia.com/us/studies/veterans/82007>
+- [Veterans in ZIP Code 82009 (Cheyenne, WY): 15.3% Are Veterans](veterans-82009.md) — source: <https://www.aptologia.com/us/studies/veterans/82009>
+- [Veterans in ZIP Code 82053 (Burns, WY): 18.9% Are Veterans](veterans-82053.md) — source: <https://www.aptologia.com/us/studies/veterans/82053>
+- [Veterans in ZIP Code 82054 (Carpenter, WY): 5.4% Are Veterans](veterans-82054.md) — source: <https://www.aptologia.com/us/studies/veterans/82054>
+- [Veterans in ZIP Code 82070 (Laramie, WY): 6.3% Are Veterans](veterans-82070.md) — source: <https://www.aptologia.com/us/studies/veterans/82070>
+- [Veterans in ZIP Code 82072 (Laramie, WY): 5.1% Are Veterans](veterans-82072.md) — source: <https://www.aptologia.com/us/studies/veterans/82072>
+- [Veterans in ZIP Code 82201 (Wheatland, WY): 7.7% Are Veterans](veterans-82201.md) — source: <https://www.aptologia.com/us/studies/veterans/82201>
+- [Veterans in ZIP Code 82225 (Lusk, WY): 11.2% Are Veterans](veterans-82225.md) — source: <https://www.aptologia.com/us/studies/veterans/82225>
+- [Veterans in ZIP Code 82321 (Baggs, WY): 4.4% Are Veterans](veterans-82321.md) — source: <https://www.aptologia.com/us/studies/veterans/82321>
+- [Veterans in ZIP Code 82325 (Encampment, WY): 6.7% Are Veterans](veterans-82325.md) — source: <https://www.aptologia.com/us/studies/veterans/82325>
+- [Veterans in ZIP Code 82410 (Basin, WY): 10.9% Are Veterans](veterans-82410.md) — source: <https://www.aptologia.com/us/studies/veterans/82410>
+- [Veterans in ZIP Code 82414 (Cody, WY): 8.2% Are Veterans](veterans-82414.md) — source: <https://www.aptologia.com/us/studies/veterans/82414>
+- [Veterans in ZIP Code 82420 (Cowley, WY): 8.1% Are Veterans](veterans-82420.md) — source: <https://www.aptologia.com/us/studies/veterans/82420>
+- [Veterans in ZIP Code 82431 (Lovell, WY): 10.8% Are Veterans](veterans-82431.md) — source: <https://www.aptologia.com/us/studies/veterans/82431>
+- [Veterans in ZIP Code 82435 (Powell, WY): 9.4% Are Veterans](veterans-82435.md) — source: <https://www.aptologia.com/us/studies/veterans/82435>
+- [Veterans in ZIP Code 82442 (Ten Sleep, WY): 10.0% Are Veterans](veterans-82442.md) — source: <https://www.aptologia.com/us/studies/veterans/82442>
+- [Veterans in ZIP Code 82501 (Riverton, WY): 8.4% Are Veterans](veterans-82501.md) — source: <https://www.aptologia.com/us/studies/veterans/82501>
+- [Veterans in ZIP Code 82513 (Dubois, WY): 10.4% Are Veterans](veterans-82513.md) — source: <https://www.aptologia.com/us/studies/veterans/82513>
+- [Veterans in ZIP Code 82633 (Douglas, WY): 9.0% Are Veterans](veterans-82633.md) — source: <https://www.aptologia.com/us/studies/veterans/82633>
+- [Veterans in ZIP Code 82636 (Evansville, WY): 6.2% Are Veterans](veterans-82636.md) — source: <https://www.aptologia.com/us/studies/veterans/82636>
+- [Veterans in ZIP Code 82716 (Gillette, WY): 8.8% Are Veterans](veterans-82716.md) — source: <https://www.aptologia.com/us/studies/veterans/82716>
+- [Veterans in ZIP Code 82839 (Ranchester, WY): 11.4% Are Veterans](veterans-82839.md) — source: <https://www.aptologia.com/us/studies/veterans/82839>
+- [Veterans in ZIP Code 83013 (Moran, WY): 1.9% Are Veterans](veterans-83013.md) — source: <https://www.aptologia.com/us/studies/veterans/83013>
+- [Veterans in ZIP Code 83014 (Wilson, WY): 0.2% Are Veterans](veterans-83014.md) — source: <https://www.aptologia.com/us/studies/veterans/83014>
+- [Veterans in ZIP Code 83025 (Teton Village, WY): 0.0% Are Veterans](veterans-83025.md) — source: <https://www.aptologia.com/us/studies/veterans/83025>
+- [Veterans in ZIP Code 83110 (Afton, WY): 5.4% Are Veterans](veterans-83110.md) — source: <https://www.aptologia.com/us/studies/veterans/83110>
+- [Veterans in ZIP Code 83123 (La Barge, WY): 3.9% Are Veterans](veterans-83123.md) — source: <https://www.aptologia.com/us/studies/veterans/83123>
+- [Veterans in ZIP Code 83126 (Smoot, WY): 0.0% Are Veterans](veterans-83126.md) — source: <https://www.aptologia.com/us/studies/veterans/83126>
+- [Veterans in ZIP Code 83128 (Alpine, WY): 9.3% Are Veterans](veterans-83128.md) — source: <https://www.aptologia.com/us/studies/veterans/83128>
+- [Veterans in ZIP Code 83202 (Pocatello, ID): 7.5% Are Veterans](veterans-83202.md) — source: <https://www.aptologia.com/us/studies/veterans/83202>
+- [Veterans in ZIP Code 83211 (American Falls, ID): 5.5% Are Veterans](veterans-83211.md) — source: <https://www.aptologia.com/us/studies/veterans/83211>
+- [Veterans in ZIP Code 83252 (Malad City, ID): 7.8% Are Veterans](veterans-83252.md) — source: <https://www.aptologia.com/us/studies/veterans/83252>
+- [Veterans in ZIP Code 83301 (Twin Falls, ID): 7.1% Are Veterans](veterans-83301.md) — source: <https://www.aptologia.com/us/studies/veterans/83301>
+- [Veterans in ZIP Code 83336 (Heyburn, ID): 2.4% Are Veterans](veterans-83336.md) — source: <https://www.aptologia.com/us/studies/veterans/83336>
+- [Veterans in ZIP Code 83401 (Idaho Falls, ID): 7.2% Are Veterans](veterans-83401.md) — source: <https://www.aptologia.com/us/studies/veterans/83401>
+- [Veterans in ZIP Code 83406 (Idaho Falls, ID): 8.4% Are Veterans](veterans-83406.md) — source: <https://www.aptologia.com/us/studies/veterans/83406>
+- [Veterans in ZIP Code 83455 (Victor, ID): 3.1% Are Veterans](veterans-83455.md) — source: <https://www.aptologia.com/us/studies/veterans/83455>
+- [Veterans in ZIP Code 83501 (Lewiston, ID): 8.0% Are Veterans](veterans-83501.md) — source: <https://www.aptologia.com/us/studies/veterans/83501>
+- [Veterans in ZIP Code 83530 (Grangeville, ID): 10.1% Are Veterans](veterans-83530.md) — source: <https://www.aptologia.com/us/studies/veterans/83530>
+- [Veterans in ZIP Code 83536 (Kamiah, ID): 10.8% Are Veterans](veterans-83536.md) — source: <https://www.aptologia.com/us/studies/veterans/83536>
+- [Veterans in ZIP Code 83616 (Eagle, ID): 9.3% Are Veterans](veterans-83616.md) — source: <https://www.aptologia.com/us/studies/veterans/83616>
+- [Veterans in ZIP Code 83628 (Homedale, ID): 8.8% Are Veterans](veterans-83628.md) — source: <https://www.aptologia.com/us/studies/veterans/83628>
+- [Veterans in ZIP Code 83638 (McCall, ID): 7.9% Are Veterans](veterans-83638.md) — source: <https://www.aptologia.com/us/studies/veterans/83638>
+- [Veterans in ZIP Code 83641 (Melba, ID): 7.0% Are Veterans](veterans-83641.md) — source: <https://www.aptologia.com/us/studies/veterans/83641>
+- [Veterans in ZIP Code 83651 (Nampa, ID): 8.6% Are Veterans](veterans-83651.md) — source: <https://www.aptologia.com/us/studies/veterans/83651>
+- [Veterans in ZIP Code 83660 (Parma, ID): 8.6% Are Veterans](veterans-83660.md) — source: <https://www.aptologia.com/us/studies/veterans/83660>
+- [Veterans in ZIP Code 83669 (Star, ID): 10.5% Are Veterans](veterans-83669.md) — source: <https://www.aptologia.com/us/studies/veterans/83669>
+- [Veterans in ZIP Code 83676 (Wilder, ID): 6.7% Are Veterans](veterans-83676.md) — source: <https://www.aptologia.com/us/studies/veterans/83676>
+- [Veterans in ZIP Code 83702 (Boise, ID): 8.0% Are Veterans](veterans-83702.md) — source: <https://www.aptologia.com/us/studies/veterans/83702>
+- [Veterans in ZIP Code 83704 (Boise, ID): 7.7% Are Veterans](veterans-83704.md) — source: <https://www.aptologia.com/us/studies/veterans/83704>
+- [Veterans in ZIP Code 83709 (Boise, ID): 9.0% Are Veterans](veterans-83709.md) — source: <https://www.aptologia.com/us/studies/veterans/83709>
+- [Veterans in ZIP Code 83801 (Athol, ID): 11.7% Are Veterans](veterans-83801.md) — source: <https://www.aptologia.com/us/studies/veterans/83801>
+- [Veterans in ZIP Code 83815 (Coeur d'Alene, ID): 11.5% Are Veterans](veterans-83815.md) — source: <https://www.aptologia.com/us/studies/veterans/83815>
+- [Veterans in ZIP Code 83835 (Hayden, ID): 9.9% Are Veterans](veterans-83835.md) — source: <https://www.aptologia.com/us/studies/veterans/83835>
+- [Veterans in ZIP Code 83858 (Rathdrum, ID): 10.1% Are Veterans](veterans-83858.md) — source: <https://www.aptologia.com/us/studies/veterans/83858>
+- [Veterans in ZIP Code 83860 (Sagle, ID): 10.8% Are Veterans](veterans-83860.md) — source: <https://www.aptologia.com/us/studies/veterans/83860>
+- [Veterans in ZIP Code 84005 (Eagle Mountain, UT): 2.8% Are Veterans](veterans-84005.md) — source: <https://www.aptologia.com/us/studies/veterans/84005>
+- [Veterans in ZIP Code 84010 (Bountiful, UT): 4.6% Are Veterans](veterans-84010.md) — source: <https://www.aptologia.com/us/studies/veterans/84010>
+- [Veterans in ZIP Code 84015 (Clearfield, UT): 7.8% Are Veterans](veterans-84015.md) — source: <https://www.aptologia.com/us/studies/veterans/84015>
+- [Veterans in ZIP Code 84020 (Draper, UT): 3.6% Are Veterans](veterans-84020.md) — source: <https://www.aptologia.com/us/studies/veterans/84020>
+- [Veterans in ZIP Code 84058 (Orem, UT): 2.7% Are Veterans](veterans-84058.md) — source: <https://www.aptologia.com/us/studies/veterans/84058>
+- [Veterans in ZIP Code 84074 (Tooele, UT): 5.9% Are Veterans](veterans-84074.md) — source: <https://www.aptologia.com/us/studies/veterans/84074>
+- [Veterans in ZIP Code 84081 (West Jordan, UT): 3.3% Are Veterans](veterans-84081.md) — source: <https://www.aptologia.com/us/studies/veterans/84081>
+- [Veterans in ZIP Code 84092 (Sandy, UT): 6.0% Are Veterans](veterans-84092.md) — source: <https://www.aptologia.com/us/studies/veterans/84092>
+- [Veterans in ZIP Code 84093 (Sandy, UT): 4.1% Are Veterans](veterans-84093.md) — source: <https://www.aptologia.com/us/studies/veterans/84093>
+- [Veterans in ZIP Code 84095 (South Jordan, UT): 4.4% Are Veterans](veterans-84095.md) — source: <https://www.aptologia.com/us/studies/veterans/84095>
+- [Veterans in ZIP Code 84096 (Herriman, UT): 2.4% Are Veterans](veterans-84096.md) — source: <https://www.aptologia.com/us/studies/veterans/84096>
+- [Veterans in ZIP Code 84098 (Park City, UT): 3.9% Are Veterans](veterans-84098.md) — source: <https://www.aptologia.com/us/studies/veterans/84098>
+- [Veterans in ZIP Code 84102 (Salt Lake City, UT): 4.5% Are Veterans](veterans-84102.md) — source: <https://www.aptologia.com/us/studies/veterans/84102>
+- [Veterans in ZIP Code 84107 (Salt Lake City, UT): 3.7% Are Veterans](veterans-84107.md) — source: <https://www.aptologia.com/us/studies/veterans/84107>
+- [Veterans in ZIP Code 84109 (Salt Lake City, UT): 4.4% Are Veterans](veterans-84109.md) — source: <https://www.aptologia.com/us/studies/veterans/84109>
+- [Veterans in ZIP Code 84115 (Salt Lake City, UT): 4.4% Are Veterans](veterans-84115.md) — source: <https://www.aptologia.com/us/studies/veterans/84115>
+- [Veterans in ZIP Code 84118 (Salt Lake City, UT): 3.9% Are Veterans](veterans-84118.md) — source: <https://www.aptologia.com/us/studies/veterans/84118>
+- [Veterans in ZIP Code 84121 (Salt Lake City, UT): 5.0% Are Veterans](veterans-84121.md) — source: <https://www.aptologia.com/us/studies/veterans/84121>
+- [Veterans in ZIP Code 84128 (West Valley City, UT): 2.5% Are Veterans](veterans-84128.md) — source: <https://www.aptologia.com/us/studies/veterans/84128>
+- [Veterans in ZIP Code 84341 (Logan, UT): 3.8% Are Veterans](veterans-84341.md) — source: <https://www.aptologia.com/us/studies/veterans/84341>
+- [Veterans in ZIP Code 84401 (Ogden, UT): 5.6% Are Veterans](veterans-84401.md) — source: <https://www.aptologia.com/us/studies/veterans/84401>
+- [Veterans in ZIP Code 84403 (Ogden, UT): 6.6% Are Veterans](veterans-84403.md) — source: <https://www.aptologia.com/us/studies/veterans/84403>
+- [Veterans in ZIP Code 84601 (Provo, UT): 3.4% Are Veterans](veterans-84601.md) — source: <https://www.aptologia.com/us/studies/veterans/84601>
+- [Veterans in ZIP Code 84780 (Washington, UT): 5.9% Are Veterans](veterans-84780.md) — source: <https://www.aptologia.com/us/studies/veterans/84780>
+- [Veterans in ZIP Code 85009 (Phoenix, AZ): 2.5% Are Veterans](veterans-85009.md) — source: <https://www.aptologia.com/us/studies/veterans/85009>
+- [Veterans in ZIP Code 85017 (Phoenix, AZ): 2.8% Are Veterans](veterans-85017.md) — source: <https://www.aptologia.com/us/studies/veterans/85017>
+- [Veterans in ZIP Code 85027 (Phoenix, AZ): 6.5% Are Veterans](veterans-85027.md) — source: <https://www.aptologia.com/us/studies/veterans/85027>
+- [Veterans in ZIP Code 85029 (Phoenix, AZ): 7.6% Are Veterans](veterans-85029.md) — source: <https://www.aptologia.com/us/studies/veterans/85029>
+- [Veterans in ZIP Code 85044 (Phoenix, AZ): 8.0% Are Veterans](veterans-85044.md) — source: <https://www.aptologia.com/us/studies/veterans/85044>
+- [Veterans in ZIP Code 85122 (Casa Grande, AZ): 9.6% Are Veterans](veterans-85122.md) — source: <https://www.aptologia.com/us/studies/veterans/85122>
+- [Veterans in ZIP Code 85138 (Maricopa, AZ): 10.9% Are Veterans](veterans-85138.md) — source: <https://www.aptologia.com/us/studies/veterans/85138>
+- [Veterans in ZIP Code 85143 (San Tan Valley, AZ): 9.1% Are Veterans](veterans-85143.md) — source: <https://www.aptologia.com/us/studies/veterans/85143>
+- [Veterans in ZIP Code 85202 (Mesa, AZ): 7.8% Are Veterans](veterans-85202.md) — source: <https://www.aptologia.com/us/studies/veterans/85202>
+- [Veterans in ZIP Code 85204 (Mesa, AZ): 4.9% Are Veterans](veterans-85204.md) — source: <https://www.aptologia.com/us/studies/veterans/85204>
+- [Veterans in ZIP Code 85210 (Mesa, AZ): 5.5% Are Veterans](veterans-85210.md) — source: <https://www.aptologia.com/us/studies/veterans/85210>
+- [Veterans in ZIP Code 85233 (Gilbert, AZ): 5.6% Are Veterans](veterans-85233.md) — source: <https://www.aptologia.com/us/studies/veterans/85233>
+- [Veterans in ZIP Code 85234 (Gilbert, AZ): 5.6% Are Veterans](veterans-85234.md) — source: <https://www.aptologia.com/us/studies/veterans/85234>
+- [Veterans in ZIP Code 85283 (Tempe, AZ): 6.4% Are Veterans](veterans-85283.md) — source: <https://www.aptologia.com/us/studies/veterans/85283>
+- [Veterans in ZIP Code 85286 (Chandler, AZ): 6.2% Are Veterans](veterans-85286.md) — source: <https://www.aptologia.com/us/studies/veterans/85286>
+- [Veterans in ZIP Code 85295 (Gilbert, AZ): 6.5% Are Veterans](veterans-85295.md) — source: <https://www.aptologia.com/us/studies/veterans/85295>
+- [Veterans in ZIP Code 85296 (Gilbert, AZ): 5.6% Are Veterans](veterans-85296.md) — source: <https://www.aptologia.com/us/studies/veterans/85296>
+- [Veterans in ZIP Code 85297 (Gilbert, AZ): 6.9% Are Veterans](veterans-85297.md) — source: <https://www.aptologia.com/us/studies/veterans/85297>
+- [Veterans in ZIP Code 85298 (Gilbert, AZ): 6.8% Are Veterans](veterans-85298.md) — source: <https://www.aptologia.com/us/studies/veterans/85298>
+- [Veterans in ZIP Code 85301 (Glendale, AZ): 3.6% Are Veterans](veterans-85301.md) — source: <https://www.aptologia.com/us/studies/veterans/85301>
+- [Veterans in ZIP Code 85308 (Glendale, AZ): 7.9% Are Veterans](veterans-85308.md) — source: <https://www.aptologia.com/us/studies/veterans/85308>
+- [Veterans in ZIP Code 85339 (Laveen, AZ): 6.1% Are Veterans](veterans-85339.md) — source: <https://www.aptologia.com/us/studies/veterans/85339>
+- [Veterans in ZIP Code 85353 (Tolleson, AZ): 4.1% Are Veterans](veterans-85353.md) — source: <https://www.aptologia.com/us/studies/veterans/85353>
+- [Veterans in ZIP Code 85364 (Yuma, AZ): 8.8% Are Veterans](veterans-85364.md) — source: <https://www.aptologia.com/us/studies/veterans/85364>
+- [Veterans in ZIP Code 85365 (Yuma, AZ): 13.8% Are Veterans](veterans-85365.md) — source: <https://www.aptologia.com/us/studies/veterans/85365>
+- [Veterans in ZIP Code 85374 (Surprise, AZ): 13.1% Are Veterans](veterans-85374.md) — source: <https://www.aptologia.com/us/studies/veterans/85374>
+- [Veterans in ZIP Code 85382 (Peoria, AZ): 8.5% Are Veterans](veterans-85382.md) — source: <https://www.aptologia.com/us/studies/veterans/85382>
+- [Veterans in ZIP Code 85396 (Buckeye, AZ): 10.3% Are Veterans](veterans-85396.md) — source: <https://www.aptologia.com/us/studies/veterans/85396>
+- [Veterans in ZIP Code 85706 (Tucson, AZ): 5.2% Are Veterans](veterans-85706.md) — source: <https://www.aptologia.com/us/studies/veterans/85706>
+- [Veterans in ZIP Code 85719 (Tucson, AZ): 3.5% Are Veterans](veterans-85719.md) — source: <https://www.aptologia.com/us/studies/veterans/85719>
+- [Veterans in ZIP Code 85756 (Tucson, AZ): 10.7% Are Veterans](veterans-85756.md) — source: <https://www.aptologia.com/us/studies/veterans/85756>
+- [Veterans in ZIP Code 87013 (Cuba, NM): 3.2% Are Veterans](veterans-87013.md) — source: <https://www.aptologia.com/us/studies/veterans/87013>
+- [Veterans in ZIP Code 87015 (Edgewood, NM): 14.9% Are Veterans](veterans-87015.md) — source: <https://www.aptologia.com/us/studies/veterans/87015>
+- [Veterans in ZIP Code 87068 (Bosque Farms, NM): 10.3% Are Veterans](veterans-87068.md) — source: <https://www.aptologia.com/us/studies/veterans/87068>
+- [Veterans in ZIP Code 87102 (Albuquerque, NM): 5.1% Are Veterans](veterans-87102.md) — source: <https://www.aptologia.com/us/studies/veterans/87102>
+- [Veterans in ZIP Code 87104 (Albuquerque, NM): 7.0% Are Veterans](veterans-87104.md) — source: <https://www.aptologia.com/us/studies/veterans/87104>
+- [Veterans in ZIP Code 87105 (Albuquerque, NM): 5.5% Are Veterans](veterans-87105.md) — source: <https://www.aptologia.com/us/studies/veterans/87105>
+- [Veterans in ZIP Code 87107 (Albuquerque, NM): 6.7% Are Veterans](veterans-87107.md) — source: <https://www.aptologia.com/us/studies/veterans/87107>
+- [Veterans in ZIP Code 87108 (Albuquerque, NM): 7.2% Are Veterans](veterans-87108.md) — source: <https://www.aptologia.com/us/studies/veterans/87108>
+- [Veterans in ZIP Code 87111 (Albuquerque, NM): 9.2% Are Veterans](veterans-87111.md) — source: <https://www.aptologia.com/us/studies/veterans/87111>
+- [Veterans in ZIP Code 87113 (Albuquerque, NM): 10.0% Are Veterans](veterans-87113.md) — source: <https://www.aptologia.com/us/studies/veterans/87113>
+- [Veterans in ZIP Code 87120 (Albuquerque, NM): 7.8% Are Veterans](veterans-87120.md) — source: <https://www.aptologia.com/us/studies/veterans/87120>
+- [Veterans in ZIP Code 87121 (Albuquerque, NM): 5.8% Are Veterans](veterans-87121.md) — source: <https://www.aptologia.com/us/studies/veterans/87121>
+- [Veterans in ZIP Code 87410 (Aztec, NM): 7.1% Are Veterans](veterans-87410.md) — source: <https://www.aptologia.com/us/studies/veterans/87410>
+- [Veterans in ZIP Code 87413 (Bloomfield, NM): 6.8% Are Veterans](veterans-87413.md) — source: <https://www.aptologia.com/us/studies/veterans/87413>
+- [Veterans in ZIP Code 87417 (Kirtland, NM): 5.1% Are Veterans](veterans-87417.md) — source: <https://www.aptologia.com/us/studies/veterans/87417>
+- [Veterans in ZIP Code 87420 (Shiprock, NM): 3.9% Are Veterans](veterans-87420.md) — source: <https://www.aptologia.com/us/studies/veterans/87420>
+- [Veterans in ZIP Code 87506 (Santa Fe, NM): 6.8% Are Veterans](veterans-87506.md) — source: <https://www.aptologia.com/us/studies/veterans/87506>
+- [Veterans in ZIP Code 87544 (Los Alamos, NM): 5.9% Are Veterans](veterans-87544.md) — source: <https://www.aptologia.com/us/studies/veterans/87544>
+- [Veterans in ZIP Code 87571 (Taos, NM): 6.8% Are Veterans](veterans-87571.md) — source: <https://www.aptologia.com/us/studies/veterans/87571>
+- [Veterans in ZIP Code 87740 (Raton, NM): 8.8% Are Veterans](veterans-87740.md) — source: <https://www.aptologia.com/us/studies/veterans/87740>
+- [Veterans in ZIP Code 88012 (Las Cruces, NM): 9.8% Are Veterans](veterans-88012.md) — source: <https://www.aptologia.com/us/studies/veterans/88012>
+- [Veterans in ZIP Code 88220 (Carlsbad, NM): 6.7% Are Veterans](veterans-88220.md) — source: <https://www.aptologia.com/us/studies/veterans/88220>
+- [Veterans in ZIP Code 88240 (Hobbs, NM): 3.3% Are Veterans](veterans-88240.md) — source: <https://www.aptologia.com/us/studies/veterans/88240>
+- [Veterans in ZIP Code 88260 (Lovington, NM): 2.8% Are Veterans](veterans-88260.md) — source: <https://www.aptologia.com/us/studies/veterans/88260>
+- [Veterans in ZIP Code 88330 (Holloman Air Force Base, NM): 19.1% Are Veterans](veterans-88330.md) — source: <https://www.aptologia.com/us/studies/veterans/88330>
+- [Veterans in ZIP Code 89002 (Henderson, NV): 9.7% Are Veterans](veterans-89002.md) — source: <https://www.aptologia.com/us/studies/veterans/89002>
+- [Veterans in ZIP Code 89011 (Henderson, NV): 8.8% Are Veterans](veterans-89011.md) — source: <https://www.aptologia.com/us/studies/veterans/89011>
+- [Veterans in ZIP Code 89030 (North Las Vegas, NV): 3.5% Are Veterans](veterans-89030.md) — source: <https://www.aptologia.com/us/studies/veterans/89030>
+- [Veterans in ZIP Code 89044 (Henderson, NV): 11.2% Are Veterans](veterans-89044.md) — source: <https://www.aptologia.com/us/studies/veterans/89044>
+- [Veterans in ZIP Code 89101 (Las Vegas, NV): 6.7% Are Veterans](veterans-89101.md) — source: <https://www.aptologia.com/us/studies/veterans/89101>
+- [Veterans in ZIP Code 89107 (Las Vegas, NV): 6.1% Are Veterans](veterans-89107.md) — source: <https://www.aptologia.com/us/studies/veterans/89107>
+- [Veterans in ZIP Code 89108 (Las Vegas, NV): 5.2% Are Veterans](veterans-89108.md) — source: <https://www.aptologia.com/us/studies/veterans/89108>
+- [Veterans in ZIP Code 89115 (Las Vegas, NV): 4.5% Are Veterans](veterans-89115.md) — source: <https://www.aptologia.com/us/studies/veterans/89115>
+- [Veterans in ZIP Code 89117 (Las Vegas, NV): 7.0% Are Veterans](veterans-89117.md) — source: <https://www.aptologia.com/us/studies/veterans/89117>
+- [Veterans in ZIP Code 89119 (Las Vegas, NV): 4.8% Are Veterans](veterans-89119.md) — source: <https://www.aptologia.com/us/studies/veterans/89119>
+- [Veterans in ZIP Code 89120 (Las Vegas, NV): 5.5% Are Veterans](veterans-89120.md) — source: <https://www.aptologia.com/us/studies/veterans/89120>
+- [Veterans in ZIP Code 89128 (Las Vegas, NV): 8.0% Are Veterans](veterans-89128.md) — source: <https://www.aptologia.com/us/studies/veterans/89128>
+- [Veterans in ZIP Code 89143 (Las Vegas, NV): 10.9% Are Veterans](veterans-89143.md) — source: <https://www.aptologia.com/us/studies/veterans/89143>
+- [Veterans in ZIP Code 89145 (Las Vegas, NV): 9.3% Are Veterans](veterans-89145.md) — source: <https://www.aptologia.com/us/studies/veterans/89145>
+- [Veterans in ZIP Code 89148 (Las Vegas, NV): 5.0% Are Veterans](veterans-89148.md) — source: <https://www.aptologia.com/us/studies/veterans/89148>
+- [Veterans in ZIP Code 89156 (Las Vegas, NV): 8.0% Are Veterans](veterans-89156.md) — source: <https://www.aptologia.com/us/studies/veterans/89156>
+- [Veterans in ZIP Code 89178 (Las Vegas, NV): 6.9% Are Veterans](veterans-89178.md) — source: <https://www.aptologia.com/us/studies/veterans/89178>
+- [Veterans in ZIP Code 89179 (Las Vegas, NV): 8.1% Are Veterans](veterans-89179.md) — source: <https://www.aptologia.com/us/studies/veterans/89179>
+- [Veterans in ZIP Code 89406 (Fallon, NV): 15.1% Are Veterans](veterans-89406.md) — source: <https://www.aptologia.com/us/studies/veterans/89406>
+- [Veterans in ZIP Code 89433 (Sun Valley, NV): 4.6% Are Veterans](veterans-89433.md) — source: <https://www.aptologia.com/us/studies/veterans/89433>
+- [Veterans in ZIP Code 89436 (Sparks, NV): 8.1% Are Veterans](veterans-89436.md) — source: <https://www.aptologia.com/us/studies/veterans/89436>
+- [Veterans in ZIP Code 89503 (Reno, NV): 6.6% Are Veterans](veterans-89503.md) — source: <https://www.aptologia.com/us/studies/veterans/89503>
+- [Veterans in ZIP Code 89508 (Reno, NV): 13.3% Are Veterans](veterans-89508.md) — source: <https://www.aptologia.com/us/studies/veterans/89508>
+- [Veterans in ZIP Code 89509 (Reno, NV): 7.3% Are Veterans](veterans-89509.md) — source: <https://www.aptologia.com/us/studies/veterans/89509>
+- [Veterans in ZIP Code 89701 (Carson City, NV): 7.8% Are Veterans](veterans-89701.md) — source: <https://www.aptologia.com/us/studies/veterans/89701>
+- [Veterans in ZIP Code 90011 (Los Angeles, CA): 0.8% Are Veterans](veterans-90011.md) — source: <https://www.aptologia.com/us/studies/veterans/90011>
+- [Veterans in ZIP Code 90280 (South Gate, CA): 1.3% Are Veterans](veterans-90280.md) — source: <https://www.aptologia.com/us/studies/veterans/90280>
+- [Veterans in ZIP Code 90805 (Long Beach, CA): 3.7% Are Veterans](veterans-90805.md) — source: <https://www.aptologia.com/us/studies/veterans/90805>
+- [Veterans in ZIP Code 91331 (Pacoima, CA): 1.5% Are Veterans](veterans-91331.md) — source: <https://www.aptologia.com/us/studies/veterans/91331>
+- [Veterans in ZIP Code 91706 (Baldwin Park, CA): 1.7% Are Veterans](veterans-91706.md) — source: <https://www.aptologia.com/us/studies/veterans/91706>
+- [Veterans in ZIP Code 91911 (Chula Vista, CA): 5.5% Are Veterans](veterans-91911.md) — source: <https://www.aptologia.com/us/studies/veterans/91911>
+- [Veterans in ZIP Code 92154 (San Diego, CA): 7.6% Are Veterans](veterans-92154.md) — source: <https://www.aptologia.com/us/studies/veterans/92154>
+- [Veterans in ZIP Code 92335 (Fontana, CA): 2.3% Are Veterans](veterans-92335.md) — source: <https://www.aptologia.com/us/studies/veterans/92335>
+- [Veterans in ZIP Code 92345 (Hesperia, CA): 4.4% Are Veterans](veterans-92345.md) — source: <https://www.aptologia.com/us/studies/veterans/92345>
+- [Veterans in ZIP Code 92553 (Moreno Valley, CA): 3.9% Are Veterans](veterans-92553.md) — source: <https://www.aptologia.com/us/studies/veterans/92553>
+- [Veterans in ZIP Code 92630 (Lake Forest, CA): 3.7% Are Veterans](veterans-92630.md) — source: <https://www.aptologia.com/us/studies/veterans/92630>
+- [Veterans in ZIP Code 92704 (Santa Ana, CA): 1.9% Are Veterans](veterans-92704.md) — source: <https://www.aptologia.com/us/studies/veterans/92704>
+- [Veterans in ZIP Code 92805 (Anaheim, CA): 2.5% Are Veterans](veterans-92805.md) — source: <https://www.aptologia.com/us/studies/veterans/92805>
+- [Veterans in ZIP Code 92880 (Corona, CA): 5.0% Are Veterans](veterans-92880.md) — source: <https://www.aptologia.com/us/studies/veterans/92880>
+- [Veterans in ZIP Code 93274 (Tulare, CA): 3.7% Are Veterans](veterans-93274.md) — source: <https://www.aptologia.com/us/studies/veterans/93274>
+- [Veterans in ZIP Code 94110 (San Francisco, CA): 2.2% Are Veterans](veterans-94110.md) — source: <https://www.aptologia.com/us/studies/veterans/94110>
+- [Veterans in ZIP Code 94509 (Antioch, CA): 5.4% Are Veterans](veterans-94509.md) — source: <https://www.aptologia.com/us/studies/veterans/94509>
+- [Veterans in ZIP Code 94541 (Hayward, CA): 3.2% Are Veterans](veterans-94541.md) — source: <https://www.aptologia.com/us/studies/veterans/94541>
+- [Veterans in ZIP Code 94565 (Pittsburg, CA): 3.8% Are Veterans](veterans-94565.md) — source: <https://www.aptologia.com/us/studies/veterans/94565>
+- [Veterans in ZIP Code 94568 (Dublin, CA): 3.1% Are Veterans](veterans-94568.md) — source: <https://www.aptologia.com/us/studies/veterans/94568>
+- [Veterans in ZIP Code 95035 (Milpitas, CA): 2.4% Are Veterans](veterans-95035.md) — source: <https://www.aptologia.com/us/studies/veterans/95035>
+- [Veterans in ZIP Code 95624 (Elk Grove, CA): 5.6% Are Veterans](veterans-95624.md) — source: <https://www.aptologia.com/us/studies/veterans/95624>
+- [Veterans in ZIP Code 96703 (Anahola, HI): 6.7% Are Veterans](veterans-96703.md) — source: <https://www.aptologia.com/us/studies/veterans/96703>
+- [Veterans in ZIP Code 96704 (Captain Cook, HI): 8.4% Are Veterans](veterans-96704.md) — source: <https://www.aptologia.com/us/studies/veterans/96704>
+- [Veterans in ZIP Code 96707 (Kapolei, HI): 12.0% Are Veterans](veterans-96707.md) — source: <https://www.aptologia.com/us/studies/veterans/96707>
+- [Veterans in ZIP Code 96712 (Haleiwa, HI): 3.9% Are Veterans](veterans-96712.md) — source: <https://www.aptologia.com/us/studies/veterans/96712>
+- [Veterans in ZIP Code 96719 (Hawi, HI): 6.8% Are Veterans](veterans-96719.md) — source: <https://www.aptologia.com/us/studies/veterans/96719>
+- [Veterans in ZIP Code 96722 (Princeville, HI): 8.4% Are Veterans](veterans-96722.md) — source: <https://www.aptologia.com/us/studies/veterans/96722>
+- [Veterans in ZIP Code 96725 (Holualoa, HI): 8.7% Are Veterans](veterans-96725.md) — source: <https://www.aptologia.com/us/studies/veterans/96725>
+- [Veterans in ZIP Code 96737 (Ocean View, HI): 10.8% Are Veterans](veterans-96737.md) — source: <https://www.aptologia.com/us/studies/veterans/96737>
+- [Veterans in ZIP Code 96741 (Kalaheo, HI): 10.6% Are Veterans](veterans-96741.md) — source: <https://www.aptologia.com/us/studies/veterans/96741>
+- [Veterans in ZIP Code 96752 (Kekaha, HI): 6.4% Are Veterans](veterans-96752.md) — source: <https://www.aptologia.com/us/studies/veterans/96752>
+- [Veterans in ZIP Code 96762 (Laie, HI): 2.7% Are Veterans](veterans-96762.md) — source: <https://www.aptologia.com/us/studies/veterans/96762>
+- [Veterans in ZIP Code 96771 (Mountain View, HI): 7.1% Are Veterans](veterans-96771.md) — source: <https://www.aptologia.com/us/studies/veterans/96771>
+- [Veterans in ZIP Code 96789 (Mililani, HI): 11.9% Are Veterans](veterans-96789.md) — source: <https://www.aptologia.com/us/studies/veterans/96789>
+- [Veterans in ZIP Code 96790 (Kula, HI): 6.8% Are Veterans](veterans-96790.md) — source: <https://www.aptologia.com/us/studies/veterans/96790>
+- [Veterans in ZIP Code 96792 (Waianae, HI): 9.5% Are Veterans](veterans-96792.md) — source: <https://www.aptologia.com/us/studies/veterans/96792>
+- [Veterans in ZIP Code 96819 (Honolulu, HI): 5.6% Are Veterans](veterans-96819.md) — source: <https://www.aptologia.com/us/studies/veterans/96819>
+- [Veterans in ZIP Code 96825 (Honolulu, HI): 7.2% Are Veterans](veterans-96825.md) — source: <https://www.aptologia.com/us/studies/veterans/96825>
+- [Veterans in ZIP Code 97003 (Beaverton, OR): 6.7% Are Veterans](veterans-97003.md) — source: <https://www.aptologia.com/us/studies/veterans/97003>
+- [Veterans in ZIP Code 97006 (Beaverton, OR): 4.7% Are Veterans](veterans-97006.md) — source: <https://www.aptologia.com/us/studies/veterans/97006>
+- [Veterans in ZIP Code 97030 (Gresham, OR): 5.8% Are Veterans](veterans-97030.md) — source: <https://www.aptologia.com/us/studies/veterans/97030>
+- [Veterans in ZIP Code 97060 (Troutdale, OR): 6.0% Are Veterans](veterans-97060.md) — source: <https://www.aptologia.com/us/studies/veterans/97060>
+- [Veterans in ZIP Code 97070 (Wilsonville, OR): 7.6% Are Veterans](veterans-97070.md) — source: <https://www.aptologia.com/us/studies/veterans/97070>
+- [Veterans in ZIP Code 97080 (Gresham, OR): 7.4% Are Veterans](veterans-97080.md) — source: <https://www.aptologia.com/us/studies/veterans/97080>
+- [Veterans in ZIP Code 97116 (Forest Grove, OR): 6.1% Are Veterans](veterans-97116.md) — source: <https://www.aptologia.com/us/studies/veterans/97116>
+- [Veterans in ZIP Code 97140 (Sherwood, OR): 5.6% Are Veterans](veterans-97140.md) — source: <https://www.aptologia.com/us/studies/veterans/97140>
+- [Veterans in ZIP Code 97206 (Portland, OR): 3.6% Are Veterans](veterans-97206.md) — source: <https://www.aptologia.com/us/studies/veterans/97206>
+- [Veterans in ZIP Code 97209 (Portland, OR): 4.6% Are Veterans](veterans-97209.md) — source: <https://www.aptologia.com/us/studies/veterans/97209>
+- [Veterans in ZIP Code 97214 (Portland, OR): 3.7% Are Veterans](veterans-97214.md) — source: <https://www.aptologia.com/us/studies/veterans/97214>
+- [Veterans in ZIP Code 97222 (Portland, OR): 8.1% Are Veterans](veterans-97222.md) — source: <https://www.aptologia.com/us/studies/veterans/97222>
+- [Veterans in ZIP Code 97229 (Portland, OR): 4.6% Are Veterans](veterans-97229.md) — source: <https://www.aptologia.com/us/studies/veterans/97229>
+- [Veterans in ZIP Code 97301 (Salem, OR): 5.1% Are Veterans](veterans-97301.md) — source: <https://www.aptologia.com/us/studies/veterans/97301>
+- [Veterans in ZIP Code 97302 (Salem, OR): 7.0% Are Veterans](veterans-97302.md) — source: <https://www.aptologia.com/us/studies/veterans/97302>
+- [Veterans in ZIP Code 97303 (Salem, OR): 9.4% Are Veterans](veterans-97303.md) — source: <https://www.aptologia.com/us/studies/veterans/97303>
+- [Veterans in ZIP Code 97305 (Salem, OR): 5.9% Are Veterans](veterans-97305.md) — source: <https://www.aptologia.com/us/studies/veterans/97305>
+- [Veterans in ZIP Code 97317 (Salem, OR): 6.7% Are Veterans](veterans-97317.md) — source: <https://www.aptologia.com/us/studies/veterans/97317>
+- [Veterans in ZIP Code 97330 (Corvallis, OR): 5.0% Are Veterans](veterans-97330.md) — source: <https://www.aptologia.com/us/studies/veterans/97330>
+- [Veterans in ZIP Code 97338 (Dallas, OR): 10.3% Are Veterans](veterans-97338.md) — source: <https://www.aptologia.com/us/studies/veterans/97338>
+- [Veterans in ZIP Code 97404 (Eugene, OR): 8.6% Are Veterans](veterans-97404.md) — source: <https://www.aptologia.com/us/studies/veterans/97404>
+- [Veterans in ZIP Code 97471 (Roseburg, OR): 13.5% Are Veterans](veterans-97471.md) — source: <https://www.aptologia.com/us/studies/veterans/97471>
+- [Veterans in ZIP Code 97527 (Grants Pass, OR): 10.6% Are Veterans](veterans-97527.md) — source: <https://www.aptologia.com/us/studies/veterans/97527>
+- [Veterans in ZIP Code 97701 (Bend, OR): 5.8% Are Veterans](veterans-97701.md) — source: <https://www.aptologia.com/us/studies/veterans/97701>
+- [Veterans in ZIP Code 97702 (Bend, OR): 7.0% Are Veterans](veterans-97702.md) — source: <https://www.aptologia.com/us/studies/veterans/97702>
+- [Veterans in ZIP Code 98003 (Federal Way, WA): 6.1% Are Veterans](veterans-98003.md) — source: <https://www.aptologia.com/us/studies/veterans/98003>
+- [Veterans in ZIP Code 98026 (Edmonds, WA): 5.1% Are Veterans](veterans-98026.md) — source: <https://www.aptologia.com/us/studies/veterans/98026>
+- [Veterans in ZIP Code 98030 (Kent, WA): 5.0% Are Veterans](veterans-98030.md) — source: <https://www.aptologia.com/us/studies/veterans/98030>
+- [Veterans in ZIP Code 98052 (Redmond, WA): 3.0% Are Veterans](veterans-98052.md) — source: <https://www.aptologia.com/us/studies/veterans/98052>
+- [Veterans in ZIP Code 98103 (Seattle, WA): 2.2% Are Veterans](veterans-98103.md) — source: <https://www.aptologia.com/us/studies/veterans/98103>
+- [Veterans in ZIP Code 98109 (Seattle, WA): 3.3% Are Veterans](veterans-98109.md) — source: <https://www.aptologia.com/us/studies/veterans/98109>
+- [Veterans in ZIP Code 98117 (Seattle, WA): 2.9% Are Veterans](veterans-98117.md) — source: <https://www.aptologia.com/us/studies/veterans/98117>
+- [Veterans in ZIP Code 98122 (Seattle, WA): 3.5% Are Veterans](veterans-98122.md) — source: <https://www.aptologia.com/us/studies/veterans/98122>
+- [Veterans in ZIP Code 98125 (Seattle, WA): 4.6% Are Veterans](veterans-98125.md) — source: <https://www.aptologia.com/us/studies/veterans/98125>
+- [Veterans in ZIP Code 98133 (Seattle, WA): 5.0% Are Veterans](veterans-98133.md) — source: <https://www.aptologia.com/us/studies/veterans/98133>
+- [Veterans in ZIP Code 98168 (Seattle, WA): 5.2% Are Veterans](veterans-98168.md) — source: <https://www.aptologia.com/us/studies/veterans/98168>
+- [Veterans in ZIP Code 98203 (Everett, WA): 7.4% Are Veterans](veterans-98203.md) — source: <https://www.aptologia.com/us/studies/veterans/98203>
+- [Veterans in ZIP Code 98223 (Arlington, WA): 11.7% Are Veterans](veterans-98223.md) — source: <https://www.aptologia.com/us/studies/veterans/98223>
+- [Veterans in ZIP Code 98258 (Lake Stevens, WA): 7.7% Are Veterans](veterans-98258.md) — source: <https://www.aptologia.com/us/studies/veterans/98258>
+- [Veterans in ZIP Code 98374 (Puyallup, WA): 11.9% Are Veterans](veterans-98374.md) — source: <https://www.aptologia.com/us/studies/veterans/98374>
+- [Veterans in ZIP Code 98632 (Longview, WA): 10.1% Are Veterans](veterans-98632.md) — source: <https://www.aptologia.com/us/studies/veterans/98632>
+- [Veterans in ZIP Code 98684 (Vancouver, WA): 8.0% Are Veterans](veterans-98684.md) — source: <https://www.aptologia.com/us/studies/veterans/98684>
+- [Veterans in ZIP Code 99163 (Pullman, WA): 2.8% Are Veterans](veterans-99163.md) — source: <https://www.aptologia.com/us/studies/veterans/99163>
+- [Veterans in ZIP Code 99205 (Spokane, WA): 8.2% Are Veterans](veterans-99205.md) — source: <https://www.aptologia.com/us/studies/veterans/99205>
+- [Veterans in ZIP Code 99352 (Richland, WA): 8.5% Are Veterans](veterans-99352.md) — source: <https://www.aptologia.com/us/studies/veterans/99352>
+- [Veterans in ZIP Code 99508 (Anchorage, AK): 8.8% Are Veterans](veterans-99508.md) — source: <https://www.aptologia.com/us/studies/veterans/99508>
+- [Veterans in ZIP Code 99518 (Anchorage, AK): 5.3% Are Veterans](veterans-99518.md) — source: <https://www.aptologia.com/us/studies/veterans/99518>
+- [Veterans in ZIP Code 99556 (Anchor Point, AK): 15.2% Are Veterans](veterans-99556.md) — source: <https://www.aptologia.com/us/studies/veterans/99556>
+- [Veterans in ZIP Code 99557 (Aniak, AK): 7.7% Are Veterans](veterans-99557.md) — source: <https://www.aptologia.com/us/studies/veterans/99557>
+- [Veterans in ZIP Code 99559 (Bethel, AK): 7.9% Are Veterans](veterans-99559.md) — source: <https://www.aptologia.com/us/studies/veterans/99559>
+- [Veterans in ZIP Code 99573 (Copper Center, AK): 12.2% Are Veterans](veterans-99573.md) — source: <https://www.aptologia.com/us/studies/veterans/99573>
+- [Veterans in ZIP Code 99581 (Emmonak, AK): 1.6% Are Veterans](veterans-99581.md) — source: <https://www.aptologia.com/us/studies/veterans/99581>
+- [Veterans in ZIP Code 99632 (Mountain Village, AK): 6.0% Are Veterans](veterans-99632.md) — source: <https://www.aptologia.com/us/studies/veterans/99632>
+- [Veterans in ZIP Code 99639 (Ninilchik, AK): 17.4% Are Veterans](veterans-99639.md) — source: <https://www.aptologia.com/us/studies/veterans/99639>
+- [Veterans in ZIP Code 99645 (Palmer, AK): 13.6% Are Veterans](veterans-99645.md) — source: <https://www.aptologia.com/us/studies/veterans/99645>
+- [Veterans in ZIP Code 99652 (Big Lake, AK): 11.8% Are Veterans](veterans-99652.md) — source: <https://www.aptologia.com/us/studies/veterans/99652>
+- [Veterans in ZIP Code 99658 (Saint Marys, AK): 3.4% Are Veterans](veterans-99658.md) — source: <https://www.aptologia.com/us/studies/veterans/99658>
+- [Veterans in ZIP Code 99669 (Soldotna, AK): 11.7% Are Veterans](veterans-99669.md) — source: <https://www.aptologia.com/us/studies/veterans/99669>
+- [Veterans in ZIP Code 99685 (Unalaska, AK): 5.5% Are Veterans](veterans-99685.md) — source: <https://www.aptologia.com/us/studies/veterans/99685>
+- [Veterans in ZIP Code 99692 (Dutch Harbor, AK): 1.2% Are Veterans](veterans-99692.md) — source: <https://www.aptologia.com/us/studies/veterans/99692>
+- [Veterans in ZIP Code 99694 (Houston, AK): 15.2% Are Veterans](veterans-99694.md) — source: <https://www.aptologia.com/us/studies/veterans/99694>
+- [Veterans in ZIP Code 99703 (Fort Wainwright, AK): 14.3% Are Veterans](veterans-99703.md) — source: <https://www.aptologia.com/us/studies/veterans/99703>
+- [Veterans in ZIP Code 99714 (Salcha, AK): 16.8% Are Veterans](veterans-99714.md) — source: <https://www.aptologia.com/us/studies/veterans/99714>
+- [Veterans in ZIP Code 99780 (Tok, AK): 16.1% Are Veterans](veterans-99780.md) — source: <https://www.aptologia.com/us/studies/veterans/99780>
+- [Veterans in ZIP Code 99801 (Juneau, AK): 6.9% Are Veterans](veterans-99801.md) — source: <https://www.aptologia.com/us/studies/veterans/99801>
+- [Veterans in ZIP Code 99829 (Hoonah, AK): 7.5% Are Veterans](veterans-99829.md) — source: <https://www.aptologia.com/us/studies/veterans/99829>
+- [Veterans in ZIP Code 99833 (Petersburg, AK): 6.9% Are Veterans](veterans-99833.md) — source: <https://www.aptologia.com/us/studies/veterans/99833>
+- [Veterans in ZIP Code 99840 (Skagway, AK): 5.9% Are Veterans](veterans-99840.md) — source: <https://www.aptologia.com/us/studies/veterans/99840>
+- [Veterans in ZIP Code 99929 (Wrangell, AK): 12.9% Are Veterans](veterans-99929.md) — source: <https://www.aptologia.com/us/studies/veterans/99929>
+- [Veterans in Abbeville, LA: 5.5% Are Veterans](veterans-abbeville-la.md) — source: <https://www.aptologia.com/us/studies/veterans/abbeville-la>
+- [Veterans in Adair County, IA: 6.7% Are Veterans](veterans-adair-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/adair-county-ia>
+- [Veterans in Adair County, OK: 7.0% Are Veterans](veterans-adair-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/adair-county-ok>
+- [Veterans in Adams County, IL: 7.7% Are Veterans](veterans-adams-county-il.md) — source: <https://www.aptologia.com/us/studies/veterans/adams-county-il>
+- [Veterans in Adams County, IN: 4.3% Are Veterans](veterans-adams-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/adams-county-in>
+- [Veterans in Adams County, WA: 3.6% Are Veterans](veterans-adams-county-wa.md) — source: <https://www.aptologia.com/us/studies/veterans/adams-county-wa>
+- [Veterans in Adams County, WI: 10.3% Are Veterans](veterans-adams-county-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/adams-county-wi>
+- [Veterans in Addison County, VT: 5.5% Are Veterans](veterans-addison-county-vt.md) — source: <https://www.aptologia.com/us/studies/veterans/addison-county-vt>
+- [Veterans in Addison, IL: 2.4% Are Veterans](veterans-addison-il.md) — source: <https://www.aptologia.com/us/studies/veterans/addison-il>
+- [Veterans in Adrian, MI: 3.7% Are Veterans](veterans-adrian-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/adrian-mi>
+- [Veterans in Ahuimanu, HI: 8.9% Are Veterans](veterans-ahuimanu-hi.md) — source: <https://www.aptologia.com/us/studies/veterans/ahuimanu-hi>
+- [Veterans in Aitkin County, MN: 10.0% Are Veterans](veterans-aitkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/veterans/aitkin-county-mn>
+- [Veterans in Ajo, AZ: 19.3% Are Veterans](veterans-ajo-az.md) — source: <https://www.aptologia.com/us/studies/veterans/ajo-az>
+- [Veterans in Akron, OH: 6.5% Are Veterans](veterans-akron-oh.md) — source: <https://www.aptologia.com/us/studies/veterans/akron-oh>
+- [Veterans in Alabaster, AL: 6.6% Are Veterans](veterans-alabaster-al.md) — source: <https://www.aptologia.com/us/studies/veterans/alabaster-al>
+- [Veterans in Alamosa, CO: 2.8% Are Veterans](veterans-alamosa-co.md) — source: <https://www.aptologia.com/us/studies/veterans/alamosa-co>
+- [Veterans in Alamosa County, CO: 3.4% Are Veterans](veterans-alamosa-county-co.md) — source: <https://www.aptologia.com/us/studies/veterans/alamosa-county-co>
+- [Veterans in Albany, GA: 8.6% Are Veterans](veterans-albany-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/albany-ga>
+- [Veterans in Albany, NY: 3.4% Are Veterans](veterans-albany-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/albany-ny>
+- [Veterans in Albemarle County, VA: 6.3% Are Veterans](veterans-albemarle-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/albemarle-county-va>
+- [Veterans in Alcona County, MI: 12.4% Are Veterans](veterans-alcona-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/alcona-county-mi>
+- [Veterans in Aleutians West Census Area, AK: 6.3% Are Veterans](veterans-aleutians-west-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/aleutians-west-census-area-ak>
+- [Veterans in Alexander County, NC: 7.3% Are Veterans](veterans-alexander-county-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/alexander-county-nc>
+- [Veterans in Alfalfa County, OK: 9.2% Are Veterans](veterans-alfalfa-county-ok.md) — source: <https://www.aptologia.com/us/studies/veterans/alfalfa-county-ok>
+- [Veterans in Allamakee County, IA: 6.3% Are Veterans](veterans-allamakee-county-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/allamakee-county-ia>
+- [Veterans in Allegany County, NY: 7.9% Are Veterans](veterans-allegany-county-ny.md) — source: <https://www.aptologia.com/us/studies/veterans/allegany-county-ny>
+- [Veterans in Allegheny County, PA: 5.7% Are Veterans](veterans-allegheny-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/allegheny-county-pa>
+- [Veterans in Allen County, IN: 6.1% Are Veterans](veterans-allen-county-in.md) — source: <https://www.aptologia.com/us/studies/veterans/allen-county-in>
+- [Veterans in Allen Parish, LA: 5.5% Are Veterans](veterans-allen-parish-la.md) — source: <https://www.aptologia.com/us/studies/veterans/allen-parish-la>
+- [Veterans in Allendale, MI: 2.4% Are Veterans](veterans-allendale-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/allendale-mi>
+- [Veterans in Alliance, NE: 7.0% Are Veterans](veterans-alliance-ne.md) — source: <https://www.aptologia.com/us/studies/veterans/alliance-ne>
+- [Veterans in American Falls, ID: 5.0% Are Veterans](veterans-american-falls-id.md) — source: <https://www.aptologia.com/us/studies/veterans/american-falls-id>
+- [Veterans in Ames, IA: 3.0% Are Veterans](veterans-ames-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/ames-ia>
+- [Veterans in Amite County, MS: 3.7% Are Veterans](veterans-amite-county-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/amite-county-ms>
+- [Veterans in Amory, MS: 6.0% Are Veterans](veterans-amory-ms.md) — source: <https://www.aptologia.com/us/studies/veterans/amory-ms>
+- [Veterans in Anchor Point, AK: 14.7% Are Veterans](veterans-anchor-point-ak.md) — source: <https://www.aptologia.com/us/studies/veterans/anchor-point-ak>
+- [Veterans in Anderson County, KY: 7.2% Are Veterans](veterans-anderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/anderson-county-ky>
+- [Veterans in Anderson, SC: 6.2% Are Veterans](veterans-anderson-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/anderson-sc>
+- [Veterans in Andrew County, MO: 8.1% Are Veterans](veterans-andrew-county-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/andrew-county-mo>
+- [Veterans in Angelina County, TX: 7.1% Are Veterans](veterans-angelina-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/angelina-county-tx>
+- [Veterans in Ankeny, IA: 5.3% Are Veterans](veterans-ankeny-ia.md) — source: <https://www.aptologia.com/us/studies/veterans/ankeny-ia>
+- [Veterans in Annandale, VA: 5.0% Are Veterans](veterans-annandale-va.md) — source: <https://www.aptologia.com/us/studies/veterans/annandale-va>
+- [Veterans in Annapolis, MD: 9.3% Are Veterans](veterans-annapolis-md.md) — source: <https://www.aptologia.com/us/studies/veterans/annapolis-md>
+- [Veterans in Anthem, AZ: 9.2% Are Veterans](veterans-anthem-az.md) — source: <https://www.aptologia.com/us/studies/veterans/anthem-az>
+- [Veterans in Antrim County, MI: 8.6% Are Veterans](veterans-antrim-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/antrim-county-mi>
+- [Veterans in Apache Junction, AZ: 12.2% Are Veterans](veterans-apache-junction-az.md) — source: <https://www.aptologia.com/us/studies/veterans/apache-junction-az>
+- [Veterans in Apex, NC: 4.7% Are Veterans](veterans-apex-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/apex-nc>
+- [Veterans in Appleton, WI: 6.1% Are Veterans](veterans-appleton-wi.md) — source: <https://www.aptologia.com/us/studies/veterans/appleton-wi>
+- [Veterans in Appling County, GA: 5.0% Are Veterans](veterans-appling-county-ga.md) — source: <https://www.aptologia.com/us/studies/veterans/appling-county-ga>
+- [Veterans in Appomattox County, VA: 9.6% Are Veterans](veterans-appomattox-county-va.md) — source: <https://www.aptologia.com/us/studies/veterans/appomattox-county-va>
+- [Veterans in Archer County, TX: 7.9% Are Veterans](veterans-archer-county-tx.md) — source: <https://www.aptologia.com/us/studies/veterans/archer-county-tx>
+- [Veterans in Arenac County, MI: 8.3% Are Veterans](veterans-arenac-county-mi.md) — source: <https://www.aptologia.com/us/studies/veterans/arenac-county-mi>
+- [Veterans in Arkadelphia, AR: 3.7% Are Veterans](veterans-arkadelphia-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/arkadelphia-ar>
+- [Veterans in Arkansas County, AR: 5.5% Are Veterans](veterans-arkansas-county-ar.md) — source: <https://www.aptologia.com/us/studies/veterans/arkansas-county-ar>
+- [Veterans in Arkwright, SC: 2.5% Are Veterans](veterans-arkwright-sc.md) — source: <https://www.aptologia.com/us/studies/veterans/arkwright-sc>
+- [Veterans in Armstrong County, PA: 8.6% Are Veterans](veterans-armstrong-county-pa.md) — source: <https://www.aptologia.com/us/studies/veterans/armstrong-county-pa>
+- [Veterans in Arnold, MO: 6.3% Are Veterans](veterans-arnold-mo.md) — source: <https://www.aptologia.com/us/studies/veterans/arnold-mo>
+- [Veterans in Arvada, CO: 6.4% Are Veterans](veterans-arvada-co.md) — source: <https://www.aptologia.com/us/studies/veterans/arvada-co>
+- [Veterans in Asheboro, NC: 7.3% Are Veterans](veterans-asheboro-nc.md) — source: <https://www.aptologia.com/us/studies/veterans/asheboro-nc>
+- [Veterans in Ashland, KY: 8.7% Are Veterans](veterans-ashland-ky.md) — source: <https://www.aptologia.com/us/studies/veterans/ashland-ky>
