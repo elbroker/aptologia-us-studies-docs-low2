@@ -1,0 +1,96 @@
+---
+title: "Year Homes Were Built in ZIP Code 82433 (Meeteetse, WY): 4.0% Built Since 2010"
+description: "In ZIP Code 82433 (Meeteetse, WY), 4.0% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%). ZIP 82433 has the 9th low"
+---
+
+# Year Homes Were Built in ZIP Code 82433 (Meeteetse, WY): 4.0% Built Since 2010
+
+In ZIP Code 82433 (Meeteetse, WY), 4.0% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%). ZIP 82433 has the 9th lowest…
+
+## Year Homes Were Built in ZIP Code 82433 (Meeteetse, WY)
+
+In ZIP Code 82433 (Meeteetse, WY), 4.0% of homes were built in 2010 or later. That is less than half the U.S. share (11.4%).
+
+ZIP 82433 has the 9th lowest share of 62 Wyoming ZIP codes.
+
+It also stands out on “1970–1979”: 29.1%, against 14.2% nationwide.
+
+## How it compares
+
+ZIP 82433 4.0% Park County 12.4% Wyoming 11.7% United States 11.4%
+
+## The full picture in ZIP 82433
+
+The dark line marks the U.S. share.
+
+2020 or later 0.3% 2010–2019 3.7% 2000–2009 8.6% 1990–1999 10.3% 1980–1989 12.7% 1970–1979 29.1% 1960–1969 7.8% 1950–1959 1.1% 1940–1949 10.1% 1939 or earlier 16.3% Group Homes Share Wyoming U.S.
+
+2020 or later 2 0.3% 1.5% 2.0%
+
+2010–2019 24 3.7% 10.2% 9.4%
+
+2000–2009 56 8.6% 14.3% 13.6%
+
+1990–1999 67 10.3% 10.8% 12.4%
+
+1980–1989 83 12.7% 14.1% 12.9%
+
+1970–1979 190 29.1% 19.0% 14.2%
+
+1960–1969 51 7.8% 7.2% 9.9%
+
+1950–1959 7 1.1% 8.1% 9.5%
+
+1940–1949 66 10.1% 4.1% 4.4%
+
+1939 or earlier 106 16.3% 10.8% 11.7%
+
+## Where ZIP 82433 falls among Wyoming ZIP codes
+
+Each bar counts Wyoming ZIP codes. The purple bar is where ZIP 82433 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 58 Wyoming ZIP codes with 1,000 or more residents, those with a higher share of homeowners spending 30% or more on housing tend to have a higher share of homes built since 2010 (correlation 0.45). ZIP 82433's share of homeowners spending 30% or more on housing is 22.8%. Going by that alone, you would expect its share of homes built since 2010 to be about 12.4%. It is 4.0%.
+
+↑ Share of homes built since 2010 (0.8% to 34.9%) Share of homeowners spending 30% or more on housing (5.6% to 48.1%) → Each dot is one of the Wyoming ZIP codes. The purple dot is ZIP 82433. Two things moving together does not mean one causes the other.
+
+## ZIP 82433's statistical twins
+
+We compared ZIP 82433 with 57 other Wyoming ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 82443.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 82433 1,041 4.0%
+
+ZIP 82443 4,533 3.6%
+
+ZIP 82401 7,067 3.8%
+
+ZIP 82431 3,224 5.0%
+
+ZIP 82414 16,582 14.6%
+
+ZIP 82201 6,245 8.0%
+
+## What else is unusual about ZIP 82433
+
+Measure ZIP 82433 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 85.9% higher than about 99%
+
+Share of households that moved in since 2020 8.0% lower than about 98%
+
+Share of households without internet 23.4% higher than about 97%
+
+Share of one-person households 44.9% higher than about 96%
+
+Share of households earning $200,000 or more 1.2% lower than about 95%
+
+Unemployment rate 0.6% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/82433](https://www.aptologia.com/us/studies/year-homes-were-built/82433)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

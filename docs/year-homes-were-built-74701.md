@@ -1,0 +1,110 @@
+---
+title: "Year Homes Were Built in ZIP Code 74701 (Durant, OK): 19.2% Built Since 2010"
+description: "In ZIP Code 74701 (Durant, OK), 19.2% of homes were built in 2010 or later. That is 7.8 percentage points above the U.S. share (11.4%). It also stands"
+---
+
+# Year Homes Were Built in ZIP Code 74701 (Durant, OK): 19.2% Built Since 2010
+
+In ZIP Code 74701 (Durant, OK), 19.2% of homes were built in 2010 or later. That is 7.8 percentage points above the U.S. share (11.4%). It also stands out
+
+In ZIP Code 74701 (Durant, OK), 19.2% of homes were built in 2010 or later. That is 7.8 percentage points above the U.S. share (11.4%). It also stands out on…
+
+## Year Homes Were Built in ZIP Code 74701 (Durant, OK)
+
+In ZIP Code 74701 (Durant, OK), 19.2% of homes were built in 2010 or later. That is 7.8 percentage points above the U.S. share (11.4%).
+
+It also stands out on “2010–2019”: 16.2%, against 9.4% nationwide.
+
+ZIP 74701 has the 68th highest share of 389 Oklahoma ZIP codes.
+
+## How it compares
+
+ZIP 74701 19.2% Bryan County 19.9% Oklahoma 13.3% United States 11.4%
+
+## The full picture in ZIP 74701
+
+The dark line marks the U.S. share.
+
+2020 or later 3.0% 2010–2019 16.2% 2000–2009 14.6% 1990–1999 12.2% 1980–1989 14.5% 1970–1979 17.3% 1960–1969 5.8% 1950–1959 6.9% 1940–1949 3.4% 1939 or earlier 6.1% Group Homes Share Oklahoma U.S.
+
+2020 or later 347 3.0% 2.0% 2.0%
+
+2010–2019 1,846 16.2% 11.2% 9.4%
+
+2000–2009 1,668 14.6% 13.2% 13.6%
+
+1990–1999 1,392 12.2% 10.3% 12.4%
+
+1980–1989 1,653 14.5% 13.8% 12.9%
+
+1970–1979 1,967 17.3% 17.6% 14.2%
+
+1960–1969 662 5.8% 10.8% 9.9%
+
+1950–1959 783 6.9% 9.3% 9.5%
+
+1940–1949 388 3.4% 4.8% 4.4%
+
+1939 or earlier 690 6.1% 6.9% 11.7%
+
+## Where ZIP 74701 falls among Oklahoma ZIP codes
+
+Each bar counts Oklahoma ZIP codes. The purple bar is where ZIP 74701 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 393 Oklahoma ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of homes built since 2010 (correlation 0.58). ZIP 74701's median home value is $206,600. Going by that alone, you would expect its share of homes built since 2010 to be about 15.0%. It is 19.2%.
+
+↑ Share of homes built since 2010 (0.8% to 47.5%) Median home value ($67,500 to $441,500) → Each dot is one of the Oklahoma ZIP codes; 197 of 393 are drawn. The purple dot is ZIP 74701. Two things moving together does not mean one causes the other.
+
+## ZIP 74701's statistical twins
+
+We compared ZIP 74701 with 399 other Oklahoma ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 74730.
+
+ZIP code Residents Share of homes built since 2010
+
+ZIP 74701 27,497 19.2%
+
+ZIP 74730 5,807 32.0%
+
+ZIP 74403 29,217 4.4%
+
+ZIP 74464 31,116 14.0%
+
+ZIP 73401 36,833 9.8%
+
+ZIP 74501 28,616 9.6%
+
+## What else is unusual about ZIP 74701
+
+Measure ZIP 74701 Against U.S. ZIP codes
+
+Share of residents without health insurance 19.7% higher than about 95%
+
+## Highest and lowest in Bryan County
+
+ZIP code Share of homes built since 2010
+
+ZIP 74730 32.0%
+
+ZIP 74731 21.8%
+
+ZIP 74701 19.2%
+
+ZIP 74726 19.2%
+
+ZIP 73449 16.9%
+
+ZIP 74729 15.3%
+
+ZIP 74733 15.0%
+
+ZIP 74723 14.6%
+
+8 ZIP codes in Bryan County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/year-homes-were-built/74701](https://www.aptologia.com/us/studies/year-homes-were-built/74701)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
