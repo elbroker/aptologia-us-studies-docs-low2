@@ -1,0 +1,116 @@
+---
+title: "People Without Health Insurance in ZIP Code 87013 (Cuba, NM)"
+description: "In ZIP Code 87013 (Cuba, NM), 12.6% of residents have no health insurance. That is 4.2 percentage points above the U.S. share (8.4%). It also stands o"
+---
+
+# People Without Health Insurance in ZIP Code 87013 (Cuba, NM)
+
+In ZIP Code 87013 (Cuba, NM), 12.6% of residents have no health insurance. That is 4.2 percentage points above the U.S. share (8.4%). It also stands out on
+
+In ZIP Code 87013 (Cuba, NM), 12.6% of residents have no health insurance. That is 4.2 percentage points above the U.S. share (8.4%).
+
+It also stands out on “Insured”: 87.4%, against 91.6% nationwide.
+
+ZIP 87013 has the 66th highest share of 222 New Mexico ZIP codes.
+
+## How it compares
+
+ZIP 87013 12.6% Sandoval County 6.5% New Mexico 9.6% United States 8.4%
+
+## The full picture in ZIP 87013
+
+The dark line marks the U.S. share.
+
+Insured 87.4% Uninsured, under 19 1.6% Uninsured, 19–25 2.4% Uninsured, 26–34 3.2% Uninsured, 35–44 1.6% Uninsured, 45–54 1.2% Uninsured, 55–64 2.6% Uninsured, 65 and older under 0.1% Group Civilian residents Share New Mexico U.S.
+
+Insured 4,587 87.4% 90.4% 91.6%
+
+Uninsured, under 19 83 1.6% 1.4% 1.3%
+
+Uninsured, 19–25 125 2.4% 1.5% 1.2%
+
+Uninsured, 26–34 166 3.2% 1.9% 1.8%
+
+Uninsured, 35–44 86 1.6% 1.8% 1.6%
+
+Uninsured, 45–54 63 1.2% 1.6% 1.3%
+
+Uninsured, 55–64 135 2.6% 1.4% 1.0%
+
+Uninsured, 65 and older 2 under 0.1% 0.2% 0.1%
+
+## Where ZIP 87013 falls among New Mexico ZIP codes
+
+Each bar counts New Mexico ZIP codes. The purple bar is where ZIP 87013 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 167 New Mexico ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a lower share of residents without health insurance (correlation -0.43). ZIP 87013's median home value is $75,400. Going by that alone, you would expect its share of residents without health insurance to be about 13.1%. It is 12.6%, close to what you would expect.
+
+↑ Share of residents without health insurance (0.0% to 33.7%) Median home value ($28,000 to $673,100) → Each dot is one of the New Mexico ZIP codes. The purple dot is ZIP 87013. Two things moving together does not mean one causes the other.
+
+## ZIP 87013's statistical twins
+
+We compared ZIP 87013 with 178 other New Mexico ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 87364.
+
+ZIP code Residents Share of residents without health insurance
+
+ZIP 87013 5,251 12.6%
+
+ZIP 87364 1,632 17.6%
+
+ZIP 87455 1,480 14.5%
+
+ZIP 87461 1,307 12.7%
+
+ZIP 87326 2,489 20.4%
+
+ZIP 87037 1,481 12.8%
+
+## What else is unusual about ZIP 87013
+
+Measure ZIP 87013 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 89.0% higher than about 99%
+
+Share of households without internet 42.2% higher than about 99%
+
+Share of commuters traveling an hour or more 38.1% higher than about 99%
+
+Share of renters spending 30% or more on rent 70.4% higher than about 99%
+
+Unemployment rate 18.5% higher than about 99%
+
+Share of households earning $200,000 or more 0.1% lower than about 99%
+
+## Highest and lowest in Sandoval County
+
+ZIP code Share of residents without health insurance
+
+ZIP 87072 36.4%
+
+ZIP 87052 15.9%
+
+ZIP 87025 14.3%
+
+ZIP 87013 12.6%
+
+ZIP 87018 10.3%
+
+ZIP 87041 4.6%
+
+ZIP 87048 3.9%
+
+ZIP 87544 3.3%
+
+ZIP 87047 2.5%
+
+ZIP 87043 0.8%
+
+16 ZIP codes in Sandoval County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/people-without-health-insurance/87013](https://www.aptologia.com/us/studies/people-without-health-insurance/87013)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
