@@ -1,0 +1,112 @@
+---
+title: "Rent Price Distribution in ZIP Code 28273 (Charlotte, NC)"
+description: "In ZIP Code 28273 (Charlotte, NC), 21.3% of renters pay $2,000 or more a month. That is 3.0 percentage points below the U.S. share (24.3%). It also st"
+---
+
+# Rent Price Distribution in ZIP Code 28273 (Charlotte, NC)
+
+In ZIP Code 28273 (Charlotte, NC), 21.3% of renters pay $2,000 or more a month. That is 3.0 percentage points below the U.S. share (24.3%). It also stands…
+
+In ZIP Code 28273 (Charlotte, NC), 21.3% of renters pay $2,000 or more a month. That is 3.0 percentage points below the U.S. share (24.3%).
+
+It also stands out on “$1,500–$1,999”: 53.0%, against 21.1% nationwide.
+
+ZIP 28273 has the 57th highest share of 378 North Carolina ZIP codes.
+
+## How it compares
+
+ZIP 28273 21.3% Mecklenburg County 22.6% North Carolina 11.9% United States 24.3%
+
+## The full picture in ZIP 28273
+
+The dark line marks the U.S. share.
+
+Under $500 0.6% $500–$999 1.6% $1,000–$1,499 23.4% $1,500–$1,999 53.0% $2,000–$2,499 13.5% $2,500–$2,999 4.7% $3,000 or more 3.1% Group Renter homes Share North Carolina U.S.
+
+Under $500 58 0.6% 6.6% 6.3%
+
+$500–$999 153 1.6% 27.5% 20.2%
+
+$1,000–$1,499 2,172 23.4% 32.6% 28.1%
+
+$1,500–$1,999 4,921 53.0% 21.4% 21.1%
+
+$2,000–$2,499 1,252 13.5% 7.8% 12.0%
+
+$2,500–$2,999 436 4.7% 2.2% 5.5%
+
+$3,000 or more 287 3.1% 1.8% 6.8%
+
+## Where ZIP 28273 falls among North Carolina ZIP codes
+
+Each bar counts North Carolina ZIP codes. The purple bar is where ZIP 28273 falls. The ends group the lowest and highest 1%.
+
+## ZIP 28273 breaks a North Carolina pattern
+
+Across 604 North Carolina ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of renters paying $2,000 or more (correlation 0.74). ZIP 28273's share of households earning $200,000 or more is 7.5%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 7.3%. It is 21.3%, much higher than expected.
+
+↑ Share of renters paying $2,000 or more (0.0% to 47.1%) Share of households earning $200,000 or more (0.1% to 36.4%) → Each dot is one of the North Carolina ZIP codes; 202 of 604 are drawn. The purple dot is ZIP 28273. Two things moving together does not mean one causes the other.
+
+## ZIP 28273's statistical twins
+
+We compared ZIP 28273 with 690 other North Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 27616.
+
+ZIP code Residents Share of renters paying $2,000 or more
+
+ZIP 28273 50,966 21.3%
+
+ZIP 27616 63,520 22.2%
+
+ZIP 28134 13,245 26.6%
+
+ZIP 28027 81,772 20.8%
+
+ZIP 27603 53,972 22.8%
+
+ZIP 28213 45,904 16.1%
+
+## What else is unusual about ZIP 28273
+
+Measure ZIP 28273 Against U.S. ZIP codes
+
+Share of homeowners with no mortgage 20.0% lower than about 99%
+
+Share of homes built since 2010 32.4% higher than about 97%
+
+Share of residents 65 or older 8.0% lower than about 97%
+
+Share of households that moved in since 2020 37.4% higher than about 96%
+
+Share of homes in buildings with 10 or more units 33.4% higher than about 96%
+
+## Highest and lowest in Mecklenburg County
+
+ZIP code Share of renters paying $2,000 or more
+
+ZIP 28202 45.2%
+
+ZIP 28203 44.2%
+
+ZIP 28277 40.5%
+
+ZIP 28078 36.4%
+
+ZIP 28211 36.3%
+
+ZIP 28217 14.1%
+
+ZIP 28205 13.6%
+
+ZIP 28262 11.4%
+
+ZIP 28208 9.8%
+
+ZIP 28212 7.8%
+
+29 ZIP codes in Mecklenburg County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/28273](https://www.aptologia.com/us/studies/rent-price-distribution/28273)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

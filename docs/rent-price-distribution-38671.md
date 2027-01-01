@@ -1,0 +1,90 @@
+---
+title: "Rent Price Distribution in ZIP Code 38671 (Southaven, MS)"
+description: "In ZIP Code 38671 (Southaven, MS), 6.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on…"
+---
+
+# Rent Price Distribution in ZIP Code 38671 (Southaven, MS)
+
+In ZIP Code 38671 (Southaven, MS), 6.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on…
+
+In ZIP Code 38671 (Southaven, MS), 6.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+It also stands out on “$1,000–$1,499”: 56.0%, against 28.1% nationwide.
+
+ZIP 38671 has the 13th highest share of 130 Mississippi ZIP codes.
+
+## How it compares
+
+ZIP 38671 6.4% DeSoto County 16.3% Mississippi 3.2% United States 24.3%
+
+## The full picture in ZIP 38671
+
+The dark line marks the U.S. share.
+
+Under $500 2.0% $500–$999 6.9% $1,000–$1,499 56.0% $1,500–$1,999 28.7% $2,000–$2,499 5.9% $2,500–$2,999 0.5% $3,000 or more 0.0% Group Renter homes Share Mississippi U.S.
+
+Under $500 101 2.0% 12.5% 6.3%
+
+$500–$999 341 6.9% 42.3% 20.2%
+
+$1,000–$1,499 2,779 56.0% 32.8% 28.1%
+
+$1,500–$1,999 1,427 28.7% 9.3% 21.1%
+
+$2,000–$2,499 293 5.9% 2.2% 12.0%
+
+$2,500–$2,999 23 0.5% 0.4% 5.5%
+
+$3,000 or more 0 0.0% 0.6% 6.8%
+
+## Where ZIP 38671 falls among Mississippi ZIP codes
+
+Each bar counts Mississippi ZIP codes. The purple bar is where ZIP 38671 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 247 Mississippi ZIP codes with 1,000 or more residents, those with a higher share of homes with four or more bedrooms tend to have a higher share of renters paying $2,000 or more (correlation 0.54). ZIP 38671's share of homes with four or more bedrooms is 20.0%. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 3.0%. It is 6.4%.
+
+↑ Share of renters paying $2,000 or more (0.0% to 41.1%) Share of homes with four or more bedrooms (5.8% to 46.4%) → Each dot is one of the Mississippi ZIP codes. The purple dot is ZIP 38671. Two things moving together does not mean one causes the other.
+
+## ZIP 38671's statistical twins
+
+We compared ZIP 38671 with 324 other Mississippi ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 39208.
+
+ZIP code Residents Share of renters paying $2,000 or more
+
+ZIP 38671 37,319 6.4%
+
+ZIP 39208 34,442 3.6%
+
+ZIP 38637 26,647 5.4%
+
+ZIP 38680 6,839 3.6%
+
+ZIP 38801 29,858 6.1%
+
+ZIP 39702 23,484 4.4%
+
+## Highest and lowest in DeSoto County
+
+ZIP code Share of renters paying $2,000 or more
+
+ZIP 38672 77.3%
+
+ZIP 38654 41.1%
+
+ZIP 38632 14.5%
+
+ZIP 38671 6.4%
+
+ZIP 38637 5.4%
+
+ZIP 38680 3.6%
+
+6 ZIP codes in DeSoto County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/38671](https://www.aptologia.com/us/studies/rent-price-distribution/38671)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
