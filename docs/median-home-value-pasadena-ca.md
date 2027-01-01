@@ -1,0 +1,88 @@
+---
+title: "Median Home Value in Pasadena, CA: $1,093,300"
+description: "The median home value in Pasadena, CA is $1,093,300. That is 3.3 times the U.S. figure ($332,700). It is higher than in about 98% of U.S. cities and t"
+---
+
+# Median Home Value in Pasadena, CA: $1,093,300
+
+The median home value in Pasadena, CA is $1,093,300. That is 3.3 times the U.S. figure ($332,700). It is higher than in about 98% of U.S. cities and towns.
+
+## Median Home Value in Pasadena, CA
+
+The median home value in Pasadena, CA is $1,093,300. That is 3.3 times the U.S. figure ($332,700).
+
+It is higher than in about 98% of U.S. cities and towns.
+
+## How it compares
+
+Pasadena $1,093,300 Los Angeles County $834,200 California $734,700 United States $332,700
+
+## Where Pasadena falls among California cities and towns
+
+Each bar counts California cities and towns. The purple bar is where Pasadena falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,041 California cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher median home value (correlation 0.88). Pasadena's share of households earning $200,000 or more is 23.5%. Going by that alone, you would expect its median home value to be about $855,945. It is $1,093,300.
+
+↑ Median home value ($148,600 to over $2,000,000) Share of households earning $200,000 or more (0.0% to 66.8%) → Each dot is one of the California cities and towns; 209 of 1,041 are drawn. The purple dot is Pasadena. Two things moving together does not mean one causes the other.
+
+## Pasadena's statistical twins
+
+We compared Pasadena with 1,061 other California cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Burbank.
+
+City or town Residents Median home value
+
+Pasadena 136,969 $1,093,300
+
+Burbank 104,546 $1,089,100
+
+Glendale 190,748 $1,102,300
+
+Culver City 39,931 $1,142,900
+
+Oakland 439,418 $929,900
+
+San Diego 1,389,526 $906,700
+
+## What else is unusual about Pasadena
+
+Measure Pasadena Against U.S. cities and towns
+
+Share of homes in buildings with 10 or more units 35.2% higher than about 98%
+
+Share of homeowners spending 30% or more on housing 36.3% higher than about 95%
+
+Share of workers who work from home 27.6% higher than about 94%
+
+## Highest and lowest in Los Angeles County
+
+City or town Median home value
+
+Beverly Hills over $2,000,000
+
+Hermosa Beach over $2,000,000
+
+Hidden Hills over $2,000,000
+
+La Cañada Flintridge over $2,000,000
+
+Malibu over $2,000,000
+
+Palmdale $471,000
+
+Lancaster $446,600
+
+Elizabeth Lake $411,900
+
+Sun Village $384,700
+
+Lake Los Angeles $322,300
+
+130 cities and towns in Los Angeles County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-home-value/pasadena-ca](https://www.aptologia.com/us/studies/median-home-value/pasadena-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
