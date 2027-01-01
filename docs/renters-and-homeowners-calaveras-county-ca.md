@@ -1,0 +1,116 @@
+---
+title: "Renters and Homeowners in Calaveras County, CA: 16.0% Rent"
+description: "In Calaveras County, CA, 16.0% of households rent their home. That is less than half the U.S. share (34.8%). Calaveras County has the lowest share of "
+---
+
+# Renters and Homeowners in Calaveras County, CA: 16.0% Rent
+
+In Calaveras County, CA, 16.0% of households rent their home. That is less than half the U.S. share (34.8%). Calaveras County has the lowest share of 57…
+
+## Renters and Homeowners in Calaveras County, CA
+
+In Calaveras County, CA, 16.0% of households rent their home. That is less than half the U.S. share (34.8%).
+
+Calaveras County has the lowest share of 57 California counties.
+
+It also stands out on “Own”: 84.0%, against 65.2% nationwide.
+
+It is lower than in about 94% of U.S. counties.
+
+## How it compares
+
+Calaveras County 16.0% California 44.1% United States 34.8%
+
+## The full picture in Calaveras County
+
+The dark line marks the U.S. share.
+
+Own 84.0% Rent 16.0% Group Occupied homes Share California U.S.
+
+Own 15,480 84.0% 55.9% 65.2%
+
+Rent 2,957 16.0% 44.1% 34.8%
+
+## Where Calaveras County falls among California counties
+
+Each bar counts California counties. The purple bar is where Calaveras County falls. The ends group the lowest and highest 1%.
+
+## Calaveras County breaks a California pattern
+
+Across 58 California counties with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a lower share of households that rent (correlation -0.70). Calaveras County's share of vacant homes kept for seasonal use is 84.1%. Going by that alone, you would expect its share of households that rent to be about 25.5%. It is 16.0%, much lower than expected.
+
+↑ Share of households that rent (16.0% to 61.8%) Share of vacant homes kept for seasonal use (4.9% to 95.0%) → Each dot is one of the California counties. The purple dot is Calaveras County. Two things moving together does not mean one causes the other.
+
+## Calaveras County's statistical twins
+
+We compared Calaveras County with 57 other California counties across up to 35 measures of housing, income, work and daily life. The closest match is Amador County.
+
+County Residents Share of households that rent
+
+Calaveras County 46,248 16.0%
+
+Amador County 41,428 19.6%
+
+Mariposa County 17,082 25.3%
+
+Tuolumne County 54,498 26.1%
+
+Nevada County 102,481 24.5%
+
+Plumas County 19,423 25.4%
+
+## What else is unusual about Calaveras County
+
+Measure Calaveras County Against U.S. counties
+
+Share of homeowners spending 30% or more on housing 36.6% higher than about 99%
+
+Median age 52.0 years higher than about 96%
+
+Share of commuters traveling an hour or more 18.9% higher than about 96%
+
+Share of vacant homes kept for seasonal use 84.1% higher than about 96%
+
+Share of households without a car 2.3% lower than about 96%
+
+Share of renters paying $2,000 or more 29.5% higher than about 95%
+
+## Cities and towns in Calaveras County
+
+City or town Residents Share of households that rent
+
+Rancho Calaveras 7,131 5.0%
+
+Copperopolis 4,285 15.7%
+
+Angels 3,716 18.9%
+
+San Andreas 2,979 29.6%
+
+Arnold 2,482 15.7%
+
+Murphys 1,951 28.5%
+
+Forest Meadows 1,623 5.9%
+
+Mokelumne Hill 968 17.6%
+
+Valley Springs 910 23.5%
+
+West Point 909 26.8%
+
+Wallace 714 35.5%
+
+Vallecito 562 17.1%
+
+Rail Road Flat 498 16.4%
+
+Paloma 450 0.0%
+
+Dorrington 406 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/renters-and-homeowners/calaveras-county-ca](https://www.aptologia.com/us/studies/renters-and-homeowners/calaveras-county-ca)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
