@@ -12001,3 +12001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Median Home Value in Adams County, WI: $200,800](median-home-value-adams-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/adams-county-wi>
 - [Median Home Value in Aiken, SC: $286,800](median-home-value-aiken-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/aiken-sc>
 - [Median Home Value in Ainaloa, HI: $228,300](median-home-value-ainaloa-hi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ainaloa-hi>
+- [Median Home Value in Aitkin County, MN: $255,800](median-home-value-aitkin-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/aitkin-county-mn>
+- [Median Home Value in Akron, OH: $122,000](median-home-value-akron-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/akron-oh>
+- [Median Home Value in Alamosa County, CO: $239,100](median-home-value-alamosa-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/alamosa-county-co>
+- [Median Home Value in Albany County, NY: $294,600](median-home-value-albany-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/albany-county-ny>
+- [Median Home Value in Albany County, WY: $333,000](median-home-value-albany-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-home-value/albany-county-wy>
+- [Median Home Value in Albert Lea, MN: $157,500](median-home-value-albert-lea-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/albert-lea-mn>
+- [Median Home Value in Albertville, AL: $188,400](median-home-value-albertville-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/albertville-al>
+- [Median Home Value in Albion, NY: $82,300](median-home-value-albion-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/albion-ny>
+- [Median Home Value in Aleutians East Borough, AK: $135,500](median-home-value-aleutians-east-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/aleutians-east-borough-ak>
+- [Median Home Value in Alexander County, NC: $211,800](median-home-value-alexander-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/alexander-county-nc>
+- [Median Home Value in Alexandria, VA: $735,100](median-home-value-alexandria-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/alexandria-va>
+- [Median Home Value in Alger County, MI: $176,200](median-home-value-alger-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/alger-county-mi>
+- [Median Home Value in Algoma, WI: $153,300](median-home-value-algoma-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/algoma-wi>
+- [Median Home Value in Alleghany County, VA: $125,800](median-home-value-alleghany-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/alleghany-county-va>
+- [Median Home Value in Allen County, KS: $107,600](median-home-value-allen-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/allen-county-ks>
+- [Median Home Value in Allen County, KY: $192,300](median-home-value-allen-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/allen-county-ky>
+- [Median Home Value in Allen Parish, LA: $104,500](median-home-value-allen-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/allen-parish-la>
+- [Median Home Value in Allison Park, PA: $346,900](median-home-value-allison-park-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/allison-park-pa>
+- [Median Home Value in Alpharetta, GA: $649,000](median-home-value-alpharetta-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/alpharetta-ga>
+- [Median Home Value in Alpine, UT: $977,500](median-home-value-alpine-ut.md) — source: <https://www.aptologia.com/us/studies/median-home-value/alpine-ut>
+- [Median Home Value in Altoona, PA: $119,900](median-home-value-altoona-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/altoona-pa>
+- [Median Home Value in Amelia County, VA: $282,400](median-home-value-amelia-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/amelia-county-va>
+- [Median Home Value in Amherst Town, MA: $484,900](median-home-value-amherst-town-ma.md) — source: <https://www.aptologia.com/us/studies/median-home-value/amherst-town-ma>
+- [Median Home Value in Amite County, MS: $100,800](median-home-value-amite-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/amite-county-ms>
+- [Median Home Value in Anaheim, CA: $831,200](median-home-value-anaheim-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/anaheim-ca>
+- [Median Home Value in Anderson County, KS: $171,400](median-home-value-anderson-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/anderson-county-ks>
+- [Median Home Value in Anderson County, SC: $231,900](median-home-value-anderson-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/anderson-county-sc>
+- [Median Home Value in Anderson, IN: $119,000](median-home-value-anderson-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/anderson-in>
+- [Median Home Value in Anderson, SC: $218,200](median-home-value-anderson-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/anderson-sc>
+- [Median Home Value in Andrew County, MO: $215,400](median-home-value-andrew-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/andrew-county-mo>
+- [Median Home Value in Andrews County, TX: $195,700](median-home-value-andrews-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/andrews-county-tx>
+- [Median Home Value in Angelina County, TX: $163,500](median-home-value-angelina-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/angelina-county-tx>
+- [Median Home Value in Annandale, VA: $681,300](median-home-value-annandale-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/annandale-va>
+- [Median Home Value in Annapolis, MD: $548,900](median-home-value-annapolis-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/annapolis-md>
+- [Median Home Value in Annapolis Neck, MD: $739,100](median-home-value-annapolis-neck-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/annapolis-neck-md>
+- [Median Home Value in Anne Arundel County, MD: $467,900](median-home-value-anne-arundel-county-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/anne-arundel-county-md>
+- [Median Home Value in Anoka County, MN: $346,500](median-home-value-anoka-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/anoka-county-mn>
+- [Median Home Value in Ansonia, CT: $287,200](median-home-value-ansonia-ct.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ansonia-ct>
+- [Median Home Value in Antelope County, NE: $130,300](median-home-value-antelope-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/antelope-county-ne>
+- [Median Home Value in Anthem, AZ: $569,900](median-home-value-anthem-az.md) — source: <https://www.aptologia.com/us/studies/median-home-value/anthem-az>
+- [Median Home Value in Antioch, CA: $629,700](median-home-value-antioch-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/antioch-ca>
+- [Median Home Value in Apache County, AZ: $63,700](median-home-value-apache-county-az.md) — source: <https://www.aptologia.com/us/studies/median-home-value/apache-county-az>
+- [Median Home Value in Apison, TN: $459,000](median-home-value-apison-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/apison-tn>
+- [Median Home Value in Appleton, WI: $231,400](median-home-value-appleton-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/appleton-wi>
+- [Median Home Value in Aransas County, TX: $265,400](median-home-value-aransas-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/aransas-county-tx>
+- [Median Home Value in Archuleta County, CO: $478,100](median-home-value-archuleta-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/archuleta-county-co>
+- [Median Home Value in Ardmore, OK: $170,000](median-home-value-ardmore-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ardmore-ok>
+- [Median Home Value in Arkadelphia, AR: $179,300](median-home-value-arkadelphia-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/arkadelphia-ar>
+- [Median Home Value in Arkansas County, AR: $138,100](median-home-value-arkansas-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/arkansas-county-ar>
+- [Median Home Value in Arlington, TX: $304,700](median-home-value-arlington-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/arlington-tx>
+- [Median Home Value in Arlington, VA: $895,000](median-home-value-arlington-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/arlington-va>
+- [Median Home Value in Armstrong County, PA: $157,300](median-home-value-armstrong-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/armstrong-county-pa>
+- [Median Home Value in Arnold, MO: $220,000](median-home-value-arnold-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/arnold-mo>
+- [Median Home Value in Aroostook County, ME: $149,700](median-home-value-aroostook-county-me.md) — source: <https://www.aptologia.com/us/studies/median-home-value/aroostook-county-me>
+- [Median Home Value in Arvada, CO: $632,600](median-home-value-arvada-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/arvada-co>
+- [Median Home Value in Asbury, IA: $339,000](median-home-value-asbury-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/asbury-ia>
+- [Median Home Value in Ashe County, NC: $243,100](median-home-value-ashe-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ashe-county-nc>
+- [Median Home Value in Ashland, OR: $583,800](median-home-value-ashland-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ashland-or>
+- [Median Home Value in Ashtabula County, OH: $159,500](median-home-value-ashtabula-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ashtabula-county-oh>
+- [Median Home Value in Aspen Hill, MD: $570,000](median-home-value-aspen-hill-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/aspen-hill-md>
+- [Median Home Value in Atascosa County, TX: $174,800](median-home-value-atascosa-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/atascosa-county-tx>
+- [Median Home Value in Atchison County, KS: $145,700](median-home-value-atchison-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/atchison-county-ks>
+- [Median Home Value in Atchison County, MO: $106,800](median-home-value-atchison-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/atchison-county-mo>
+- [Median Home Value in Atchison, KS: $129,700](median-home-value-atchison-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/atchison-ks>
+- [Median Home Value in Athens County, OH: $185,000](median-home-value-athens-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/athens-county-oh>
+- [Median Home Value in Atlantic City, NJ: $207,400](median-home-value-atlantic-city-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/atlantic-city-nj>
+- [Median Home Value in Atoka County, OK: $157,600](median-home-value-atoka-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/atoka-county-ok>
+- [Median Home Value in Auburn, NY: $152,800](median-home-value-auburn-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/auburn-ny>
+- [Median Home Value in Augusta-Richmond County, GA: $178,400](median-home-value-augusta-richmond-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/augusta-richmond-county-ga>
+- [Median Home Value in Aurora, NE: $233,900](median-home-value-aurora-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/aurora-ne>
+- [Median Home Value in Avon Park, FL: $144,700](median-home-value-avon-park-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/avon-park-fl>
+- [Median Home Value in Avondale, AZ: $394,600](median-home-value-avondale-az.md) — source: <https://www.aptologia.com/us/studies/median-home-value/avondale-az>
+- [Median Home Value in Baca County, CO: $122,900](median-home-value-baca-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/baca-county-co>
+- [Median Home Value in Bailey's Crossroads, VA: $416,600](median-home-value-baileys-crossroads-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/baileys-crossroads-va>
+- [Median Home Value in Baker City, OR: $271,400](median-home-value-baker-city-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/baker-city-or>
+- [Median Home Value in Baker County, GA: $119,500](median-home-value-baker-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/baker-county-ga>
+- [Median Home Value in Bakersfield, CA: $371,700](median-home-value-bakersfield-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bakersfield-ca>
+- [Median Home Value in Baldwin, PA: $208,400](median-home-value-baldwin-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/baldwin-pa>
+- [Median Home Value in Ballenger Creek, MD: $387,300](median-home-value-ballenger-creek-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ballenger-creek-md>
+- [Median Home Value in Baltimore, MD: $229,600](median-home-value-baltimore-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/baltimore-md>
+- [Median Home Value in Bandera County, TX: $278,400](median-home-value-bandera-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bandera-county-tx>
+- [Median Home Value in Baraga County, MI: $138,100](median-home-value-baraga-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/baraga-county-mi>
+- [Median Home Value in Barren County, KY: $178,000](median-home-value-barren-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/barren-county-ky>
+- [Median Home Value in Barrow County, GA: $294,700](median-home-value-barrow-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/barrow-county-ga>
+- [Median Home Value in Barry County, MO: $187,800](median-home-value-barry-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/barry-county-mo>
+- [Median Home Value in Bartholomew County, IN: $232,800](median-home-value-bartholomew-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bartholomew-county-in>
+- [Median Home Value in Barton County, MO: $136,500](median-home-value-barton-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/barton-county-mo>
+- [Median Home Value in Bartow County, GA: $289,000](median-home-value-bartow-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bartow-county-ga>
+- [Median Home Value in Basehor, KS: $349,900](median-home-value-basehor-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/basehor-ks>
+- [Median Home Value in Bates County, MO: $170,800](median-home-value-bates-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bates-county-mo>
+- [Median Home Value in Bath, ME: $310,900](median-home-value-bath-me.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bath-me>
+- [Median Home Value in Baxley, GA: $72,300](median-home-value-baxley-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/baxley-ga>
+- [Median Home Value in Bay City, MI: $97,600](median-home-value-bay-city-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bay-city-mi>
+- [Median Home Value in Bay St. Louis, MS: $260,200](median-home-value-bay-st-louis-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bay-st-louis-ms>
+- [Median Home Value in Bayfield County, WI: $240,800](median-home-value-bayfield-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bayfield-county-wi>
+- [Median Home Value in Bayou Blue, LA: $189,100](median-home-value-bayou-blue-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bayou-blue-la>
+- [Median Home Value in Beardstown, IL: $82,100](median-home-value-beardstown-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/beardstown-il>
+- [Median Home Value in Beaufort County, NC: $192,700](median-home-value-beaufort-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/beaufort-county-nc>
+- [Median Home Value in Beaufort, SC: $345,400](median-home-value-beaufort-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/beaufort-sc>
+- [Median Home Value in Beaumont, TX: $166,400](median-home-value-beaumont-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/beaumont-tx>
+- [Median Home Value in Beckley, WV: $158,000](median-home-value-beckley-wv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/beckley-wv>
+- [Median Home Value in Bedford County, TN: $281,200](median-home-value-bedford-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bedford-county-tn>
+- [Median Home Value in Beebe, AR: $158,200](median-home-value-beebe-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/beebe-ar>
+- [Median Home Value in Belen, NM: $166,100](median-home-value-belen-nm.md) — source: <https://www.aptologia.com/us/studies/median-home-value/belen-nm>
+- [Median Home Value in Bell County, TX: $241,000](median-home-value-bell-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bell-county-tx>
+- [Median Home Value in Bellaire, TX: $1,037,500](median-home-value-bellaire-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bellaire-tx>
+- [Median Home Value in Belleville, IL: $141,300](median-home-value-belleville-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/belleville-il>
+- [Median Home Value in Bellevue, WA: $1,340,300](median-home-value-bellevue-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bellevue-wa>
+- [Median Home Value in Belmont, CA: over $2,000,000](median-home-value-belmont-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/belmont-ca>
+- [Median Home Value in Belmont County, OH: $154,900](median-home-value-belmont-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/belmont-county-oh>
+- [Median Home Value in Beltrami County, MN: $237,500](median-home-value-beltrami-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/beltrami-county-mn>
+- [Median Home Value in Belvedere, SC: $143,500](median-home-value-belvedere-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/belvedere-sc>
+- [Median Home Value in Bend, OR: $718,400](median-home-value-bend-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bend-or>
+- [Median Home Value in Bennington, VT: $191,700](median-home-value-bennington-vt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bennington-vt>
+- [Median Home Value in Benton County, IA: $208,200](median-home-value-benton-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/benton-county-ia>
+- [Median Home Value in Benton County, IN: $151,000](median-home-value-benton-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/benton-county-in>
+- [Median Home Value in Bentonville, AR: $428,500](median-home-value-bentonville-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bentonville-ar>
+- [Median Home Value in Benzie County, MI: $285,700](median-home-value-benzie-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/benzie-county-mi>
+- [Median Home Value in Bergen County, NJ: $623,000](median-home-value-bergen-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bergen-county-nj>
+- [Median Home Value in Bergenfield, NJ: $491,500](median-home-value-bergenfield-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bergenfield-nj>
+- [Median Home Value in Berkeley, CA: $1,413,900](median-home-value-berkeley-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/berkeley-ca>
+- [Median Home Value in Berkeley, MO: $82,300](median-home-value-berkeley-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/berkeley-mo>
+- [Median Home Value in Berlin, NH: $131,000](median-home-value-berlin-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/berlin-nh>
+- [Median Home Value in Bertie County, NC: $98,500](median-home-value-bertie-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bertie-county-nc>
+- [Median Home Value in Berwyn, IL: $299,800](median-home-value-berwyn-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/berwyn-il>
+- [Median Home Value in Bessemer, AL: $135,900](median-home-value-bessemer-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bessemer-al>
+- [Median Home Value in Bethany, OR: $751,700](median-home-value-bethany-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bethany-or>
+- [Median Home Value in Bethel Park, PA: $273,400](median-home-value-bethel-park-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bethel-park-pa>
+- [Median Home Value in Bethesda, MD: $1,169,900](median-home-value-bethesda-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bethesda-md>
+- [Median Home Value in Bethlehem, PA: $260,400](median-home-value-bethlehem-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bethlehem-pa>
+- [Median Home Value in Bettendorf, IA: $306,500](median-home-value-bettendorf-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bettendorf-ia>
+- [Median Home Value in Beverly Hills, MI: $511,000](median-home-value-beverly-hills-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/beverly-hills-mi>
+- [Median Home Value in Bibb County, GA: $174,500](median-home-value-bibb-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bibb-county-ga>
+- [Median Home Value in Biloxi, MS: $225,100](median-home-value-biloxi-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/biloxi-ms>
+- [Median Home Value in Blackfoot, ID: $262,500](median-home-value-blackfoot-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/blackfoot-id>
+- [Median Home Value in Blackhawk, SD: $273,300](median-home-value-blackhawk-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/blackhawk-sd>
+- [Median Home Value in Blacksburg, VA: $446,300](median-home-value-blacksburg-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/blacksburg-va>
+- [Median Home Value in Blaine County, ID: $735,300](median-home-value-blaine-county-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/blaine-county-id>
+- [Median Home Value in Blaine County, MT: $155,500](median-home-value-blaine-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/blaine-county-mt>
+- [Median Home Value in Blanco County, TX: $483,500](median-home-value-blanco-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/blanco-county-tx>
+- [Median Home Value in Bland County, VA: $152,100](median-home-value-bland-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bland-county-va>
+- [Median Home Value in Bledsoe County, TN: $189,400](median-home-value-bledsoe-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bledsoe-county-tn>
+- [Median Home Value in Bloomfield, NM: $161,200](median-home-value-bloomfield-nm.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bloomfield-nm>
+- [Median Home Value in Bloomington, IN: $321,400](median-home-value-bloomington-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bloomington-in>
+- [Median Home Value in Bluffton, SC: $492,100](median-home-value-bluffton-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bluffton-sc>
+- [Median Home Value in Blythe, CA: $225,000](median-home-value-blythe-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/blythe-ca>
+- [Median Home Value in Boca Raton, FL: $722,700](median-home-value-boca-raton-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boca-raton-fl>
+- [Median Home Value in Boiling Springs, SC: $244,400](median-home-value-boiling-springs-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boiling-springs-sc>
+- [Median Home Value in Boise City, ID: $484,800](median-home-value-boise-city-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boise-city-id>
+- [Median Home Value in Boise County, ID: $476,100](median-home-value-boise-county-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boise-county-id>
+- [Median Home Value in Bolivar County, MS: $130,000](median-home-value-bolivar-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bolivar-county-ms>
+- [Median Home Value in Bolivar, TN: $150,200](median-home-value-bolivar-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bolivar-tn>
+- [Median Home Value in Bollinger County, MO: $179,800](median-home-value-bollinger-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bollinger-county-mo>
+- [Median Home Value in Bonner County, ID: $487,900](median-home-value-bonner-county-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bonner-county-id>
+- [Median Home Value in Bonner Springs, KS: $247,200](median-home-value-bonner-springs-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bonner-springs-ks>
+- [Median Home Value in Boone County, AR: $188,900](median-home-value-boone-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boone-county-ar>
+- [Median Home Value in Boone County, KY: $277,300](median-home-value-boone-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boone-county-ky>
+- [Median Home Value in Boone County, WV: $93,100](median-home-value-boone-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boone-county-wv>
+- [Median Home Value in Boone, NC: $411,100](median-home-value-boone-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boone-nc>
+- [Median Home Value in Bosque Farms, NM: $293,100](median-home-value-bosque-farms-nm.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bosque-farms-nm>
+- [Median Home Value in Botetourt County, VA: $289,200](median-home-value-botetourt-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/botetourt-county-va>
+- [Median Home Value in Boulder City, NV: $435,600](median-home-value-boulder-city-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boulder-city-nv>
+- [Median Home Value in Bowie County, TX: $173,000](median-home-value-bowie-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bowie-county-tx>
+- [Median Home Value in Bowie, MD: $459,300](median-home-value-bowie-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bowie-md>
+- [Median Home Value in Bowling Green, KY: $241,900](median-home-value-bowling-green-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bowling-green-ky>
+- [Median Home Value in Bowling Green, OH: $226,100](median-home-value-bowling-green-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bowling-green-oh>
+- [Median Home Value in Box Butte County, NE: $166,600](median-home-value-box-butte-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/box-butte-county-ne>
+- [Median Home Value in Boyd County, KY: $130,700](median-home-value-boyd-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boyd-county-ky>
+- [Median Home Value in Boyle County, KY: $209,900](median-home-value-boyle-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/boyle-county-ky>
+- [Median Home Value in Bradford County, FL: $212,500](median-home-value-bradford-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bradford-county-fl>
+- [Median Home Value in Braintree Town, MA: $656,800](median-home-value-braintree-town-ma.md) — source: <https://www.aptologia.com/us/studies/median-home-value/braintree-town-ma>
+- [Median Home Value in Brazoria County, TX: $301,600](median-home-value-brazoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brazoria-county-tx>
+- [Median Home Value in Brewster County, TX: $227,000](median-home-value-brewster-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brewster-county-tx>
+- [Median Home Value in Briar Chapel, NC: $570,300](median-home-value-briar-chapel-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/briar-chapel-nc>
+- [Median Home Value in Bridge City, LA: $95,700](median-home-value-bridge-city-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bridge-city-la>
+- [Median Home Value in Brighton, AL: $70,800](median-home-value-brighton-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brighton-al>
+- [Median Home Value in Bristol County, RI: $513,800](median-home-value-bristol-county-ri.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bristol-county-ri>
+- [Median Home Value in Bristol, CT: $277,800](median-home-value-bristol-ct.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bristol-ct>
+- [Median Home Value in Broadwater County, MT: $426,600](median-home-value-broadwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/broadwater-county-mt>
+- [Median Home Value in Bronx County, NY: $529,500](median-home-value-bronx-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bronx-county-ny>
+- [Median Home Value in Brookhaven, GA: $692,700](median-home-value-brookhaven-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brookhaven-ga>
+- [Median Home Value in Brookhaven, WV: $261,000](median-home-value-brookhaven-wv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brookhaven-wv>
+- [Median Home Value in Brookings, SD: $265,500](median-home-value-brookings-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brookings-sd>
+- [Median Home Value in Brooklyn Center, MN: $274,300](median-home-value-brooklyn-center-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brooklyn-center-mn>
+- [Median Home Value in Broomfield, CO: $664,500](median-home-value-broomfield-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/broomfield-co>
+- [Median Home Value in Broward County, FL: $414,600](median-home-value-broward-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/broward-county-fl>
+- [Median Home Value in Brown County, IN: $269,100](median-home-value-brown-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brown-county-in>
+- [Median Home Value in Brown County, SD: $221,100](median-home-value-brown-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brown-county-sd>
+- [Median Home Value in Brown County, WI: $266,000](median-home-value-brown-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brown-county-wi>
+- [Median Home Value in Brownsville, TN: $158,100](median-home-value-brownsville-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brownsville-tn>
+- [Median Home Value in Brunswick County, NC: $349,800](median-home-value-brunswick-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/brunswick-county-nc>
+- [Median Home Value in Buchanan County, IA: $176,000](median-home-value-buchanan-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/buchanan-county-ia>
+- [Median Home Value in Buckeye, AZ: $419,800](median-home-value-buckeye-az.md) — source: <https://www.aptologia.com/us/studies/median-home-value/buckeye-az>
+- [Median Home Value in Buckingham County, VA: $173,400](median-home-value-buckingham-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/buckingham-county-va>
+- [Median Home Value in Buckner, KY: $425,400](median-home-value-buckner-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/buckner-ky>
+- [Median Home Value in Buena Vista, MI: $62,000](median-home-value-buena-vista-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/buena-vista-mi>
+- [Median Home Value in Buffalo County, NE: $246,400](median-home-value-buffalo-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/buffalo-county-ne>
+- [Median Home Value in Buffalo County, WI: $213,300](median-home-value-buffalo-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/buffalo-county-wi>
+- [Median Home Value in Buffalo, WY: $300,500](median-home-value-buffalo-wy.md) — source: <https://www.aptologia.com/us/studies/median-home-value/buffalo-wy>
+- [Median Home Value in Bullock County, AL: $81,700](median-home-value-bullock-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bullock-county-al>
+- [Median Home Value in Buncombe County, NC: $391,800](median-home-value-buncombe-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/buncombe-county-nc>
+- [Median Home Value in Bunker Hill Village, TX: over $2,000,000](median-home-value-bunker-hill-village-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bunker-hill-village-tx>
+- [Median Home Value in Bureau County, IL: $126,900](median-home-value-bureau-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/bureau-county-il>
+- [Median Home Value in Burke County, NC: $185,400](median-home-value-burke-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/burke-county-nc>
+- [Median Home Value in Burke County, ND: $158,100](median-home-value-burke-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/burke-county-nd>
+- [Median Home Value in Burleigh County, ND: $324,000](median-home-value-burleigh-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/burleigh-county-nd>
+- [Median Home Value in Burlingame, CA: over $2,000,000](median-home-value-burlingame-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/burlingame-ca>
+- [Median Home Value in Burlington, VT: $444,800](median-home-value-burlington-vt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/burlington-vt>
+- [Median Home Value in Butler County, KY: $111,100](median-home-value-butler-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/butler-county-ky>
+- [Median Home Value in Butler County, MO: $145,100](median-home-value-butler-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/butler-county-mo>
+- [Median Home Value in Butler County, PA: $294,200](median-home-value-butler-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/butler-county-pa>
+- [Median Home Value in Butte, AK: $374,600](median-home-value-butte-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/butte-ak>
+- [Median Home Value in Butte County, CA: $424,700](median-home-value-butte-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/butte-county-ca>
+- [Median Home Value in Butte-Silver Bow (balance), MT: $257,800](median-home-value-butte-silver-bow-balance-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/butte-silver-bow-balance-mt>
+- [Median Home Value in Byram, MS: $206,600](median-home-value-byram-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/byram-ms>
+- [Median Home Value in Cache County, UT: $444,400](median-home-value-cache-county-ut.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cache-county-ut>
+- [Median Home Value in Cairo, GA: $108,800](median-home-value-cairo-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cairo-ga>
+- [Median Home Value in Caldwell County, KY: $118,500](median-home-value-caldwell-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/caldwell-county-ky>
+- [Median Home Value in Caldwell Parish, LA: $93,300](median-home-value-caldwell-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/caldwell-parish-la>
+- [Median Home Value in Caledonia, MN: $157,900](median-home-value-caledonia-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/caledonia-mn>
+- [Median Home Value in Caledonia, WI: $303,400](median-home-value-caledonia-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/caledonia-wi>
+- [Median Home Value in Calera, AL: $235,300](median-home-value-calera-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/calera-al>
+- [Median Home Value in Calhoun County, AL: $156,600](median-home-value-calhoun-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/calhoun-county-al>
+- [Median Home Value in Calhoun County, AR: $110,700](median-home-value-calhoun-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/calhoun-county-ar>
+- [Median Home Value in Calloway County, KY: $183,200](median-home-value-calloway-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/calloway-county-ky>
+- [Median Home Value in Calumet City, IL: $145,200](median-home-value-calumet-city-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/calumet-city-il>
+- [Median Home Value in Camas, WA: $711,700](median-home-value-camas-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/camas-wa>
+- [Median Home Value in Cambridge, MD: $257,900](median-home-value-cambridge-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cambridge-md>
+- [Median Home Value in Camden County, GA: $261,400](median-home-value-camden-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/camden-county-ga>
+- [Median Home Value in Camden County, NJ: $287,100](median-home-value-camden-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/camden-county-nj>
+- [Median Home Value in Cameron County, PA: $88,900](median-home-value-cameron-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cameron-county-pa>
+- [Median Home Value in Camino Tassajara, CA: over $2,000,000](median-home-value-camino-tassajara-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/camino-tassajara-ca>
+- [Median Home Value in Campbell County, TN: $186,500](median-home-value-campbell-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/campbell-county-tn>
+- [Median Home Value in Campbell County, VA: $211,600](median-home-value-campbell-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/campbell-county-va>
+- [Median Home Value in Campbell County, WY: $279,100](median-home-value-campbell-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-home-value/campbell-county-wy>
+- [Median Home Value in Canby, OR: $528,500](median-home-value-canby-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/canby-or>
+- [Median Home Value in Candler County, GA: $159,200](median-home-value-candler-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/candler-county-ga>
+- [Median Home Value in Cannon County, TN: $252,000](median-home-value-cannon-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cannon-county-tn>
+- [Median Home Value in Canton, GA: $407,800](median-home-value-canton-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/canton-ga>
+- [Median Home Value in Canton, OH: $97,800](median-home-value-canton-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/canton-oh>
+- [Median Home Value in Capitol Planning Region, CT: $323,700](median-home-value-capitol-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/median-home-value/capitol-planning-region-ct>
+- [Median Home Value in Carbondale, CO: $900,600](median-home-value-carbondale-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carbondale-co>
+- [Median Home Value in Carefree, AZ: $1,088,100](median-home-value-carefree-az.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carefree-az>
+- [Median Home Value in Carencro, LA: $214,800](median-home-value-carencro-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carencro-la>
+- [Median Home Value in Carmel, IN: $486,800](median-home-value-carmel-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carmel-in>
+- [Median Home Value in Carney, MD: $319,700](median-home-value-carney-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carney-md>
+- [Median Home Value in Caroline County, MD: $290,100](median-home-value-caroline-county-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/caroline-county-md>
+- [Median Home Value in Caroline County, VA: $307,700](median-home-value-caroline-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/caroline-county-va>
+- [Median Home Value in Carpentersville, IL: $234,100](median-home-value-carpentersville-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carpentersville-il>
+- [Median Home Value in Carrboro, NC: $539,400](median-home-value-carrboro-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carrboro-nc>
+- [Median Home Value in Carroll County, MD: $434,000](median-home-value-carroll-county-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carroll-county-md>
+- [Median Home Value in Carroll County, TN: $142,400](median-home-value-carroll-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carroll-county-tn>
+- [Median Home Value in Carroll, IA: $188,700](median-home-value-carroll-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carroll-ia>
+- [Median Home Value in Carrollton, GA: $311,100](median-home-value-carrollton-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carrollton-ga>
+- [Median Home Value in Carson City, NV: $453,000](median-home-value-carson-city-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carson-city-nv>
+- [Median Home Value in Carter County, OK: $168,500](median-home-value-carter-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carter-county-ok>
+- [Median Home Value in Carteret County, NC: $333,300](median-home-value-carteret-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carteret-county-nc>
+- [Median Home Value in Carteret, NJ: $405,800](median-home-value-carteret-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/carteret-nj>
+- [Median Home Value in Cass County, MI: $218,000](median-home-value-cass-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cass-county-mi>
+- [Median Home Value in Cass County, MN: $288,300](median-home-value-cass-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cass-county-mn>
+- [Median Home Value in Cass County, ND: $298,000](median-home-value-cass-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cass-county-nd>
+- [Median Home Value in Caswell County, NC: $164,500](median-home-value-caswell-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/caswell-county-nc>
+- [Median Home Value in Catahoula Parish, LA: $101,800](median-home-value-catahoula-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/catahoula-parish-la>
+- [Median Home Value in Catonsville, MD: $416,900](median-home-value-catonsville-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/catonsville-md>
+- [Median Home Value in Catoosa, OK: $178,800](median-home-value-catoosa-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/catoosa-ok>
+- [Median Home Value in Catron County, NM: $167,000](median-home-value-catron-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-home-value/catron-county-nm>
+- [Median Home Value in Cavalier County, ND: $125,800](median-home-value-cavalier-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cavalier-county-nd>
+- [Median Home Value in Cave Creek, AZ: $906,100](median-home-value-cave-creek-az.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cave-creek-az>
+- [Median Home Value in Cave Springs, AR: $460,300](median-home-value-cave-springs-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cave-springs-ar>
+- [Median Home Value in Cedar County, MO: $168,100](median-home-value-cedar-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cedar-county-mo>
+- [Median Home Value in Cedar Falls, IA: $263,600](median-home-value-cedar-falls-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cedar-falls-ia>
+- [Median Home Value in Centennial, CO: $658,100](median-home-value-centennial-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/centennial-co>
+- [Median Home Value in Centerville, UT: $531,200](median-home-value-centerville-ut.md) — source: <https://www.aptologia.com/us/studies/median-home-value/centerville-ut>
+- [Median Home Value in Central City, KY: $143,600](median-home-value-central-city-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/central-city-ky>
+- [Median Home Value in Central Falls, RI: $352,100](median-home-value-central-falls-ri.md) — source: <https://www.aptologia.com/us/studies/median-home-value/central-falls-ri>
+- [Median Home Value in Central Point, OR: $389,100](median-home-value-central-point-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/central-point-or>
+- [Median Home Value in Cerro Gordo County, IA: $166,400](median-home-value-cerro-gordo-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cerro-gordo-county-ia>
+- [Median Home Value in Chaffee County, CO: $665,700](median-home-value-chaffee-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chaffee-county-co>
+- [Median Home Value in Chalmette, LA: $214,700](median-home-value-chalmette-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chalmette-la>
+- [Median Home Value in Champaign County, IL: $211,500](median-home-value-champaign-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/champaign-county-il>
+- [Median Home Value in Chaparral, NM: $109,300](median-home-value-chaparral-nm.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chaparral-nm>
+- [Median Home Value in Chariton County, MO: $160,900](median-home-value-chariton-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chariton-county-mo>
+- [Median Home Value in Charlotte, NC: $385,700](median-home-value-charlotte-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/charlotte-nc>
+- [Median Home Value in Charlottesville city, VA: $486,700](median-home-value-charlottesville-city-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/charlottesville-city-va>
+- [Median Home Value in Charlton County, GA: $142,800](median-home-value-charlton-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/charlton-county-ga>
+- [Median Home Value in Chase County, NE: $165,900](median-home-value-chase-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chase-county-ne>
+- [Median Home Value in Chaska, MN: $404,700](median-home-value-chaska-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chaska-mn>
+- [Median Home Value in Chatham County, NC: $446,200](median-home-value-chatham-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chatham-county-nc>
+- [Median Home Value in Chemung County, NY: $141,100](median-home-value-chemung-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chemung-county-ny>
+- [Median Home Value in Cherokee County, KS: $100,100](median-home-value-cherokee-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cherokee-county-ks>
+- [Median Home Value in Chesapeake, VA: $378,400](median-home-value-chesapeake-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chesapeake-va>
+- [Median Home Value in Cheshire Village, CT: $424,100](median-home-value-cheshire-village-ct.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cheshire-village-ct>
+- [Median Home Value in Chester, VA: $327,200](median-home-value-chester-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chester-va>
+- [Median Home Value in Cheyenne County, NE: $139,700](median-home-value-cheyenne-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cheyenne-county-ne>
+- [Median Home Value in Chickasaw County, IA: $182,600](median-home-value-chickasaw-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chickasaw-county-ia>
+- [Median Home Value in Chickasha, OK: $130,300](median-home-value-chickasha-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chickasha-ok>
+- [Median Home Value in Childress County, TX: $125,400](median-home-value-childress-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/childress-county-tx>
+- [Median Home Value in Chillum, MD: $393,600](median-home-value-chillum-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chillum-md>
+- [Median Home Value in Chilton County, AL: $161,300](median-home-value-chilton-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chilton-county-al>
+- [Median Home Value in Chino Valley, AZ: $394,700](median-home-value-chino-valley-az.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chino-valley-az>
+- [Median Home Value in Chittenden County, VT: $439,200](median-home-value-chittenden-county-vt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chittenden-county-vt>
+- [Median Home Value in Christiansburg, VA: $252,600](median-home-value-christiansburg-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/christiansburg-va>
+- [Median Home Value in Chula Vista, CA: $758,700](median-home-value-chula-vista-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/chula-vista-ca>
+- [Median Home Value in Cicero, IL: $249,400](median-home-value-cicero-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cicero-il>
+- [Median Home Value in Cimarron Hills, CO: $368,000](median-home-value-cimarron-hills-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cimarron-hills-co>
+- [Median Home Value in Citrus County, FL: $245,500](median-home-value-citrus-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/citrus-county-fl>
+- [Median Home Value in Citrus Park, AZ: $722,500](median-home-value-citrus-park-az.md) — source: <https://www.aptologia.com/us/studies/median-home-value/citrus-park-az>
+- [Median Home Value in Clackamas County, OR: $611,000](median-home-value-clackamas-county-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clackamas-county-or>
+- [Median Home Value in Claiborne County, TN: $159,900](median-home-value-claiborne-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/claiborne-county-tn>
+- [Median Home Value in Claiborne Parish, LA: $82,100](median-home-value-claiborne-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/claiborne-parish-la>
+- [Median Home Value in Clallam County, WA: $421,800](median-home-value-clallam-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clallam-county-wa>
+- [Median Home Value in Clarion County, PA: $155,700](median-home-value-clarion-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clarion-county-pa>
+- [Median Home Value in Clark County, AR: $155,000](median-home-value-clark-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clark-county-ar>
+- [Median Home Value in Clark County, IL: $132,400](median-home-value-clark-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clark-county-il>
+- [Median Home Value in Clarke County, AL: $121,700](median-home-value-clarke-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clarke-county-al>
+- [Median Home Value in Clarke County, GA: $298,900](median-home-value-clarke-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clarke-county-ga>
+- [Median Home Value in Clarksdale, MS: $83,900](median-home-value-clarksdale-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clarksdale-ms>
+- [Median Home Value in Clarksville, TN: $263,600](median-home-value-clarksville-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clarksville-tn>
+- [Median Home Value in Clay County, KY: $90,700](median-home-value-clay-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clay-county-ky>
+- [Median Home Value in Clay County, SD: $232,300](median-home-value-clay-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clay-county-sd>
+- [Median Home Value in Clay County, TN: $136,400](median-home-value-clay-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clay-county-tn>
+- [Median Home Value in Claymont, DE: $276,600](median-home-value-claymont-de.md) — source: <https://www.aptologia.com/us/studies/median-home-value/claymont-de>
+- [Median Home Value in Clayton County, IA: $168,500](median-home-value-clayton-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clayton-county-ia>
+- [Median Home Value in Clayton, MO: $830,000](median-home-value-clayton-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clayton-mo>
+- [Median Home Value in Clear Creek County, CO: $608,500](median-home-value-clear-creek-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clear-creek-county-co>
+- [Median Home Value in Clear Lake, IA: $259,500](median-home-value-clear-lake-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clear-lake-ia>
+- [Median Home Value in Clearfield County, PA: $137,000](median-home-value-clearfield-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clearfield-county-pa>
+- [Median Home Value in Clearwater, FL: $361,300](median-home-value-clearwater-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clearwater-fl>
+- [Median Home Value in Cleburne County, AL: $165,600](median-home-value-cleburne-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cleburne-county-al>
+- [Median Home Value in Cleburne County, AR: $179,800](median-home-value-cleburne-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cleburne-county-ar>
+- [Median Home Value in Clemmons, NC: $335,800](median-home-value-clemmons-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clemmons-nc>
+- [Median Home Value in Clemson, SC: $398,400](median-home-value-clemson-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clemson-sc>
+- [Median Home Value in Cleveland County, OK: $235,700](median-home-value-cleveland-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cleveland-county-ok>
+- [Median Home Value in Cleveland, MS: $159,300](median-home-value-cleveland-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cleveland-ms>
+- [Median Home Value in Cliffside Park, NJ: $588,200](median-home-value-cliffside-park-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cliffside-park-nj>
+- [Median Home Value in Clinton County, IA: $160,600](median-home-value-clinton-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clinton-county-ia>
+- [Median Home Value in Clinton County, IL: $192,400](median-home-value-clinton-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clinton-county-il>
+- [Median Home Value in Clinton County, KY: $122,200](median-home-value-clinton-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clinton-county-ky>
+- [Median Home Value in Clinton County, MO: $226,800](median-home-value-clinton-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clinton-county-mo>
+- [Median Home Value in Clinton, OK: $119,400](median-home-value-clinton-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clinton-ok>
+- [Median Home Value in Clintonville, WI: $112,000](median-home-value-clintonville-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clintonville-wi>
+- [Median Home Value in Clovis, CA: $482,700](median-home-value-clovis-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/clovis-ca>
+- [Median Home Value in Coal County, OK: $115,700](median-home-value-coal-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/coal-county-ok>
+- [Median Home Value in Coatesville, PA: $194,000](median-home-value-coatesville-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/coatesville-pa>
+- [Median Home Value in Codington County, SD: $237,700](median-home-value-codington-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/codington-county-sd>
+- [Median Home Value in Cody, WY: $378,500](median-home-value-cody-wy.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cody-wy>
+- [Median Home Value in Coffey County, KS: $157,400](median-home-value-coffey-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/coffey-county-ks>
+- [Median Home Value in Colbert County, AL: $171,000](median-home-value-colbert-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/colbert-county-al>
+- [Median Home Value in Cold Springs, NV: $433,300](median-home-value-cold-springs-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cold-springs-nv>
+- [Median Home Value in Colfax County, NE: $144,700](median-home-value-colfax-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/colfax-county-ne>
+- [Median Home Value in College, AK: $297,500](median-home-value-college-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/college-ak>
+- [Median Home Value in College Park, MD: $437,900](median-home-value-college-park-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/college-park-md>
+- [Median Home Value in Colleton County, SC: $162,500](median-home-value-colleton-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/colleton-county-sc>
+- [Median Home Value in Collingsworth County, TX: $104,000](median-home-value-collingsworth-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/collingsworth-county-tx>
+- [Median Home Value in Columbia County, FL: $194,900](median-home-value-columbia-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/columbia-county-fl>
+- [Median Home Value in Columbia County, OR: $421,600](median-home-value-columbia-county-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/columbia-county-or>
+- [Median Home Value in Columbia County, PA: $206,200](median-home-value-columbia-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/columbia-county-pa>
+- [Median Home Value in Columbia County, WA: $271,200](median-home-value-columbia-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/columbia-county-wa>
+- [Median Home Value in Columbia Falls, MT: $384,400](median-home-value-columbia-falls-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/columbia-falls-mt>
+- [Median Home Value in Columbia, SC: $264,300](median-home-value-columbia-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/columbia-sc>
+- [Median Home Value in Columbus County, NC: $146,000](median-home-value-columbus-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/columbus-county-nc>
+- [Median Home Value in Columbus, MS: $125,700](median-home-value-columbus-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/columbus-ms>
+- [Median Home Value in Columbus, NE: $213,600](median-home-value-columbus-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/columbus-ne>
+- [Median Home Value in Columbus, OH: $252,900](median-home-value-columbus-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/columbus-oh>
+- [Median Home Value in Colusa County, CA: $393,400](median-home-value-colusa-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/colusa-county-ca>
+- [Median Home Value in Comanche County, KS: $69,600](median-home-value-comanche-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/comanche-county-ks>
+- [Median Home Value in Concho County, TX: $107,400](median-home-value-concho-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/concho-county-tx>
+- [Median Home Value in Concord, MO: $303,600](median-home-value-concord-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/concord-mo>
+- [Median Home Value in Concord, NC: $353,700](median-home-value-concord-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/concord-nc>
+- [Median Home Value in Concord, NH: $350,900](median-home-value-concord-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/concord-nh>
+- [Median Home Value in Concordia Parish, LA: $103,800](median-home-value-concordia-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/concordia-parish-la>
+- [Median Home Value in Contra Costa County, CA: $866,800](median-home-value-contra-costa-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/contra-costa-county-ca>
+- [Median Home Value in Conway, NH: $264,900](median-home-value-conway-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/conway-nh>
+- [Median Home Value in Cook County, GA: $157,500](median-home-value-cook-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cook-county-ga>
+- [Median Home Value in Cook County, IL: $324,500](median-home-value-cook-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cook-county-il>
+- [Median Home Value in Coolidge, AZ: $255,400](median-home-value-coolidge-az.md) — source: <https://www.aptologia.com/us/studies/median-home-value/coolidge-az>
+- [Median Home Value in Coos Bay, OR: $306,900](median-home-value-coos-bay-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/coos-bay-or>
+- [Median Home Value in Coos County, NH: $188,900](median-home-value-coos-county-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/coos-county-nh>
+- [Median Home Value in Coos County, OR: $337,800](median-home-value-coos-county-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/coos-county-or>
+- [Median Home Value in Coosa County, AL: $115,500](median-home-value-coosa-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/coosa-county-al>
+- [Median Home Value in Copper River Census Area, AK: $292,800](median-home-value-copper-river-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/copper-river-census-area-ak>
+- [Median Home Value in Coral Springs, FL: $545,400](median-home-value-coral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/coral-springs-fl>
+- [Median Home Value in Corcoran, MN: $569,400](median-home-value-corcoran-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/corcoran-mn>
+- [Median Home Value in Cornelius, NC: $559,400](median-home-value-cornelius-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cornelius-nc>
+- [Median Home Value in Coronado, CA: over $2,000,000](median-home-value-coronado-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/coronado-ca>
+- [Median Home Value in Cortland County, NY: $162,100](median-home-value-cortland-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cortland-county-ny>
+- [Median Home Value in Cos Cob, CT: $1,210,400](median-home-value-cos-cob-ct.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cos-cob-ct>
+- [Median Home Value in Costilla County, CO: $184,700](median-home-value-costilla-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/costilla-county-co>
+- [Median Home Value in Cottage Lake, WA: $1,230,700](median-home-value-cottage-lake-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cottage-lake-wa>
+- [Median Home Value in Cottonwood County, MN: $169,300](median-home-value-cottonwood-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cottonwood-county-mn>
+- [Median Home Value in Covington County, MS: $105,100](median-home-value-covington-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/covington-county-ms>
+- [Median Home Value in Covington, KY: $187,300](median-home-value-covington-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/covington-ky>
+- [Median Home Value in Covington, LA: $295,100](median-home-value-covington-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/covington-la>
+- [Median Home Value in Covington, VA: $83,500](median-home-value-covington-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/covington-va>
+- [Median Home Value in Cowley County, KS: $120,900](median-home-value-cowley-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cowley-county-ks>
+- [Median Home Value in Cowlitz County, WA: $397,500](median-home-value-cowlitz-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cowlitz-county-wa>
+- [Median Home Value in Cozad, NE: $121,600](median-home-value-cozad-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cozad-ne>
+- [Median Home Value in Craig County, OK: $150,500](median-home-value-craig-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/craig-county-ok>
+- [Median Home Value in Crane County, TX: $129,400](median-home-value-crane-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/crane-county-tx>
+- [Median Home Value in Crawford County, IL: $121,100](median-home-value-crawford-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/crawford-county-il>
+- [Median Home Value in Crawford County, MO: $172,600](median-home-value-crawford-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/crawford-county-mo>
+- [Median Home Value in Crawford County, OH: $136,700](median-home-value-crawford-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/crawford-county-oh>
+- [Median Home Value in Crawford County, WI: $183,400](median-home-value-crawford-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/crawford-county-wi>
+- [Median Home Value in Credit River, MN: $595,000](median-home-value-credit-river-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/credit-river-mn>
+- [Median Home Value in Crestline, OH: $104,600](median-home-value-crestline-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/crestline-oh>
+- [Median Home Value in Crosby County, TX: $80,900](median-home-value-crosby-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/crosby-county-tx>
+- [Median Home Value in Crossett, AR: $114,600](median-home-value-crossett-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/crossett-ar>
+- [Median Home Value in Crystal Lake, IL: $311,400](median-home-value-crystal-lake-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/crystal-lake-il>
+- [Median Home Value in Cullman County, AL: $199,100](median-home-value-cullman-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cullman-county-al>
+- [Median Home Value in Cumberland County, NJ: $221,400](median-home-value-cumberland-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cumberland-county-nj>
+- [Median Home Value in Cumberland Hill, RI: $394,300](median-home-value-cumberland-hill-ri.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cumberland-hill-ri>
+- [Median Home Value in Currituck County, NC: $378,800](median-home-value-currituck-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/currituck-county-nc>
+- [Median Home Value in Curry County, OR: $381,300](median-home-value-curry-county-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/curry-county-or>
+- [Median Home Value in Cushing, OK: $114,500](median-home-value-cushing-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/cushing-ok>
+- [Median Home Value in Custer County, ID: $381,700](median-home-value-custer-county-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/custer-county-id>
+- [Median Home Value in Custer County, MT: $219,100](median-home-value-custer-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/custer-county-mt>
+- [Median Home Value in Custer County, OK: $181,500](median-home-value-custer-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/custer-county-ok>
+- [Median Home Value in Dakota Ridge, CO: $604,600](median-home-value-dakota-ridge-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dakota-ridge-co>
+- [Median Home Value in Dallas County, IA: $355,600](median-home-value-dallas-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dallas-county-ia>
+- [Median Home Value in Dalton, GA: $222,400](median-home-value-dalton-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dalton-ga>
+- [Median Home Value in Dane County, WI: $394,800](median-home-value-dane-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dane-county-wi>
+- [Median Home Value in Daniels Farm, CT: $619,900](median-home-value-daniels-farm-ct.md) — source: <https://www.aptologia.com/us/studies/median-home-value/daniels-farm-ct>
+- [Median Home Value in Danvers, MA: $644,200](median-home-value-danvers-ma.md) — source: <https://www.aptologia.com/us/studies/median-home-value/danvers-ma>
+- [Median Home Value in Danville city, VA: $119,100](median-home-value-danville-city-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/danville-city-va>
+- [Median Home Value in Darnestown, MD: $958,200](median-home-value-darnestown-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/darnestown-md>
+- [Median Home Value in Davenport, IA: $166,400](median-home-value-davenport-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/davenport-ia>
+- [Median Home Value in Davidson County, NC: $219,100](median-home-value-davidson-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/davidson-county-nc>
+- [Median Home Value in Davie, FL: $462,900](median-home-value-davie-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/davie-fl>
+- [Median Home Value in Daviess County, KY: $199,900](median-home-value-daviess-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/daviess-county-ky>
+- [Median Home Value in Daviess County, MO: $161,800](median-home-value-daviess-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/daviess-county-mo>
+- [Median Home Value in Davis County, IA: $161,900](median-home-value-davis-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/davis-county-ia>
+- [Median Home Value in Dawes County, NE: $150,900](median-home-value-dawes-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dawes-county-ne>
+- [Median Home Value in De Baca County, NM: $187,500](median-home-value-de-baca-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-home-value/de-baca-county-nm>
+- [Median Home Value in Dearborn Heights, MI: $185,100](median-home-value-dearborn-heights-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dearborn-heights-mi>
+- [Median Home Value in Dearborn, MI: $218,800](median-home-value-dearborn-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dearborn-mi>
+- [Median Home Value in Decatur, AL: $210,200](median-home-value-decatur-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/decatur-al>
+- [Median Home Value in Decatur County, GA: $158,800](median-home-value-decatur-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/decatur-county-ga>
+- [Median Home Value in Decatur County, IN: $199,100](median-home-value-decatur-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/decatur-county-in>
+- [Median Home Value in Decatur County, KS: $89,500](median-home-value-decatur-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/decatur-county-ks>
+- [Median Home Value in Decatur County, TN: $139,600](median-home-value-decatur-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/decatur-county-tn>
+- [Median Home Value in Defiance County, OH: $163,200](median-home-value-defiance-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/defiance-county-oh>
+- [Median Home Value in DeKalb County, AL: $152,700](median-home-value-dekalb-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dekalb-county-al>
+- [Median Home Value in DeKalb County, IN: $194,100](median-home-value-dekalb-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dekalb-county-in>
+- [Median Home Value in DeKalb County, TN: $235,500](median-home-value-dekalb-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dekalb-county-tn>
+- [Median Home Value in Del City, OK: $126,800](median-home-value-del-city-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/del-city-ok>
+- [Median Home Value in Delafield, WI: $555,800](median-home-value-delafield-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/delafield-wi>
+- [Median Home Value in Delaware County, IN: $139,400](median-home-value-delaware-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/delaware-county-in>
+- [Median Home Value in Delaware County, OK: $175,300](median-home-value-delaware-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/delaware-county-ok>
+- [Median Home Value in Delaware County, PA: $332,200](median-home-value-delaware-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/delaware-county-pa>
+- [Median Home Value in Delray Beach, FL: $420,300](median-home-value-delray-beach-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/delray-beach-fl>
+- [Median Home Value in Delta County, CO: $343,200](median-home-value-delta-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/delta-county-co>
+- [Median Home Value in Delta County, MI: $157,100](median-home-value-delta-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/delta-county-mi>
+- [Median Home Value in Denison, IA: $150,200](median-home-value-denison-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/denison-ia>
+- [Median Home Value in Denton, TX: $348,200](median-home-value-denton-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/denton-tx>
+- [Median Home Value in Dentsville, SC: $163,700](median-home-value-dentsville-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dentsville-sc>
+- [Median Home Value in Denver, CO: $616,000](median-home-value-denver-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/denver-co>
+- [Median Home Value in Denver County, CO: $616,000](median-home-value-denver-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/denver-county-co>
+- [Median Home Value in Derry, NH: $391,200](median-home-value-derry-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/derry-nh>
+- [Median Home Value in Des Moines, IA: $194,700](median-home-value-des-moines-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/des-moines-ia>
+- [Median Home Value in Des Peres, MO: $609,200](median-home-value-des-peres-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/des-peres-mo>
+- [Median Home Value in Desert Edge, CA: $76,300](median-home-value-desert-edge-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/desert-edge-ca>
+- [Median Home Value in Desha County, AR: $90,900](median-home-value-desha-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/desha-county-ar>
+- [Median Home Value in Deuel County, SD: $205,900](median-home-value-deuel-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/deuel-county-sd>
+- [Median Home Value in Devils Lake, ND: $164,900](median-home-value-devils-lake-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/devils-lake-nd>
+- [Median Home Value in Dewey County, SD: $69,600](median-home-value-dewey-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dewey-county-sd>
+- [Median Home Value in D'Iberville, MS: $210,100](median-home-value-diberville-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/diberville-ms>
+- [Median Home Value in Dickey County, ND: $162,400](median-home-value-dickey-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dickey-county-nd>
+- [Median Home Value in Dickson, TN: $292,600](median-home-value-dickson-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dickson-tn>
+- [Median Home Value in Difficult Run, VA: $1,111,400](median-home-value-difficult-run-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/difficult-run-va>
+- [Median Home Value in Dillingham Census Area, AK: $159,000](median-home-value-dillingham-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dillingham-census-area-ak>
+- [Median Home Value in Dillon, SC: $115,500](median-home-value-dillon-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dillon-sc>
+- [Median Home Value in Dinwiddie County, VA: $257,800](median-home-value-dinwiddie-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dinwiddie-county-va>
+- [Median Home Value in Doddridge County, WV: $160,800](median-home-value-doddridge-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/doddridge-county-wv>
+- [Median Home Value in Dodge City, KS: $151,700](median-home-value-dodge-city-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dodge-city-ks>
+- [Median Home Value in Dodge County, WI: $231,900](median-home-value-dodge-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dodge-county-wi>
+- [Median Home Value in Donora, PA: $62,300](median-home-value-donora-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/donora-pa>
+- [Median Home Value in Door County, WI: $342,600](median-home-value-door-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/door-county-wi>
+- [Median Home Value in Doral, FL: $562,800](median-home-value-doral-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/doral-fl>
+- [Median Home Value in Dougherty County, GA: $134,400](median-home-value-dougherty-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dougherty-county-ga>
+- [Median Home Value in Douglas County, GA: $296,900](median-home-value-douglas-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/douglas-county-ga>
+- [Median Home Value in Douglas County, KS: $309,400](median-home-value-douglas-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/douglas-county-ks>
+- [Median Home Value in Douglas County, NE: $266,100](median-home-value-douglas-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/douglas-county-ne>
+- [Median Home Value in Douglas County, NV: $615,400](median-home-value-douglas-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/douglas-county-nv>
+- [Median Home Value in Douglas County, WA: $432,500](median-home-value-douglas-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/douglas-county-wa>
+- [Median Home Value in Douglas, WY: $267,400](median-home-value-douglas-wy.md) — source: <https://www.aptologia.com/us/studies/median-home-value/douglas-wy>
+- [Median Home Value in Dover, NH: $436,700](median-home-value-dover-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dover-nh>
+- [Median Home Value in Du Quoin, IL: $83,100](median-home-value-du-quoin-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/du-quoin-il>
+- [Median Home Value in Dubuque, IA: $204,800](median-home-value-dubuque-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dubuque-ia>
+- [Median Home Value in Duchesne County, UT: $283,700](median-home-value-duchesne-county-ut.md) — source: <https://www.aptologia.com/us/studies/median-home-value/duchesne-county-ut>
+- [Median Home Value in Duluth, MN: $242,700](median-home-value-duluth-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/duluth-mn>
+- [Median Home Value in Dundalk, MD: $212,700](median-home-value-dundalk-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dundalk-md>
+- [Median Home Value in Dundy County, NE: $143,400](median-home-value-dundy-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dundy-county-ne>
+- [Median Home Value in Dunmore, PA: $196,100](median-home-value-dunmore-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dunmore-pa>
+- [Median Home Value in Dunn County, ND: $275,000](median-home-value-dunn-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dunn-county-nd>
+- [Median Home Value in Dunn County, WI: $243,200](median-home-value-dunn-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dunn-county-wi>
+- [Median Home Value in Dunwoody, GA: $602,900](median-home-value-dunwoody-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dunwoody-ga>
+- [Median Home Value in Durham, NC: $392,800](median-home-value-durham-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/durham-nc>
+- [Median Home Value in Dyer County, TN: $166,400](median-home-value-dyer-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dyer-county-tn>
+- [Median Home Value in Dyer, IN: $322,200](median-home-value-dyer-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dyer-in>
+- [Median Home Value in Dyersburg, TN: $168,300](median-home-value-dyersburg-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/dyersburg-tn>
+- [Median Home Value in Eagan, MN: $397,100](median-home-value-eagan-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eagan-mn>
+- [Median Home Value in Early County, GA: $131,300](median-home-value-early-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/early-county-ga>
+- [Median Home Value in East Cleveland, OH: $68,800](median-home-value-east-cleveland-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/east-cleveland-oh>
+- [Median Home Value in East Gaffney, SC: $77,600](median-home-value-east-gaffney-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/east-gaffney-sc>
+- [Median Home Value in East Grand Rapids, MI: $521,300](median-home-value-east-grand-rapids-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/east-grand-rapids-mi>
+- [Median Home Value in East Haven, CT: $294,200](median-home-value-east-haven-ct.md) — source: <https://www.aptologia.com/us/studies/median-home-value/east-haven-ct>
+- [Median Home Value in East Kapolei, HI: $697,300](median-home-value-east-kapolei-hi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/east-kapolei-hi>
+- [Median Home Value in East Meadow, NY: $631,800](median-home-value-east-meadow-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/east-meadow-ny>
+- [Median Home Value in East St. Louis, IL: $52,600](median-home-value-east-st-louis-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/east-st-louis-il>
+- [Median Home Value in Eastland County, TX: $134,800](median-home-value-eastland-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eastland-county-tx>
+- [Median Home Value in Eastman, GA: $129,800](median-home-value-eastman-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eastman-ga>
+- [Median Home Value in Eastmont, WA: $784,000](median-home-value-eastmont-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eastmont-wa>
+- [Median Home Value in Eastpointe, MI: $142,200](median-home-value-eastpointe-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eastpointe-mi>
+- [Median Home Value in Eau Claire County, WI: $261,000](median-home-value-eau-claire-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eau-claire-county-wi>
+- [Median Home Value in Echols County, GA: $124,100](median-home-value-echols-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/echols-county-ga>
+- [Median Home Value in Ector County, TX: $200,200](median-home-value-ector-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ector-county-tx>
+- [Median Home Value in Eden Isle, LA: $371,600](median-home-value-eden-isle-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eden-isle-la>
+- [Median Home Value in Edgemoor, DE: $290,400](median-home-value-edgemoor-de.md) — source: <https://www.aptologia.com/us/studies/median-home-value/edgemoor-de>
+- [Median Home Value in Edina, MN: $646,300](median-home-value-edina-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/edina-mn>
+- [Median Home Value in Edmonds, WA: $890,100](median-home-value-edmonds-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/edmonds-wa>
+- [Median Home Value in Edwards, CO: $937,300](median-home-value-edwards-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/edwards-co>
+- [Median Home Value in El Dorado County, CA: $679,900](median-home-value-el-dorado-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/el-dorado-county-ca>
+- [Median Home Value in El Jebel, CO: $912,200](median-home-value-el-jebel-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/el-jebel-co>
+- [Median Home Value in El Paso County, TX: $180,400](median-home-value-el-paso-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/el-paso-county-tx>
+- [Median Home Value in Elbert County, CO: $709,800](median-home-value-elbert-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/elbert-county-co>
+- [Median Home Value in Eldersburg, MD: $494,300](median-home-value-eldersburg-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eldersburg-md>
+- [Median Home Value in Eldorado, IL: $66,200](median-home-value-eldorado-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eldorado-il>
+- [Median Home Value in Elizabeth, NJ: $449,300](median-home-value-elizabeth-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/elizabeth-nj>
+- [Median Home Value in Elk City, OK: $150,400](median-home-value-elk-city-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/elk-city-ok>
+- [Median Home Value in Elk Grove Village, IL: $347,100](median-home-value-elk-grove-village-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/elk-grove-village-il>
+- [Median Home Value in Elko, NV: $309,100](median-home-value-elko-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/elko-nv>
+- [Median Home Value in Ellsworth, ME: $242,300](median-home-value-ellsworth-me.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ellsworth-me>
+- [Median Home Value in Elmira, NY: $93,000](median-home-value-elmira-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/elmira-ny>
+- [Median Home Value in Elmont, NY: $602,900](median-home-value-elmont-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/elmont-ny>
+- [Median Home Value in Ely, MN: $157,300](median-home-value-ely-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ely-mn>
+- [Median Home Value in Emmet County, MI: $315,700](median-home-value-emmet-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/emmet-county-mi>
+- [Median Home Value in Emporia city, VA: $148,500](median-home-value-emporia-city-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/emporia-city-va>
+- [Median Home Value in Englewood Cliffs, NJ: $1,401,600](median-home-value-englewood-cliffs-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/englewood-cliffs-nj>
+- [Median Home Value in Englewood, NJ: $544,100](median-home-value-englewood-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/englewood-nj>
+- [Median Home Value in Enid, OK: $154,900](median-home-value-enid-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/enid-ok>
+- [Median Home Value in Erlanger, KY: $209,000](median-home-value-erlanger-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/erlanger-ky>
+- [Median Home Value in Essex County, VT: $172,500](median-home-value-essex-county-vt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/essex-county-vt>
+- [Median Home Value in Essex, MD: $258,900](median-home-value-essex-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/essex-md>
+- [Median Home Value in Estelle, LA: $217,300](median-home-value-estelle-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/estelle-la>
+- [Median Home Value in Eugene, OR: $460,400](median-home-value-eugene-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eugene-or>
+- [Median Home Value in Eunice, LA: $122,000](median-home-value-eunice-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/eunice-la>
+- [Median Home Value in Evangeline Parish, LA: $124,600](median-home-value-evangeline-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/evangeline-parish-la>
+- [Median Home Value in Evanston, WY: $280,900](median-home-value-evanston-wy.md) — source: <https://www.aptologia.com/us/studies/median-home-value/evanston-wy>
+- [Median Home Value in Evansville, IN: $143,100](median-home-value-evansville-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/evansville-in>
+- [Median Home Value in Everett, WA: $565,300](median-home-value-everett-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/everett-wa>
+- [Median Home Value in Evergreen, MT: $340,800](median-home-value-evergreen-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/evergreen-mt>
+- [Median Home Value in Ewa Villages, HI: $867,600](median-home-value-ewa-villages-hi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ewa-villages-hi>
+- [Median Home Value in Exeter, NH: $357,500](median-home-value-exeter-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/exeter-nh>
+- [Median Home Value in Fair Lawn, NJ: $564,700](median-home-value-fair-lawn-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fair-lawn-nj>
+- [Median Home Value in Fairbanks North Star Borough, AK: $298,200](median-home-value-fairbanks-north-star-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fairbanks-north-star-borough-ak>
+- [Median Home Value in Fairfax city, VA: $722,600](median-home-value-fairfax-city-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fairfax-city-va>
+- [Median Home Value in Fairfax, VA: $722,600](median-home-value-fairfax-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fairfax-va>
+- [Median Home Value in Fairfield County, SC: $151,200](median-home-value-fairfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fairfield-county-sc>
+- [Median Home Value in Fairfield, OH: $234,500](median-home-value-fairfield-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fairfield-oh>
+- [Median Home Value in Fairway, KS: $618,000](median-home-value-fairway-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fairway-ks>
+- [Median Home Value in Fall River County, SD: $193,200](median-home-value-fall-river-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fall-river-county-sd>
+- [Median Home Value in Fall River, MA: $395,500](median-home-value-fall-river-ma.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fall-river-ma>
+- [Median Home Value in Fallon, NV: $282,700](median-home-value-fallon-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fallon-nv>
+- [Median Home Value in Falls Church, VA: $1,055,600](median-home-value-falls-church-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/falls-church-va>
+- [Median Home Value in Farley, KY: $86,300](median-home-value-farley-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/farley-ky>
+- [Median Home Value in Farmers Loop, AK: $279,800](median-home-value-farmers-loop-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/farmers-loop-ak>
+- [Median Home Value in Farmington, MN: $366,200](median-home-value-farmington-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/farmington-mn>
+- [Median Home Value in Farmington, MO: $196,500](median-home-value-farmington-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/farmington-mo>
+- [Median Home Value in Farragut, TN: $583,400](median-home-value-farragut-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/farragut-tn>
+- [Median Home Value in Fayette County, GA: $436,400](median-home-value-fayette-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fayette-county-ga>
+- [Median Home Value in Fayette County, IN: $130,700](median-home-value-fayette-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fayette-county-in>
+- [Median Home Value in Fayette County, KY: $293,500](median-home-value-fayette-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fayette-county-ky>
+- [Median Home Value in Fayette County, OH: $170,700](median-home-value-fayette-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fayette-county-oh>
+- [Median Home Value in Federal Heights, CO: $95,300](median-home-value-federal-heights-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/federal-heights-co>
+- [Median Home Value in Ferry County, WA: $283,400](median-home-value-ferry-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ferry-county-wa>
+- [Median Home Value in Fillmore County, NE: $151,000](median-home-value-fillmore-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fillmore-county-ne>
+- [Median Home Value in Fishers, IN: $391,000](median-home-value-fishers-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fishers-in>
+- [Median Home Value in Fishhook, AK: $416,300](median-home-value-fishhook-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fishhook-ak>
+- [Median Home Value in Fitchburg, MA: $336,400](median-home-value-fitchburg-ma.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fitchburg-ma>
+- [Median Home Value in Fitzgerald, GA: $99,000](median-home-value-fitzgerald-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fitzgerald-ga>
+- [Median Home Value in Flat Rock, NC: $601,700](median-home-value-flat-rock-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/flat-rock-nc>
+- [Median Home Value in Flora, IL: $77,300](median-home-value-flora-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/flora-il>
+- [Median Home Value in Florence, AL: $196,300](median-home-value-florence-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/florence-al>
+- [Median Home Value in Florence, CO: $249,700](median-home-value-florence-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/florence-co>
+- [Median Home Value in Florence, SC: $211,400](median-home-value-florence-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/florence-sc>
+- [Median Home Value in Floyd County, IN: $251,000](median-home-value-floyd-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/floyd-county-in>
+- [Median Home Value in Floyd County, TX: $89,600](median-home-value-floyd-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/floyd-county-tx>
+- [Median Home Value in Fluvanna County, VA: $314,100](median-home-value-fluvanna-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fluvanna-county-va>
+- [Median Home Value in Foley, AL: $289,300](median-home-value-foley-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/foley-al>
+- [Median Home Value in Fontana, CA: $586,800](median-home-value-fontana-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fontana-ca>
+- [Median Home Value in Forest County, PA: $115,300](median-home-value-forest-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/forest-county-pa>
+- [Median Home Value in Forest County, WI: $185,000](median-home-value-forest-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/forest-county-wi>
+- [Median Home Value in Forrest County, MS: $168,000](median-home-value-forrest-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/forrest-county-ms>
+- [Median Home Value in Forsyth County, NC: $250,400](median-home-value-forsyth-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/forsyth-county-nc>
+- [Median Home Value in Fort Collins, CO: $577,900](median-home-value-fort-collins-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fort-collins-co>
+- [Median Home Value in Fort Dodge, IA: $144,100](median-home-value-fort-dodge-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fort-dodge-ia>
+- [Median Home Value in Fort Hunt, VA: $927,400](median-home-value-fort-hunt-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fort-hunt-va>
+- [Median Home Value in Fort Madison, IA: $94,200](median-home-value-fort-madison-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fort-madison-ia>
+- [Median Home Value in Fort Mill, SC: $487,500](median-home-value-fort-mill-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fort-mill-sc>
+- [Median Home Value in Fort Smith, AR: $178,100](median-home-value-fort-smith-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fort-smith-ar>
+- [Median Home Value in Fort Thomas, KY: $335,000](median-home-value-fort-thomas-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fort-thomas-ky>
+- [Median Home Value in Fort Washington, MD: $480,100](median-home-value-fort-washington-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fort-washington-md>
+- [Median Home Value in Fountain Inn, SC: $275,300](median-home-value-fountain-inn-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fountain-inn-sc>
+- [Median Home Value in Four Corners, OR: $340,200](median-home-value-four-corners-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/four-corners-or>
+- [Median Home Value in Fox Point, WI: $444,700](median-home-value-fox-point-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fox-point-wi>
+- [Median Home Value in Franklin County, GA: $179,000](median-home-value-franklin-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/franklin-county-ga>
+- [Median Home Value in Franklin County, IA: $124,100](median-home-value-franklin-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/franklin-county-ia>
+- [Median Home Value in Franklin County, KS: $198,700](median-home-value-franklin-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/franklin-county-ks>
+- [Median Home Value in Franklin County, MA: $329,000](median-home-value-franklin-county-ma.md) — source: <https://www.aptologia.com/us/studies/median-home-value/franklin-county-ma>
+- [Median Home Value in Franklin Lakes, NJ: $1,264,000](median-home-value-franklin-lakes-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/franklin-lakes-nj>
+- [Median Home Value in Franklin, MI: $774,900](median-home-value-franklin-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/franklin-mi>
+- [Median Home Value in Franklin, TN: $705,400](median-home-value-franklin-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/franklin-tn>
+- [Median Home Value in Frederick, MD: $401,500](median-home-value-frederick-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/frederick-md>
+- [Median Home Value in Freeborn County, MN: $171,100](median-home-value-freeborn-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/freeborn-county-mn>
+- [Median Home Value in Freeport, NY: $505,900](median-home-value-freeport-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/freeport-ny>
+- [Median Home Value in Fremont, CA: $1,403,800](median-home-value-fremont-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fremont-ca>
+- [Median Home Value in Fremont County, IA: $154,400](median-home-value-fremont-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fremont-county-ia>
+- [Median Home Value in Fremont County, ID: $314,200](median-home-value-fremont-county-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fremont-county-id>
+- [Median Home Value in Frisco, TX: $642,100](median-home-value-frisco-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/frisco-tx>
+- [Median Home Value in Fruitland, MD: $227,200](median-home-value-fruitland-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fruitland-md>
+- [Median Home Value in Fulton County, GA: $458,800](median-home-value-fulton-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fulton-county-ga>
+- [Median Home Value in Fulton, NY: $101,000](median-home-value-fulton-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fulton-ny>
+- [Median Home Value in Fuquay-Varina, NC: $451,500](median-home-value-fuquay-varina-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/fuquay-varina-nc>
+- [Median Home Value in Furnas County, NE: $98,400](median-home-value-furnas-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/furnas-county-ne>
+- [Median Home Value in Gallatin, TN: $372,000](median-home-value-gallatin-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gallatin-tn>
+- [Median Home Value in Garden City, KS: $192,000](median-home-value-garden-city-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/garden-city-ks>
+- [Median Home Value in Garden City, SC: $217,400](median-home-value-garden-city-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/garden-city-sc>
+- [Median Home Value in Garden County, NE: $110,400](median-home-value-garden-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/garden-county-ne>
+- [Median Home Value in Gardner, MA: $301,600](median-home-value-gardner-ma.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gardner-ma>
+- [Median Home Value in Garfield County, NE: $176,600](median-home-value-garfield-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/garfield-county-ne>
+- [Median Home Value in Garfield Heights, OH: $109,900](median-home-value-garfield-heights-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/garfield-heights-oh>
+- [Median Home Value in Garza County, TX: $77,800](median-home-value-garza-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/garza-county-tx>
+- [Median Home Value in Gaston County, NC: $266,000](median-home-value-gaston-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gaston-county-nc>
+- [Median Home Value in Gautier, MS: $166,400](median-home-value-gautier-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gautier-ms>
+- [Median Home Value in Geary County, KS: $172,700](median-home-value-geary-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/geary-county-ks>
+- [Median Home Value in Geauga County, OH: $331,100](median-home-value-geauga-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/geauga-county-oh>
+- [Median Home Value in Genesee County, MI: $182,400](median-home-value-genesee-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/genesee-county-mi>
+- [Median Home Value in Genesee County, NY: $170,500](median-home-value-genesee-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/genesee-county-ny>
+- [Median Home Value in Germantown, TN: $470,800](median-home-value-germantown-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/germantown-tn>
+- [Median Home Value in Gibson County, IN: $180,000](median-home-value-gibson-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gibson-county-in>
+- [Median Home Value in Giles County, VA: $151,100](median-home-value-giles-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/giles-county-va>
+- [Median Home Value in Gilliam County, OR: $189,300](median-home-value-gilliam-county-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gilliam-county-or>
+- [Median Home Value in Gladwin County, MI: $162,300](median-home-value-gladwin-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gladwin-county-mi>
+- [Median Home Value in Glasgow, MT: $195,700](median-home-value-glasgow-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/glasgow-mt>
+- [Median Home Value in Glenpool, OK: $201,700](median-home-value-glenpool-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/glenpool-ok>
+- [Median Home Value in Glenview, IL: $609,600](median-home-value-glenview-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/glenview-il>
+- [Median Home Value in Gloucester County, VA: $331,000](median-home-value-gloucester-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gloucester-county-va>
+- [Median Home Value in Goddard, KS: $242,800](median-home-value-goddard-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/goddard-ks>
+- [Median Home Value in Golden Valley County, ND: $123,900](median-home-value-golden-valley-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/golden-valley-county-nd>
+- [Median Home Value in Gonzales, LA: $225,800](median-home-value-gonzales-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gonzales-la>
+- [Median Home Value in Goochland County, VA: $500,600](median-home-value-goochland-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/goochland-county-va>
+- [Median Home Value in Goodhue County, MN: $285,100](median-home-value-goodhue-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/goodhue-county-mn>
+- [Median Home Value in Goodlettsville, TN: $381,900](median-home-value-goodlettsville-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/goodlettsville-tn>
+- [Median Home Value in Goose Creek, SC: $306,000](median-home-value-goose-creek-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/goose-creek-sc>
+- [Median Home Value in Goshen, IN: $184,900](median-home-value-goshen-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/goshen-in>
+- [Median Home Value in Grafton, ND: $147,300](median-home-value-grafton-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grafton-nd>
+- [Median Home Value in Graham County, KS: $89,900](median-home-value-graham-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/graham-county-ks>
+- [Median Home Value in Graham, NC: $233,800](median-home-value-graham-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/graham-nc>
+- [Median Home Value in Grand Forks County, ND: $252,700](median-home-value-grand-forks-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grand-forks-county-nd>
+- [Median Home Value in Grand Junction, CO: $389,800](median-home-value-grand-junction-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grand-junction-co>
+- [Median Home Value in Grand Rapids, MI: $244,500](median-home-value-grand-rapids-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grand-rapids-mi>
+- [Median Home Value in Grant County, KY: $209,500](median-home-value-grant-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grant-county-ky>
+- [Median Home Value in Grant County, NM: $175,600](median-home-value-grant-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grant-county-nm>
+- [Median Home Value in Grants Pass, OR: $382,600](median-home-value-grants-pass-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grants-pass-or>
+- [Median Home Value in Granville County, NC: $247,700](median-home-value-granville-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/granville-county-nc>
+- [Median Home Value in Grays Harbor County, WA: $314,000](median-home-value-grays-harbor-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grays-harbor-county-wa>
+- [Median Home Value in Grayson County, KY: $164,600](median-home-value-grayson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grayson-county-ky>
+- [Median Home Value in Greene County, IL: $95,200](median-home-value-greene-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greene-county-il>
+- [Median Home Value in Greene County, IN: $153,200](median-home-value-greene-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greene-county-in>
+- [Median Home Value in Greene County, NC: $117,400](median-home-value-greene-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greene-county-nc>
+- [Median Home Value in Greene County, PA: $153,900](median-home-value-greene-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greene-county-pa>
+- [Median Home Value in Greene County, VA: $343,300](median-home-value-greene-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greene-county-va>
+- [Median Home Value in Greenfield, IN: $216,400](median-home-value-greenfield-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greenfield-in>
+- [Median Home Value in Greenup County, KY: $134,000](median-home-value-greenup-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greenup-county-ky>
+- [Median Home Value in Greenville County, SC: $299,000](median-home-value-greenville-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greenville-county-sc>
+- [Median Home Value in Greenville, RI: $434,700](median-home-value-greenville-ri.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greenville-ri>
+- [Median Home Value in Greenwood County, SC: $180,500](median-home-value-greenwood-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greenwood-county-sc>
+- [Median Home Value in Greer County, OK: $109,100](median-home-value-greer-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/greer-county-ok>
+- [Median Home Value in Grenada, MS: $145,600](median-home-value-grenada-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grenada-ms>
+- [Median Home Value in Gresham, OR: $458,700](median-home-value-gresham-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gresham-or>
+- [Median Home Value in Gretna, LA: $257,400](median-home-value-gretna-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gretna-la>
+- [Median Home Value in Gretna, NE: $341,600](median-home-value-gretna-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gretna-ne>
+- [Median Home Value in Griffin, GA: $220,900](median-home-value-griffin-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/griffin-ga>
+- [Median Home Value in Grove City, OH: $310,400](median-home-value-grove-city-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grove-city-oh>
+- [Median Home Value in Grove, OK: $244,300](median-home-value-grove-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grove-ok>
+- [Median Home Value in Grundy County, MO: $112,500](median-home-value-grundy-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/grundy-county-mo>
+- [Median Home Value in Guernsey County, OH: $157,700](median-home-value-guernsey-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/guernsey-county-oh>
+- [Median Home Value in Gulf Hills, MS: $203,700](median-home-value-gulf-hills-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gulf-hills-ms>
+- [Median Home Value in Guthrie, OK: $186,600](median-home-value-guthrie-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/guthrie-ok>
+- [Median Home Value in Gwinnett County, GA: $380,900](median-home-value-gwinnett-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/gwinnett-county-ga>
+- [Median Home Value in Haakon County, SD: $164,200](median-home-value-haakon-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/haakon-county-sd>
+- [Median Home Value in Haines Borough, AK: $293,300](median-home-value-haines-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/haines-borough-ak>
+- [Median Home Value in Halifax County, VA: $155,700](median-home-value-halifax-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/halifax-county-va>
+- [Median Home Value in Hall County, NE: $224,600](median-home-value-hall-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hall-county-ne>
+- [Median Home Value in Hamblen County, TN: $210,900](median-home-value-hamblen-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hamblen-county-tn>
+- [Median Home Value in Hamilton County, IN: $405,500](median-home-value-hamilton-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hamilton-county-in>
+- [Median Home Value in Hamilton County, NE: $253,700](median-home-value-hamilton-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hamilton-county-ne>
+- [Median Home Value in Hamilton County, NY: $260,200](median-home-value-hamilton-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hamilton-county-ny>
+- [Median Home Value in Hamilton, MT: $310,000](median-home-value-hamilton-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hamilton-mt>
+- [Median Home Value in Hampden County, MA: $298,800](median-home-value-hampden-county-ma.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hampden-county-ma>
+- [Median Home Value in Hampshire County, WV: $219,200](median-home-value-hampshire-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hampshire-county-wv>
+- [Median Home Value in Hampton city, VA: $245,700](median-home-value-hampton-city-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hampton-city-va>
+- [Median Home Value in Hampton, IA: $99,400](median-home-value-hampton-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hampton-ia>
+- [Median Home Value in Hampton, NH: $545,300](median-home-value-hampton-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hampton-nh>
+- [Median Home Value in Hancock County, GA: $88,600](median-home-value-hancock-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hancock-county-ga>
+- [Median Home Value in Hancock County, IL: $113,800](median-home-value-hancock-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hancock-county-il>
+- [Median Home Value in Hancock County, MS: $224,200](median-home-value-hancock-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hancock-county-ms>
+- [Median Home Value in Hand County, SD: $159,300](median-home-value-hand-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hand-county-sd>
+- [Median Home Value in Hannibal, MO: $127,700](median-home-value-hannibal-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hannibal-mo>
+- [Median Home Value in Happy Valley, OR: $725,300](median-home-value-happy-valley-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/happy-valley-or>
+- [Median Home Value in Haralson County, GA: $227,500](median-home-value-haralson-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/haralson-county-ga>
+- [Median Home Value in Hardeeville, SC: $488,900](median-home-value-hardeeville-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hardeeville-sc>
+- [Median Home Value in Hardeman County, TN: $121,700](median-home-value-hardeman-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hardeman-county-tn>
+- [Median Home Value in Hardin County, IA: $122,500](median-home-value-hardin-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hardin-county-ia>
+- [Median Home Value in Hardin County, TN: $160,400](median-home-value-hardin-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hardin-county-tn>
+- [Median Home Value in Hardwick, GA: $91,900](median-home-value-hardwick-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hardwick-ga>
+- [Median Home Value in Harford County, MD: $386,400](median-home-value-harford-county-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/harford-county-md>
+- [Median Home Value in Harlingen, TX: $140,600](median-home-value-harlingen-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/harlingen-tx>
+- [Median Home Value in Harmon County, OK: $79,700](median-home-value-harmon-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/harmon-county-ok>
+- [Median Home Value in Harrisburg, NC: $478,000](median-home-value-harrisburg-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/harrisburg-nc>
+- [Median Home Value in Harrison County, IA: $176,000](median-home-value-harrison-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/harrison-county-ia>
+- [Median Home Value in Harrison County, TX: $180,400](median-home-value-harrison-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/harrison-county-tx>
+- [Median Home Value in Harrison, NJ: $505,800](median-home-value-harrison-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/harrison-nj>
+- [Median Home Value in Hart County, GA: $215,100](median-home-value-hart-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hart-county-ga>
+- [Median Home Value in Hartford, CT: $228,600](median-home-value-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hartford-ct>
+- [Median Home Value in Hartford, WI: $297,100](median-home-value-hartford-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hartford-wi>
+- [Median Home Value in Haskell County, KS: $165,100](median-home-value-haskell-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/haskell-county-ks>
+- [Median Home Value in Hawaiian Acres, HI: $318,400](median-home-value-hawaiian-acres-hi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hawaiian-acres-hi>
+- [Median Home Value in Hawaiian Beaches, HI: $272,700](median-home-value-hawaiian-beaches-hi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hawaiian-beaches-hi>
+- [Median Home Value in Hawthorne, NJ: $533,700](median-home-value-hawthorne-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hawthorne-nj>
+- [Median Home Value in Hays County, TX: $399,800](median-home-value-hays-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hays-county-tx>
+- [Median Home Value in Haysville, KS: $161,800](median-home-value-haysville-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/haysville-ks>
+- [Median Home Value in Haywood County, NC: $279,200](median-home-value-haywood-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/haywood-county-nc>
+- [Median Home Value in Hazleton, PA: $151,600](median-home-value-hazleton-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hazleton-pa>
+- [Median Home Value in Heber, UT: $654,200](median-home-value-heber-ut.md) — source: <https://www.aptologia.com/us/studies/median-home-value/heber-ut>
+- [Median Home Value in Helena, AL: $330,700](median-home-value-helena-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/helena-al>
+- [Median Home Value in Helena Valley Northwest, MT: $404,200](median-home-value-helena-valley-northwest-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/helena-valley-northwest-mt>
+- [Median Home Value in Hemphill County, TX: $205,700](median-home-value-hemphill-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hemphill-county-tx>
+- [Median Home Value in Henderson County, NC: $351,400](median-home-value-henderson-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/henderson-county-nc>
+- [Median Home Value in Henderson, NC: $123,800](median-home-value-henderson-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/henderson-nc>
+- [Median Home Value in Henderson, NV: $484,900](median-home-value-henderson-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/henderson-nv>
+- [Median Home Value in Hendricks County, IN: $307,600](median-home-value-hendricks-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hendricks-county-in>
+- [Median Home Value in Hennepin County, MN: $392,900](median-home-value-hennepin-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hennepin-county-mn>
+- [Median Home Value in Henrico County, VA: $359,200](median-home-value-henrico-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/henrico-county-va>
+- [Median Home Value in Henry County, IL: $151,600](median-home-value-henry-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/henry-county-il>
+- [Median Home Value in Henry County, KY: $197,900](median-home-value-henry-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/henry-county-ky>
+- [Median Home Value in Henry County, TN: $160,200](median-home-value-henry-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/henry-county-tn>
+- [Median Home Value in Henryetta, OK: $88,600](median-home-value-henryetta-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/henryetta-ok>
+- [Median Home Value in Heritage Village, CT: $243,100](median-home-value-heritage-village-ct.md) — source: <https://www.aptologia.com/us/studies/median-home-value/heritage-village-ct>
+- [Median Home Value in Herkimer County, NY: $147,700](median-home-value-herkimer-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/herkimer-county-ny>
+- [Median Home Value in Hermosa Beach, CA: over $2,000,000](median-home-value-hermosa-beach-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hermosa-beach-ca>
+- [Median Home Value in Hernando County, FL: $276,000](median-home-value-hernando-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hernando-county-fl>
+- [Median Home Value in Hernando, MS: $315,900](median-home-value-hernando-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hernando-ms>
+- [Median Home Value in Hershey, PA: $379,200](median-home-value-hershey-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hershey-pa>
+- [Median Home Value in Hettinger County, ND: $117,300](median-home-value-hettinger-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hettinger-county-nd>
+- [Median Home Value in Hickman County, KY: $115,700](median-home-value-hickman-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hickman-county-ky>
+- [Median Home Value in Hicksville, NY: $634,100](median-home-value-hicksville-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hicksville-ny>
+- [Median Home Value in Highland Acres, DE: $306,400](median-home-value-highland-acres-de.md) — source: <https://www.aptologia.com/us/studies/median-home-value/highland-acres-de>
+- [Median Home Value in Highland Park, MI: $79,200](median-home-value-highland-park-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/highland-park-mi>
+- [Median Home Value in Highland, UT: $928,300](median-home-value-highland-ut.md) — source: <https://www.aptologia.com/us/studies/median-home-value/highland-ut>
+- [Median Home Value in Highlands County, FL: $187,900](median-home-value-highlands-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/highlands-county-fl>
+- [Median Home Value in Hill County, MT: $202,600](median-home-value-hill-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hill-county-mt>
+- [Median Home Value in Hill County, TX: $179,200](median-home-value-hill-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hill-county-tx>
+- [Median Home Value in Hilliard, OH: $385,100](median-home-value-hilliard-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hilliard-oh>
+- [Median Home Value in Hillsboro, OR: $521,100](median-home-value-hillsboro-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hillsboro-or>
+- [Median Home Value in Hillsdale County, MI: $176,100](median-home-value-hillsdale-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hillsdale-county-mi>
+- [Median Home Value in Hilton Head Island, SC: $687,400](median-home-value-hilton-head-island-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hilton-head-island-sc>
+- [Median Home Value in Hinds County, MS: $159,900](median-home-value-hinds-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hinds-county-ms>
+- [Median Home Value in Hinesville, GA: $196,400](median-home-value-hinesville-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hinesville-ga>
+- [Median Home Value in Hingham, MA: $1,255,700](median-home-value-hingham-ma.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hingham-ma>
+- [Median Home Value in Hinsdale, IL: $1,053,700](median-home-value-hinsdale-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hinsdale-il>
+- [Median Home Value in Hobart, IN: $215,200](median-home-value-hobart-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hobart-in>
+- [Median Home Value in Hobbs, NM: $191,300](median-home-value-hobbs-nm.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hobbs-nm>
+- [Median Home Value in Hoboken, NJ: $895,100](median-home-value-hoboken-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hoboken-nj>
+- [Median Home Value in Hockley County, TX: $127,000](median-home-value-hockley-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hockley-county-tx>
+- [Median Home Value in Holdrege, NE: $198,900](median-home-value-holdrege-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/holdrege-ne>
+- [Median Home Value in Holland, MI: $252,200](median-home-value-holland-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/holland-mi>
+- [Median Home Value in Hollywood, FL: $410,600](median-home-value-hollywood-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hollywood-fl>
+- [Median Home Value in Holmes County, FL: $110,200](median-home-value-holmes-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/holmes-county-fl>
+- [Median Home Value in Homeland Park, SC: $103,700](median-home-value-homeland-park-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/homeland-park-sc>
+- [Median Home Value in Homestead, FL: $380,000](median-home-value-homestead-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/homestead-fl>
+- [Median Home Value in Hooksett, NH: $348,100](median-home-value-hooksett-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hooksett-nh>
+- [Median Home Value in Hoopeston, IL: $78,100](median-home-value-hoopeston-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hoopeston-il>
+- [Median Home Value in Hope Mills, NC: $190,600](median-home-value-hope-mills-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hope-mills-nc>
+- [Median Home Value in Hopewell, VA: $181,600](median-home-value-hopewell-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hopewell-va>
+- [Median Home Value in Hopkins County, KY: $142,800](median-home-value-hopkins-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hopkins-county-ky>
+- [Median Home Value in Hopkins County, TX: $221,100](median-home-value-hopkins-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hopkins-county-tx>
+- [Median Home Value in Hopkinsville, KY: $172,100](median-home-value-hopkinsville-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hopkinsville-ky>
+- [Median Home Value in Hoquiam, WA: $228,200](median-home-value-hoquiam-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hoquiam-wa>
+- [Median Home Value in Horn Lake, MS: $171,400](median-home-value-horn-lake-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/horn-lake-ms>
+- [Median Home Value in Hot Springs, SD: $202,600](median-home-value-hot-springs-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hot-springs-sd>
+- [Median Home Value in Howard County, AR: $153,900](median-home-value-howard-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/howard-county-ar>
+- [Median Home Value in Howard County, NE: $209,100](median-home-value-howard-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/howard-county-ne>
+- [Median Home Value in Howard, WI: $315,700](median-home-value-howard-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/howard-wi>
+- [Median Home Value in Hughes County, OK: $102,000](median-home-value-hughes-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hughes-county-ok>
+- [Median Home Value in Humboldt County, IA: $155,800](median-home-value-humboldt-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/humboldt-county-ia>
+- [Median Home Value in Humphreys County, MS: $87,800](median-home-value-humphreys-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/humphreys-county-ms>
+- [Median Home Value in Huntingdon County, PA: $183,200](median-home-value-huntingdon-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/huntingdon-county-pa>
+- [Median Home Value in Huntington Beach, CA: $1,100,000](median-home-value-huntington-beach-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/huntington-beach-ca>
+- [Median Home Value in Huntington Station, NY: $578,000](median-home-value-huntington-station-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/huntington-station-ny>
+- [Median Home Value in Huntsville, AL: $293,600](median-home-value-huntsville-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/huntsville-al>
+- [Median Home Value in Hutchinson, KS: $125,000](median-home-value-hutchinson-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/hutchinson-ks>
+- [Median Home Value in Iberia Parish, LA: $164,500](median-home-value-iberia-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/iberia-parish-la>
+- [Median Home Value in Iberville Parish, LA: $172,800](median-home-value-iberville-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/iberville-parish-la>
+- [Median Home Value in Idaho County, ID: $310,200](median-home-value-idaho-county-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/idaho-county-id>
+- [Median Home Value in Idaho Falls, ID: $335,500](median-home-value-idaho-falls-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/idaho-falls-id>
+- [Median Home Value in Ilchester, MD: $532,400](median-home-value-ilchester-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ilchester-md>
+- [Median Home Value in Incline Village, NV: $1,454,600](median-home-value-incline-village-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/incline-village-nv>
+- [Median Home Value in Independence, MO: $172,900](median-home-value-independence-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/independence-mo>
+- [Median Home Value in Indian Hills, NV: $483,800](median-home-value-indian-hills-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/indian-hills-nv>
+- [Median Home Value in Indian River County, FL: $351,500](median-home-value-indian-river-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/indian-river-county-fl>
+- [Median Home Value in Indian Trail, NC: $385,000](median-home-value-indian-trail-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/indian-trail-nc>
+- [Median Home Value in Inniswold, LA: $349,600](median-home-value-inniswold-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/inniswold-la>
+- [Median Home Value in International Falls, MN: $120,400](median-home-value-international-falls-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/international-falls-mn>
+- [Median Home Value in Inver Grove Heights, MN: $363,400](median-home-value-inver-grove-heights-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/inver-grove-heights-mn>
+- [Median Home Value in Iosco County, MI: $142,200](median-home-value-iosco-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/iosco-county-mi>
+- [Median Home Value in Iowa County, WI: $265,000](median-home-value-iowa-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/iowa-county-wi>
+- [Median Home Value in Iron County, UT: $379,000](median-home-value-iron-county-ut.md) — source: <https://www.aptologia.com/us/studies/median-home-value/iron-county-ut>
+- [Median Home Value in Irondequoit, NY: $182,500](median-home-value-irondequoit-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/irondequoit-ny>
+- [Median Home Value in Ironwood, MI: $83,100](median-home-value-ironwood-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ironwood-mi>
+- [Median Home Value in Irvine, CA: $1,191,500](median-home-value-irvine-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/irvine-ca>
+- [Median Home Value in Irwin County, GA: $105,600](median-home-value-irwin-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/irwin-county-ga>
+- [Median Home Value in Isabella County, MI: $170,400](median-home-value-isabella-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/isabella-county-mi>
+- [Median Home Value in Islamorada, FL: $919,600](median-home-value-islamorada-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/islamorada-fl>
+- [Median Home Value in Isle of Wight County, VA: $356,500](median-home-value-isle-of-wight-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/isle-of-wight-county-va>
+- [Median Home Value in Issaquah, WA: $963,000](median-home-value-issaquah-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/issaquah-wa>
+- [Median Home Value in Itawamba County, MS: $142,400](median-home-value-itawamba-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/itawamba-county-ms>
+- [Median Home Value in Ithaca, NY: $342,700](median-home-value-ithaca-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ithaca-ny>
+- [Median Home Value in Izard County, AR: $129,100](median-home-value-izard-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/izard-county-ar>
+- [Median Home Value in Jackson County, IA: $175,000](median-home-value-jackson-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jackson-county-ia>
+- [Median Home Value in Jackson County, IL: $137,300](median-home-value-jackson-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jackson-county-il>
+- [Median Home Value in Jackson County, KY: $111,500](median-home-value-jackson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jackson-county-ky>
+- [Median Home Value in Jackson County, MO: $230,500](median-home-value-jackson-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jackson-county-mo>
+- [Median Home Value in Jackson County, OK: $158,400](median-home-value-jackson-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jackson-county-ok>
+- [Median Home Value in Jackson County, WV: $157,200](median-home-value-jackson-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jackson-county-wv>
+- [Median Home Value in Jackson, MO: $240,000](median-home-value-jackson-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jackson-mo>
+- [Median Home Value in Jackson Parish, LA: $115,600](median-home-value-jackson-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jackson-parish-la>
+- [Median Home Value in Janesville, WI: $223,400](median-home-value-janesville-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/janesville-wi>
+- [Median Home Value in Jasper County, IN: $221,500](median-home-value-jasper-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jasper-county-in>
+- [Median Home Value in Jasper County, TX: $136,400](median-home-value-jasper-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jasper-county-tx>
+- [Median Home Value in Jasper, IN: $235,100](median-home-value-jasper-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jasper-in>
+- [Median Home Value in Jefferson County, AR: $113,400](median-home-value-jefferson-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-ar>
+- [Median Home Value in Jefferson County, FL: $232,600](median-home-value-jefferson-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-fl>
+- [Median Home Value in Jefferson County, IA: $163,400](median-home-value-jefferson-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-ia>
+- [Median Home Value in Jefferson County, IL: $126,000](median-home-value-jefferson-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-il>
+- [Median Home Value in Jefferson County, KS: $216,900](median-home-value-jefferson-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-ks>
+- [Median Home Value in Jefferson County, MO: $237,200](median-home-value-jefferson-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-mo>
+- [Median Home Value in Jefferson County, NE: $129,500](median-home-value-jefferson-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-ne>
+- [Median Home Value in Jefferson County, NY: $188,200](median-home-value-jefferson-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-ny>
+- [Median Home Value in Jefferson County, PA: $139,700](median-home-value-jefferson-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-pa>
+- [Median Home Value in Jefferson County, TN: $229,300](median-home-value-jefferson-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-tn>
+- [Median Home Value in Jefferson County, WV: $350,800](median-home-value-jefferson-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-county-wv>
+- [Median Home Value in Jefferson Davis Parish, LA: $150,800](median-home-value-jefferson-davis-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jefferson-davis-parish-la>
+- [Median Home Value in Jeffersontown, KY: $250,700](median-home-value-jeffersontown-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jeffersontown-ky>
+- [Median Home Value in Jenks, OK: $327,100](median-home-value-jenks-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jenks-ok>
+- [Median Home Value in Jerome County, ID: $271,800](median-home-value-jerome-county-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jerome-county-id>
+- [Median Home Value in Jersey City, NJ: $566,900](median-home-value-jersey-city-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jersey-city-nj>
+- [Median Home Value in Jessamine County, KY: $268,100](median-home-value-jessamine-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/jessamine-county-ky>
+- [Median Home Value in Johnson County, MO: $235,700](median-home-value-johnson-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/johnson-county-mo>
+- [Median Home Value in Johnson County, TN: $178,600](median-home-value-johnson-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/johnson-county-tn>
+- [Median Home Value in Johnston County, NC: $305,600](median-home-value-johnston-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/johnston-county-nc>
+- [Median Home Value in Joliet, IL: $265,800](median-home-value-joliet-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/joliet-il>
+- [Median Home Value in Joplin, MO: $168,300](median-home-value-joplin-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/joplin-mo>
+- [Median Home Value in Juab County, UT: $425,400](median-home-value-juab-county-ut.md) — source: <https://www.aptologia.com/us/studies/median-home-value/juab-county-ut>
+- [Median Home Value in Juneau City and Borough, AK: $449,300](median-home-value-juneau-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/juneau-city-and-borough-ak>
+- [Median Home Value in Juneau County, WI: $177,700](median-home-value-juneau-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/juneau-county-wi>
+- [Median Home Value in Kahaluu-Keauhou, HI: $886,900](median-home-value-kahaluu-keauhou-hi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kahaluu-keauhou-hi>
+- [Median Home Value in Kaiminani, HI: $772,800](median-home-value-kaiminani-hi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kaiminani-hi>
+- [Median Home Value in Kalifornsky, AK: $336,800](median-home-value-kalifornsky-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kalifornsky-ak>
+- [Median Home Value in Kanawha County, WV: $147,300](median-home-value-kanawha-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kanawha-county-wv>
+- [Median Home Value in Kannapolis, NC: $276,400](median-home-value-kannapolis-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kannapolis-nc>
+- [Median Home Value in Kansas City, KS: $167,400](median-home-value-kansas-city-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kansas-city-ks>
+- [Median Home Value in Kapaa, HI: $861,300](median-home-value-kapaa-hi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kapaa-hi>
+- [Median Home Value in Kearney County, NE: $223,400](median-home-value-kearney-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kearney-county-ne>
+- [Median Home Value in Kemper County, MS: $99,600](median-home-value-kemper-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kemper-county-ms>
+- [Median Home Value in Ken Caryl, CO: $600,300](median-home-value-ken-caryl-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ken-caryl-co>
+- [Median Home Value in Kennebunk, ME: $452,800](median-home-value-kennebunk-me.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kennebunk-me>
+- [Median Home Value in Kennett, MO: $112,000](median-home-value-kennett-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kennett-mo>
+- [Median Home Value in Kenosha County, WI: $265,500](median-home-value-kenosha-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kenosha-county-wi>
+- [Median Home Value in Kent, WA: $587,800](median-home-value-kent-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kent-wa>
+- [Median Home Value in Kentwood, MI: $268,200](median-home-value-kentwood-mi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kentwood-mi>
+- [Median Home Value in Keowee Key, SC: $556,000](median-home-value-keowee-key-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/keowee-key-sc>
+- [Median Home Value in Kernersville, NC: $290,700](median-home-value-kernersville-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kernersville-nc>
+- [Median Home Value in Ketchikan Gateway Borough, AK: $393,300](median-home-value-ketchikan-gateway-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ketchikan-gateway-borough-ak>
+- [Median Home Value in Kewanee, IL: $73,200](median-home-value-kewanee-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kewanee-il>
+- [Median Home Value in Keyser, WV: $143,000](median-home-value-keyser-wv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/keyser-wv>
+- [Median Home Value in Kiawah Island, SC: over $2,000,000](median-home-value-kiawah-island-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kiawah-island-sc>
+- [Median Home Value in Killeen, TX: $215,400](median-home-value-killeen-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/killeen-tx>
+- [Median Home Value in King County, WA: $859,900](median-home-value-king-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/king-county-wa>
+- [Median Home Value in King George County, VA: $428,300](median-home-value-king-george-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/king-george-county-va>
+- [Median Home Value in King William County, VA: $315,700](median-home-value-king-william-county-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/king-william-county-va>
+- [Median Home Value in Kings County, NY: $905,000](median-home-value-kings-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kings-county-ny>
+- [Median Home Value in Kingston, PA: $172,900](median-home-value-kingston-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kingston-pa>
+- [Median Home Value in Kinney County, TX: $82,000](median-home-value-kinney-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kinney-county-tx>
+- [Median Home Value in Kiowa County, OK: $96,100](median-home-value-kiowa-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kiowa-county-ok>
+- [Median Home Value in Kiryas Joel, NY: $758,800](median-home-value-kiryas-joel-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kiryas-joel-ny>
+- [Median Home Value in Kitsap County, WA: $555,100](median-home-value-kitsap-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kitsap-county-wa>
+- [Median Home Value in Kittery, ME: $461,400](median-home-value-kittery-me.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kittery-me>
+- [Median Home Value in Kittitas County, WA: $497,400](median-home-value-kittitas-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kittitas-county-wa>
+- [Median Home Value in Kittson County, MN: $134,800](median-home-value-kittson-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kittson-county-mn>
+- [Median Home Value in Knox County, MO: $101,400](median-home-value-knox-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/knox-county-mo>
+- [Median Home Value in Knox County, NE: $127,700](median-home-value-knox-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/knox-county-ne>
+- [Median Home Value in Knox County, TX: $77,300](median-home-value-knox-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/knox-county-tx>
+- [Median Home Value in Kosciusko County, IN: $216,000](median-home-value-kosciusko-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kosciusko-county-in>
+- [Median Home Value in Kossuth County, IA: $148,300](median-home-value-kossuth-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kossuth-county-ia>
+- [Median Home Value in Kuna, ID: $423,900](median-home-value-kuna-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/kuna-id>
+- [Median Home Value in La Cañada Flintridge, CA: over $2,000,000](median-home-value-la-canada-flintridge-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/la-canada-flintridge-ca>
+- [Median Home Value in La Crosse County, WI: $257,000](median-home-value-la-crosse-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/la-crosse-county-wi>
+- [Median Home Value in La Grande, OR: $278,700](median-home-value-la-grande-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/la-grande-or>
+- [Median Home Value in La Grange, KY: $283,200](median-home-value-la-grange-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/la-grange-ky>
+- [Median Home Value in La Junta, CO: $194,800](median-home-value-la-junta-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/la-junta-co>
+- [Median Home Value in La Plata County, CO: $591,500](median-home-value-la-plata-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/la-plata-county-co>
+- [Median Home Value in La Salle County, TX: $97,800](median-home-value-la-salle-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/la-salle-county-tx>
+- [Median Home Value in La Vale, MD: $170,800](median-home-value-la-vale-md.md) — source: <https://www.aptologia.com/us/studies/median-home-value/la-vale-md>
+- [Median Home Value in La Vergne, TN: $309,900](median-home-value-la-vergne-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/la-vergne-tn>
+- [Median Home Value in La Vista, NE: $260,900](median-home-value-la-vista-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/la-vista-ne>
+- [Median Home Value in Lac qui Parle County, MN: $157,600](median-home-value-lac-qui-parle-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lac-qui-parle-county-mn>
+- [Median Home Value in Lacey, WA: $457,100](median-home-value-lacey-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lacey-wa>
+- [Median Home Value in Lackawanna County, PA: $201,800](median-home-value-lackawanna-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lackawanna-county-pa>
+- [Median Home Value in Laconia, NH: $340,300](median-home-value-laconia-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/laconia-nh>
+- [Median Home Value in Lafayette, CO: $686,500](median-home-value-lafayette-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lafayette-co>
+- [Median Home Value in Lafayette County, AR: $81,000](median-home-value-lafayette-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lafayette-county-ar>
+- [Median Home Value in Lafayette County, MO: $216,500](median-home-value-lafayette-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lafayette-county-mo>
+- [Median Home Value in Lafayette County, WI: $194,500](median-home-value-lafayette-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lafayette-county-wi>
+- [Median Home Value in Lafayette Parish, LA: $242,900](median-home-value-lafayette-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lafayette-parish-la>
+- [Median Home Value in Lafourche Parish, LA: $193,900](median-home-value-lafourche-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lafourche-parish-la>
+- [Median Home Value in LaGrange County, IN: $255,900](median-home-value-lagrange-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lagrange-county-in>
+- [Median Home Value in Lahaina, HI: $881,700](median-home-value-lahaina-hi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lahaina-hi>
+- [Median Home Value in Lake City, SC: $144,300](median-home-value-lake-city-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lake-city-sc>
+- [Median Home Value in Lake County, CA: $324,300](median-home-value-lake-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lake-county-ca>
+- [Median Home Value in Lake County, IL: $345,700](median-home-value-lake-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lake-county-il>
+- [Median Home Value in Lake County, IN: $230,600](median-home-value-lake-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lake-county-in>
+- [Median Home Value in Lake County, MT: $421,800](median-home-value-lake-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lake-county-mt>
+- [Median Home Value in Lake County, OR: $219,500](median-home-value-lake-county-or.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lake-county-or>
+- [Median Home Value in Lake County, TN: $97,900](median-home-value-lake-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lake-county-tn>
+- [Median Home Value in Lake Forest, IL: $938,300](median-home-value-lake-forest-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lake-forest-il>
+- [Median Home Value in Lake Ridge, VA: $471,200](median-home-value-lake-ridge-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lake-ridge-va>
+- [Median Home Value in Lakewood, NJ: $715,500](median-home-value-lakewood-nj.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lakewood-nj>
+- [Median Home Value in Lakewood, WA: $461,200](median-home-value-lakewood-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lakewood-wa>
+- [Median Home Value in Lamar County, TX: $200,700](median-home-value-lamar-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lamar-county-tx>
+- [Median Home Value in LaMoure County, ND: $117,200](median-home-value-lamoure-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lamoure-county-nd>
+- [Median Home Value in Lampasas County, TX: $250,400](median-home-value-lampasas-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lampasas-county-tx>
+- [Median Home Value in Lancaster County, PA: $301,100](median-home-value-lancaster-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lancaster-county-pa>
+- [Median Home Value in Lancaster County, SC: $329,900](median-home-value-lancaster-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lancaster-county-sc>
+- [Median Home Value in Lander, WY: $337,100](median-home-value-lander-wy.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lander-wy>
+- [Median Home Value in Langlade County, WI: $158,200](median-home-value-langlade-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/langlade-county-wi>
+- [Median Home Value in Lanier County, GA: $162,300](median-home-value-lanier-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lanier-county-ga>
+- [Median Home Value in Lansdale, PA: $343,800](median-home-value-lansdale-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lansdale-pa>
+- [Median Home Value in LaPorte County, IN: $195,500](median-home-value-laporte-county-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/laporte-county-in>
+- [Median Home Value in Laramie, WY: $319,500](median-home-value-laramie-wy.md) — source: <https://www.aptologia.com/us/studies/median-home-value/laramie-wy>
+- [Median Home Value in Larchmont, NY: $1,635,500](median-home-value-larchmont-ny.md) — source: <https://www.aptologia.com/us/studies/median-home-value/larchmont-ny>
+- [Median Home Value in Laredo, TX: $193,500](median-home-value-laredo-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/laredo-tx>
+- [Median Home Value in Largo, FL: $229,100](median-home-value-largo-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/largo-fl>
+- [Median Home Value in Las Vegas, NV: $427,900](median-home-value-las-vegas-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/las-vegas-nv>
+- [Median Home Value in Lassen County, CA: $265,300](median-home-value-lassen-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lassen-county-ca>
+- [Median Home Value in Latimer County, OK: $107,900](median-home-value-latimer-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/latimer-county-ok>
+- [Median Home Value in Lauderhill, FL: $272,900](median-home-value-lauderhill-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lauderhill-fl>
+- [Median Home Value in Laurens County, SC: $170,600](median-home-value-laurens-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/laurens-county-sc>
+- [Median Home Value in Laurinburg, NC: $134,200](median-home-value-laurinburg-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/laurinburg-nc>
+- [Median Home Value in Lawrence County, IL: $99,100](median-home-value-lawrence-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lawrence-county-il>
+- [Median Home Value in Lawrence County, OH: $144,000](median-home-value-lawrence-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lawrence-county-oh>
+- [Median Home Value in Lawrence County, PA: $147,200](median-home-value-lawrence-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lawrence-county-pa>
+- [Median Home Value in Lawrenceburg, TN: $184,600](median-home-value-lawrenceburg-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lawrenceburg-tn>
+- [Median Home Value in Lawrenceville, GA: $350,600](median-home-value-lawrenceville-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lawrenceville-ga>
+- [Median Home Value in Le Flore County, OK: $135,700](median-home-value-le-flore-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-home-value/le-flore-county-ok>
+- [Median Home Value in Le Sueur County, MN: $316,500](median-home-value-le-sueur-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/le-sueur-county-mn>
+- [Median Home Value in Leake County, MS: $116,800](median-home-value-leake-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/leake-county-ms>
+- [Median Home Value in Leavenworth County, KS: $282,900](median-home-value-leavenworth-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/leavenworth-county-ks>
+- [Median Home Value in Lebanon, KY: $149,700](median-home-value-lebanon-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lebanon-ky>
+- [Median Home Value in Lebanon, MO: $158,800](median-home-value-lebanon-mo.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lebanon-mo>
+- [Median Home Value in Lebanon, NH: $385,400](median-home-value-lebanon-nh.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lebanon-nh>
+- [Median Home Value in Lee County, AL: $262,200](median-home-value-lee-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lee-county-al>
+- [Median Home Value in Lee County, IA: $141,400](median-home-value-lee-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lee-county-ia>
+- [Median Home Value in Lee County, KY: $83,900](median-home-value-lee-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lee-county-ky>
+- [Median Home Value in Lee County, NC: $240,200](median-home-value-lee-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lee-county-nc>
+- [Median Home Value in Leesylvania, VA: $531,500](median-home-value-leesylvania-va.md) — source: <https://www.aptologia.com/us/studies/median-home-value/leesylvania-va>
+- [Median Home Value in Leflore County, MS: $101,200](median-home-value-leflore-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-home-value/leflore-county-ms>
+- [Median Home Value in Lehigh County, PA: $300,400](median-home-value-lehigh-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lehigh-county-pa>
+- [Median Home Value in Leland, NC: $398,900](median-home-value-leland-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/leland-nc>
+- [Median Home Value in Lemmon Valley, NV: $384,000](median-home-value-lemmon-valley-nv.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lemmon-valley-nv>
+- [Median Home Value in Lenexa, KS: $394,900](median-home-value-lenexa-ks.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lenexa-ks>
+- [Median Home Value in Lenoir City, TN: $252,400](median-home-value-lenoir-city-tn.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lenoir-city-tn>
+- [Median Home Value in Lenoir County, NC: $120,500](median-home-value-lenoir-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lenoir-county-nc>
+- [Median Home Value in Leo-Cedarville, IN: $370,100](median-home-value-leo-cedarville-in.md) — source: <https://www.aptologia.com/us/studies/median-home-value/leo-cedarville-in>
+- [Median Home Value in Leon County, FL: $301,800](median-home-value-leon-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/leon-county-fl>
+- [Median Home Value in Leon County, TX: $186,400](median-home-value-leon-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/leon-county-tx>
+- [Median Home Value in Levittown, PA: $341,300](median-home-value-levittown-pa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/levittown-pa>
+- [Median Home Value in Levy County, FL: $190,600](median-home-value-levy-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-home-value/levy-county-fl>
+- [Median Home Value in Lewis and Clark County, MT: $393,500](median-home-value-lewis-and-clark-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lewis-and-clark-county-mt>
+- [Median Home Value in Lewis County, WA: $385,800](median-home-value-lewis-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lewis-county-wa>
+- [Median Home Value in Lewiston, ID: $333,700](median-home-value-lewiston-id.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lewiston-id>
+- [Median Home Value in Lewistown, MT: $198,400](median-home-value-lewistown-mt.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lewistown-mt>
+- [Median Home Value in Lewisville, TX: $378,500](median-home-value-lewisville-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lewisville-tx>
+- [Median Home Value in Lexington, MA: $1,203,100](median-home-value-lexington-ma.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lexington-ma>
+- [Median Home Value in Lexington, NC: $179,900](median-home-value-lexington-nc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lexington-nc>
+- [Median Home Value in Lexington, NE: $159,100](median-home-value-lexington-ne.md) — source: <https://www.aptologia.com/us/studies/median-home-value/lexington-ne>
+- [Median Home Value in Liberty County, GA: $201,500](median-home-value-liberty-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-home-value/liberty-county-ga>
+- [Median Home Value in Liberty County, TX: $181,700](median-home-value-liberty-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/liberty-county-tx>
+- [Median Home Value in Limestone County, AL: $281,000](median-home-value-limestone-county-al.md) — source: <https://www.aptologia.com/us/studies/median-home-value/limestone-county-al>
+- [Median Home Value in Limestone County, TX: $164,200](median-home-value-limestone-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-home-value/limestone-county-tx>

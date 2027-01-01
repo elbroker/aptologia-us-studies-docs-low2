@@ -1,0 +1,60 @@
+---
+title: "Median Home Value in Hot Springs, SD: $202,600"
+description: "The median home value in Hot Springs, SD is $202,600. That is 39% below the U.S. figure ($332,700). Hot Springs has the 14th lowest median home value "
+---
+
+# Median Home Value in Hot Springs, SD: $202,600
+
+The median home value in Hot Springs, SD is $202,600. That is 39% below the U.S. figure ($332,700). Hot Springs has the 14th lowest median home value of 45
+
+## Median Home Value in Hot Springs, SD
+
+The median home value in Hot Springs, SD is $202,600. That is 39% below the U.S. figure ($332,700).
+
+Hot Springs has the 14th lowest median home value of 45 South Dakota cities and towns.
+
+## How it compares
+
+Hot Springs $202,600 Fall River County $193,200 South Dakota $257,400 United States $332,700
+
+## Where Hot Springs falls among South Dakota cities and towns
+
+Each bar counts South Dakota cities and towns. The purple bar is where Hot Springs falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 72 South Dakota cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher median home value (correlation 0.77). Hot Springs's median household income is $66,338. Going by that alone, you would expect its median home value to be about $196,839. It is $202,600, close to what you would expect.
+
+↑ Median home value ($33,100 to $565,600) Median household income ($34,358 to $136,125) → Each dot is one of the South Dakota cities and towns. The purple dot is Hot Springs. Two things moving together does not mean one causes the other.
+
+## Hot Springs's statistical twins
+
+We compared Hot Springs with 74 other South Dakota cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Custer.
+
+City or town Residents Median home value
+
+Hot Springs 3,548 $202,600
+
+Custer 2,341 $235,600
+
+Yankton 15,540 $222,700
+
+Mobridge 2,932 $136,800
+
+Redfield 1,989 $120,200
+
+Pierre 13,948 $230,700
+
+## What else is unusual about Hot Springs
+
+Measure Hot Springs Against U.S. cities and towns
+
+Share of adults who are veterans 17.5% higher than about 98%
+
+Median age 59.4 years higher than about 97%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-home-value/hot-springs-sd](https://www.aptologia.com/us/studies/median-home-value/hot-springs-sd)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
