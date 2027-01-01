@@ -1,0 +1,70 @@
+---
+title: "What People Do for Work in Scottsboro, AL: 36.6% In Management and Science"
+description: "In Scottsboro, AL, 36.6% of workers are in management, business, science or arts jobs. That is 6.1 percentage points below the U.S. share (42.6%). Sco"
+---
+
+# What People Do for Work in Scottsboro, AL: 36.6% In Management and Science
+
+In Scottsboro, AL, 36.6% of workers are in management, business, science or arts jobs. That is 6.1 percentage points below the U.S. share (42.6%). Scottsbo
+
+In Scottsboro, AL, 36.6% of workers are in management, business, science or arts jobs. That is 6.1 percentage points below the U.S. share (42.6%). Scottsboro…
+
+## What People Do for Work in Scottsboro, AL
+
+In Scottsboro, AL, 36.6% of workers are in management, business, science or arts jobs. That is 6.1 percentage points below the U.S. share (42.6%).
+
+Scottsboro has the 108th highest share of 285 Alabama cities and towns.
+
+## How it compares
+
+Scottsboro 36.6% Jackson County 30.2% Alabama 38.1% United States 42.6%
+
+## The full picture in Scottsboro
+
+The dark line marks the U.S. share.
+
+Management, science and arts 36.6% Service 14.9% Sales and office 20.0% Construction, farming, repair 12.0% Production and transportation 16.4% Group Workers Share Alabama U.S.
+
+Management, science and arts 2,245 36.6% 38.1% 42.6%
+
+Service 917 14.9% 15.5% 16.3%
+
+Sales and office 1,227 20.0% 20.2% 19.7%
+
+Construction, farming, repair 739 12.0% 9.5% 8.5%
+
+Production and transportation 1,008 16.4% 16.8% 12.9%
+
+## Where Scottsboro falls among Alabama cities and towns
+
+Each bar counts Alabama cities and towns. The purple bar is where Scottsboro falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 320 Alabama cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers in management, science and arts (correlation 0.82). Scottsboro's share of adults with a bachelor's degree is 22.6%. Going by that alone, you would expect its share of workers in management, science and arts to be about 33.4%. It is 36.6%, close to what you would expect.
+
+↑ Share of workers in management, science and arts (11.5% to 69.2%) Share of adults with a bachelor's degree (4.7% to 70.9%) → Each dot is one of the Alabama cities and towns; 160 of 320 are drawn. The purple dot is Scottsboro. Two things moving together does not mean one causes the other.
+
+## Scottsboro's statistical twins
+
+We compared Scottsboro with 319 other Alabama cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Arab.
+
+City or town Residents Share of workers in management, science and arts
+
+Scottsboro 15,712 36.6%
+
+Arab 8,679 41.6%
+
+Oxford 22,063 38.9%
+
+Glencoe 5,353 37.1%
+
+Albertville 22,813 32.2%
+
+Jasper 14,442 37.1%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/occupations/scottsboro-al](https://www.aptologia.com/us/studies/occupations/scottsboro-al)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

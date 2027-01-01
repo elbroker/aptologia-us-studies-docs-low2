@@ -1,0 +1,98 @@
+---
+title: "What People Do for Work in Joplin, MO: 36.8% In Management and Science"
+description: "In Joplin, MO, 36.8% of workers are in management, business, science or arts jobs. That is 5.9 percentage points below the U.S. share (42.6%). It also"
+---
+
+# What People Do for Work in Joplin, MO: 36.8% In Management and Science
+
+In Joplin, MO, 36.8% of workers are in management, business, science or arts jobs. That is 5.9 percentage points below the U.S. share (42.6%). It also stan
+
+In Joplin, MO, 36.8% of workers are in management, business, science or arts jobs. That is 5.9 percentage points below the U.S. share (42.6%). It also stands…
+
+## What People Do for Work in Joplin, MO
+
+In Joplin, MO, 36.8% of workers are in management, business, science or arts jobs. That is 5.9 percentage points below the U.S. share (42.6%).
+
+It also stands out on “Production and transportation”: 16.9%, against 12.9% nationwide.
+
+Joplin has the 132nd highest share of 362 Missouri cities and towns.
+
+## How it compares
+
+Joplin 36.8% Jasper County 35.3% Missouri 41.0% United States 42.6%
+
+## The full picture in Joplin
+
+The dark line marks the U.S. share.
+
+Management, science and arts 36.8% Service 18.8% Sales and office 21.3% Construction, farming, repair 6.3% Production and transportation 16.9% Group Workers Share Missouri U.S.
+
+Management, science and arts 9,047 36.8% 41.0% 42.6%
+
+Service 4,620 18.8% 15.7% 16.3%
+
+Sales and office 5,244 21.3% 20.2% 19.7%
+
+Construction, farming, repair 1,542 6.3% 8.6% 8.5%
+
+Production and transportation 4,157 16.9% 14.6% 12.9%
+
+## Where Joplin falls among Missouri cities and towns
+
+Each bar counts Missouri cities and towns. The purple bar is where Joplin falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 375 Missouri cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers in management, science and arts (correlation 0.91). Joplin's share of adults with a bachelor's degree is 26.7%. Going by that alone, you would expect its share of workers in management, science and arts to be about 35.3%. It is 36.8%, close to what you would expect.
+
+↑ Share of workers in management, science and arts (13.7% to 76.6%) Share of adults with a bachelor's degree (5.3% to 84.9%) → Each dot is one of the Missouri cities and towns; 188 of 375 are drawn. The purple dot is Joplin. Two things moving together does not mean one causes the other.
+
+## Joplin's statistical twins
+
+We compared Joplin with 374 other Missouri cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is St. Joseph.
+
+City or town Residents Share of workers in management, science and arts
+
+Joplin 52,593 36.8%
+
+St. Joseph 71,236 29.8%
+
+Sedalia 22,003 23.9%
+
+Cape Girardeau 40,344 39.7%
+
+Farmington 18,282 36.0%
+
+Perryville 8,536 31.3%
+
+## Highest and lowest in Jasper County
+
+City or town Share of workers in management, science and arts
+
+Carl Junction 44.6%
+
+Oronogo 44.4%
+
+Airport Drive 41.4%
+
+Joplin 36.8%
+
+Duquesne 33.3%
+
+Webb City 32.3%
+
+Carthage 27.8%
+
+Carterville 23.5%
+
+Duenweg 22.4%
+
+Sarcoxie 20.3%
+
+10 cities and towns in Jasper County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/occupations/joplin-mo](https://www.aptologia.com/us/studies/occupations/joplin-mo)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
