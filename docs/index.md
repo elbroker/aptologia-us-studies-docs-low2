@@ -11001,3 +11001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Median Home Value in ZIP Code 11204 (Brooklyn, NY): $1,098,600](median-home-value-11204.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11204>
 - [Median Home Value in ZIP Code 11208 (Brooklyn, NY): $679,500](median-home-value-11208.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11208>
 - [Median Home Value in ZIP Code 11209 (Brooklyn, NY): $872,100](median-home-value-11209.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11209>
+- [Median Home Value in ZIP Code 11211 (Brooklyn, NY): $1,140,700](median-home-value-11211.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11211>
+- [Median Home Value in ZIP Code 11220 (Brooklyn, NY): $1,029,200](median-home-value-11220.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11220>
+- [Median Home Value in ZIP Code 11225 (Brooklyn, NY): $1,217,400](median-home-value-11225.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11225>
+- [Median Home Value in ZIP Code 11233 (Brooklyn, NY): $990,400](median-home-value-11233.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11233>
+- [Median Home Value in ZIP Code 11234 (Brooklyn, NY): $795,100](median-home-value-11234.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11234>
+- [Median Home Value in ZIP Code 11238 (Brooklyn, NY): $1,099,700](median-home-value-11238.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11238>
+- [Median Home Value in ZIP Code 11375 (Forest Hills, NY): $552,400](median-home-value-11375.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11375>
+- [Median Home Value in ZIP Code 11377 (Woodside, NY): $727,200](median-home-value-11377.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11377>
+- [Median Home Value in ZIP Code 11432 (Jamaica, NY): $864,900](median-home-value-11432.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11432>
+- [Median Home Value in ZIP Code 11550 (Hempstead, NY): $465,100](median-home-value-11550.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11550>
+- [Median Home Value in ZIP Code 11746 (Huntington Station, NY): $695,200](median-home-value-11746.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11746>
+- [Median Home Value in ZIP Code 12550 (Newburgh, NY): $340,900](median-home-value-12550.md) — source: <https://www.aptologia.com/us/studies/median-home-value/12550>
+- [Median Home Value in ZIP Code 14221 (Buffalo, NY): $329,600](median-home-value-14221.md) — source: <https://www.aptologia.com/us/studies/median-home-value/14221>
+- [Median Home Value in ZIP Code 15068 (New Kensington, PA): $174,400](median-home-value-15068.md) — source: <https://www.aptologia.com/us/studies/median-home-value/15068>
+- [Median Home Value in ZIP Code 15317 (Canonsburg, PA): $354,500](median-home-value-15317.md) — source: <https://www.aptologia.com/us/studies/median-home-value/15317>
+- [Median Home Value in ZIP Code 15601 (Greensburg, PA): $228,000](median-home-value-15601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/15601>
+- [Median Home Value in ZIP Code 16066 (Cranberry Township, PA): $420,000](median-home-value-16066.md) — source: <https://www.aptologia.com/us/studies/median-home-value/16066>
+- [Median Home Value in ZIP Code 17011 (Camp Hill, PA): $277,800](median-home-value-17011.md) — source: <https://www.aptologia.com/us/studies/median-home-value/17011>
+- [Median Home Value in ZIP Code 17042 (Lebanon, PA): $237,300](median-home-value-17042.md) — source: <https://www.aptologia.com/us/studies/median-home-value/17042>
+- [Median Home Value in ZIP Code 17050 (Mechanicsburg, PA): $372,900](median-home-value-17050.md) — source: <https://www.aptologia.com/us/studies/median-home-value/17050>
+- [Median Home Value in ZIP Code 17112 (Harrisburg, PA): $313,000](median-home-value-17112.md) — source: <https://www.aptologia.com/us/studies/median-home-value/17112>
+- [Median Home Value in ZIP Code 17522 (Ephrata, PA): $285,200](median-home-value-17522.md) — source: <https://www.aptologia.com/us/studies/median-home-value/17522>
+- [Median Home Value in ZIP Code 17543 (Lititz, PA): $348,400](median-home-value-17543.md) — source: <https://www.aptologia.com/us/studies/median-home-value/17543>
+- [Median Home Value in ZIP Code 17603 (Lancaster, PA): $262,400](median-home-value-17603.md) — source: <https://www.aptologia.com/us/studies/median-home-value/17603>
+- [Median Home Value in ZIP Code 18015 (Bethlehem, PA): $281,700](median-home-value-18015.md) — source: <https://www.aptologia.com/us/studies/median-home-value/18015>
+- [Median Home Value in ZIP Code 18104 (Allentown, PA): $336,400](median-home-value-18104.md) — source: <https://www.aptologia.com/us/studies/median-home-value/18104>
+- [Median Home Value in ZIP Code 18951 (Quakertown, PA): $363,200](median-home-value-18951.md) — source: <https://www.aptologia.com/us/studies/median-home-value/18951>
+- [Median Home Value in ZIP Code 19067 (Morrisville, PA): $507,900](median-home-value-19067.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19067>
+- [Median Home Value in ZIP Code 19120 (Philadelphia, PA): $155,500](median-home-value-19120.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19120>
+- [Median Home Value in ZIP Code 19124 (Philadelphia, PA): $161,800](median-home-value-19124.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19124>
+- [Median Home Value in ZIP Code 19128 (Philadelphia, PA): $353,500](median-home-value-19128.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19128>
+- [Median Home Value in ZIP Code 19134 (Philadelphia, PA): $135,400](median-home-value-19134.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19134>
+- [Median Home Value in ZIP Code 19136 (Philadelphia, PA): $226,100](median-home-value-19136.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19136>
+- [Median Home Value in ZIP Code 19139 (Philadelphia, PA): $133,900](median-home-value-19139.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19139>
+- [Median Home Value in ZIP Code 19140 (Philadelphia, PA): $107,300](median-home-value-19140.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19140>
+- [Median Home Value in ZIP Code 19144 (Philadelphia, PA): $238,700](median-home-value-19144.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19144>
+- [Median Home Value in ZIP Code 19147 (Philadelphia, PA): $530,900](median-home-value-19147.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19147>
+- [Median Home Value in ZIP Code 19148 (Philadelphia, PA): $307,000](median-home-value-19148.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19148>
+- [Median Home Value in ZIP Code 19154 (Philadelphia, PA): $291,600](median-home-value-19154.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19154>
+- [Median Home Value in ZIP Code 19426 (Collegeville, PA): $498,700](median-home-value-19426.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19426>
+- [Median Home Value in ZIP Code 19460 (Phoenixville, PA): $455,900](median-home-value-19460.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19460>
+- [Median Home Value in ZIP Code 19464 (Pottstown, PA): $264,400](median-home-value-19464.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19464>
+- [Median Home Value in ZIP Code 19706 (Delaware City, DE): $263,000](median-home-value-19706.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19706>
+- [Median Home Value in ZIP Code 19709 (Middletown, DE): $470,900](median-home-value-19709.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19709>
+- [Median Home Value in ZIP Code 19711 (Newark, DE): $398,900](median-home-value-19711.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19711>
+- [Median Home Value in ZIP Code 19713 (Newark, DE): $292,600](median-home-value-19713.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19713>
+- [Median Home Value in ZIP Code 19720 (New Castle, DE): $265,000](median-home-value-19720.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19720>
+- [Median Home Value in ZIP Code 19801 (Wilmington, DE): $199,900](median-home-value-19801.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19801>
+- [Median Home Value in ZIP Code 19810 (Wilmington, DE): $440,600](median-home-value-19810.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19810>
+- [Median Home Value in ZIP Code 19930 (Bethany Beach, DE): $887,400](median-home-value-19930.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19930>
+- [Median Home Value in ZIP Code 19940 (Delmar, DE): $235,300](median-home-value-19940.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19940>
+- [Median Home Value in ZIP Code 19946 (Frederica, DE): $302,800](median-home-value-19946.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19946>
+- [Median Home Value in ZIP Code 19953 (Hartly, DE): $246,700](median-home-value-19953.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19953>
+- [Median Home Value in ZIP Code 19960 (Lincoln, DE): $275,700](median-home-value-19960.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19960>
+- [Median Home Value in ZIP Code 19966 (Millsboro, DE): $317,500](median-home-value-19966.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19966>
+- [Median Home Value in ZIP Code 19971 (Rehoboth Beach, DE): $608,800](median-home-value-19971.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19971>
+- [Median Home Value in ZIP Code 19975 (Selbyville, DE): $462,700](median-home-value-19975.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19975>
+- [Median Home Value in ZIP Code 19977 (Smyrna, DE): $341,000](median-home-value-19977.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19977>
+- [Median Home Value in ZIP Code 20005 (Washington, DC): $640,600](median-home-value-20005.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20005>
+- [Median Home Value in ZIP Code 20007 (Washington, DC): $1,292,400](median-home-value-20007.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20007>
+- [Median Home Value in ZIP Code 20011 (Washington, DC): $723,900](median-home-value-20011.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20011>
+- [Median Home Value in ZIP Code 20012 (Washington, DC): $863,900](median-home-value-20012.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20012>
+- [Median Home Value in ZIP Code 20015 (Washington, DC): $1,245,600](median-home-value-20015.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20015>
+- [Median Home Value in ZIP Code 20019 (Washington, DC): $456,800](median-home-value-20019.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20019>
+- [Median Home Value in ZIP Code 20024 (Washington, DC): $526,700](median-home-value-20024.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20024>
+- [Median Home Value in ZIP Code 20109 (Manassas, VA): $421,100](median-home-value-20109.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20109>
+- [Median Home Value in ZIP Code 20110 (Manassas, VA): $464,300](median-home-value-20110.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20110>
+- [Median Home Value in ZIP Code 20171 (Herndon, VA): $797,200](median-home-value-20171.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20171>
+- [Median Home Value in ZIP Code 20175 (Leesburg, VA): $780,600](median-home-value-20175.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20175>
+- [Median Home Value in ZIP Code 20603 (Waldorf, MD): $453,700](median-home-value-20603.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20603>
+- [Median Home Value in ZIP Code 20706 (Lanham, MD): $429,000](median-home-value-20706.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20706>
+- [Median Home Value in ZIP Code 20721 (Bowie, MD): $580,200](median-home-value-20721.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20721>
+- [Median Home Value in ZIP Code 20744 (Fort Washington, MD): $439,400](median-home-value-20744.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20744>
+- [Median Home Value in ZIP Code 20747 (District Heights, MD): $344,800](median-home-value-20747.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20747>
+- [Median Home Value in ZIP Code 20783 (Hyattsville, MD): $409,000](median-home-value-20783.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20783>
+- [Median Home Value in ZIP Code 20814 (Bethesda, MD): $989,600](median-home-value-20814.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20814>
+- [Median Home Value in ZIP Code 20852 (Rockville, MD): $665,200](median-home-value-20852.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20852>
+- [Median Home Value in ZIP Code 20854 (Potomac, MD): $1,165,400](median-home-value-20854.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20854>
+- [Median Home Value in ZIP Code 20904 (Silver Spring, MD): $560,000](median-home-value-20904.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20904>
+- [Median Home Value in ZIP Code 20906 (Silver Spring, MD): $455,800](median-home-value-20906.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20906>
+- [Median Home Value in ZIP Code 21042 (Ellicott City, MD): $706,400](median-home-value-21042.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21042>
+- [Median Home Value in ZIP Code 21045 (Columbia, MD): $453,700](median-home-value-21045.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21045>
+- [Median Home Value in ZIP Code 21060 (Glen Burnie, MD): $377,100](median-home-value-21060.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21060>
+- [Median Home Value in ZIP Code 21093 (Lutherville Timonium, MD): $477,700](median-home-value-21093.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21093>
+- [Median Home Value in ZIP Code 21113 (Odenton, MD): $432,000](median-home-value-21113.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21113>
+- [Median Home Value in ZIP Code 21117 (Owings Mills, MD): $387,400](median-home-value-21117.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21117>
+- [Median Home Value in ZIP Code 21122 (Pasadena, MD): $425,800](median-home-value-21122.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21122>
+- [Median Home Value in ZIP Code 21157 (Westminster, MD): $424,100](median-home-value-21157.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21157>
+- [Median Home Value in ZIP Code 21224 (Baltimore, MD): $295,200](median-home-value-21224.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21224>
+- [Median Home Value in ZIP Code 21225 (Brooklyn, MD): $229,000](median-home-value-21225.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21225>
+- [Median Home Value in ZIP Code 21230 (Baltimore, MD): $330,100](median-home-value-21230.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21230>
+- [Median Home Value in ZIP Code 21234 (Parkville, MD): $288,100](median-home-value-21234.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21234>
+- [Median Home Value in ZIP Code 21236 (Nottingham, MD): $327,200](median-home-value-21236.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21236>
+- [Median Home Value in ZIP Code 21502 (Cumberland, MD): $153,700](median-home-value-21502.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21502>
+- [Median Home Value in ZIP Code 21703 (Frederick, MD): $384,600](median-home-value-21703.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21703>
+- [Median Home Value in ZIP Code 21771 (Mount Airy, MD): $556,200](median-home-value-21771.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21771>
+- [Median Home Value in ZIP Code 21784 (Sykesville, MD): $491,800](median-home-value-21784.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21784>
+- [Median Home Value in ZIP Code 21804 (Salisbury, MD): $243,700](median-home-value-21804.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21804>
+- [Median Home Value in ZIP Code 22030 (Fairfax, VA): $740,400](median-home-value-22030.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22030>
+- [Median Home Value in ZIP Code 22031 (Fairfax, VA): $723,600](median-home-value-22031.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22031>
+- [Median Home Value in ZIP Code 22079 (Lorton, VA): $637,600](median-home-value-22079.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22079>
+- [Median Home Value in ZIP Code 22207 (Arlington, VA): $1,257,900](median-home-value-22207.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22207>
+- [Median Home Value in ZIP Code 22304 (Alexandria, VA): $508,200](median-home-value-22304.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22304>
+- [Median Home Value in ZIP Code 22314 (Alexandria, VA): $899,000](median-home-value-22314.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22314>
+- [Median Home Value in ZIP Code 22554 (Stafford, VA): $521,400](median-home-value-22554.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22554>
+- [Median Home Value in ZIP Code 22630 (Front Royal, VA): $358,600](median-home-value-22630.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22630>
+- [Median Home Value in ZIP Code 22701 (Culpeper, VA): $396,800](median-home-value-22701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22701>
+- [Median Home Value in ZIP Code 23060 (Glen Allen, VA): $409,900](median-home-value-23060.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23060>
+- [Median Home Value in ZIP Code 23185 (Williamsburg, VA): $429,500](median-home-value-23185.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23185>
+- [Median Home Value in ZIP Code 23223 (Richmond, VA): $265,200](median-home-value-23223.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23223>
+- [Median Home Value in ZIP Code 23225 (Richmond, VA): $313,300](median-home-value-23225.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23225>
+- [Median Home Value in ZIP Code 23323 (Chesapeake, VA): $388,300](median-home-value-23323.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23323>
+- [Median Home Value in ZIP Code 23434 (Suffolk, VA): $313,500](median-home-value-23434.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23434>
+- [Median Home Value in ZIP Code 23435 (Suffolk, VA): $394,500](median-home-value-23435.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23435>
+- [Median Home Value in ZIP Code 23455 (Virginia Beach, VA): $418,000](median-home-value-23455.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23455>
+- [Median Home Value in ZIP Code 23462 (Virginia Beach, VA): $286,500](median-home-value-23462.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23462>
+- [Median Home Value in ZIP Code 23464 (Virginia Beach, VA): $355,800](median-home-value-23464.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23464>
+- [Median Home Value in ZIP Code 23602 (Newport News, VA): $288,200](median-home-value-23602.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23602>
+- [Median Home Value in ZIP Code 23831 (Chester, VA): $336,700](median-home-value-23831.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23831>
+- [Median Home Value in ZIP Code 24060 (Blacksburg, VA): $447,600](median-home-value-24060.md) — source: <https://www.aptologia.com/us/studies/median-home-value/24060>
+- [Median Home Value in ZIP Code 24901 (Lewisburg, WV): $266,300](median-home-value-24901.md) — source: <https://www.aptologia.com/us/studies/median-home-value/24901>
+- [Median Home Value in ZIP Code 25071 (Elkview, WV): $167,600](median-home-value-25071.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25071>
+- [Median Home Value in ZIP Code 25177 (Saint Albans, WV): $139,900](median-home-value-25177.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25177>
+- [Median Home Value in ZIP Code 25306 (Charleston, WV): $109,800](median-home-value-25306.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25306>
+- [Median Home Value in ZIP Code 25311 (Charleston, WV): $137,200](median-home-value-25311.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25311>
+- [Median Home Value in ZIP Code 25419 (Falling Waters, WV): $281,600](median-home-value-25419.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25419>
+- [Median Home Value in ZIP Code 25425 (Harpers Ferry, WV): $341,200](median-home-value-25425.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25425>
+- [Median Home Value in ZIP Code 25427 (Hedgesville, WV): $291,100](median-home-value-25427.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25427>
+- [Median Home Value in ZIP Code 25443 (Shepherdstown, WV): $414,500](median-home-value-25443.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25443>
+- [Median Home Value in ZIP Code 25541 (Milton, WV): $179,700](median-home-value-25541.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25541>
+- [Median Home Value in ZIP Code 25560 (Scott Depot, WV): $270,900](median-home-value-25560.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25560>
+- [Median Home Value in ZIP Code 25701 (Huntington, WV): $164,300](median-home-value-25701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25701>
+- [Median Home Value in ZIP Code 25901 (Oak Hill, WV): $121,500](median-home-value-25901.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25901>
+- [Median Home Value in ZIP Code 26003 (Wheeling, WV): $166,100](median-home-value-26003.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26003>
+- [Median Home Value in ZIP Code 26041 (Moundsville, WV): $144,700](median-home-value-26041.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26041>
+- [Median Home Value in ZIP Code 26101 (Parkersburg, WV): $117,500](median-home-value-26101.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26101>
+- [Median Home Value in ZIP Code 26181 (Washington, WV): $197,700](median-home-value-26181.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26181>
+- [Median Home Value in ZIP Code 26187 (Williamstown, WV): $198,300](median-home-value-26187.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26187>
+- [Median Home Value in ZIP Code 26241 (Elkins, WV): $152,000](median-home-value-26241.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26241>
+- [Median Home Value in ZIP Code 26525 (Bruceton Mills, WV): $216,100](median-home-value-26525.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26525>
+- [Median Home Value in ZIP Code 26554 (Fairmont, WV): $183,900](median-home-value-26554.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26554>
+- [Median Home Value in ZIP Code 26753 (Ridgeley, WV): $213,100](median-home-value-26753.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26753>
+- [Median Home Value in ZIP Code 26757 (Romney, WV): $213,200](median-home-value-26757.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26757>
+- [Median Home Value in ZIP Code 27106 (Winston-Salem, NC): $313,100](median-home-value-27106.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27106>
+- [Median Home Value in ZIP Code 27127 (Winston-Salem, NC): $219,600](median-home-value-27127.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27127>
+- [Median Home Value in ZIP Code 27284 (Kernersville, NC): $283,600](median-home-value-27284.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27284>
+- [Median Home Value in ZIP Code 27292 (Lexington, NC): $211,400](median-home-value-27292.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27292>
+- [Median Home Value in ZIP Code 27295 (Lexington, NC): $211,300](median-home-value-27295.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27295>
+- [Median Home Value in ZIP Code 27360 (Thomasville, NC): $190,700](median-home-value-27360.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27360>
+- [Median Home Value in ZIP Code 27502 (Apex, NC): $550,900](median-home-value-27502.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27502>
+- [Median Home Value in ZIP Code 27516 (Chapel Hill, NC): $567,200](median-home-value-27516.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27516>
+- [Median Home Value in ZIP Code 27560 (Morrisville, NC): $508,200](median-home-value-27560.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27560>
+- [Median Home Value in ZIP Code 27603 (Raleigh, NC): $383,200](median-home-value-27603.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27603>
+- [Median Home Value in ZIP Code 27606 (Raleigh, NC): $457,900](median-home-value-27606.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27606>
+- [Median Home Value in ZIP Code 27615 (Raleigh, NC): $479,000](median-home-value-27615.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27615>
+- [Median Home Value in ZIP Code 27703 (Durham, NC): $378,400](median-home-value-27703.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27703>
+- [Median Home Value in ZIP Code 27705 (Durham, NC): $455,000](median-home-value-27705.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27705>
+- [Median Home Value in ZIP Code 27707 (Durham, NC): $407,800](median-home-value-27707.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27707>
+- [Median Home Value in ZIP Code 28027 (Concord, NC): $372,400](median-home-value-28027.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28027>
+- [Median Home Value in ZIP Code 28078 (Huntersville, NC): $473,900](median-home-value-28078.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28078>
+- [Median Home Value in ZIP Code 28105 (Matthews, NC): $430,800](median-home-value-28105.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28105>
+- [Median Home Value in ZIP Code 28110 (Monroe, NC): $342,600](median-home-value-28110.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28110>
+- [Median Home Value in ZIP Code 28205 (Charlotte, NC): $457,200](median-home-value-28205.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28205>
+- [Median Home Value in ZIP Code 28208 (Charlotte, NC): $236,300](median-home-value-28208.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28208>
+- [Median Home Value in ZIP Code 28212 (Charlotte, NC): $266,900](median-home-value-28212.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28212>
+- [Median Home Value in ZIP Code 28213 (Charlotte, NC): $282,900](median-home-value-28213.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28213>
+- [Median Home Value in ZIP Code 28226 (Charlotte, NC): $617,600](median-home-value-28226.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28226>
+- [Median Home Value in ZIP Code 28227 (Charlotte, NC): $349,700](median-home-value-28227.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28227>
+- [Median Home Value in ZIP Code 28262 (Charlotte, NC): $346,600](median-home-value-28262.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28262>
+- [Median Home Value in ZIP Code 28376 (Raeford, NC): $232,600](median-home-value-28376.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28376>
+- [Median Home Value in ZIP Code 29016 (Blythewood, SC): $345,600](median-home-value-29016.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29016>
+- [Median Home Value in ZIP Code 29115 (Orangeburg, SC): $102,000](median-home-value-29115.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29115>
+- [Median Home Value in ZIP Code 29203 (Columbia, SC): $141,300](median-home-value-29203.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29203>
+- [Median Home Value in ZIP Code 29209 (Columbia, SC): $206,500](median-home-value-29209.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29209>
+- [Median Home Value in ZIP Code 29303 (Spartanburg, SC): $159,500](median-home-value-29303.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29303>
+- [Median Home Value in ZIP Code 29440 (Georgetown, SC): $172,600](median-home-value-29440.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29440>
+- [Median Home Value in ZIP Code 29445 (Goose Creek, SC): $281,500](median-home-value-29445.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29445>
+- [Median Home Value in ZIP Code 29501 (Florence, SC): $236,900](median-home-value-29501.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29501>
+- [Median Home Value in ZIP Code 29526 (Conway, SC): $253,100](median-home-value-29526.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29526>
+- [Median Home Value in ZIP Code 29640 (Easley, SC): $217,900](median-home-value-29640.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29640>
+- [Median Home Value in ZIP Code 29642 (Easley, SC): $282,200](median-home-value-29642.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29642>
+- [Median Home Value in ZIP Code 29649 (Greenwood, SC): $235,100](median-home-value-29649.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29649>
+- [Median Home Value in ZIP Code 29651 (Greer, SC): $297,300](median-home-value-29651.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29651>
+- [Median Home Value in ZIP Code 29673 (Piedmont, SC): $253,800](median-home-value-29673.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29673>
+- [Median Home Value in ZIP Code 29680 (Simpsonville, SC): $305,400](median-home-value-29680.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29680>
+- [Median Home Value in ZIP Code 29708 (Fort Mill, SC): $515,200](median-home-value-29708.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29708>
+- [Median Home Value in ZIP Code 29710 (Clover, SC): $386,800](median-home-value-29710.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29710>
+- [Median Home Value in ZIP Code 29732 (Rock Hill, SC): $334,000](median-home-value-29732.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29732>
+- [Median Home Value in ZIP Code 29841 (North Augusta, SC): $199,400](median-home-value-29841.md) — source: <https://www.aptologia.com/us/studies/median-home-value/29841>
+- [Median Home Value in ZIP Code 30004 (Alpharetta, GA): $657,700](median-home-value-30004.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30004>
+- [Median Home Value in ZIP Code 30022 (Alpharetta, GA): $635,300](median-home-value-30022.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30022>
+- [Median Home Value in ZIP Code 30038 (Lithonia, GA): $247,000](median-home-value-30038.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30038>
+- [Median Home Value in ZIP Code 30047 (Lilburn, GA): $367,300](median-home-value-30047.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30047>
+- [Median Home Value in ZIP Code 30052 (Loganville, GA): $357,500](median-home-value-30052.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30052>
+- [Median Home Value in ZIP Code 30083 (Stone Mountain, GA): $242,000](median-home-value-30083.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30083>
+- [Median Home Value in ZIP Code 30096 (Duluth, GA): $375,200](median-home-value-30096.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30096>
+- [Median Home Value in ZIP Code 30101 (Acworth, GA): $412,400](median-home-value-30101.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30101>
+- [Median Home Value in ZIP Code 30115 (Canton, GA): $485,500](median-home-value-30115.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30115>
+- [Median Home Value in ZIP Code 30134 (Douglasville, GA): $283,800](median-home-value-30134.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30134>
+- [Median Home Value in ZIP Code 30165 (Rome, GA): $229,500](median-home-value-30165.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30165>
+- [Median Home Value in ZIP Code 30228 (Hampton, GA): $296,900](median-home-value-30228.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30228>
+- [Median Home Value in ZIP Code 30238 (Jonesboro, GA): $232,300](median-home-value-30238.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30238>
+- [Median Home Value in ZIP Code 30252 (Mcdonough, GA): $360,600](median-home-value-30252.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30252>
+- [Median Home Value in ZIP Code 30253 (Mcdonough, GA): $315,800](median-home-value-30253.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30253>
+- [Median Home Value in ZIP Code 30294 (Ellenwood, GA): $260,200](median-home-value-30294.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30294>
+- [Median Home Value in ZIP Code 30319 (Atlanta, GA): $762,500](median-home-value-30319.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30319>
+- [Median Home Value in ZIP Code 30349 (Atlanta, GA): $271,600](median-home-value-30349.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30349>
+- [Median Home Value in ZIP Code 30721 (Dalton, GA): $191,100](median-home-value-30721.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30721>
+- [Median Home Value in ZIP Code 30907 (Augusta, GA): $242,100](median-home-value-30907.md) — source: <https://www.aptologia.com/us/studies/median-home-value/30907>
+- [Median Home Value in ZIP Code 31088 (Warner Robins, GA): $199,300](median-home-value-31088.md) — source: <https://www.aptologia.com/us/studies/median-home-value/31088>
+- [Median Home Value in ZIP Code 32162 (The Villages, FL): $382,700](median-home-value-32162.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32162>
+- [Median Home Value in ZIP Code 32164 (Palm Coast, FL): $339,000](median-home-value-32164.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32164>
+- [Median Home Value in ZIP Code 32174 (Ormond Beach, FL): $356,800](median-home-value-32174.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32174>
+- [Median Home Value in ZIP Code 32210 (Jacksonville, FL): $225,600](median-home-value-32210.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32210>
+- [Median Home Value in ZIP Code 32703 (Apopka, FL): $344,200](median-home-value-32703.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32703>
+- [Median Home Value in ZIP Code 32725 (Deltona, FL): $288,600](median-home-value-32725.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32725>
+- [Median Home Value in ZIP Code 32765 (Oviedo, FL): $447,900](median-home-value-32765.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32765>
+- [Median Home Value in ZIP Code 32792 (Winter Park, FL): $374,200](median-home-value-32792.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32792>
+- [Median Home Value in ZIP Code 32824 (Orlando, FL): $396,700](median-home-value-32824.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32824>
+- [Median Home Value in ZIP Code 32837 (Orlando, FL): $403,700](median-home-value-32837.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32837>
+- [Median Home Value in ZIP Code 32839 (Orlando, FL): $280,700](median-home-value-32839.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32839>
+- [Median Home Value in ZIP Code 32940 (Melbourne, FL): $467,000](median-home-value-32940.md) — source: <https://www.aptologia.com/us/studies/median-home-value/32940>
+- [Median Home Value in ZIP Code 33012 (Hialeah, FL): $395,200](median-home-value-33012.md) — source: <https://www.aptologia.com/us/studies/median-home-value/33012>
+- [Median Home Value in ZIP Code 33015 (Hialeah, FL): $421,900](median-home-value-33015.md) — source: <https://www.aptologia.com/us/studies/median-home-value/33015>
+- [Median Home Value in ZIP Code 33068 (Pompano Beach, FL): $327,600](median-home-value-33068.md) — source: <https://www.aptologia.com/us/studies/median-home-value/33068>
+- [Median Home Value in ZIP Code 33176 (Miami, FL): $638,900](median-home-value-33176.md) — source: <https://www.aptologia.com/us/studies/median-home-value/33176>
+- [Median Home Value in ZIP Code 33179 (Miami, FL): $286,200](median-home-value-33179.md) — source: <https://www.aptologia.com/us/studies/median-home-value/33179>
+- [Median Home Value in ZIP Code 33312 (Fort Lauderdale, FL): $423,300](median-home-value-33312.md) — source: <https://www.aptologia.com/us/studies/median-home-value/33312>
+- [Median Home Value in ZIP Code 33313 (Fort Lauderdale, FL): $256,100](median-home-value-33313.md) — source: <https://www.aptologia.com/us/studies/median-home-value/33313>
+- [Median Home Value in ZIP Code 33324 (Fort Lauderdale, FL): $379,700](median-home-value-33324.md) — source: <https://www.aptologia.com/us/studies/median-home-value/33324>
+- [Median Home Value in ZIP Code 33414 (Wellington, FL): $578,500](median-home-value-33414.md) — source: <https://www.aptologia.com/us/studies/median-home-value/33414>
+- [Median Home Value in ZIP Code 34221 (Palmetto, FL): $338,600](median-home-value-34221.md) — source: <https://www.aptologia.com/us/studies/median-home-value/34221>
+- [Median Home Value in ZIP Code 34655 (New Port Richey, FL): $380,200](median-home-value-34655.md) — source: <https://www.aptologia.com/us/studies/median-home-value/34655>
+- [Median Home Value in ZIP Code 34711 (Clermont, FL): $409,000](median-home-value-34711.md) — source: <https://www.aptologia.com/us/studies/median-home-value/34711>
+- [Median Home Value in ZIP Code 34787 (Winter Garden, FL): $539,500](median-home-value-34787.md) — source: <https://www.aptologia.com/us/studies/median-home-value/34787>
+- [Median Home Value in ZIP Code 34953 (Port Saint Lucie, FL): $366,800](median-home-value-34953.md) — source: <https://www.aptologia.com/us/studies/median-home-value/34953>
+- [Median Home Value in ZIP Code 35080 (Helena, AL): $312,900](median-home-value-35080.md) — source: <https://www.aptologia.com/us/studies/median-home-value/35080>
+- [Median Home Value in ZIP Code 35126 (Pinson, AL): $199,000](median-home-value-35126.md) — source: <https://www.aptologia.com/us/studies/median-home-value/35126>
+- [Median Home Value in ZIP Code 35205 (Birmingham, AL): $293,800](median-home-value-35205.md) — source: <https://www.aptologia.com/us/studies/median-home-value/35205>
+- [Median Home Value in ZIP Code 35216 (Birmingham, AL): $398,200](median-home-value-35216.md) — source: <https://www.aptologia.com/us/studies/median-home-value/35216>
+- [Median Home Value in ZIP Code 35404 (Tuscaloosa, AL): $197,500](median-home-value-35404.md) — source: <https://www.aptologia.com/us/studies/median-home-value/35404>
+- [Median Home Value in ZIP Code 35601 (Decatur, AL): $172,200](median-home-value-35601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/35601>
+- [Median Home Value in ZIP Code 35661 (Muscle Shoals, AL): $191,800](median-home-value-35661.md) — source: <https://www.aptologia.com/us/studies/median-home-value/35661>
+- [Median Home Value in ZIP Code 35758 (Madison, AL): $370,300](median-home-value-35758.md) — source: <https://www.aptologia.com/us/studies/median-home-value/35758>
+- [Median Home Value in ZIP Code 35810 (Huntsville, AL): $150,100](median-home-value-35810.md) — source: <https://www.aptologia.com/us/studies/median-home-value/35810>
+- [Median Home Value in ZIP Code 36067 (Prattville, AL): $189,400](median-home-value-36067.md) — source: <https://www.aptologia.com/us/studies/median-home-value/36067>
+- [Median Home Value in ZIP Code 36303 (Dothan, AL): $182,600](median-home-value-36303.md) — source: <https://www.aptologia.com/us/studies/median-home-value/36303>
+- [Median Home Value in ZIP Code 36542 (Gulf Shores, AL): $383,500](median-home-value-36542.md) — source: <https://www.aptologia.com/us/studies/median-home-value/36542>
+- [Median Home Value in ZIP Code 36605 (Mobile, AL): $99,200](median-home-value-36605.md) — source: <https://www.aptologia.com/us/studies/median-home-value/36605>
+- [Median Home Value in ZIP Code 37027 (Brentwood, TN): $931,700](median-home-value-37027.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37027>
+- [Median Home Value in ZIP Code 37040 (Clarksville, TN): $270,000](median-home-value-37040.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37040>
+- [Median Home Value in ZIP Code 37072 (Goodlettsville, TN): $378,100](median-home-value-37072.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37072>
+- [Median Home Value in ZIP Code 37075 (Hendersonville, TN): $440,800](median-home-value-37075.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37075>
+- [Median Home Value in ZIP Code 37076 (Hermitage, TN): $384,400](median-home-value-37076.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37076>
+- [Median Home Value in ZIP Code 37355 (Manchester, TN): $255,700](median-home-value-37355.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37355>
+- [Median Home Value in ZIP Code 37601 (Johnson City, TN): $216,200](median-home-value-37601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37601>
+- [Median Home Value in ZIP Code 37643 (Elizabethton, TN): $166,600](median-home-value-37643.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37643>
+- [Median Home Value in ZIP Code 37664 (Kingsport, TN): $240,000](median-home-value-37664.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37664>
+- [Median Home Value in ZIP Code 37830 (Oak Ridge, TN): $270,900](median-home-value-37830.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37830>
+- [Median Home Value in ZIP Code 37849 (Powell, TN): $290,900](median-home-value-37849.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37849>
+- [Median Home Value in ZIP Code 37920 (Knoxville, TN): $267,600](median-home-value-37920.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37920>
+- [Median Home Value in ZIP Code 37923 (Knoxville, TN): $333,000](median-home-value-37923.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37923>
+- [Median Home Value in ZIP Code 37931 (Knoxville, TN): $359,600](median-home-value-37931.md) — source: <https://www.aptologia.com/us/studies/median-home-value/37931>
+- [Median Home Value in ZIP Code 38018 (Cordova, TN): $293,800](median-home-value-38018.md) — source: <https://www.aptologia.com/us/studies/median-home-value/38018>
+- [Median Home Value in ZIP Code 38111 (Memphis, TN): $190,100](median-home-value-38111.md) — source: <https://www.aptologia.com/us/studies/median-home-value/38111>
+- [Median Home Value in ZIP Code 38118 (Memphis, TN): $107,600](median-home-value-38118.md) — source: <https://www.aptologia.com/us/studies/median-home-value/38118>
+- [Median Home Value in ZIP Code 38611 (Byhalia, MS): $201,700](median-home-value-38611.md) — source: <https://www.aptologia.com/us/studies/median-home-value/38611>
+- [Median Home Value in ZIP Code 38614 (Clarksdale, MS): $92,300](median-home-value-38614.md) — source: <https://www.aptologia.com/us/studies/median-home-value/38614>
+- [Median Home Value in ZIP Code 38652 (New Albany, MS): $166,100](median-home-value-38652.md) — source: <https://www.aptologia.com/us/studies/median-home-value/38652>
+- [Median Home Value in ZIP Code 38655 (Oxford, MS): $340,000](median-home-value-38655.md) — source: <https://www.aptologia.com/us/studies/median-home-value/38655>
+- [Median Home Value in ZIP Code 38804 (Tupelo, MS): $219,700](median-home-value-38804.md) — source: <https://www.aptologia.com/us/studies/median-home-value/38804>
+- [Median Home Value in ZIP Code 39074 (Forest, MS): $107,200](median-home-value-39074.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39074>
+- [Median Home Value in ZIP Code 39120 (Natchez, MS): $107,300](median-home-value-39120.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39120>
+- [Median Home Value in ZIP Code 39208 (Pearl, MS): $185,200](median-home-value-39208.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39208>
+- [Median Home Value in ZIP Code 39301 (Meridian, MS): $119,400](median-home-value-39301.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39301>
+- [Median Home Value in ZIP Code 39339 (Louisville, MS): $133,100](median-home-value-39339.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39339>
+- [Median Home Value in ZIP Code 39426 (Carriere, MS): $208,000](median-home-value-39426.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39426>
+- [Median Home Value in ZIP Code 39440 (Laurel, MS): $125,400](median-home-value-39440.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39440>
+- [Median Home Value in ZIP Code 39507 (Gulfport, MS): $217,800](median-home-value-39507.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39507>
+- [Median Home Value in ZIP Code 39560 (Long Beach, MS): $219,000](median-home-value-39560.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39560>
+- [Median Home Value in ZIP Code 39571 (Pass Christian, MS): $255,900](median-home-value-39571.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39571>
+- [Median Home Value in ZIP Code 39648 (Mccomb, MS): $105,300](median-home-value-39648.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39648>
+- [Median Home Value in ZIP Code 39705 (Columbus, MS): $231,800](median-home-value-39705.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39705>
+- [Median Home Value in ZIP Code 39759 (Starkville, MS): $256,900](median-home-value-39759.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39759>
+- [Median Home Value in ZIP Code 39773 (West Point, MS): $154,300](median-home-value-39773.md) — source: <https://www.aptologia.com/us/studies/median-home-value/39773>
+- [Median Home Value in ZIP Code 40004 (Bardstown, KY): $242,200](median-home-value-40004.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40004>
+- [Median Home Value in ZIP Code 40065 (Shelbyville, KY): $280,500](median-home-value-40065.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40065>
+- [Median Home Value in ZIP Code 40207 (Louisville, KY): $421,200](median-home-value-40207.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40207>
+- [Median Home Value in ZIP Code 40211 (Louisville, KY): $100,400](median-home-value-40211.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40211>
+- [Median Home Value in ZIP Code 40214 (Louisville, KY): $184,600](median-home-value-40214.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40214>
+- [Median Home Value in ZIP Code 40222 (Louisville, KY): $363,000](median-home-value-40222.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40222>
+- [Median Home Value in ZIP Code 40223 (Louisville, KY): $362,500](median-home-value-40223.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40223>
+- [Median Home Value in ZIP Code 40245 (Louisville, KY): $445,300](median-home-value-40245.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40245>
+- [Median Home Value in ZIP Code 40258 (Louisville, KY): $183,500](median-home-value-40258.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40258>
+- [Median Home Value in ZIP Code 40324 (Georgetown, KY): $289,100](median-home-value-40324.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40324>
+- [Median Home Value in ZIP Code 40330 (Harrodsburg, KY): $199,500](median-home-value-40330.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40330>
+- [Median Home Value in ZIP Code 40342 (Lawrenceburg, KY): $224,500](median-home-value-40342.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40342>
+- [Median Home Value in ZIP Code 40383 (Versailles, KY): $312,500](median-home-value-40383.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40383>
+- [Median Home Value in ZIP Code 40391 (Winchester, KY): $204,900](median-home-value-40391.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40391>
+- [Median Home Value in ZIP Code 40403 (Berea, KY): $200,200](median-home-value-40403.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40403>
+- [Median Home Value in ZIP Code 40422 (Danville, KY): $220,400](median-home-value-40422.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40422>
+- [Median Home Value in ZIP Code 40475 (Richmond, KY): $244,300](median-home-value-40475.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40475>
+- [Median Home Value in ZIP Code 40503 (Lexington, KY): $296,800](median-home-value-40503.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40503>
+- [Median Home Value in ZIP Code 40505 (Lexington, KY): $179,200](median-home-value-40505.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40505>
+- [Median Home Value in ZIP Code 40601 (Frankfort, KY): $216,700](median-home-value-40601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40601>
+- [Median Home Value in ZIP Code 40701 (Corbin, KY): $160,700](median-home-value-40701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40701>
+- [Median Home Value in ZIP Code 40741 (London, KY): $168,500](median-home-value-40741.md) — source: <https://www.aptologia.com/us/studies/median-home-value/40741>
+- [Median Home Value in ZIP Code 41011 (Covington, KY): $304,200](median-home-value-41011.md) — source: <https://www.aptologia.com/us/studies/median-home-value/41011>
+- [Median Home Value in ZIP Code 41015 (Latonia, KY): $187,700](median-home-value-41015.md) — source: <https://www.aptologia.com/us/studies/median-home-value/41015>
+- [Median Home Value in ZIP Code 41102 (Ashland, KY): $153,800](median-home-value-41102.md) — source: <https://www.aptologia.com/us/studies/median-home-value/41102>
+- [Median Home Value in ZIP Code 41501 (Pikeville, KY): $157,800](median-home-value-41501.md) — source: <https://www.aptologia.com/us/studies/median-home-value/41501>
+- [Median Home Value in ZIP Code 42025 (Benton, KY): $172,100](median-home-value-42025.md) — source: <https://www.aptologia.com/us/studies/median-home-value/42025>
+- [Median Home Value in ZIP Code 42066 (Mayfield, KY): $145,600](median-home-value-42066.md) — source: <https://www.aptologia.com/us/studies/median-home-value/42066>
+- [Median Home Value in ZIP Code 42071 (Murray, KY): $190,300](median-home-value-42071.md) — source: <https://www.aptologia.com/us/studies/median-home-value/42071>
+- [Median Home Value in ZIP Code 42134 (Franklin, KY): $226,800](median-home-value-42134.md) — source: <https://www.aptologia.com/us/studies/median-home-value/42134>
+- [Median Home Value in ZIP Code 42431 (Madisonville, KY): $160,700](median-home-value-42431.md) — source: <https://www.aptologia.com/us/studies/median-home-value/42431>
+- [Median Home Value in ZIP Code 42503 (Somerset, KY): $210,200](median-home-value-42503.md) — source: <https://www.aptologia.com/us/studies/median-home-value/42503>
+- [Median Home Value in ZIP Code 43015 (Delaware, OH): $342,700](median-home-value-43015.md) — source: <https://www.aptologia.com/us/studies/median-home-value/43015>
+- [Median Home Value in ZIP Code 43017 (Dublin, OH): $523,500](median-home-value-43017.md) — source: <https://www.aptologia.com/us/studies/median-home-value/43017>
+- [Median Home Value in ZIP Code 43026 (Hilliard, OH): $347,900](median-home-value-43026.md) — source: <https://www.aptologia.com/us/studies/median-home-value/43026>
+- [Median Home Value in ZIP Code 43065 (Powell, OH): $482,200](median-home-value-43065.md) — source: <https://www.aptologia.com/us/studies/median-home-value/43065>
+- [Median Home Value in ZIP Code 43068 (Reynoldsburg, OH): $241,800](median-home-value-43068.md) — source: <https://www.aptologia.com/us/studies/median-home-value/43068>
+- [Median Home Value in ZIP Code 43082 (Westerville, OH): $458,200](median-home-value-43082.md) — source: <https://www.aptologia.com/us/studies/median-home-value/43082>
+- [Median Home Value in ZIP Code 43204 (Columbus, OH): $185,800](median-home-value-43204.md) — source: <https://www.aptologia.com/us/studies/median-home-value/43204>
+- [Median Home Value in ZIP Code 43207 (Columbus, OH): $180,800](median-home-value-43207.md) — source: <https://www.aptologia.com/us/studies/median-home-value/43207>
+- [Median Home Value in ZIP Code 43228 (Columbus, OH): $219,900](median-home-value-43228.md) — source: <https://www.aptologia.com/us/studies/median-home-value/43228>
+- [Median Home Value in ZIP Code 43229 (Columbus, OH): $228,200](median-home-value-43229.md) — source: <https://www.aptologia.com/us/studies/median-home-value/43229>
+- [Median Home Value in ZIP Code 44060 (Mentor, OH): $245,300](median-home-value-44060.md) — source: <https://www.aptologia.com/us/studies/median-home-value/44060>
+- [Median Home Value in ZIP Code 44077 (Painesville, OH): $221,200](median-home-value-44077.md) — source: <https://www.aptologia.com/us/studies/median-home-value/44077>
+- [Median Home Value in ZIP Code 44122 (Beachwood, OH): $328,800](median-home-value-44122.md) — source: <https://www.aptologia.com/us/studies/median-home-value/44122>
+- [Median Home Value in ZIP Code 44145 (Westlake, OH): $368,200](median-home-value-44145.md) — source: <https://www.aptologia.com/us/studies/median-home-value/44145>
+- [Median Home Value in ZIP Code 44281 (Wadsworth, OH): $278,800](median-home-value-44281.md) — source: <https://www.aptologia.com/us/studies/median-home-value/44281>
+- [Median Home Value in ZIP Code 44691 (Wooster, OH): $230,300](median-home-value-44691.md) — source: <https://www.aptologia.com/us/studies/median-home-value/44691>
+- [Median Home Value in ZIP Code 44720 (North Canton, OH): $243,500](median-home-value-44720.md) — source: <https://www.aptologia.com/us/studies/median-home-value/44720>
+- [Median Home Value in ZIP Code 44870 (Sandusky, OH): $163,200](median-home-value-44870.md) — source: <https://www.aptologia.com/us/studies/median-home-value/44870>
+- [Median Home Value in ZIP Code 45011 (Hamilton, OH): $293,800](median-home-value-45011.md) — source: <https://www.aptologia.com/us/studies/median-home-value/45011>
+- [Median Home Value in ZIP Code 45014 (Fairfield, OH): $232,400](median-home-value-45014.md) — source: <https://www.aptologia.com/us/studies/median-home-value/45014>
+- [Median Home Value in ZIP Code 45238 (Cincinnati, OH): $183,900](median-home-value-45238.md) — source: <https://www.aptologia.com/us/studies/median-home-value/45238>
+- [Median Home Value in ZIP Code 45840 (Findlay, OH): $213,000](median-home-value-45840.md) — source: <https://www.aptologia.com/us/studies/median-home-value/45840>
+- [Median Home Value in ZIP Code 46033 (Carmel, IN): $487,100](median-home-value-46033.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46033>
+- [Median Home Value in ZIP Code 46038 (Fishers, IN): $333,200](median-home-value-46038.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46038>
+- [Median Home Value in ZIP Code 46077 (Zionsville, IN): $580,600](median-home-value-46077.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46077>
+- [Median Home Value in ZIP Code 46112 (Brownsburg, IN): $329,400](median-home-value-46112.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46112>
+- [Median Home Value in ZIP Code 46201 (Indianapolis, IN): $170,100](median-home-value-46201.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46201>
+- [Median Home Value in ZIP Code 46203 (Indianapolis, IN): $168,200](median-home-value-46203.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46203>
+- [Median Home Value in ZIP Code 46218 (Indianapolis, IN): $103,100](median-home-value-46218.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46218>
+- [Median Home Value in ZIP Code 46222 (Indianapolis, IN): $116,300](median-home-value-46222.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46222>
+- [Median Home Value in ZIP Code 46227 (Indianapolis, IN): $210,000](median-home-value-46227.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46227>
+- [Median Home Value in ZIP Code 46234 (Indianapolis, IN): $241,900](median-home-value-46234.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46234>
+- [Median Home Value in ZIP Code 46235 (Indianapolis, IN): $185,800](median-home-value-46235.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46235>
+- [Median Home Value in ZIP Code 46254 (Indianapolis, IN): $186,300](median-home-value-46254.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46254>
+- [Median Home Value in ZIP Code 46260 (Indianapolis, IN): $288,900](median-home-value-46260.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46260>
+- [Median Home Value in ZIP Code 46342 (Hobart, IN): $213,000](median-home-value-46342.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46342>
+- [Median Home Value in ZIP Code 46350 (La Porte, IN): $212,600](median-home-value-46350.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46350>
+- [Median Home Value in ZIP Code 46368 (Portage, IN): $227,100](median-home-value-46368.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46368>
+- [Median Home Value in ZIP Code 46410 (Merrillville, IN): $208,100](median-home-value-46410.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46410>
+- [Median Home Value in ZIP Code 46526 (Goshen, IN): $204,200](median-home-value-46526.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46526>
+- [Median Home Value in ZIP Code 46530 (Granger, IN): $345,400](median-home-value-46530.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46530>
+- [Median Home Value in ZIP Code 46614 (South Bend, IN): $187,500](median-home-value-46614.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46614>
+- [Median Home Value in ZIP Code 46804 (Fort Wayne, IN): $258,700](median-home-value-46804.md) — source: <https://www.aptologia.com/us/studies/median-home-value/46804>
+- [Median Home Value in ZIP Code 47274 (Seymour, IN): $188,600](median-home-value-47274.md) — source: <https://www.aptologia.com/us/studies/median-home-value/47274>
+- [Median Home Value in ZIP Code 47374 (Richmond, IN): $130,700](median-home-value-47374.md) — source: <https://www.aptologia.com/us/studies/median-home-value/47374>
+- [Median Home Value in ZIP Code 47421 (Bedford, IN): $188,100](median-home-value-47421.md) — source: <https://www.aptologia.com/us/studies/median-home-value/47421>
+- [Median Home Value in ZIP Code 47630 (Newburgh, IN): $272,000](median-home-value-47630.md) — source: <https://www.aptologia.com/us/studies/median-home-value/47630>
+- [Median Home Value in ZIP Code 47714 (Evansville, IN): $133,400](median-home-value-47714.md) — source: <https://www.aptologia.com/us/studies/median-home-value/47714>
+- [Median Home Value in ZIP Code 47909 (Lafayette, IN): $222,800](median-home-value-47909.md) — source: <https://www.aptologia.com/us/studies/median-home-value/47909>
+- [Median Home Value in ZIP Code 47933 (Crawfordsville, IN): $180,900](median-home-value-47933.md) — source: <https://www.aptologia.com/us/studies/median-home-value/47933>
+- [Median Home Value in ZIP Code 48021 (Eastpointe, MI): $142,200](median-home-value-48021.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48021>
+- [Median Home Value in ZIP Code 48042 (Macomb, MI): $410,000](median-home-value-48042.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48042>
+- [Median Home Value in ZIP Code 48066 (Roseville, MI): $155,800](median-home-value-48066.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48066>
+- [Median Home Value in ZIP Code 48089 (Warren, MI): $122,100](median-home-value-48089.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48089>
+- [Median Home Value in ZIP Code 48105 (Ann Arbor, MI): $503,100](median-home-value-48105.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48105>
+- [Median Home Value in ZIP Code 48126 (Dearborn, MI): $213,900](median-home-value-48126.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48126>
+- [Median Home Value in ZIP Code 48146 (Lincoln Park, MI): $131,000](median-home-value-48146.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48146>
+- [Median Home Value in ZIP Code 48154 (Livonia, MI): $304,700](median-home-value-48154.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48154>
+- [Median Home Value in ZIP Code 48227 (Detroit, MI): $75,100](median-home-value-48227.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48227>
+- [Median Home Value in ZIP Code 48322 (West Bloomfield, MI): $389,400](median-home-value-48322.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48322>
+- [Median Home Value in ZIP Code 48430 (Fenton, MI): $326,400](median-home-value-48430.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48430>
+- [Median Home Value in ZIP Code 48439 (Grand Blanc, MI): $261,600](median-home-value-48439.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48439>
+- [Median Home Value in ZIP Code 48640 (Midland, MI): $200,700](median-home-value-48640.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48640>
+- [Median Home Value in ZIP Code 48911 (Lansing, MI): $146,600](median-home-value-48911.md) — source: <https://www.aptologia.com/us/studies/median-home-value/48911>
+- [Median Home Value in ZIP Code 49341 (Rockford, MI): $382,600](median-home-value-49341.md) — source: <https://www.aptologia.com/us/studies/median-home-value/49341>
+- [Median Home Value in ZIP Code 49423 (Holland, MI): $278,000](median-home-value-49423.md) — source: <https://www.aptologia.com/us/studies/median-home-value/49423>
+- [Median Home Value in ZIP Code 49508 (Grand Rapids, MI): $281,600](median-home-value-49508.md) — source: <https://www.aptologia.com/us/studies/median-home-value/49508>
+- [Median Home Value in ZIP Code 49855 (Marquette, MI): $263,300](median-home-value-49855.md) — source: <https://www.aptologia.com/us/studies/median-home-value/49855>
+- [Median Home Value in ZIP Code 50009 (Altoona, IA): $278,300](median-home-value-50009.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50009>
+- [Median Home Value in ZIP Code 50010 (Ames, IA): $253,500](median-home-value-50010.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50010>
+- [Median Home Value in ZIP Code 50111 (Grimes, IA): $308,800](median-home-value-50111.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50111>
+- [Median Home Value in ZIP Code 50112 (Grinnell, IA): $214,900](median-home-value-50112.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50112>
+- [Median Home Value in ZIP Code 50138 (Knoxville, IA): $196,700](median-home-value-50138.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50138>
+- [Median Home Value in ZIP Code 50219 (Pella, IA): $301,400](median-home-value-50219.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50219>
+- [Median Home Value in ZIP Code 50309 (Des Moines, IA): $292,500](median-home-value-50309.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50309>
+- [Median Home Value in ZIP Code 50315 (Des Moines, IA): $173,200](median-home-value-50315.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50315>
+- [Median Home Value in ZIP Code 50317 (Des Moines, IA): $177,600](median-home-value-50317.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50317>
+- [Median Home Value in ZIP Code 50327 (Pleasant Hill, IA): $314,400](median-home-value-50327.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50327>
+- [Median Home Value in ZIP Code 50677 (Waverly, IA): $232,800](median-home-value-50677.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50677>
+- [Median Home Value in ZIP Code 50701 (Waterloo, IA): $183,800](median-home-value-50701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50701>
+- [Median Home Value in ZIP Code 50702 (Waterloo, IA): $150,500](median-home-value-50702.md) — source: <https://www.aptologia.com/us/studies/median-home-value/50702>
+- [Median Home Value in ZIP Code 51103 (Sioux City, IA): $142,900](median-home-value-51103.md) — source: <https://www.aptologia.com/us/studies/median-home-value/51103>
+- [Median Home Value in ZIP Code 51104 (Sioux City, IA): $211,100](median-home-value-51104.md) — source: <https://www.aptologia.com/us/studies/median-home-value/51104>
+- [Median Home Value in ZIP Code 51106 (Sioux City, IA): $200,200](median-home-value-51106.md) — source: <https://www.aptologia.com/us/studies/median-home-value/51106>
+- [Median Home Value in ZIP Code 51501 (Council Bluffs, IA): $152,400](median-home-value-51501.md) — source: <https://www.aptologia.com/us/studies/median-home-value/51501>
+- [Median Home Value in ZIP Code 52003 (Dubuque, IA): $286,100](median-home-value-52003.md) — source: <https://www.aptologia.com/us/studies/median-home-value/52003>
+- [Median Home Value in ZIP Code 52241 (Coralville, IA): $298,900](median-home-value-52241.md) — source: <https://www.aptologia.com/us/studies/median-home-value/52241>
+- [Median Home Value in ZIP Code 52404 (Cedar Rapids, IA): $168,600](median-home-value-52404.md) — source: <https://www.aptologia.com/us/studies/median-home-value/52404>
+- [Median Home Value in ZIP Code 52405 (Cedar Rapids, IA): $185,500](median-home-value-52405.md) — source: <https://www.aptologia.com/us/studies/median-home-value/52405>
+- [Median Home Value in ZIP Code 52556 (Fairfield, IA): $166,800](median-home-value-52556.md) — source: <https://www.aptologia.com/us/studies/median-home-value/52556>
+- [Median Home Value in ZIP Code 52627 (Fort Madison, IA): $116,500](median-home-value-52627.md) — source: <https://www.aptologia.com/us/studies/median-home-value/52627>
+- [Median Home Value in ZIP Code 53066 (Oconomowoc, WI): $427,900](median-home-value-53066.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53066>
+- [Median Home Value in ZIP Code 53140 (Kenosha, WI): $206,700](median-home-value-53140.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53140>
+- [Median Home Value in ZIP Code 53150 (Muskego, WI): $416,400](median-home-value-53150.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53150>
+- [Median Home Value in ZIP Code 53186 (Waukesha, WI): $301,100](median-home-value-53186.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53186>
+- [Median Home Value in ZIP Code 53189 (Waukesha, WI): $406,200](median-home-value-53189.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53189>
+- [Median Home Value in ZIP Code 53204 (Milwaukee, WI): $124,300](median-home-value-53204.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53204>
+- [Median Home Value in ZIP Code 53211 (Milwaukee, WI): $434,500](median-home-value-53211.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53211>
+- [Median Home Value in ZIP Code 53216 (Milwaukee, WI): $143,400](median-home-value-53216.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53216>
+- [Median Home Value in ZIP Code 53223 (Milwaukee, WI): $203,100](median-home-value-53223.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53223>
+- [Median Home Value in ZIP Code 53402 (Racine, WI): $230,800](median-home-value-53402.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53402>
+- [Median Home Value in ZIP Code 53403 (Racine, WI): $176,000](median-home-value-53403.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53403>
+- [Median Home Value in ZIP Code 53405 (Racine, WI): $174,000](median-home-value-53405.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53405>
+- [Median Home Value in ZIP Code 53562 (Middleton, WI): $532,200](median-home-value-53562.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53562>
+- [Median Home Value in ZIP Code 53705 (Madison, WI): $475,400](median-home-value-53705.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53705>
+- [Median Home Value in ZIP Code 53719 (Madison, WI): $367,000](median-home-value-53719.md) — source: <https://www.aptologia.com/us/studies/median-home-value/53719>
+- [Median Home Value in ZIP Code 54016 (Hudson, WI): $452,000](median-home-value-54016.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54016>
+- [Median Home Value in ZIP Code 54304 (Green Bay, WI): $220,600](median-home-value-54304.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54304>
+- [Median Home Value in ZIP Code 54449 (Marshfield, WI): $211,600](median-home-value-54449.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54449>
+- [Median Home Value in ZIP Code 54601 (La Crosse, WI): $235,100](median-home-value-54601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54601>
+- [Median Home Value in ZIP Code 54650 (Onalaska, WI): $291,600](median-home-value-54650.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54650>
+- [Median Home Value in ZIP Code 54703 (Eau Claire, WI): $243,700](median-home-value-54703.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54703>
+- [Median Home Value in ZIP Code 54911 (Appleton, WI): $216,100](median-home-value-54911.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54911>
+- [Median Home Value in ZIP Code 54913 (Appleton, WI): $393,400](median-home-value-54913.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54913>
+- [Median Home Value in ZIP Code 54914 (Appleton, WI): $237,400](median-home-value-54914.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54914>
+- [Median Home Value in ZIP Code 54915 (Appleton, WI): $269,700](median-home-value-54915.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54915>
+- [Median Home Value in ZIP Code 54935 (Fond Du Lac, WI): $180,200](median-home-value-54935.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54935>
+- [Median Home Value in ZIP Code 54952 (Menasha, WI): $213,200](median-home-value-54952.md) — source: <https://www.aptologia.com/us/studies/median-home-value/54952>
+- [Median Home Value in ZIP Code 55038 (Hugo, MN): $422,800](median-home-value-55038.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55038>
+- [Median Home Value in ZIP Code 55104 (Saint Paul, MN): $317,700](median-home-value-55104.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55104>
+- [Median Home Value in ZIP Code 55105 (Saint Paul, MN): $470,100](median-home-value-55105.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55105>
+- [Median Home Value in ZIP Code 55110 (Saint Paul, MN): $360,500](median-home-value-55110.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55110>
+- [Median Home Value in ZIP Code 55118 (Saint Paul, MN): $350,600](median-home-value-55118.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55118>
+- [Median Home Value in ZIP Code 55337 (Burnsville, MN): $349,100](median-home-value-55337.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55337>
+- [Median Home Value in ZIP Code 55343 (Hopkins, MN): $381,500](median-home-value-55343.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55343>
+- [Median Home Value in ZIP Code 55347 (Eden Prairie, MN): $499,500](median-home-value-55347.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55347>
+- [Median Home Value in ZIP Code 55372 (Prior Lake, MN): $467,400](median-home-value-55372.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55372>
+- [Median Home Value in ZIP Code 55407 (Minneapolis, MN): $335,400](median-home-value-55407.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55407>
+- [Median Home Value in ZIP Code 55421 (Minneapolis, MN): $277,300](median-home-value-55421.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55421>
+- [Median Home Value in ZIP Code 55422 (Minneapolis, MN): $325,900](median-home-value-55422.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55422>
+- [Median Home Value in ZIP Code 55432 (Minneapolis, MN): $301,800](median-home-value-55432.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55432>
+- [Median Home Value in ZIP Code 55433 (Minneapolis, MN): $296,900](median-home-value-55433.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55433>
+- [Median Home Value in ZIP Code 55901 (Rochester, MN): $317,000](median-home-value-55901.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55901>
+- [Median Home Value in ZIP Code 55904 (Rochester, MN): $253,600](median-home-value-55904.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55904>
+- [Median Home Value in ZIP Code 55912 (Austin, MN): $170,200](median-home-value-55912.md) — source: <https://www.aptologia.com/us/studies/median-home-value/55912>
+- [Median Home Value in ZIP Code 56001 (Mankato, MN): $276,700](median-home-value-56001.md) — source: <https://www.aptologia.com/us/studies/median-home-value/56001>
+- [Median Home Value in ZIP Code 56301 (Saint Cloud, MN): $288,600](median-home-value-56301.md) — source: <https://www.aptologia.com/us/studies/median-home-value/56301>
+- [Median Home Value in ZIP Code 56303 (Saint Cloud, MN): $205,200](median-home-value-56303.md) — source: <https://www.aptologia.com/us/studies/median-home-value/56303>
+- [Median Home Value in ZIP Code 56308 (Alexandria, MN): $341,900](median-home-value-56308.md) — source: <https://www.aptologia.com/us/studies/median-home-value/56308>
+- [Median Home Value in ZIP Code 56560 (Moorhead, MN): $253,200](median-home-value-56560.md) — source: <https://www.aptologia.com/us/studies/median-home-value/56560>
+- [Median Home Value in ZIP Code 57004 (Beresford, SD): $264,100](median-home-value-57004.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57004>
+- [Median Home Value in ZIP Code 57022 (Dell Rapids, SD): $325,200](median-home-value-57022.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57022>
+- [Median Home Value in ZIP Code 57025 (Elk Point, SD): $237,900](median-home-value-57025.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57025>
+- [Median Home Value in ZIP Code 57029 (Freeman, SD): $179,700](median-home-value-57029.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57029>
+- [Median Home Value in ZIP Code 57033 (Hartford, SD): $289,600](median-home-value-57033.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57033>
+- [Median Home Value in ZIP Code 57043 (Marion, SD): $221,500](median-home-value-57043.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57043>
+- [Median Home Value in ZIP Code 57078 (Yankton, SD): $233,900](median-home-value-57078.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57078>
+- [Median Home Value in ZIP Code 57104 (Sioux Falls, SD): $202,800](median-home-value-57104.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57104>
+- [Median Home Value in ZIP Code 57105 (Sioux Falls, SD): $276,100](median-home-value-57105.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57105>
+- [Median Home Value in ZIP Code 57110 (Sioux Falls, SD): $396,100](median-home-value-57110.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57110>
+- [Median Home Value in ZIP Code 57226 (Clear Lake, SD): $206,400](median-home-value-57226.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57226>
+- [Median Home Value in ZIP Code 57274 (Webster, SD): $173,200](median-home-value-57274.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57274>
+- [Median Home Value in ZIP Code 57325 (Chamberlain, SD): $230,300](median-home-value-57325.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57325>
+- [Median Home Value in ZIP Code 57350 (Huron, SD): $173,000](median-home-value-57350.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57350>
+- [Median Home Value in ZIP Code 57362 (Miller, SD): $158,900](median-home-value-57362.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57362>
+- [Median Home Value in ZIP Code 57380 (Wagner, SD): $157,600](median-home-value-57380.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57380>
+- [Median Home Value in ZIP Code 57401 (Aberdeen, SD): $226,200](median-home-value-57401.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57401>
+- [Median Home Value in ZIP Code 57430 (Britton, SD): $149,200](median-home-value-57430.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57430>
+- [Median Home Value in ZIP Code 57451 (Ipswich, SD): $195,700](median-home-value-57451.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57451>
+- [Median Home Value in ZIP Code 57555 (Mission, SD): $84,600](median-home-value-57555.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57555>
+- [Median Home Value in ZIP Code 57638 (Lemmon, SD): $101,100](median-home-value-57638.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57638>
+- [Median Home Value in ZIP Code 57701 (Rapid City, SD): $251,200](median-home-value-57701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57701>
+- [Median Home Value in ZIP Code 57702 (Rapid City, SD): $389,700](median-home-value-57702.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57702>
+- [Median Home Value in ZIP Code 57718 (Black Hawk, SD): $300,100](median-home-value-57718.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57718>
+- [Median Home Value in ZIP Code 57730 (Custer, SD): $378,800](median-home-value-57730.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57730>
+- [Median Home Value in ZIP Code 57744 (Hermosa, SD): $386,800](median-home-value-57744.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57744>
+- [Median Home Value in ZIP Code 57770 (Pine Ridge, SD): $57,600](median-home-value-57770.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57770>
+- [Median Home Value in ZIP Code 57783 (Spearfish, SD): $373,300](median-home-value-57783.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57783>
+- [Median Home Value in ZIP Code 57793 (Whitewood, SD): $368,800](median-home-value-57793.md) — source: <https://www.aptologia.com/us/studies/median-home-value/57793>
+- [Median Home Value in ZIP Code 58012 (Casselton, ND): $283,700](median-home-value-58012.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58012>
+- [Median Home Value in ZIP Code 58027 (Enderlin, ND): $159,500](median-home-value-58027.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58027>
+- [Median Home Value in ZIP Code 58042 (Harwood, ND): $347,100](median-home-value-58042.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58042>
+- [Median Home Value in ZIP Code 58045 (Hillsboro, ND): $211,800](median-home-value-58045.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58045>
+- [Median Home Value in ZIP Code 58051 (Kindred, ND): $331,100](median-home-value-58051.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58051>
+- [Median Home Value in ZIP Code 58054 (Lisbon, ND): $209,000](median-home-value-58054.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58054>
+- [Median Home Value in ZIP Code 58201 (Grand Forks, ND): $288,500](median-home-value-58201.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58201>
+- [Median Home Value in ZIP Code 58251 (Larimore, ND): $232,300](median-home-value-58251.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58251>
+- [Median Home Value in ZIP Code 58341 (Harvey, ND): $139,000](median-home-value-58341.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58341>
+- [Median Home Value in ZIP Code 58356 (New Rockford, ND): $123,500](median-home-value-58356.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58356>
+- [Median Home Value in ZIP Code 58401 (Jamestown, ND): $215,800](median-home-value-58401.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58401>
+- [Median Home Value in ZIP Code 58501 (Bismarck, ND): $279,700](median-home-value-58501.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58501>
+- [Median Home Value in ZIP Code 58503 (Bismarck, ND): $393,700](median-home-value-58503.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58503>
+- [Median Home Value in ZIP Code 58540 (Garrison, ND): $228,000](median-home-value-58540.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58540>
+- [Median Home Value in ZIP Code 58554 (Mandan, ND): $277,900](median-home-value-58554.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58554>
+- [Median Home Value in ZIP Code 58563 (New Salem, ND): $219,700](median-home-value-58563.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58563>
+- [Median Home Value in ZIP Code 58622 (Belfield, ND): $239,000](median-home-value-58622.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58622>
+- [Median Home Value in ZIP Code 58746 (Kenmare, ND): $149,700](median-home-value-58746.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58746>
+- [Median Home Value in ZIP Code 58784 (Stanley, ND): $258,600](median-home-value-58784.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58784>
+- [Median Home Value in ZIP Code 58785 (Surrey, ND): $317,200](median-home-value-58785.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58785>
+- [Median Home Value in ZIP Code 58854 (Watford City, ND): $388,700](median-home-value-58854.md) — source: <https://www.aptologia.com/us/studies/median-home-value/58854>
+- [Median Home Value in ZIP Code 59011 (Big Timber, MT): $328,100](median-home-value-59011.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59011>
+- [Median Home Value in ZIP Code 59034 (Hardin, MT): $169,800](median-home-value-59034.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59034>
+- [Median Home Value in ZIP Code 59106 (Billings, MT): $496,500](median-home-value-59106.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59106>
+- [Median Home Value in ZIP Code 59230 (Glasgow, MT): $241,000](median-home-value-59230.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59230>
+- [Median Home Value in ZIP Code 59327 (Forsyth, MT): $233,900](median-home-value-59327.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59327>
+- [Median Home Value in ZIP Code 59330 (Glendive, MT): $185,900](median-home-value-59330.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59330>
+- [Median Home Value in ZIP Code 59401 (Great Falls, MT): $223,200](median-home-value-59401.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59401>
+- [Median Home Value in ZIP Code 59417 (Browning, MT): $150,000](median-home-value-59417.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59417>
+- [Median Home Value in ZIP Code 59427 (Cut Bank, MT): $174,300](median-home-value-59427.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59427>
+- [Median Home Value in ZIP Code 59457 (Lewistown, MT): $242,300](median-home-value-59457.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59457>
+- [Median Home Value in ZIP Code 59501 (Havre, MT): $218,100](median-home-value-59501.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59501>
+- [Median Home Value in ZIP Code 59601 (Helena, MT): $386,500](median-home-value-59601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59601>
+- [Median Home Value in ZIP Code 59632 (Boulder, MT): $278,800](median-home-value-59632.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59632>
+- [Median Home Value in ZIP Code 59634 (Clancy, MT): $553,900](median-home-value-59634.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59634>
+- [Median Home Value in ZIP Code 59635 (East Helena, MT): $395,600](median-home-value-59635.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59635>
+- [Median Home Value in ZIP Code 59711 (Anaconda, MT): $237,200](median-home-value-59711.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59711>
+- [Median Home Value in ZIP Code 59718 (Bozeman, MT): $646,400](median-home-value-59718.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59718>
+- [Median Home Value in ZIP Code 59722 (Deer Lodge, MT): $279,000](median-home-value-59722.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59722>
+- [Median Home Value in ZIP Code 59729 (Ennis, MT): $480,300](median-home-value-59729.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59729>
+- [Median Home Value in ZIP Code 59828 (Corvallis, MT): $544,500](median-home-value-59828.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59828>
+- [Median Home Value in ZIP Code 59833 (Florence, MT): $551,600](median-home-value-59833.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59833>
+- [Median Home Value in ZIP Code 59834 (Frenchtown, MT): $449,500](median-home-value-59834.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59834>
+- [Median Home Value in ZIP Code 59864 (Ronan, MT): $297,700](median-home-value-59864.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59864>
+- [Median Home Value in ZIP Code 59870 (Stevensville, MT): $515,600](median-home-value-59870.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59870>
+- [Median Home Value in ZIP Code 59872 (Superior, MT): $396,600](median-home-value-59872.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59872>
+- [Median Home Value in ZIP Code 59912 (Columbia Falls, MT): $488,800](median-home-value-59912.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59912>
+- [Median Home Value in ZIP Code 59935 (Troy, MT): $371,400](median-home-value-59935.md) — source: <https://www.aptologia.com/us/studies/median-home-value/59935>
+- [Median Home Value in ZIP Code 60004 (Arlington Heights, IL): $424,200](median-home-value-60004.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60004>
+- [Median Home Value in ZIP Code 60010 (Barrington, IL): $638,100](median-home-value-60010.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60010>
+- [Median Home Value in ZIP Code 60120 (Elgin, IL): $242,300](median-home-value-60120.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60120>
+- [Median Home Value in ZIP Code 60126 (Elmhurst, IL): $540,300](median-home-value-60126.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60126>
+- [Median Home Value in ZIP Code 60148 (Lombard, IL): $344,100](median-home-value-60148.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60148>
+- [Median Home Value in ZIP Code 60402 (Berwyn, IL): $294,600](median-home-value-60402.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60402>
+- [Median Home Value in ZIP Code 60435 (Joliet, IL): $235,500](median-home-value-60435.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60435>
+- [Median Home Value in ZIP Code 60446 (Romeoville, IL): $256,400](median-home-value-60446.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60446>
+- [Median Home Value in ZIP Code 60453 (Oak Lawn, IL): $281,200](median-home-value-60453.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60453>
+- [Median Home Value in ZIP Code 60462 (Orland Park, IL): $348,900](median-home-value-60462.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60462>
+- [Median Home Value in ZIP Code 60505 (Aurora, IL): $205,100](median-home-value-60505.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60505>
+- [Median Home Value in ZIP Code 60506 (Aurora, IL): $253,700](median-home-value-60506.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60506>
+- [Median Home Value in ZIP Code 60586 (Plainfield, IL): $328,400](median-home-value-60586.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60586>
+- [Median Home Value in ZIP Code 60610 (Chicago, IL): $505,900](median-home-value-60610.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60610>
+- [Median Home Value in ZIP Code 60613 (Chicago, IL): $390,800](median-home-value-60613.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60613>
+- [Median Home Value in ZIP Code 60623 (Chicago, IL): $237,200](median-home-value-60623.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60623>
+- [Median Home Value in ZIP Code 60625 (Chicago, IL): $401,900](median-home-value-60625.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60625>
+- [Median Home Value in ZIP Code 60632 (Chicago, IL): $252,600](median-home-value-60632.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60632>
+- [Median Home Value in ZIP Code 60640 (Chicago, IL): $370,300](median-home-value-60640.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60640>
+- [Median Home Value in ZIP Code 60651 (Chicago, IL): $269,900](median-home-value-60651.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60651>
+- [Median Home Value in ZIP Code 60652 (Chicago, IL): $250,500](median-home-value-60652.md) — source: <https://www.aptologia.com/us/studies/median-home-value/60652>
+- [Median Home Value in ZIP Code 61554 (Pekin, IL): $127,600](median-home-value-61554.md) — source: <https://www.aptologia.com/us/studies/median-home-value/61554>
+- [Median Home Value in ZIP Code 62704 (Springfield, IL): $172,600](median-home-value-62704.md) — source: <https://www.aptologia.com/us/studies/median-home-value/62704>
+- [Median Home Value in ZIP Code 63031 (Florissant, MO): $154,300](median-home-value-63031.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63031>
+- [Median Home Value in ZIP Code 63033 (Florissant, MO): $173,700](median-home-value-63033.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63033>
+- [Median Home Value in ZIP Code 63090 (Washington, MO): $273,600](median-home-value-63090.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63090>
+- [Median Home Value in ZIP Code 63121 (Saint Louis, MO): $95,600](median-home-value-63121.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63121>
+- [Median Home Value in ZIP Code 63123 (Saint Louis, MO): $219,400](median-home-value-63123.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63123>
+- [Median Home Value in ZIP Code 63301 (Saint Charles, MO): $267,600](median-home-value-63301.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63301>
+- [Median Home Value in ZIP Code 63366 (O Fallon, MO): $304,500](median-home-value-63366.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63366>
+- [Median Home Value in ZIP Code 63367 (Lake Saint Louis, MO): $409,100](median-home-value-63367.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63367>
+- [Median Home Value in ZIP Code 63368 (O Fallon, MO): $349,200](median-home-value-63368.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63368>
+- [Median Home Value in ZIP Code 63379 (Troy, MO): $256,600](median-home-value-63379.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63379>
+- [Median Home Value in ZIP Code 63640 (Farmington, MO): $216,700](median-home-value-63640.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63640>
+- [Median Home Value in ZIP Code 63701 (Cape Girardeau, MO): $219,800](median-home-value-63701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/63701>
+- [Median Home Value in ZIP Code 64030 (Grandview, MO): $188,800](median-home-value-64030.md) — source: <https://www.aptologia.com/us/studies/median-home-value/64030>
+- [Median Home Value in ZIP Code 64081 (Lees Summit, MO): $356,500](median-home-value-64081.md) — source: <https://www.aptologia.com/us/studies/median-home-value/64081>
+- [Median Home Value in ZIP Code 64118 (Kansas City, MO): $225,300](median-home-value-64118.md) — source: <https://www.aptologia.com/us/studies/median-home-value/64118>
+- [Median Home Value in ZIP Code 64801 (Joplin, MO): $180,600](median-home-value-64801.md) — source: <https://www.aptologia.com/us/studies/median-home-value/64801>
+- [Median Home Value in ZIP Code 64804 (Joplin, MO): $185,300](median-home-value-64804.md) — source: <https://www.aptologia.com/us/studies/median-home-value/64804>
+- [Median Home Value in ZIP Code 64850 (Neosho, MO): $171,500](median-home-value-64850.md) — source: <https://www.aptologia.com/us/studies/median-home-value/64850>
+- [Median Home Value in ZIP Code 65101 (Jefferson City, MO): $243,600](median-home-value-65101.md) — source: <https://www.aptologia.com/us/studies/median-home-value/65101>
+- [Median Home Value in ZIP Code 65109 (Jefferson City, MO): $221,600](median-home-value-65109.md) — source: <https://www.aptologia.com/us/studies/median-home-value/65109>
+- [Median Home Value in ZIP Code 65301 (Sedalia, MO): $164,300](median-home-value-65301.md) — source: <https://www.aptologia.com/us/studies/median-home-value/65301>
+- [Median Home Value in ZIP Code 66002 (Atchison, KS): $149,100](median-home-value-66002.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66002>
+- [Median Home Value in ZIP Code 66049 (Lawrence, KS): $393,400](median-home-value-66049.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66049>
+- [Median Home Value in ZIP Code 66062 (Olathe, KS): $368,000](median-home-value-66062.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66062>
+- [Median Home Value in ZIP Code 66071 (Paola, KS): $262,500](median-home-value-66071.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66071>
+- [Median Home Value in ZIP Code 66103 (Kansas City, KS): $148,400](median-home-value-66103.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66103>
+- [Median Home Value in ZIP Code 66112 (Kansas City, KS): $199,700](median-home-value-66112.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66112>
+- [Median Home Value in ZIP Code 66207 (Overland Park, KS): $440,500](median-home-value-66207.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66207>
+- [Median Home Value in ZIP Code 66210 (Overland Park, KS): $373,200](median-home-value-66210.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66210>
+- [Median Home Value in ZIP Code 66219 (Lenexa, KS): $394,400](median-home-value-66219.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66219>
+- [Median Home Value in ZIP Code 66221 (Overland Park, KS): $711,300](median-home-value-66221.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66221>
+- [Median Home Value in ZIP Code 66502 (Manhattan, KS): $223,100](median-home-value-66502.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66502>
+- [Median Home Value in ZIP Code 66503 (Manhattan, KS): $339,100](median-home-value-66503.md) — source: <https://www.aptologia.com/us/studies/median-home-value/66503>
+- [Median Home Value in ZIP Code 67002 (Andover, KS): $290,700](median-home-value-67002.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67002>
+- [Median Home Value in ZIP Code 67156 (Winfield, KS): $153,300](median-home-value-67156.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67156>
+- [Median Home Value in ZIP Code 67203 (Wichita, KS): $143,800](median-home-value-67203.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67203>
+- [Median Home Value in ZIP Code 67205 (Wichita, KS): $349,000](median-home-value-67205.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67205>
+- [Median Home Value in ZIP Code 67207 (Wichita, KS): $215,300](median-home-value-67207.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67207>
+- [Median Home Value in ZIP Code 67208 (Wichita, KS): $183,300](median-home-value-67208.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67208>
+- [Median Home Value in ZIP Code 67212 (Wichita, KS): $200,300](median-home-value-67212.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67212>
+- [Median Home Value in ZIP Code 67214 (Wichita, KS): $76,200](median-home-value-67214.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67214>
+- [Median Home Value in ZIP Code 67218 (Wichita, KS): $122,300](median-home-value-67218.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67218>
+- [Median Home Value in ZIP Code 67226 (Wichita, KS): $304,500](median-home-value-67226.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67226>
+- [Median Home Value in ZIP Code 67502 (Hutchinson, KS): $184,800](median-home-value-67502.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67502>
+- [Median Home Value in ZIP Code 67846 (Garden City, KS): $196,100](median-home-value-67846.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67846>
+- [Median Home Value in ZIP Code 67901 (Liberal, KS): $133,200](median-home-value-67901.md) — source: <https://www.aptologia.com/us/studies/median-home-value/67901>
+- [Median Home Value in ZIP Code 68005 (Bellevue, NE): $205,900](median-home-value-68005.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68005>
+- [Median Home Value in ZIP Code 68102 (Omaha, NE): $389,400](median-home-value-68102.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68102>
+- [Median Home Value in ZIP Code 68106 (Omaha, NE): $217,800](median-home-value-68106.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68106>
+- [Median Home Value in ZIP Code 68110 (Omaha, NE): $132,800](median-home-value-68110.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68110>
+- [Median Home Value in ZIP Code 68122 (Omaha, NE): $247,900](median-home-value-68122.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68122>
+- [Median Home Value in ZIP Code 68152 (Omaha, NE): $316,400](median-home-value-68152.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68152>
+- [Median Home Value in ZIP Code 68164 (Omaha, NE): $255,900](median-home-value-68164.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68164>
+- [Median Home Value in ZIP Code 68467 (York, NE): $194,600](median-home-value-68467.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68467>
+- [Median Home Value in ZIP Code 68502 (Lincoln, NE): $227,300](median-home-value-68502.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68502>
+- [Median Home Value in ZIP Code 68504 (Lincoln, NE): $184,500](median-home-value-68504.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68504>
+- [Median Home Value in ZIP Code 68507 (Lincoln, NE): $230,400](median-home-value-68507.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68507>
+- [Median Home Value in ZIP Code 68508 (Lincoln, NE): $143,600](median-home-value-68508.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68508>
+- [Median Home Value in ZIP Code 68510 (Lincoln, NE): $239,700](median-home-value-68510.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68510>
+- [Median Home Value in ZIP Code 68512 (Lincoln, NE): $322,400](median-home-value-68512.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68512>
+- [Median Home Value in ZIP Code 68522 (Lincoln, NE): $235,100](median-home-value-68522.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68522>
+- [Median Home Value in ZIP Code 68524 (Lincoln, NE): $234,600](median-home-value-68524.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68524>
+- [Median Home Value in ZIP Code 68601 (Columbus, NE): $221,900](median-home-value-68601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68601>
+- [Median Home Value in ZIP Code 68661 (Schuyler, NE): $155,200](median-home-value-68661.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68661>
+- [Median Home Value in ZIP Code 68701 (Norfolk, NE): $214,500](median-home-value-68701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68701>
+- [Median Home Value in ZIP Code 68803 (Grand Island, NE): $244,200](median-home-value-68803.md) — source: <https://www.aptologia.com/us/studies/median-home-value/68803>
+- [Median Home Value in ZIP Code 69162 (Sidney, NE): $149,800](median-home-value-69162.md) — source: <https://www.aptologia.com/us/studies/median-home-value/69162>
+- [Median Home Value in ZIP Code 69337 (Chadron, NE): $163,800](median-home-value-69337.md) — source: <https://www.aptologia.com/us/studies/median-home-value/69337>
+- [Median Home Value in ZIP Code 70003 (Metairie, LA): $261,000](median-home-value-70003.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70003>
+- [Median Home Value in ZIP Code 70058 (Harvey, LA): $207,500](median-home-value-70058.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70058>
+- [Median Home Value in ZIP Code 70072 (Marrero, LA): $193,600](median-home-value-70072.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70072>
+- [Median Home Value in ZIP Code 70124 (New Orleans, LA): $580,600](median-home-value-70124.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70124>
+- [Median Home Value in ZIP Code 70127 (New Orleans, LA): $204,700](median-home-value-70127.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70127>
+- [Median Home Value in ZIP Code 70128 (New Orleans, LA): $240,200](median-home-value-70128.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70128>
+- [Median Home Value in ZIP Code 70403 (Hammond, LA): $212,400](median-home-value-70403.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70403>
+- [Median Home Value in ZIP Code 70454 (Ponchatoula, LA): $233,700](median-home-value-70454.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70454>
+- [Median Home Value in ZIP Code 70460 (Slidell, LA): $192,800](median-home-value-70460.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70460>
+- [Median Home Value in ZIP Code 70471 (Mandeville, LA): $394,300](median-home-value-70471.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70471>
+- [Median Home Value in ZIP Code 70501 (Lafayette, LA): $116,900](median-home-value-70501.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70501>
+- [Median Home Value in ZIP Code 70737 (Gonzales, LA): $261,600](median-home-value-70737.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70737>
+- [Median Home Value in ZIP Code 70805 (Baton Rouge, LA): $108,500](median-home-value-70805.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70805>
+- [Median Home Value in ZIP Code 70808 (Baton Rouge, LA): $409,900](median-home-value-70808.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70808>
+- [Median Home Value in ZIP Code 70815 (Baton Rouge, LA): $213,900](median-home-value-70815.md) — source: <https://www.aptologia.com/us/studies/median-home-value/70815>
+- [Median Home Value in ZIP Code 71303 (Alexandria, LA): $244,200](median-home-value-71303.md) — source: <https://www.aptologia.com/us/studies/median-home-value/71303>
+- [Median Home Value in ZIP Code 71601 (Pine Bluff, AR): $80,000](median-home-value-71601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/71601>
+- [Median Home Value in ZIP Code 71655 (Monticello, AR): $138,300](median-home-value-71655.md) — source: <https://www.aptologia.com/us/studies/median-home-value/71655>
+- [Median Home Value in ZIP Code 71801 (Hope, AR): $99,400](median-home-value-71801.md) — source: <https://www.aptologia.com/us/studies/median-home-value/71801>
+- [Median Home Value in ZIP Code 71901 (Hot Springs National Park, AR): $190,500](median-home-value-71901.md) — source: <https://www.aptologia.com/us/studies/median-home-value/71901>
+- [Median Home Value in ZIP Code 72002 (Alexander, AR): $220,000](median-home-value-72002.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72002>
+- [Median Home Value in ZIP Code 72022 (Bryant, AR): $216,200](median-home-value-72022.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72022>
+- [Median Home Value in ZIP Code 72058 (Greenbrier, AR): $231,000](median-home-value-72058.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72058>
+- [Median Home Value in ZIP Code 72076 (Jacksonville, AR): $163,600](median-home-value-72076.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72076>
+- [Median Home Value in ZIP Code 72116 (North Little Rock, AR): $232,600](median-home-value-72116.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72116>
+- [Median Home Value in ZIP Code 72117 (North Little Rock, AR): $141,600](median-home-value-72117.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72117>
+- [Median Home Value in ZIP Code 72150 (Sheridan, AR): $188,600](median-home-value-72150.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72150>
+- [Median Home Value in ZIP Code 72205 (Little Rock, AR): $229,600](median-home-value-72205.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72205>
+- [Median Home Value in ZIP Code 72335 (Forrest City, AR): $95,400](median-home-value-72335.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72335>
+- [Median Home Value in ZIP Code 72364 (Marion, AR): $212,300](median-home-value-72364.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72364>
+- [Median Home Value in ZIP Code 72401 (Jonesboro, AR): $188,600](median-home-value-72401.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72401>
+- [Median Home Value in ZIP Code 72543 (Heber Springs, AR): $187,800](median-home-value-72543.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72543>
+- [Median Home Value in ZIP Code 72653 (Mountain Home, AR): $174,200](median-home-value-72653.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72653>
+- [Median Home Value in ZIP Code 72701 (Fayetteville, AR): $355,300](median-home-value-72701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72701>
+- [Median Home Value in ZIP Code 72703 (Fayetteville, AR): $391,000](median-home-value-72703.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72703>
+- [Median Home Value in ZIP Code 72704 (Fayetteville, AR): $331,100](median-home-value-72704.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72704>
+- [Median Home Value in ZIP Code 72714 (Bella Vista, AR): $306,600](median-home-value-72714.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72714>
+- [Median Home Value in ZIP Code 72758 (Rogers, AR): $407,600](median-home-value-72758.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72758>
+- [Median Home Value in ZIP Code 72764 (Springdale, AR): $249,800](median-home-value-72764.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72764>
+- [Median Home Value in ZIP Code 72802 (Russellville, AR): $203,400](median-home-value-72802.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72802>
+- [Median Home Value in ZIP Code 72901 (Fort Smith, AR): $118,100](median-home-value-72901.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72901>
+- [Median Home Value in ZIP Code 72903 (Fort Smith, AR): $235,900](median-home-value-72903.md) — source: <https://www.aptologia.com/us/studies/median-home-value/72903>
+- [Median Home Value in ZIP Code 73008 (Bethany, OK): $173,200](median-home-value-73008.md) — source: <https://www.aptologia.com/us/studies/median-home-value/73008>
+- [Median Home Value in ZIP Code 73064 (Mustang, OK): $247,900](median-home-value-73064.md) — source: <https://www.aptologia.com/us/studies/median-home-value/73064>
+- [Median Home Value in ZIP Code 73071 (Norman, OK): $215,200](median-home-value-73071.md) — source: <https://www.aptologia.com/us/studies/median-home-value/73071>
+- [Median Home Value in ZIP Code 73099 (Yukon, OK): $245,700](median-home-value-73099.md) — source: <https://www.aptologia.com/us/studies/median-home-value/73099>
+- [Median Home Value in ZIP Code 73112 (Oklahoma City, OK): $196,400](median-home-value-73112.md) — source: <https://www.aptologia.com/us/studies/median-home-value/73112>
+- [Median Home Value in ZIP Code 73139 (Oklahoma City, OK): $176,400](median-home-value-73139.md) — source: <https://www.aptologia.com/us/studies/median-home-value/73139>
+- [Median Home Value in ZIP Code 73142 (Oklahoma City, OK): $364,300](median-home-value-73142.md) — source: <https://www.aptologia.com/us/studies/median-home-value/73142>
+- [Median Home Value in ZIP Code 73162 (Oklahoma City, OK): $254,900](median-home-value-73162.md) — source: <https://www.aptologia.com/us/studies/median-home-value/73162>
+- [Median Home Value in ZIP Code 74063 (Sand Springs, OK): $195,900](median-home-value-74063.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74063>
+- [Median Home Value in ZIP Code 74066 (Sapulpa, OK): $182,300](median-home-value-74066.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74066>
+- [Median Home Value in ZIP Code 74074 (Stillwater, OK): $258,700](median-home-value-74074.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74074>
+- [Median Home Value in ZIP Code 74075 (Stillwater, OK): $228,100](median-home-value-74075.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74075>
+- [Median Home Value in ZIP Code 74105 (Tulsa, OK): $337,100](median-home-value-74105.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74105>
+- [Median Home Value in ZIP Code 74107 (Tulsa, OK): $135,600](median-home-value-74107.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74107>
+- [Median Home Value in ZIP Code 74129 (Tulsa, OK): $153,700](median-home-value-74129.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74129>
+- [Median Home Value in ZIP Code 74135 (Tulsa, OK): $248,600](median-home-value-74135.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74135>
+- [Median Home Value in ZIP Code 74137 (Tulsa, OK): $404,300](median-home-value-74137.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74137>
+- [Median Home Value in ZIP Code 74354 (Miami, OK): $127,600](median-home-value-74354.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74354>
+- [Median Home Value in ZIP Code 74429 (Coweta, OK): $229,800](median-home-value-74429.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74429>
+- [Median Home Value in ZIP Code 74501 (Mcalester, OK): $164,000](median-home-value-74501.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74501>
+- [Median Home Value in ZIP Code 74804 (Shawnee, OK): $212,900](median-home-value-74804.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74804>
+- [Median Home Value in ZIP Code 74820 (Ada, OK): $181,400](median-home-value-74820.md) — source: <https://www.aptologia.com/us/studies/median-home-value/74820>
+- [Median Home Value in ZIP Code 75043 (Garland, TX): $269,400](median-home-value-75043.md) — source: <https://www.aptologia.com/us/studies/median-home-value/75043>
+- [Median Home Value in ZIP Code 75052 (Grand Prairie, TX): $307,100](median-home-value-75052.md) — source: <https://www.aptologia.com/us/studies/median-home-value/75052>
+- [Median Home Value in ZIP Code 75056 (The Colony, TX): $458,200](median-home-value-75056.md) — source: <https://www.aptologia.com/us/studies/median-home-value/75056>
+- [Median Home Value in ZIP Code 75126 (Forney, TX): $361,100](median-home-value-75126.md) — source: <https://www.aptologia.com/us/studies/median-home-value/75126>
+- [Median Home Value in ZIP Code 75150 (Mesquite, TX): $238,100](median-home-value-75150.md) — source: <https://www.aptologia.com/us/studies/median-home-value/75150>
+- [Median Home Value in ZIP Code 76137 (Fort Worth, TX): $310,900](median-home-value-76137.md) — source: <https://www.aptologia.com/us/studies/median-home-value/76137>
+- [Median Home Value in ZIP Code 77082 (Houston, TX): $243,300](median-home-value-77082.md) — source: <https://www.aptologia.com/us/studies/median-home-value/77082>
+- [Median Home Value in ZIP Code 77083 (Houston, TX): $239,300](median-home-value-77083.md) — source: <https://www.aptologia.com/us/studies/median-home-value/77083>
+- [Median Home Value in ZIP Code 77396 (Humble, TX): $240,600](median-home-value-77396.md) — source: <https://www.aptologia.com/us/studies/median-home-value/77396>
+- [Median Home Value in ZIP Code 77459 (Missouri City, TX): $386,900](median-home-value-77459.md) — source: <https://www.aptologia.com/us/studies/median-home-value/77459>
+- [Median Home Value in ZIP Code 77493 (Katy, TX): $358,100](median-home-value-77493.md) — source: <https://www.aptologia.com/us/studies/median-home-value/77493>
+- [Median Home Value in ZIP Code 77845 (College Station, TX): $365,100](median-home-value-77845.md) — source: <https://www.aptologia.com/us/studies/median-home-value/77845>
+- [Median Home Value in ZIP Code 78045 (Laredo, TX): $243,900](median-home-value-78045.md) — source: <https://www.aptologia.com/us/studies/median-home-value/78045>
+- [Median Home Value in ZIP Code 78109 (Converse, TX): $252,500](median-home-value-78109.md) — source: <https://www.aptologia.com/us/studies/median-home-value/78109>
+- [Median Home Value in ZIP Code 78130 (New Braunfels, TX): $323,200](median-home-value-78130.md) — source: <https://www.aptologia.com/us/studies/median-home-value/78130>
+- [Median Home Value in ZIP Code 78249 (San Antonio, TX): $305,400](median-home-value-78249.md) — source: <https://www.aptologia.com/us/studies/median-home-value/78249>
+- [Median Home Value in ZIP Code 78253 (San Antonio, TX): $360,000](median-home-value-78253.md) — source: <https://www.aptologia.com/us/studies/median-home-value/78253>
+- [Median Home Value in ZIP Code 78254 (San Antonio, TX): $320,800](median-home-value-78254.md) — source: <https://www.aptologia.com/us/studies/median-home-value/78254>
+- [Median Home Value in ZIP Code 78521 (Brownsville, TX): $99,700](median-home-value-78521.md) — source: <https://www.aptologia.com/us/studies/median-home-value/78521>
+- [Median Home Value in ZIP Code 78613 (Cedar Park, TX): $496,200](median-home-value-78613.md) — source: <https://www.aptologia.com/us/studies/median-home-value/78613>
+- [Median Home Value in ZIP Code 78745 (Austin, TX): $504,800](median-home-value-78745.md) — source: <https://www.aptologia.com/us/studies/median-home-value/78745>
+- [Median Home Value in ZIP Code 79936 (El Paso, TX): $179,000](median-home-value-79936.md) — source: <https://www.aptologia.com/us/studies/median-home-value/79936>
+- [Median Home Value in ZIP Code 80003 (Arvada, CO): $534,700](median-home-value-80003.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80003>
+- [Median Home Value in ZIP Code 80004 (Arvada, CO): $616,700](median-home-value-80004.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80004>
+- [Median Home Value in ZIP Code 80010 (Aurora, CO): $424,600](median-home-value-80010.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80010>
+- [Median Home Value in ZIP Code 80012 (Aurora, CO): $429,500](median-home-value-80012.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80012>
+- [Median Home Value in ZIP Code 80013 (Aurora, CO): $474,000](median-home-value-80013.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80013>
+- [Median Home Value in ZIP Code 80027 (Louisville, CO): $890,200](median-home-value-80027.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80027>
+- [Median Home Value in ZIP Code 80111 (Englewood, CO): $916,500](median-home-value-80111.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80111>
+- [Median Home Value in ZIP Code 80123 (Littleton, CO): $620,100](median-home-value-80123.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80123>
+- [Median Home Value in ZIP Code 80126 (Littleton, CO): $782,000](median-home-value-80126.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80126>
+- [Median Home Value in ZIP Code 80128 (Littleton, CO): $586,000](median-home-value-80128.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80128>
+- [Median Home Value in ZIP Code 80204 (Denver, CO): $620,500](median-home-value-80204.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80204>
+- [Median Home Value in ZIP Code 80220 (Denver, CO): $805,400](median-home-value-80220.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80220>
+- [Median Home Value in ZIP Code 80227 (Denver, CO): $559,200](median-home-value-80227.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80227>
+- [Median Home Value in ZIP Code 80228 (Denver, CO): $641,300](median-home-value-80228.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80228>
+- [Median Home Value in ZIP Code 80229 (Denver, CO): $417,500](median-home-value-80229.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80229>
+- [Median Home Value in ZIP Code 80233 (Denver, CO): $465,400](median-home-value-80233.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80233>
+- [Median Home Value in ZIP Code 80241 (Thornton, CO): $542,100](median-home-value-80241.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80241>
+- [Median Home Value in ZIP Code 80249 (Denver, CO): $468,600](median-home-value-80249.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80249>
+- [Median Home Value in ZIP Code 80401 (Golden, CO): $804,500](median-home-value-80401.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80401>
+- [Median Home Value in ZIP Code 80504 (Longmont, CO): $591,700](median-home-value-80504.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80504>
+- [Median Home Value in ZIP Code 80524 (Fort Collins, CO): $561,400](median-home-value-80524.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80524>
+- [Median Home Value in ZIP Code 80601 (Brighton, CO): $497,700](median-home-value-80601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80601>
+- [Median Home Value in ZIP Code 80631 (Greeley, CO): $336,600](median-home-value-80631.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80631>
+- [Median Home Value in ZIP Code 80634 (Greeley, CO): $432,700](median-home-value-80634.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80634>
+- [Median Home Value in ZIP Code 80817 (Fountain, CO): $400,100](median-home-value-80817.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80817>
+- [Median Home Value in ZIP Code 80917 (Colorado Springs, CO): $387,800](median-home-value-80917.md) — source: <https://www.aptologia.com/us/studies/median-home-value/80917>
+- [Median Home Value in ZIP Code 82401 (Worland, WY): $203,600](median-home-value-82401.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82401>
+- [Median Home Value in ZIP Code 82410 (Basin, WY): $197,300](median-home-value-82410.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82410>
+- [Median Home Value in ZIP Code 82426 (Greybull, WY): $209,000](median-home-value-82426.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82426>
+- [Median Home Value in ZIP Code 82431 (Lovell, WY): $221,300](median-home-value-82431.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82431>
+- [Median Home Value in ZIP Code 82501 (Riverton, WY): $237,800](median-home-value-82501.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82501>
+- [Median Home Value in ZIP Code 82513 (Dubois, WY): $382,600](median-home-value-82513.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82513>
+- [Median Home Value in ZIP Code 82601 (Casper, WY): $249,100](median-home-value-82601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82601>
+- [Median Home Value in ZIP Code 82604 (Casper, WY): $288,900](median-home-value-82604.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82604>
+- [Median Home Value in ZIP Code 82633 (Douglas, WY): $296,700](median-home-value-82633.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82633>
+- [Median Home Value in ZIP Code 82636 (Evansville, WY): $299,300](median-home-value-82636.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82636>
+- [Median Home Value in ZIP Code 82637 (Glenrock, WY): $278,800](median-home-value-82637.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82637>
+- [Median Home Value in ZIP Code 82729 (Sundance, WY): $308,400](median-home-value-82729.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82729>
+- [Median Home Value in ZIP Code 82730 (Upton, WY): $193,800](median-home-value-82730.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82730>
+- [Median Home Value in ZIP Code 82732 (Wright, WY): $239,400](median-home-value-82732.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82732>
+- [Median Home Value in ZIP Code 82901 (Rock Springs, WY): $248,500](median-home-value-82901.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82901>
+- [Median Home Value in ZIP Code 82935 (Green River, WY): $263,400](median-home-value-82935.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82935>
+- [Median Home Value in ZIP Code 82937 (Lyman, WY): $254,500](median-home-value-82937.md) — source: <https://www.aptologia.com/us/studies/median-home-value/82937>
+- [Median Home Value in ZIP Code 83110 (Afton, WY): $381,100](median-home-value-83110.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83110>
+- [Median Home Value in ZIP Code 83113 (Big Piney, WY): $282,100](median-home-value-83113.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83113>
+- [Median Home Value in ZIP Code 83201 (Pocatello, ID): $287,200](median-home-value-83201.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83201>
+- [Median Home Value in ZIP Code 83202 (Pocatello, ID): $334,200](median-home-value-83202.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83202>
+- [Median Home Value in ZIP Code 83252 (Malad City, ID): $271,600](median-home-value-83252.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83252>
+- [Median Home Value in ZIP Code 83276 (Soda Springs, ID): $253,100](median-home-value-83276.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83276>
+- [Median Home Value in ZIP Code 83318 (Burley, ID): $276,500](median-home-value-83318.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83318>
+- [Median Home Value in ZIP Code 83330 (Gooding, ID): $254,900](median-home-value-83330.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83330>
+- [Median Home Value in ZIP Code 83336 (Heyburn, ID): $298,800](median-home-value-83336.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83336>
+- [Median Home Value in ZIP Code 83340 (Ketchum, ID): $958,600](median-home-value-83340.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83340>
+- [Median Home Value in ZIP Code 83341 (Kimberly, ID): $411,400](median-home-value-83341.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83341>
+- [Median Home Value in ZIP Code 83350 (Rupert, ID): $244,100](median-home-value-83350.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83350>
+- [Median Home Value in ZIP Code 83402 (Idaho Falls, ID): $334,900](median-home-value-83402.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83402>
+- [Median Home Value in ZIP Code 83404 (Idaho Falls, ID): $394,300](median-home-value-83404.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83404>
+- [Median Home Value in ZIP Code 83422 (Driggs, ID): $548,600](median-home-value-83422.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83422>
+- [Median Home Value in ZIP Code 83607 (Caldwell, ID): $426,700](median-home-value-83607.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83607>
+- [Median Home Value in ZIP Code 83616 (Eagle, ID): $798,800](median-home-value-83616.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83616>
+- [Median Home Value in ZIP Code 83617 (Emmett, ID): $429,100](median-home-value-83617.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83617>
+- [Median Home Value in ZIP Code 83619 (Fruitland, ID): $348,300](median-home-value-83619.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83619>
+- [Median Home Value in ZIP Code 83628 (Homedale, ID): $323,100](median-home-value-83628.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83628>
+- [Median Home Value in ZIP Code 83641 (Melba, ID): $425,700](median-home-value-83641.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83641>
+- [Median Home Value in ZIP Code 83647 (Mountain Home, ID): $320,400](median-home-value-83647.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83647>
+- [Median Home Value in ZIP Code 83655 (New Plymouth, ID): $371,300](median-home-value-83655.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83655>
+- [Median Home Value in ZIP Code 83661 (Payette, ID): $302,300](median-home-value-83661.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83661>
+- [Median Home Value in ZIP Code 83672 (Weiser, ID): $272,800](median-home-value-83672.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83672>
+- [Median Home Value in ZIP Code 83676 (Wilder, ID): $362,100](median-home-value-83676.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83676>
+- [Median Home Value in ZIP Code 83713 (Boise, ID): $454,100](median-home-value-83713.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83713>
+- [Median Home Value in ZIP Code 83714 (Garden City, ID): $496,800](median-home-value-83714.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83714>
+- [Median Home Value in ZIP Code 83815 (Coeur d'Alene, ID): $498,300](median-home-value-83815.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83815>
+- [Median Home Value in ZIP Code 83854 (Post Falls, ID): $489,800](median-home-value-83854.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83854>
+- [Median Home Value in ZIP Code 83856 (Priest River, ID): $427,900](median-home-value-83856.md) — source: <https://www.aptologia.com/us/studies/median-home-value/83856>
+- [Median Home Value in ZIP Code 84003 (American Fork, UT): $630,300](median-home-value-84003.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84003>
+- [Median Home Value in ZIP Code 84020 (Draper, UT): $784,800](median-home-value-84020.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84020>
+- [Median Home Value in ZIP Code 84032 (Heber City, UT): $731,800](median-home-value-84032.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84032>
+- [Median Home Value in ZIP Code 84037 (Kaysville, UT): $636,700](median-home-value-84037.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84037>
+- [Median Home Value in ZIP Code 84040 (Layton, UT): $542,500](median-home-value-84040.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84040>
+- [Median Home Value in ZIP Code 84041 (Layton, UT): $443,100](median-home-value-84041.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84041>
+- [Median Home Value in ZIP Code 84057 (Orem, UT): $440,200](median-home-value-84057.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84057>
+- [Median Home Value in ZIP Code 84059 (Orem, UT): $532,100](median-home-value-84059.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84059>
+- [Median Home Value in ZIP Code 84070 (Sandy, UT): $461,900](median-home-value-84070.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84070>
+- [Median Home Value in ZIP Code 84081 (West Jordan, UT): $546,400](median-home-value-84081.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84081>
+- [Median Home Value in ZIP Code 84087 (Woods Cross, UT): $531,900](median-home-value-84087.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84087>
+- [Median Home Value in ZIP Code 84088 (West Jordan, UT): $482,500](median-home-value-84088.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84088>
+- [Median Home Value in ZIP Code 84098 (Park City, UT): $1,207,200](median-home-value-84098.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84098>
+- [Median Home Value in ZIP Code 84102 (Salt Lake City, UT): $548,700](median-home-value-84102.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84102>
+- [Median Home Value in ZIP Code 84105 (Salt Lake City, UT): $686,100](median-home-value-84105.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84105>
+- [Median Home Value in ZIP Code 84106 (Salt Lake City, UT): $567,900](median-home-value-84106.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84106>
+- [Median Home Value in ZIP Code 84108 (Salt Lake City, UT): $838,600](median-home-value-84108.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84108>
+- [Median Home Value in ZIP Code 84115 (Salt Lake City, UT): $434,700](median-home-value-84115.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84115>
+- [Median Home Value in ZIP Code 84123 (Salt Lake City, UT): $464,500](median-home-value-84123.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84123>
+- [Median Home Value in ZIP Code 84302 (Brigham City, UT): $391,500](median-home-value-84302.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84302>
+- [Median Home Value in ZIP Code 84341 (Logan, UT): $465,700](median-home-value-84341.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84341>
+- [Median Home Value in ZIP Code 84401 (Ogden, UT): $439,900](median-home-value-84401.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84401>
+- [Median Home Value in ZIP Code 84404 (Ogden, UT): $396,800](median-home-value-84404.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84404>
+- [Median Home Value in ZIP Code 84604 (Provo, UT): $582,000](median-home-value-84604.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84604>
+- [Median Home Value in ZIP Code 84606 (Provo, UT): $443,600](median-home-value-84606.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84606>
+- [Median Home Value in ZIP Code 84663 (Springville, UT): $455,800](median-home-value-84663.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84663>
+- [Median Home Value in ZIP Code 84737 (Hurricane, UT): $460,400](median-home-value-84737.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84737>
+- [Median Home Value in ZIP Code 84780 (Washington, UT): $570,800](median-home-value-84780.md) — source: <https://www.aptologia.com/us/studies/median-home-value/84780>
+- [Median Home Value in ZIP Code 85015 (Phoenix, AZ): $345,000](median-home-value-85015.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85015>
+- [Median Home Value in ZIP Code 85017 (Phoenix, AZ): $286,700](median-home-value-85017.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85017>
+- [Median Home Value in ZIP Code 85021 (Phoenix, AZ): $470,400](median-home-value-85021.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85021>
+- [Median Home Value in ZIP Code 85029 (Phoenix, AZ): $345,600](median-home-value-85029.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85029>
+- [Median Home Value in ZIP Code 85035 (Phoenix, AZ): $275,600](median-home-value-85035.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85035>
+- [Median Home Value in ZIP Code 85037 (Phoenix, AZ): $330,200](median-home-value-85037.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85037>
+- [Median Home Value in ZIP Code 85042 (Phoenix, AZ): $398,000](median-home-value-85042.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85042>
+- [Median Home Value in ZIP Code 85044 (Phoenix, AZ): $474,800](median-home-value-85044.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85044>
+- [Median Home Value in ZIP Code 85122 (Casa Grande, AZ): $284,200](median-home-value-85122.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85122>
+- [Median Home Value in ZIP Code 85142 (Queen Creek, AZ): $593,500](median-home-value-85142.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85142>
+- [Median Home Value in ZIP Code 85202 (Mesa, AZ): $370,900](median-home-value-85202.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85202>
+- [Median Home Value in ZIP Code 85225 (Chandler, AZ): $430,400](median-home-value-85225.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85225>
+- [Median Home Value in ZIP Code 85233 (Gilbert, AZ): $513,000](median-home-value-85233.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85233>
+- [Median Home Value in ZIP Code 85251 (Scottsdale, AZ): $554,400](median-home-value-85251.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85251>
+- [Median Home Value in ZIP Code 85260 (Scottsdale, AZ): $698,200](median-home-value-85260.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85260>
+- [Median Home Value in ZIP Code 85323 (Avondale, AZ): $370,200](median-home-value-85323.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85323>
+- [Median Home Value in ZIP Code 85326 (Buckeye, AZ): $373,300](median-home-value-85326.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85326>
+- [Median Home Value in ZIP Code 85345 (Peoria, AZ): $319,800](median-home-value-85345.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85345>
+- [Median Home Value in ZIP Code 85353 (Tolleson, AZ): $388,700](median-home-value-85353.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85353>
+- [Median Home Value in ZIP Code 85379 (Surprise, AZ): $448,200](median-home-value-85379.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85379>
+- [Median Home Value in ZIP Code 85382 (Peoria, AZ): $438,300](median-home-value-85382.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85382>
+- [Median Home Value in ZIP Code 85392 (Avondale, AZ): $418,900](median-home-value-85392.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85392>
+- [Median Home Value in ZIP Code 85396 (Buckeye, AZ): $482,900](median-home-value-85396.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85396>
+- [Median Home Value in ZIP Code 85710 (Tucson, AZ): $271,900](median-home-value-85710.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85710>
+- [Median Home Value in ZIP Code 85711 (Tucson, AZ): $280,300](median-home-value-85711.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85711>
+- [Median Home Value in ZIP Code 85719 (Tucson, AZ): $304,300](median-home-value-85719.md) — source: <https://www.aptologia.com/us/studies/median-home-value/85719>
+- [Median Home Value in ZIP Code 87004 (Bernalillo, NM): $251,300](median-home-value-87004.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87004>
+- [Median Home Value in ZIP Code 87048 (Corrales, NM): $574,000](median-home-value-87048.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87048>
+- [Median Home Value in ZIP Code 87108 (Albuquerque, NM): $243,200](median-home-value-87108.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87108>
+- [Median Home Value in ZIP Code 87109 (Albuquerque, NM): $325,800](median-home-value-87109.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87109>
+- [Median Home Value in ZIP Code 87111 (Albuquerque, NM): $379,500](median-home-value-87111.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87111>
+- [Median Home Value in ZIP Code 87413 (Bloomfield, NM): $176,000](median-home-value-87413.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87413>
+- [Median Home Value in ZIP Code 87506 (Santa Fe, NM): $611,800](median-home-value-87506.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87506>
+- [Median Home Value in ZIP Code 87508 (Santa Fe, NM): $561,200](median-home-value-87508.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87508>
+- [Median Home Value in ZIP Code 87529 (El Prado, NM): $487,300](median-home-value-87529.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87529>
+- [Median Home Value in ZIP Code 87532 (Espanola, NM): $238,800](median-home-value-87532.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87532>
+- [Median Home Value in ZIP Code 87544 (Los Alamos, NM): $488,300](median-home-value-87544.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87544>
+- [Median Home Value in ZIP Code 87571 (Taos, NM): $458,900](median-home-value-87571.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87571>
+- [Median Home Value in ZIP Code 87701 (Las Vegas, NM): $182,200](median-home-value-87701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/87701>
+- [Median Home Value in ZIP Code 88001 (Las Cruces, NM): $163,800](median-home-value-88001.md) — source: <https://www.aptologia.com/us/studies/median-home-value/88001>
+- [Median Home Value in ZIP Code 88081 (Chaparral, NM): $109,300](median-home-value-88081.md) — source: <https://www.aptologia.com/us/studies/median-home-value/88081>
+- [Median Home Value in ZIP Code 88130 (Portales, NM): $135,000](median-home-value-88130.md) — source: <https://www.aptologia.com/us/studies/median-home-value/88130>
+- [Median Home Value in ZIP Code 88201 (Roswell, NM): $225,000](median-home-value-88201.md) — source: <https://www.aptologia.com/us/studies/median-home-value/88201>
+- [Median Home Value in ZIP Code 88210 (Artesia, NM): $223,800](median-home-value-88210.md) — source: <https://www.aptologia.com/us/studies/median-home-value/88210>
+- [Median Home Value in ZIP Code 88240 (Hobbs, NM): $186,900](median-home-value-88240.md) — source: <https://www.aptologia.com/us/studies/median-home-value/88240>
+- [Median Home Value in ZIP Code 89012 (Henderson, NV): $494,700](median-home-value-89012.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89012>
+- [Median Home Value in ZIP Code 89081 (North Las Vegas, NV): $420,500](median-home-value-89081.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89081>
+- [Median Home Value in ZIP Code 89102 (Las Vegas, NV): $376,300](median-home-value-89102.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89102>
+- [Median Home Value in ZIP Code 89104 (Las Vegas, NV): $325,500](median-home-value-89104.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89104>
+- [Median Home Value in ZIP Code 89110 (Las Vegas, NV): $344,300](median-home-value-89110.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89110>
+- [Median Home Value in ZIP Code 89119 (Las Vegas, NV): $328,100](median-home-value-89119.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89119>
+- [Median Home Value in ZIP Code 89121 (Las Vegas, NV): $308,500](median-home-value-89121.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89121>
+- [Median Home Value in ZIP Code 89122 (Las Vegas, NV): $310,900](median-home-value-89122.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89122>
+- [Median Home Value in ZIP Code 89131 (Las Vegas, NV): $531,900](median-home-value-89131.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89131>
+- [Median Home Value in ZIP Code 89139 (Las Vegas, NV): $488,300](median-home-value-89139.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89139>
+- [Median Home Value in ZIP Code 89143 (Las Vegas, NV): $462,300](median-home-value-89143.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89143>
+- [Median Home Value in ZIP Code 89148 (Las Vegas, NV): $469,900](median-home-value-89148.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89148>
+- [Median Home Value in ZIP Code 89149 (Las Vegas, NV): $512,700](median-home-value-89149.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89149>
+- [Median Home Value in ZIP Code 89169 (Las Vegas, NV): $315,100](median-home-value-89169.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89169>
+- [Median Home Value in ZIP Code 89406 (Fallon, NV): $329,900](median-home-value-89406.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89406>
+- [Median Home Value in ZIP Code 89431 (Sparks, NV): $365,100](median-home-value-89431.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89431>
+- [Median Home Value in ZIP Code 89436 (Sparks, NV): $588,500](median-home-value-89436.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89436>
+- [Median Home Value in ZIP Code 89503 (Reno, NV): $467,200](median-home-value-89503.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89503>
+- [Median Home Value in ZIP Code 89523 (Reno, NV): $607,300](median-home-value-89523.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89523>
+- [Median Home Value in ZIP Code 89701 (Carson City, NV): $444,500](median-home-value-89701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89701>
+- [Median Home Value in ZIP Code 89706 (Carson City, NV): $367,600](median-home-value-89706.md) — source: <https://www.aptologia.com/us/studies/median-home-value/89706>
+- [Median Home Value in ZIP Code 90003 (Los Angeles, CA): $576,600](median-home-value-90003.md) — source: <https://www.aptologia.com/us/studies/median-home-value/90003>
+- [Median Home Value in ZIP Code 90011 (Los Angeles, CA): $595,400](median-home-value-90011.md) — source: <https://www.aptologia.com/us/studies/median-home-value/90011>
+- [Median Home Value in ZIP Code 90201 (Bell Gardens, CA): $568,600](median-home-value-90201.md) — source: <https://www.aptologia.com/us/studies/median-home-value/90201>
+- [Median Home Value in ZIP Code 90255 (Huntington Park, CA): $579,700](median-home-value-90255.md) — source: <https://www.aptologia.com/us/studies/median-home-value/90255>
+- [Median Home Value in ZIP Code 90631 (La Habra, CA): $818,500](median-home-value-90631.md) — source: <https://www.aptologia.com/us/studies/median-home-value/90631>
+- [Median Home Value in ZIP Code 90650 (Norwalk, CA): $644,700](median-home-value-90650.md) — source: <https://www.aptologia.com/us/studies/median-home-value/90650>
+- [Median Home Value in ZIP Code 90706 (Bellflower, CA): $705,700](median-home-value-90706.md) — source: <https://www.aptologia.com/us/studies/median-home-value/90706>
+- [Median Home Value in ZIP Code 91331 (Pacoima, CA): $633,200](median-home-value-91331.md) — source: <https://www.aptologia.com/us/studies/median-home-value/91331>
+- [Median Home Value in ZIP Code 91706 (Baldwin Park, CA): $609,000](median-home-value-91706.md) — source: <https://www.aptologia.com/us/studies/median-home-value/91706>
+- [Median Home Value in ZIP Code 91911 (Chula Vista, CA): $636,100](median-home-value-91911.md) — source: <https://www.aptologia.com/us/studies/median-home-value/91911>
+- [Median Home Value in ZIP Code 92105 (San Diego, CA): $635,600](median-home-value-92105.md) — source: <https://www.aptologia.com/us/studies/median-home-value/92105>
+- [Median Home Value in ZIP Code 92115 (San Diego, CA): $799,200](median-home-value-92115.md) — source: <https://www.aptologia.com/us/studies/median-home-value/92115>
+- [Median Home Value in ZIP Code 92126 (San Diego, CA): $865,400](median-home-value-92126.md) — source: <https://www.aptologia.com/us/studies/median-home-value/92126>
+- [Median Home Value in ZIP Code 92407 (San Bernardino, CA): $514,800](median-home-value-92407.md) — source: <https://www.aptologia.com/us/studies/median-home-value/92407>
+- [Median Home Value in ZIP Code 92503 (Riverside, CA): $597,300](median-home-value-92503.md) — source: <https://www.aptologia.com/us/studies/median-home-value/92503>
+- [Median Home Value in ZIP Code 92553 (Moreno Valley, CA): $453,100](median-home-value-92553.md) — source: <https://www.aptologia.com/us/studies/median-home-value/92553>
+- [Median Home Value in ZIP Code 92592 (Temecula, CA): $709,000](median-home-value-92592.md) — source: <https://www.aptologia.com/us/studies/median-home-value/92592>
+- [Median Home Value in ZIP Code 92630 (Lake Forest, CA): $910,300](median-home-value-92630.md) — source: <https://www.aptologia.com/us/studies/median-home-value/92630>
+- [Median Home Value in ZIP Code 92704 (Santa Ana, CA): $700,200](median-home-value-92704.md) — source: <https://www.aptologia.com/us/studies/median-home-value/92704>
+- [Median Home Value in ZIP Code 92805 (Anaheim, CA): $736,600](median-home-value-92805.md) — source: <https://www.aptologia.com/us/studies/median-home-value/92805>
+- [Median Home Value in ZIP Code 93306 (Bakersfield, CA): $320,600](median-home-value-93306.md) — source: <https://www.aptologia.com/us/studies/median-home-value/93306>
+- [Median Home Value in ZIP Code 93307 (Bakersfield, CA): $272,100](median-home-value-93307.md) — source: <https://www.aptologia.com/us/studies/median-home-value/93307>
+- [Median Home Value in ZIP Code 93535 (Lancaster, CA): $381,100](median-home-value-93535.md) — source: <https://www.aptologia.com/us/studies/median-home-value/93535>
+- [Median Home Value in ZIP Code 93550 (Palmdale, CA): $420,600](median-home-value-93550.md) — source: <https://www.aptologia.com/us/studies/median-home-value/93550>
+- [Median Home Value in ZIP Code 94112 (San Francisco, CA): $1,174,100](median-home-value-94112.md) — source: <https://www.aptologia.com/us/studies/median-home-value/94112>
+- [Median Home Value in ZIP Code 94509 (Antioch, CA): $584,100](median-home-value-94509.md) — source: <https://www.aptologia.com/us/studies/median-home-value/94509>
+- [Median Home Value in ZIP Code 94544 (Hayward, CA): $827,200](median-home-value-94544.md) — source: <https://www.aptologia.com/us/studies/median-home-value/94544>
+- [Median Home Value in ZIP Code 94565 (Pittsburg, CA): $583,800](median-home-value-94565.md) — source: <https://www.aptologia.com/us/studies/median-home-value/94565>
+- [Median Home Value in ZIP Code 94587 (Union City, CA): $1,104,900](median-home-value-94587.md) — source: <https://www.aptologia.com/us/studies/median-home-value/94587>
+- [Median Home Value in ZIP Code 95035 (Milpitas, CA): $1,253,200](median-home-value-95035.md) — source: <https://www.aptologia.com/us/studies/median-home-value/95035>
+- [Median Home Value in ZIP Code 95123 (San Jose, CA): $1,166,800](median-home-value-95123.md) — source: <https://www.aptologia.com/us/studies/median-home-value/95123>
+- [Median Home Value in ZIP Code 96701 (Aiea, HI): $941,600](median-home-value-96701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96701>
+- [Median Home Value in ZIP Code 96703 (Anahola, HI): $537,600](median-home-value-96703.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96703>
+- [Median Home Value in ZIP Code 96720 (Hilo, HI): $485,400](median-home-value-96720.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96720>
+- [Median Home Value in ZIP Code 96725 (Holualoa, HI): $880,000](median-home-value-96725.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96725>
+- [Median Home Value in ZIP Code 96731 (Kahuku, HI): $916,700](median-home-value-96731.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96731>
+- [Median Home Value in ZIP Code 96740 (Kailua Kona, HI): $760,600](median-home-value-96740.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96740>
+- [Median Home Value in ZIP Code 96744 (Kaneohe, HI): $1,039,900](median-home-value-96744.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96744>
+- [Median Home Value in ZIP Code 96746 (Kapaa, HI): $882,400](median-home-value-96746.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96746>
+- [Median Home Value in ZIP Code 96749 (Keaau, HI): $442,200](median-home-value-96749.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96749>
+- [Median Home Value in ZIP Code 96752 (Kekaha, HI): $682,900](median-home-value-96752.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96752>
+- [Median Home Value in ZIP Code 96755 (Kapaau, HI): $722,400](median-home-value-96755.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96755>
+- [Median Home Value in ZIP Code 96756 (Koloa, HI): $969,800](median-home-value-96756.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96756>
+- [Median Home Value in ZIP Code 96760 (Kurtistown, HI): $368,700](median-home-value-96760.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96760>
+- [Median Home Value in ZIP Code 96761 (Lahaina, HI): $995,800](median-home-value-96761.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96761>
+- [Median Home Value in ZIP Code 96779 (Paia, HI): $1,090,600](median-home-value-96779.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96779>
+- [Median Home Value in ZIP Code 96782 (Pearl City, HI): $874,200](median-home-value-96782.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96782>
+- [Median Home Value in ZIP Code 96785 (Volcano, HI): $369,000](median-home-value-96785.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96785>
+- [Median Home Value in ZIP Code 96795 (Waimanalo, HI): $821,800](median-home-value-96795.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96795>
+- [Median Home Value in ZIP Code 96822 (Honolulu, HI): $1,003,400](median-home-value-96822.md) — source: <https://www.aptologia.com/us/studies/median-home-value/96822>
+- [Median Home Value in ZIP Code 97008 (Beaverton, OR): $578,100](median-home-value-97008.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97008>
+- [Median Home Value in ZIP Code 97035 (Lake Oswego, OR): $837,100](median-home-value-97035.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97035>
+- [Median Home Value in ZIP Code 97045 (Oregon City, OR): $587,700](median-home-value-97045.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97045>
+- [Median Home Value in ZIP Code 97071 (Woodburn, OR): $340,800](median-home-value-97071.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97071>
+- [Median Home Value in ZIP Code 97086 (Happy Valley, OR): $697,400](median-home-value-97086.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97086>
+- [Median Home Value in ZIP Code 97123 (Hillsboro, OR): $538,500](median-home-value-97123.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97123>
+- [Median Home Value in ZIP Code 97202 (Portland, OR): $700,800](median-home-value-97202.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97202>
+- [Median Home Value in ZIP Code 97203 (Portland, OR): $484,400](median-home-value-97203.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97203>
+- [Median Home Value in ZIP Code 97214 (Portland, OR): $771,800](median-home-value-97214.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97214>
+- [Median Home Value in ZIP Code 97217 (Portland, OR): $578,700](median-home-value-97217.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97217>
+- [Median Home Value in ZIP Code 97219 (Portland, OR): $677,900](median-home-value-97219.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97219>
+- [Median Home Value in ZIP Code 97220 (Portland, OR): $450,200](median-home-value-97220.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97220>
+- [Median Home Value in ZIP Code 97222 (Portland, OR): $490,900](median-home-value-97222.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97222>
+- [Median Home Value in ZIP Code 97223 (Portland, OR): $600,300](median-home-value-97223.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97223>
+- [Median Home Value in ZIP Code 97230 (Portland, OR): $450,700](median-home-value-97230.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97230>
+- [Median Home Value in ZIP Code 97236 (Portland, OR): $436,100](median-home-value-97236.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97236>
+- [Median Home Value in ZIP Code 97266 (Portland, OR): $445,700](median-home-value-97266.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97266>
+- [Median Home Value in ZIP Code 97267 (Portland, OR): $533,400](median-home-value-97267.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97267>
+- [Median Home Value in ZIP Code 97321 (Albany, OR): $473,100](median-home-value-97321.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97321>
+- [Median Home Value in ZIP Code 97322 (Albany, OR): $352,900](median-home-value-97322.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97322>
+- [Median Home Value in ZIP Code 97330 (Corvallis, OR): $526,800](median-home-value-97330.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97330>
+- [Median Home Value in ZIP Code 97401 (Eugene, OR): $494,100](median-home-value-97401.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97401>
+- [Median Home Value in ZIP Code 97478 (Springfield, OR): $387,700](median-home-value-97478.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97478>
+- [Median Home Value in ZIP Code 97501 (Medford, OR): $353,800](median-home-value-97501.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97501>
+- [Median Home Value in ZIP Code 97520 (Ashland, OR): $580,400](median-home-value-97520.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97520>
+- [Median Home Value in ZIP Code 97527 (Grants Pass, OR): $429,700](median-home-value-97527.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97527>
+- [Median Home Value in ZIP Code 97601 (Klamath Falls, OR): $295,300](median-home-value-97601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97601>
+- [Median Home Value in ZIP Code 97603 (Klamath Falls, OR): $282,800](median-home-value-97603.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97603>
+- [Median Home Value in ZIP Code 97756 (Redmond, OR): $489,900](median-home-value-97756.md) — source: <https://www.aptologia.com/us/studies/median-home-value/97756>
+- [Median Home Value in ZIP Code 98001 (Auburn, WA): $587,400](median-home-value-98001.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98001>
+- [Median Home Value in ZIP Code 98012 (Bothell, WA): $876,600](median-home-value-98012.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98012>
+- [Median Home Value in ZIP Code 98038 (Maple Valley, WA): $776,900](median-home-value-98038.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98038>
+- [Median Home Value in ZIP Code 98052 (Redmond, WA): $1,180,600](median-home-value-98052.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98052>
+- [Median Home Value in ZIP Code 98118 (Seattle, WA): $810,500](median-home-value-98118.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98118>
+- [Median Home Value in ZIP Code 98133 (Seattle, WA): $770,300](median-home-value-98133.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98133>
+- [Median Home Value in ZIP Code 98198 (Seattle, WA): $589,500](median-home-value-98198.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98198>
+- [Median Home Value in ZIP Code 98208 (Everett, WA): $691,500](median-home-value-98208.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98208>
+- [Median Home Value in ZIP Code 98290 (Snohomish, WA): $784,200](median-home-value-98290.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98290>
+- [Median Home Value in ZIP Code 98513 (Olympia, WA): $470,700](median-home-value-98513.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98513>
+- [Median Home Value in ZIP Code 98604 (Battle Ground, WA): $589,800](median-home-value-98604.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98604>
+- [Median Home Value in ZIP Code 98607 (Camas, WA): $702,100](median-home-value-98607.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98607>
+- [Median Home Value in ZIP Code 98661 (Vancouver, WA): $451,500](median-home-value-98661.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98661>
+- [Median Home Value in ZIP Code 98662 (Vancouver, WA): $453,200](median-home-value-98662.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98662>
+- [Median Home Value in ZIP Code 98682 (Vancouver, WA): $462,700](median-home-value-98682.md) — source: <https://www.aptologia.com/us/studies/median-home-value/98682>
+- [Median Home Value in ZIP Code 99205 (Spokane, WA): $327,400](median-home-value-99205.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99205>
+- [Median Home Value in ZIP Code 99206 (Spokane, WA): $404,100](median-home-value-99206.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99206>
+- [Median Home Value in ZIP Code 99336 (Kennewick, WA): $324,400](median-home-value-99336.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99336>
+- [Median Home Value in ZIP Code 99502 (Anchorage, AK): $418,300](median-home-value-99502.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99502>
+- [Median Home Value in ZIP Code 99503 (Anchorage, AK): $339,000](median-home-value-99503.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99503>
+- [Median Home Value in ZIP Code 99504 (Anchorage, AK): $314,000](median-home-value-99504.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99504>
+- [Median Home Value in ZIP Code 99508 (Anchorage, AK): $335,300](median-home-value-99508.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99508>
+- [Median Home Value in ZIP Code 99577 (Eagle River, AK): $437,000](median-home-value-99577.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99577>
+- [Median Home Value in ZIP Code 99587 (Girdwood, AK): $630,200](median-home-value-99587.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99587>
+- [Median Home Value in ZIP Code 99603 (Homer, AK): $373,500](median-home-value-99603.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99603>
+- [Median Home Value in ZIP Code 99611 (Kenai, AK): $308,500](median-home-value-99611.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99611>
+- [Median Home Value in ZIP Code 99615 (Kodiak, AK): $424,000](median-home-value-99615.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99615>
+- [Median Home Value in ZIP Code 99688 (Willow, AK): $297,000](median-home-value-99688.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99688>
+- [Median Home Value in ZIP Code 99701 (Fairbanks, AK): $252,600](median-home-value-99701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99701>
+- [Median Home Value in ZIP Code 99737 (Delta Junction, AK): $312,600](median-home-value-99737.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99737>
+- [Median Home Value in ZIP Code 99824 (Douglas, AK): $406,500](median-home-value-99824.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99824>
+- [Median Home Value in ZIP Code 99929 (Wrangell, AK): $296,800](median-home-value-99929.md) — source: <https://www.aptologia.com/us/studies/median-home-value/99929>
+- [Median Home Value in Abbeville, LA: $97,300](median-home-value-abbeville-la.md) — source: <https://www.aptologia.com/us/studies/median-home-value/abbeville-la>
+- [Median Home Value in Abbeville, SC: $106,400](median-home-value-abbeville-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/abbeville-sc>
+- [Median Home Value in Aberdeen, SD: $217,300](median-home-value-aberdeen-sd.md) — source: <https://www.aptologia.com/us/studies/median-home-value/aberdeen-sd>
+- [Median Home Value in Adair County, KY: $150,800](median-home-value-adair-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-home-value/adair-county-ky>
+- [Median Home Value in Adams County, CO: $484,200](median-home-value-adams-county-co.md) — source: <https://www.aptologia.com/us/studies/median-home-value/adams-county-co>
+- [Median Home Value in Adams County, IL: $162,600](median-home-value-adams-county-il.md) — source: <https://www.aptologia.com/us/studies/median-home-value/adams-county-il>
+- [Median Home Value in Adams County, WA: $273,300](median-home-value-adams-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-home-value/adams-county-wa>
+- [Median Home Value in Adams County, WI: $200,800](median-home-value-adams-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/adams-county-wi>
+- [Median Home Value in Aiken, SC: $286,800](median-home-value-aiken-sc.md) — source: <https://www.aptologia.com/us/studies/median-home-value/aiken-sc>
+- [Median Home Value in Ainaloa, HI: $228,300](median-home-value-ainaloa-hi.md) — source: <https://www.aptologia.com/us/studies/median-home-value/ainaloa-hi>
