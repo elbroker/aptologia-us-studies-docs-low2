@@ -1,0 +1,86 @@
+---
+title: "Rooms per Home in Cedar County, MO: 14.8% Have 9 or More Rooms"
+description: "In Cedar County, MO, 14.8% of homes have nine or more rooms. That is 2.3 percentage points above the U.S. share (12.5%). It also stands out on “1–2 ro"
+---
+
+# Rooms per Home in Cedar County, MO: 14.8% Have 9 or More Rooms
+
+In Cedar County, MO, 14.8% of homes have nine or more rooms. That is 2.3 percentage points above the U.S. share (12.5%). It also stands out on “1–2 rooms”…
+
+## Rooms per Home in Cedar County, MO
+
+In Cedar County, MO, 14.8% of homes have nine or more rooms. That is 2.3 percentage points above the U.S. share (12.5%).
+
+It also stands out on “1–2 rooms”: 1.2%, against 5.8% nationwide.
+
+Cedar County has the 22nd highest share of 115 Missouri counties.
+
+## How it compares
+
+Cedar County 14.8% Missouri 13.5% United States 12.5%
+
+## The full picture in Cedar County
+
+The dark line marks the U.S. share.
+
+1–2 rooms 1.2% 3 rooms 5.5% 4 rooms 15.7% 5 rooms 20.0% 6 rooms 16.5% 7 rooms 12.9% 8 rooms 13.4% 9 or more 14.8% Group Homes Share Missouri U.S.
+
+1–2 rooms 81 1.2% 4.3% 5.8%
+
+3 rooms 385 5.5% 7.3% 9.2%
+
+4 rooms 1,093 15.7% 15.0% 15.8%
+
+5 rooms 1,387 20.0% 19.9% 18.4%
+
+6 rooms 1,144 16.5% 18.5% 17.4%
+
+7 rooms 895 12.9% 12.3% 11.9%
+
+8 rooms 933 13.4% 9.2% 9.0%
+
+9 or more 1,028 14.8% 13.5% 12.5%
+
+## Where Cedar County falls among Missouri counties
+
+Each bar counts Missouri counties. The purple bar is where Cedar County falls. The ends group the lowest and highest 1%.
+
+## Cedar County breaks a Missouri pattern
+
+Across 115 Missouri counties with 1,000 or more residents, those with a higher median household income tend to have a higher share of homes with nine or more rooms (correlation 0.62). Cedar County's median household income is $48,181. Going by that alone, you would expect its share of homes with nine or more rooms to be about 10.0%. It is 14.8%, much higher than expected.
+
+↑ Share of homes with nine or more rooms (6.1% to 20.7%) Median household income ($40,089 to $96,227) → Each dot is one of the Missouri counties. The purple dot is Cedar County. Two things moving together does not mean one causes the other.
+
+## Cedar County's statistical twins
+
+We compared Cedar County with 114 other Missouri counties across up to 35 measures of housing, income, work and daily life. The closest match is Texas County.
+
+County Residents Share of homes with nine or more rooms
+
+Cedar County 14,615 14.8%
+
+Texas County 25,161 12.2%
+
+St. Clair County 9,587 8.5%
+
+Dade County 7,641 13.9%
+
+Wright County 18,965 14.6%
+
+Lawrence County 38,593 13.1%
+
+## Cities and towns in Cedar County
+
+City or town Residents Share of homes with nine or more rooms
+
+El Dorado Springs 3,586 8.5%
+
+Stockton 1,950 6.7%
+
+Jerico Springs 279 21.1%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rooms-per-home/cedar-county-mo](https://www.aptologia.com/us/studies/rooms-per-home/cedar-county-mo)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
