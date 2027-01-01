@@ -1,0 +1,70 @@
+---
+title: "Median Household Income in ZIP Code 82433 (Meeteetse, WY): $44,881"
+description: "The median household income in ZIP Code 82433 (Meeteetse, WY) is $44,881. That is 44% below the U.S. figure ($80,734). ZIP 82433 has the lowest median"
+---
+
+# Median Household Income in ZIP Code 82433 (Meeteetse, WY): $44,881
+
+The median household income in ZIP Code 82433 (Meeteetse, WY) is $44,881. That is 44% below the U.S. figure ($80,734). ZIP 82433 has the lowest median…
+
+## Median Household Income in ZIP Code 82433 (Meeteetse, WY)
+
+The median household income in ZIP Code 82433 (Meeteetse, WY) is $44,881. That is 44% below the U.S. figure ($80,734).
+
+ZIP 82433 has the lowest median household income of 54 Wyoming ZIP codes.
+
+It is lower than in about 92% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 82433 $44,881 Park County $73,035 Wyoming $76,176 United States $80,734
+
+## Where ZIP 82433 falls among Wyoming ZIP codes
+
+Each bar counts Wyoming ZIP codes. The purple bar is where ZIP 82433 falls. The ends group the lowest and highest 1%.
+
+## ZIP 82433 breaks a Wyoming pattern
+
+Across 50 Wyoming ZIP codes with 1,000 or more residents, those with a higher median rent tend to have a higher median household income (correlation 0.66). ZIP 82433's median rent is $777. Going by that alone, you would expect its median household income to be about $66,997. It is $44,881, much lower than expected.
+
+↑ Median household income ($31,667 to $140,473) Median rent ($567 to $2,146) → Each dot is one of the Wyoming ZIP codes. The purple dot is ZIP 82433. Two things moving together does not mean one causes the other.
+
+## ZIP 82433's statistical twins
+
+We compared ZIP 82433 with 57 other Wyoming ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 82443.
+
+ZIP code Residents Median household income
+
+ZIP 82433 1,041 $44,881
+
+ZIP 82443 4,533 $62,767
+
+ZIP 82401 7,067 $65,583
+
+ZIP 82431 3,224 $60,295
+
+ZIP 82414 16,582 $77,958
+
+ZIP 82201 6,245 $64,982
+
+## What else is unusual about ZIP 82433
+
+Measure ZIP 82433 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 85.9% higher than about 99%
+
+Share of households that moved in since 2020 8.0% lower than about 98%
+
+Share of households without internet 23.4% higher than about 97%
+
+Share of one-person households 44.9% higher than about 96%
+
+Unemployment rate 0.6% lower than about 94%
+
+Share of homeowners with no mortgage 65.3% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-household-income/82433](https://www.aptologia.com/us/studies/median-household-income/82433)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
