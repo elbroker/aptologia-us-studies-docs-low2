@@ -1,0 +1,96 @@
+---
+title: "Median Rent by Number of Bedrooms in ZIP Code 15317 (Canonsburg, PA): $1,224"
+description: "The median rent in ZIP Code 15317 (Canonsburg, PA) is $1,224. That is 13% below the U.S. figure ($1,413). It is the highest of the 10 ZIP codes measur"
+---
+
+# Median Rent by Number of Bedrooms in ZIP Code 15317 (Canonsburg, PA): $1,224
+
+The median rent in ZIP Code 15317 (Canonsburg, PA) is $1,224. That is 13% below the U.S. figure ($1,413). It is the highest of the 10 ZIP codes measured in
+
+## Median Rent by Number of Bedrooms in ZIP Code 15317 (Canonsburg, PA)
+
+The median rent in ZIP Code 15317 (Canonsburg, PA) is $1,224. That is 13% below the U.S. figure ($1,413).
+
+It is the highest of the 10 ZIP codes measured in Washington County.
+
+Going from one bedroom to three adds $572 a month at the median.
+
+## How it compares
+
+ZIP 15317 $1,224 Washington County $949 Pennsylvania $1,209 United States $1,413
+
+## Rent by bedrooms
+
+Group ZIP 15317 Pennsylvania U.S.
+
+Studio $819 $1,034 $1,248
+
+1 bedroom $949 $1,025 $1,235
+
+2 bedrooms $1,387 $1,245 $1,407
+
+3 bedrooms $1,521 $1,373 $1,584
+
+4 bedrooms $1,703 $1,480 $1,957
+
+5 or more – $1,477 $2,074
+
+## Where ZIP 15317 falls among Pennsylvania ZIP codes
+
+Each bar counts Pennsylvania ZIP codes. The purple bar is where ZIP 15317 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 981 Pennsylvania ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher median rent (correlation 0.80). ZIP 15317's median home value is $354,500. Going by that alone, you would expect its median rent to be about $1,357. It is $1,224.
+
+↑ Median rent ($625 to $2,206) Median home value ($63,800 to $730,000) → Each dot is one of the Pennsylvania ZIP codes; 246 of 981 are drawn. The purple dot is ZIP 15317. Two things moving together does not mean one causes the other.
+
+## ZIP 15317's statistical twins
+
+We compared ZIP 15317 with 1,154 other Pennsylvania ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 15057.
+
+ZIP code Residents Median rent
+
+ZIP 15317 43,871 $1,224
+
+ZIP 15057 16,583 $1,031
+
+ZIP 15071 12,663 $1,532
+
+ZIP 16066 33,873 $1,708
+
+ZIP 17050 43,571 $1,462
+
+ZIP 15108 42,799 $1,200
+
+## Highest and lowest in Washington County
+
+ZIP code Median rent
+
+ZIP 15317 $1,224
+
+ZIP 15057 $1,031
+
+ZIP 15301 $958
+
+ZIP 15332 $928
+
+ZIP 15033 $916
+
+ZIP 15021 $846
+
+ZIP 15419 $816
+
+ZIP 15063 $800
+
+ZIP 15022 $799
+
+ZIP 15417 $693
+
+10 ZIP codes in Washington County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-rent-by-bedrooms/15317](https://www.aptologia.com/us/studies/median-rent-by-bedrooms/15317)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
