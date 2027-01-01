@@ -1,0 +1,84 @@
+---
+title: "Rent Price Distribution in Alamosa, CO: 0.4% Pay $2,000 or More"
+description: "In Alamosa, CO, 0.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). Alamosa has the 5th lowest share of 108 Col"
+---
+
+# Rent Price Distribution in Alamosa, CO: 0.4% Pay $2,000 or More
+
+In Alamosa, CO, 0.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). Alamosa has the 5th lowest share of 108 Colorado
+
+## Rent Price Distribution in Alamosa, CO
+
+In Alamosa, CO, 0.4% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+Alamosa has the 5th lowest share of 108 Colorado cities and towns.
+
+It also stands out on “$500–$999”: 59.3%, against 20.2% nationwide.
+
+## How it compares
+
+Alamosa 0.4% Alamosa County 0.4% Colorado 36.1% United States 24.3%
+
+## The full picture in Alamosa
+
+The dark line marks the U.S. share.
+
+Under $500 15.5% $500–$999 59.3% $1,000–$1,499 14.0% $1,500–$1,999 10.8% $2,000–$2,499 0.0% $2,500–$2,999 0.0% $3,000 or more 0.4% Group Renter homes Share Colorado U.S.
+
+Under $500 345 15.5% 4.3% 6.3%
+
+$500–$999 1,323 59.3% 8.7% 20.2%
+
+$1,000–$1,499 312 14.0% 21.7% 28.1%
+
+$1,500–$1,999 241 10.8% 29.2% 21.1%
+
+$2,000–$2,499 0 0.0% 20.0% 12.0%
+
+$2,500–$2,999 0 0.0% 8.7% 5.5%
+
+$3,000 or more 10 0.4% 7.3% 6.8%
+
+## Where Alamosa falls among Colorado cities and towns
+
+Each bar counts Colorado cities and towns. The purple bar is where Alamosa falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 195 Colorado cities and towns with 1,000 or more residents, those with a higher median household income tend to have a higher share of renters paying $2,000 or more (correlation 0.72). Alamosa's median household income is $49,688. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 9.2%. It is 0.4%, close to what you would expect.
+
+↑ Share of renters paying $2,000 or more (0.0% to 100.0%) Median household income ($40,655 to $194,446) → Each dot is one of the Colorado cities and towns. The purple dot is Alamosa. Two things moving together does not mean one causes the other.
+
+## Alamosa's statistical twins
+
+We compared Alamosa with 219 other Colorado cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Pueblo.
+
+City or town Residents Share of renters paying $2,000 or more
+
+Alamosa 9,879 0.4%
+
+Pueblo 111,561 5.3%
+
+Sterling 13,172 1.5%
+
+Grand Junction 68,142 11.3%
+
+Craig 8,991 1.3%
+
+Akron 1,722 5.4%
+
+## What else is unusual about Alamosa
+
+Measure Alamosa Against U.S. cities and towns
+
+Share of households that moved in since 2020 36.8% higher than about 95%
+
+Share of workers in education and health care 35.1% higher than about 94%
+
+Share of households that rent 55.7% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/alamosa-co](https://www.aptologia.com/us/studies/rent-price-distribution/alamosa-co)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

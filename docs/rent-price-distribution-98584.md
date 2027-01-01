@@ -1,0 +1,74 @@
+---
+title: "Rent Price Distribution in ZIP Code 98584 (Shelton, WA)"
+description: "In ZIP Code 98584 (Shelton, WA), 10.0% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$3"
+---
+
+# Rent Price Distribution in ZIP Code 98584 (Shelton, WA)
+
+In ZIP Code 98584 (Shelton, WA), 10.0% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$3,000
+
+In ZIP Code 98584 (Shelton, WA), 10.0% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%). It also stands out on “$3,000 or…
+
+In ZIP Code 98584 (Shelton, WA), 10.0% of renters pay $2,000 or more a month. That is less than half the U.S. share (24.3%).
+
+It also stands out on “$3,000 or more”: 1.0%, against 6.8% nationwide.
+
+ZIP 98584 has the 46th lowest share of 261 Washington ZIP codes.
+
+## How it compares
+
+ZIP 98584 10.0% Mason County 12.9% Washington 37.4% United States 24.3%
+
+## The full picture in ZIP 98584
+
+The dark line marks the U.S. share.
+
+Under $500 5.8% $500–$999 18.7% $1,000–$1,499 38.8% $1,500–$1,999 26.6% $2,000–$2,499 8.2% $2,500–$2,999 0.9% $3,000 or more 1.0% Group Renter homes Share Washington U.S.
+
+Under $500 158 5.8% 4.6% 6.3%
+
+$500–$999 508 18.7% 10.4% 20.2%
+
+$1,000–$1,499 1,054 38.8% 21.4% 28.1%
+
+$1,500–$1,999 723 26.6% 26.2% 21.1%
+
+$2,000–$2,499 222 8.2% 18.7% 12.0%
+
+$2,500–$2,999 24 0.9% 9.1% 5.5%
+
+$3,000 or more 26 1.0% 9.5% 6.8%
+
+## Where ZIP 98584 falls among Washington ZIP codes
+
+Each bar counts Washington ZIP codes. The purple bar is where ZIP 98584 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 377 Washington ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a higher share of renters paying $2,000 or more (correlation 0.79). ZIP 98584's median household income is $78,610. Going by that alone, you would expect its share of renters paying $2,000 or more to be about 18.8%. It is 10.0%.
+
+↑ Share of renters paying $2,000 or more (0.0% to 91.3%) Median household income ($46,500 to $219,069) → Each dot is one of the Washington ZIP codes; 189 of 377 are drawn. The purple dot is ZIP 98584. Two things moving together does not mean one causes the other.
+
+## ZIP 98584's statistical twins
+
+We compared ZIP 98584 with 422 other Washington ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 98392.
+
+ZIP code Residents Share of renters paying $2,000 or more
+
+ZIP 98584 40,606 10.0%
+
+ZIP 98392 2,984 17.8%
+
+ZIP 98284 27,835 17.4%
+
+ZIP 98532 27,135 5.5%
+
+ZIP 98541 10,810 5.4%
+
+ZIP 98626 26,892 14.7%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-price-distribution/98584](https://www.aptologia.com/us/studies/rent-price-distribution/98584)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
