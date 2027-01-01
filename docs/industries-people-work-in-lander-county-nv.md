@@ -1,0 +1,78 @@
+---
+title: "Industries People Work In in Lander County, NV: 12.6% In Education and Health"
+description: "In Lander County, NV, 12.6% of workers are in education, health care or social assistance. That is 10.9 percentage points below the U.S. share (23.5%)"
+---
+
+# Industries People Work In in Lander County, NV: 12.6% In Education and Health
+
+In Lander County, NV, 12.6% of workers are in education, health care or social assistance. That is 10.9 percentage points below the U.S. share (23.5%)…
+
+## Industries People Work In in Lander County, NV
+
+In Lander County, NV, 12.6% of workers are in education, health care or social assistance. That is 10.9 percentage points below the U.S. share (23.5%).
+
+Lander County has the lowest share of 15 Nevada counties.
+
+It also stands out on “Farming, forestry and mining”: 23.9%, against 1.6% nationwide.
+
+It is lower than in about 99% of U.S. counties.
+
+## How it compares
+
+Lander County 12.6% Nevada 17.1% United States 23.5%
+
+## The full picture in Lander County
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 23.9% Construction 2.5% Manufacturing 3.7% Wholesale 0.7% Retail 6.3% Transportation and utilities 8.0% Information 0.0% Finance and real estate 1.1% Professional and administrative 12.7% Education and health care 12.6% Arts, food and lodging 10.3% Other services 1.2% Public administration 17.1% Group Workers Share Nevada U.S.
+
+Farming, forestry and mining 592 23.9% 1.3% 1.6%
+
+Construction 61 2.5% 7.7% 6.9%
+
+Manufacturing 91 3.7% 5.2% 9.9%
+
+Wholesale 17 0.7% 1.9% 2.2%
+
+Retail 155 6.3% 11.1% 10.8%
+
+Transportation and utilities 199 8.0% 7.3% 5.9%
+
+Information 0 0.0% 1.6% 1.9%
+
+Finance and real estate 28 1.1% 5.9% 6.7%
+
+Professional and administrative 315 12.7% 12.7% 12.6%
+
+Education and health care 312 12.6% 17.1% 23.5%
+
+Arts, food and lodging 255 10.3% 19.7% 8.7%
+
+Other services 29 1.2% 4.4% 4.7%
+
+Public administration 424 17.1% 4.2% 4.7%
+
+## What else is unusual about Lander County
+
+Measure Lander County Against U.S. counties
+
+Share of homeowners spending 30% or more on housing 9.4% lower than about 99%
+
+Share of commuters who leave before 6 a.m. 38.8% higher than about 99%
+
+Unemployment rate 9.4% higher than about 95%
+
+Share of households without internet 4.2% lower than about 94%
+
+## Cities and towns in Lander County
+
+City or town Residents Share of workers in education and health care
+
+Battle Mountain 3,518 13.2%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/lander-county-nv](https://www.aptologia.com/us/studies/industries-people-work-in/lander-county-nv)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

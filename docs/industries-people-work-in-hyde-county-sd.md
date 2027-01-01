@@ -1,0 +1,110 @@
+---
+title: "Industries People Work In in Hyde County, SD: 20.5% In Education and Health"
+description: "In Hyde County, SD, 20.5% of workers are in education, health care or social assistance. That is 3.1 percentage points below the U.S. share (23.5%). I"
+---
+
+# Industries People Work In in Hyde County, SD: 20.5% In Education and Health
+
+In Hyde County, SD, 20.5% of workers are in education, health care or social assistance. That is 3.1 percentage points below the U.S. share (23.5%). It als
+
+In Hyde County, SD, 20.5% of workers are in education, health care or social assistance. That is 3.1 percentage points below the U.S. share (23.5%). It also…
+
+## Industries People Work In in Hyde County, SD
+
+In Hyde County, SD, 20.5% of workers are in education, health care or social assistance. That is 3.1 percentage points below the U.S. share (23.5%).
+
+It also stands out on “Farming, forestry and mining”: 21.9%, against 1.6% nationwide.
+
+Hyde County has the 16th lowest share of 65 South Dakota counties.
+
+## How it compares
+
+Hyde County 20.5% South Dakota 25.0% United States 23.5%
+
+## The full picture in Hyde County
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 21.9% Construction 5.5% Manufacturing 1.1% Wholesale 2.6% Retail 17.9% Transportation and utilities 7.6% Information 7.6% Finance and real estate 3.5% Professional and administrative 2.1% Education and health care 20.5% Arts, food and lodging 2.3% Other services 4.2% Public administration 3.4% Group Workers Share South Dakota U.S.
+
+Farming, forestry and mining 136 21.9% 6.3% 1.6%
+
+Construction 34 5.5% 7.7% 6.9%
+
+Manufacturing 7 1.1% 9.7% 9.9%
+
+Wholesale 16 2.6% 2.4% 2.2%
+
+Retail 111 17.9% 11.5% 10.8%
+
+Transportation and utilities 47 7.6% 4.3% 5.9%
+
+Information 47 7.6% 1.4% 1.9%
+
+Finance and real estate 22 3.5% 6.6% 6.7%
+
+Professional and administrative 13 2.1% 7.1% 12.6%
+
+Education and health care 127 20.5% 25.0% 23.5%
+
+Arts, food and lodging 14 2.3% 8.4% 8.7%
+
+Other services 26 4.2% 4.6% 4.7%
+
+Public administration 21 3.4% 4.9% 4.7%
+
+## Where Hyde County falls among South Dakota counties
+
+Each bar counts South Dakota counties. The purple bar is where Hyde County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 66 South Dakota counties with 1,000 or more residents, those with a higher share of residents without health insurance tend to have a higher share of workers in education and health care (correlation 0.66). Hyde County's share of residents without health insurance is 6.1%. Going by that alone, you would expect its share of workers in education and health care to be about 21.8%. It is 20.5%, close to what you would expect.
+
+↑ Share of workers in education and health care (12.5% to 52.3%) Share of residents without health insurance (1.9% to 44.6%) → Each dot is one of the South Dakota counties. The purple dot is Hyde County. Two things moving together does not mean one causes the other.
+
+## Hyde County's statistical twins
+
+We compared Hyde County with 65 other South Dakota counties across up to 35 measures of housing, income, work and daily life. The closest match is Jerauld County.
+
+County Residents Share of workers in education and health care
+
+Hyde County 1,191 20.5%
+
+Jerauld County 1,772 24.6%
+
+Spink County 6,219 21.5%
+
+Aurora County 2,642 29.8%
+
+Grant County 7,563 21.1%
+
+Haakon County 1,722 17.4%
+
+## What else is unusual about Hyde County
+
+Measure Hyde County Against U.S. counties
+
+Share of households that moved in since 2020 9.3% lower than about 99%
+
+Share of remote workers aged 25 to 44 16.3% lower than about 99%
+
+Share of homes with nine or more rooms 25.9% higher than about 98%
+
+Median age 53.7 years higher than about 98%
+
+Share of commuters who leave before 6 a.m. 6.4% lower than about 98%
+
+Share of households without a car 2.0% lower than about 97%
+
+## Cities and towns in Hyde County
+
+City or town Residents Share of workers in education and health care
+
+Highmore 596 24.6%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/hyde-county-sd](https://www.aptologia.com/us/studies/industries-people-work-in/hyde-county-sd)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
