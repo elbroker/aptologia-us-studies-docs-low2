@@ -1,0 +1,96 @@
+---
+title: "When People Leave for Work in Southeast Arcadia, FL: 39.7% Leave Before 6 a.m."
+description: "In Southeast Arcadia, FL, 39.7% of commuters leave home before 6 a.m.. That is 2.8 times the U.S. share (14.4%). Southeast Arcadia has the 4th highest"
+---
+
+# When People Leave for Work in Southeast Arcadia, FL: 39.7% Leave Before 6 a.m.
+
+In Southeast Arcadia, FL, 39.7% of commuters leave home before 6 a.m.. That is 2.8 times the U.S. share (14.4%). Southeast Arcadia has the 4th highest shar
+
+In Southeast Arcadia, FL, 39.7% of commuters leave home before 6 a.m.. That is 2.8 times the U.S. share (14.4%). Southeast Arcadia has the 4th highest share…
+
+## When People Leave for Work in Southeast Arcadia, FL
+
+In Southeast Arcadia, FL, 39.7% of commuters leave home before 6 a.m.. That is 2.8 times the U.S. share (14.4%).
+
+Southeast Arcadia has the 4th highest share of 719 Florida cities and towns.
+
+It also stands out on “5:00–5:59”: 36.5%, against 8.9% nationwide.
+
+It is higher than in about 99% of U.S. cities and towns.
+
+## How it compares
+
+Southeast Arcadia 39.7% DeSoto County 27.9% Florida 12.2% United States 14.4%
+
+## The full picture in Southeast Arcadia
+
+The dark line marks the U.S. share.
+
+Midnight–4:59 a.m. 3.2% 5:00–5:59 36.5% 6:00–6:59 22.1% 7:00–7:59 17.8% 8:00–8:59 10.3% 9:00–9:59 4.9% 10 a.m.–3:59 p.m. 2.0% 4 p.m.–midnight 3.2% Group Workers Share Florida U.S.
+
+Midnight–4:59 a.m. 106 3.2% 4.7% 5.5%
+
+5:00–5:59 1,212 36.5% 7.6% 8.9%
+
+6:00–6:59 733 22.1% 18.0% 18.1%
+
+7:00–7:59 592 17.8% 25.7% 26.3%
+
+8:00–8:59 342 10.3% 18.8% 16.9%
+
+9:00–9:59 164 4.9% 8.0% 6.8%
+
+10 a.m.–3:59 p.m. 67 2.0% 11.3% 11.4%
+
+4 p.m.–midnight 106 3.2% 5.9% 6.2%
+
+## Where Southeast Arcadia falls among Florida cities and towns
+
+Each bar counts Florida cities and towns. The purple bar is where Southeast Arcadia falls. The ends group the lowest and highest 1%.
+
+## Southeast Arcadia breaks a Florida pattern
+
+Across 776 Florida cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of commuters who leave before 6 a.m. (correlation -0.55). Southeast Arcadia's share of adults with a bachelor's degree is 6.3%. Going by that alone, you would expect its share of commuters who leave before 6 a.m. to be about 19.2%. It is 39.7%, much higher than expected.
+
+↑ Share of commuters who leave before 6 a.m. (0.0% to 39.7%) Share of adults with a bachelor's degree (4.2% to 72.4%) → Each dot is one of the Florida cities and towns; 259 of 776 are drawn. The purple dot is Southeast Arcadia. Two things moving together does not mean one causes the other.
+
+## Southeast Arcadia's statistical twins
+
+We compared Southeast Arcadia with 779 other Florida cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Bowling Green.
+
+City or town Residents Share of commuters who leave before 6 a.m.
+
+Southeast Arcadia 7,555 39.7%
+
+Bowling Green 2,226 40.3%
+
+Zolfo Springs 2,158 26.5%
+
+Interlachen 1,923 26.4%
+
+Wahneta 3,876 24.5%
+
+Alturas 4,581 24.8%
+
+## What else is unusual about Southeast Arcadia
+
+Measure Southeast Arcadia Against U.S. cities and towns
+
+Share of one-person households 9.0% lower than about 99%
+
+Share of adults with a bachelor's degree 6.3% lower than about 98%
+
+Share of workers in management, science and arts 15.4% lower than about 98%
+
+Share of residents without health insurance 26.2% higher than about 98%
+
+Share of homeowners spending 30% or more on housing 11.6% lower than about 94%
+
+Unemployment rate 12.4% higher than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-people-leave-for-work/southeast-arcadia-fl](https://www.aptologia.com/us/studies/when-people-leave-for-work/southeast-arcadia-fl)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

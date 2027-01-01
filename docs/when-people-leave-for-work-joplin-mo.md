@@ -1,0 +1,100 @@
+---
+title: "When People Leave for Work in Joplin, MO: 12.4% Leave Before 6 a.m."
+description: "In Joplin, MO, 12.4% of commuters leave home before 6 a.m.. That is 2.0 percentage points below the U.S. share (14.4%). It also stands out on “4…"
+---
+
+# When People Leave for Work in Joplin, MO: 12.4% Leave Before 6 a.m.
+
+In Joplin, MO, 12.4% of commuters leave home before 6 a.m.. That is 2.0 percentage points below the U.S. share (14.4%). It also stands out on “4…
+
+## When People Leave for Work in Joplin, MO
+
+In Joplin, MO, 12.4% of commuters leave home before 6 a.m.. That is 2.0 percentage points below the U.S. share (14.4%).
+
+It also stands out on “4 p.m.–midnight”: 10.9%, against 6.2% nationwide.
+
+Joplin has the 127th lowest share of 334 Missouri cities and towns.
+
+## How it compares
+
+Joplin 12.4% Jasper County 15.6% Missouri 14.5% United States 14.4%
+
+## The full picture in Joplin
+
+The dark line marks the U.S. share.
+
+Midnight–4:59 a.m. 4.8% 5:00–5:59 7.6% 6:00–6:59 16.1% 7:00–7:59 28.4% 8:00–8:59 11.9% 9:00–9:59 5.7% 10 a.m.–3:59 p.m. 14.6% 4 p.m.–midnight 10.9% Group Workers Share Missouri U.S.
+
+Midnight–4:59 a.m. 1,033 4.8% 5.2% 5.5%
+
+5:00–5:59 1,641 7.6% 9.3% 8.9%
+
+6:00–6:59 3,482 16.1% 19.4% 18.1%
+
+7:00–7:59 6,151 28.4% 28.6% 26.3%
+
+8:00–8:59 2,574 11.9% 14.6% 16.9%
+
+9:00–9:59 1,239 5.7% 5.2% 6.8%
+
+10 a.m.–3:59 p.m. 3,168 14.6% 10.8% 11.4%
+
+4 p.m.–midnight 2,354 10.9% 6.9% 6.2%
+
+## Where Joplin falls among Missouri cities and towns
+
+Each bar counts Missouri cities and towns. The purple bar is where Joplin falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 375 Missouri cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a lower share of commuters who leave before 6 a.m. (correlation -0.53). Joplin's share of workers in management, science and arts is 36.8%. Going by that alone, you would expect its share of commuters who leave before 6 a.m. to be about 15.8%. It is 12.4%, close to what you would expect.
+
+↑ Share of commuters who leave before 6 a.m. (3.0% to 44.6%) Share of workers in management, science and arts (13.7% to 76.6%) → Each dot is one of the Missouri cities and towns; 188 of 375 are drawn. The purple dot is Joplin. Two things moving together does not mean one causes the other.
+
+## Joplin's statistical twins
+
+We compared Joplin with 374 other Missouri cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is St. Joseph.
+
+City or town Residents Share of commuters who leave before 6 a.m.
+
+Joplin 52,593 12.4%
+
+St. Joseph 71,236 15.4%
+
+Sedalia 22,003 18.5%
+
+Cape Girardeau 40,344 9.9%
+
+Farmington 18,282 22.1%
+
+Perryville 8,536 10.8%
+
+## Highest and lowest in Jasper County
+
+City or town Share of commuters who leave before 6 a.m.
+
+Sarcoxie 25.1%
+
+Webb City 23.1%
+
+Oronogo 19.3%
+
+Duenweg 16.8%
+
+Carterville 16.7%
+
+Carthage 16.2%
+
+Carl Junction 15.3%
+
+Joplin 12.4%
+
+Duquesne 11.9%
+
+9 cities and towns in Jasper County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-people-leave-for-work/joplin-mo](https://www.aptologia.com/us/studies/when-people-leave-for-work/joplin-mo)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

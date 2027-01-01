@@ -1,0 +1,102 @@
+---
+title: "When People Leave for Work in Ida County, IA: 22.9% Leave Before 6 a.m."
+description: "In Ida County, IA, 22.9% of commuters leave home before 6 a.m.. That is 8.5 percentage points above the U.S. share (14.4%). It also stands out on…"
+---
+
+# When People Leave for Work in Ida County, IA: 22.9% Leave Before 6 a.m.
+
+In Ida County, IA, 22.9% of commuters leave home before 6 a.m.. That is 8.5 percentage points above the U.S. share (14.4%). It also stands out on…
+
+## When People Leave for Work in Ida County, IA
+
+In Ida County, IA, 22.9% of commuters leave home before 6 a.m.. That is 8.5 percentage points above the U.S. share (14.4%).
+
+It also stands out on “5:00–5:59”: 17.7%, against 8.9% nationwide.
+
+Ida County has the 11th highest share of 99 Iowa counties.
+
+## How it compares
+
+Ida County 22.9% Iowa 14.9% United States 14.4%
+
+## The full picture in Ida County
+
+The dark line marks the U.S. share.
+
+Midnight–4:59 a.m. 5.2% 5:00–5:59 17.7% 6:00–6:59 19.8% 7:00–7:59 28.0% 8:00–8:59 11.5% 9:00–9:59 2.7% 10 a.m.–3:59 p.m. 9.4% 4 p.m.–midnight 5.6% Group Workers Share Iowa U.S.
+
+Midnight–4:59 a.m. 162 5.2% 5.2% 5.5%
+
+5:00–5:59 546 17.7% 9.7% 8.9%
+
+6:00–6:59 613 19.8% 19.4% 18.1%
+
+7:00–7:59 867 28.0% 30.7% 26.3%
+
+8:00–8:59 355 11.5% 12.8% 16.9%
+
+9:00–9:59 85 2.7% 4.4% 6.8%
+
+10 a.m.–3:59 p.m. 291 9.4% 11.0% 11.4%
+
+4 p.m.–midnight 173 5.6% 6.8% 6.2%
+
+## Where Ida County falls among Iowa counties
+
+Each bar counts Iowa counties. The purple bar is where Ida County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 99 Iowa counties with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of commuters who leave before 6 a.m. (correlation -0.64). Ida County's share of adults with a bachelor's degree is 21.6%. Going by that alone, you would expect its share of commuters who leave before 6 a.m. to be about 19.0%. It is 22.9%.
+
+↑ Share of commuters who leave before 6 a.m. (7.9% to 32.3%) Share of adults with a bachelor's degree (14.5% to 55.2%) → Each dot is one of the Iowa counties. The purple dot is Ida County. Two things moving together does not mean one causes the other.
+
+## Ida County's statistical twins
+
+We compared Ida County with 98 other Iowa counties across up to 35 measures of housing, income, work and daily life. The closest match is Franklin County.
+
+County Residents Share of commuters who leave before 6 a.m.
+
+Ida County 6,911 22.9%
+
+Franklin County 9,956 20.3%
+
+Calhoun County 9,803 16.4%
+
+Taylor County 5,868 19.9%
+
+O'Brien County 14,126 19.7%
+
+Mahaska County 22,021 26.0%
+
+## What else is unusual about Ida County
+
+Measure Ida County Against U.S. counties
+
+Share of renters spending 30% or more on rent 24.7% lower than about 99%
+
+Share of vacant homes kept for seasonal use 1.9% lower than about 99%
+
+Share of homes with nine or more rooms 23.8% higher than about 96%
+
+Income gap between owners and renters 1.34 times lower than about 96%
+
+## Cities and towns in Ida County
+
+City or town Residents Share of commuters who leave before 6 a.m.
+
+Ida Grove 1,967 28.0%
+
+Holstein 1,600 15.9%
+
+Battle Creek 803 18.5%
+
+Galva 447 36.5%
+
+Arthur 252 25.3%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/when-people-leave-for-work/ida-county-ia](https://www.aptologia.com/us/studies/when-people-leave-for-work/ida-county-ia)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
