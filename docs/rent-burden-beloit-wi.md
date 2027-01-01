@@ -1,0 +1,88 @@
+---
+title: "Rent Burden in Beloit, WI: 48.4% Spend 30% or More"
+description: "In Beloit, WI, 48.4% of renters spend 30% or more of income on rent. That is 2.7 percentage points below the U.S. share (51.1%). It is the highest of "
+---
+
+# Rent Burden in Beloit, WI: 48.4% Spend 30% or More
+
+In Beloit, WI, 48.4% of renters spend 30% or more of income on rent. That is 2.7 percentage points below the U.S. share (51.1%). It is the highest of the 5
+
+## Rent Burden in Beloit, WI
+
+In Beloit, WI, 48.4% of renters spend 30% or more of income on rent. That is 2.7 percentage points below the U.S. share (51.1%).
+
+It is the highest of the 5 cities and towns measured in Rock County.
+
+It also stands out on “Under 20% of income”: 33.2%, against 24.8% nationwide.
+
+Beloit has the 37th highest share of 171 Wisconsin cities and towns.
+
+## How it compares
+
+Beloit 48.4% Rock County 42.9% Wisconsin 43.7% United States 51.1%
+
+## The full picture in Beloit
+
+The dark line marks the U.S. share.
+
+Under 20% of income 33.2% 20–29.9% 18.4% 30–34.9% 8.7% 35–49.9% 16.6% 50% or more 23.1% Group Renter households Share Wisconsin U.S.
+
+Under 20% of income 1,740 33.2% 31.6% 24.8%
+
+20–29.9% 965 18.4% 24.7% 24.1%
+
+30–34.9% 459 8.7% 8.7% 9.2%
+
+35–49.9% 872 16.6% 14.1% 16.0%
+
+50% or more 1,211 23.1% 20.9% 25.9%
+
+## Where Beloit falls among Wisconsin cities and towns
+
+Each bar counts Wisconsin cities and towns. The purple bar is where Beloit falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 342 Wisconsin cities and towns with 1,000 or more residents, those with a higher income gap between owners and renters tend to have a higher share of renters spending 30% or more on rent (correlation 0.52). Beloit's income gap between owners and renters is 1.72 times. Going by that alone, you would expect its share of renters spending 30% or more on rent to be about 36.7%. It is 48.4%.
+
+↑ Share of renters spending 30% or more on rent (13.6% to 68.3%) Income gap between owners and renters (1.07 times to 3.89 times) → Each dot is one of the Wisconsin cities and towns; 171 of 342 are drawn. The purple dot is Beloit. Two things moving together does not mean one causes the other.
+
+## Beloit's statistical twins
+
+We compared Beloit with 395 other Wisconsin cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Green Bay.
+
+City or town Residents Share of renters spending 30% or more on rent
+
+Beloit 36,534 48.4%
+
+Green Bay 106,253 44.5%
+
+Racine 77,633 53.3%
+
+Kenosha 99,372 49.3%
+
+Fond du Lac 44,494 45.1%
+
+Delavan 8,689 46.9%
+
+## Highest and lowest in Rock County
+
+City or town Share of renters spending 30% or more on rent
+
+Beloit 48.4%
+
+Edgerton 42.2%
+
+Janesville 41.8%
+
+Evansville 38.5%
+
+Milton 37.5%
+
+5 cities and towns in Rock County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/beloit-wi](https://www.aptologia.com/us/studies/rent-burden/beloit-wi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,70 @@
+---
+title: "Rent Burden in Midland, TX: 52.9% Spend 30% or More"
+description: "In Midland, TX, 52.9% of renters spend 30% or more of income on rent. That is about the same as the U.S. share (51.1%). Midland has the 159th highest "
+---
+
+# Rent Burden in Midland, TX: 52.9% Spend 30% or More
+
+In Midland, TX, 52.9% of renters spend 30% or more of income on rent. That is about the same as the U.S. share (51.1%). Midland has the 159th highest share
+
+## Rent Burden in Midland, TX
+
+In Midland, TX, 52.9% of renters spend 30% or more of income on rent. That is about the same as the U.S. share (51.1%).
+
+Midland has the 159th highest share of 391 Texas cities and towns.
+
+## How it compares
+
+Midland 52.9% Midland County 49.4% Texas 51.7% United States 51.1%
+
+## The full picture in Midland
+
+The dark line marks the U.S. share.
+
+Under 20% of income 26.6% 20–29.9% 20.5% 30–34.9% 7.8% 35–49.9% 17.0% 50% or more 28.1% Group Renter households Share Texas U.S.
+
+Under 20% of income 4,735 26.6% 23.5% 24.8%
+
+20–29.9% 3,642 20.5% 24.8% 24.1%
+
+30–34.9% 1,389 7.8% 9.4% 9.2%
+
+35–49.9% 3,032 17.0% 17.1% 16.0%
+
+50% or more 5,000 28.1% 25.2% 25.9%
+
+## Where Midland falls among Texas cities and towns
+
+Each bar counts Texas cities and towns. The purple bar is where Midland falls. The ends group the lowest and highest 1%.
+
+## Midland's statistical twins
+
+We compared Midland with 1,016 other Texas cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Fort Worth.
+
+City or town Residents Share of renters spending 30% or more on rent
+
+Midland 136,640 52.9%
+
+Fort Worth 963,194 56.0%
+
+Grand Prairie 201,883 59.1%
+
+Odessa 115,322 55.6%
+
+Conroe 102,360 53.3%
+
+Bryan 87,939 57.0%
+
+## What else is unusual about Midland
+
+Measure Midland Against U.S. cities and towns
+
+Share of homes built since 2010 28.3% higher than about 95%
+
+Share of households that moved in since 2020 36.3% higher than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/rent-burden/midland-tx](https://www.aptologia.com/us/studies/rent-burden/midland-tx)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
