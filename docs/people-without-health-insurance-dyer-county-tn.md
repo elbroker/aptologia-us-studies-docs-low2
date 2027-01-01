@@ -1,0 +1,90 @@
+---
+title: "People Without Health Insurance in Dyer County, TN: 9.4% Are Uninsured"
+description: "In Dyer County, TN, 9.4% of residents have no health insurance. That is 1.0 percentage points above the U.S. share (8.4%). Dyer County has the 42nd lo"
+---
+
+# People Without Health Insurance in Dyer County, TN: 9.4% Are Uninsured
+
+In Dyer County, TN, 9.4% of residents have no health insurance. That is 1.0 percentage points above the U.S. share (8.4%). Dyer County has the 42nd lowest…
+
+## People Without Health Insurance in Dyer County, TN
+
+In Dyer County, TN, 9.4% of residents have no health insurance. That is 1.0 percentage points above the U.S. share (8.4%).
+
+Dyer County has the 42nd lowest share of 95 Tennessee counties.
+
+## How it compares
+
+Dyer County 9.4% Tennessee 10.0% United States 8.4%
+
+## The full picture in Dyer County
+
+The dark line marks the U.S. share.
+
+Insured 90.6% Uninsured, under 19 0.8% Uninsured, 19–25 1.1% Uninsured, 26–34 1.9% Uninsured, 35–44 1.8% Uninsured, 45–54 2.2% Uninsured, 55–64 1.5% Uninsured, 65 and older 0.0% Group Civilian residents Share Tennessee U.S.
+
+Insured 32,626 90.6% 90.0% 91.6%
+
+Uninsured, under 19 297 0.8% 1.4% 1.3%
+
+Uninsured, 19–25 396 1.1% 1.5% 1.2%
+
+Uninsured, 26–34 698 1.9% 2.2% 1.8%
+
+Uninsured, 35–44 659 1.8% 2.0% 1.6%
+
+Uninsured, 45–54 784 2.2% 1.6% 1.3%
+
+Uninsured, 55–64 544 1.5% 1.3% 1.0%
+
+Uninsured, 65 and older 0 0.0% 0.1% 0.1%
+
+## Where Dyer County falls among Tennessee counties
+
+Each bar counts Tennessee counties. The purple bar is where Dyer County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 95 Tennessee counties with 1,000 or more residents, those with a higher share of homes with nine or more rooms tend to have a lower share of residents without health insurance (correlation -0.44). Dyer County's share of homes with nine or more rooms is 12.5%. Going by that alone, you would expect its share of residents without health insurance to be about 9.9%. It is 9.4%, close to what you would expect.
+
+↑ Share of residents without health insurance (4.4% to 17.3%) Share of homes with nine or more rooms (5.3% to 35.7%) → Each dot is one of the Tennessee counties. The purple dot is Dyer County. Two things moving together does not mean one causes the other.
+
+## Dyer County's statistical twins
+
+We compared Dyer County with 94 other Tennessee counties across up to 35 measures of housing, income, work and daily life. The closest match is Gibson County.
+
+County Residents Share of residents without health insurance
+
+Dyer County 36,508 9.4%
+
+Gibson County 50,869 9.3%
+
+Obion County 30,453 8.5%
+
+Warren County 42,166 12.0%
+
+Henderson County 27,980 11.9%
+
+Carroll County 28,641 9.9%
+
+## Cities and towns in Dyer County
+
+City or town Residents Share of residents without health insurance
+
+Dyersburg 15,979 10.1%
+
+Newbern 3,289 5.9%
+
+Fowlkes 753 20.6%
+
+Trimble 554 5.6%
+
+Finley 481 11.4%
+
+Lenox 348 0.0%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/people-without-health-insurance/dyer-county-tn](https://www.aptologia.com/us/studies/people-without-health-insurance/dyer-county-tn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
