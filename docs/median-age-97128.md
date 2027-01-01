@@ -1,0 +1,86 @@
+---
+title: "Median Age in ZIP Code 97128 (Mcminnville, OR): 40.4 years"
+description: "The median age in ZIP Code 97128 (Mcminnville, OR) is 40.4 years. That is 1.5 years above the U.S. figure (38.9 years). Men and boys have a median age"
+---
+
+# Median Age in ZIP Code 97128 (Mcminnville, OR): 40.4 years
+
+The median age in ZIP Code 97128 (Mcminnville, OR) is 40.4 years. That is 1.5 years above the U.S. figure (38.9 years). Men and boys have a median age of…
+
+## Median Age in ZIP Code 97128 (Mcminnville, OR)
+
+The median age in ZIP Code 97128 (Mcminnville, OR) is 40.4 years. That is 1.5 years above the U.S. figure (38.9 years).
+
+Men and boys have a median age of 38.0; women and girls, 42.7.
+
+## How it compares
+
+ZIP 97128 40.4 years Yamhill County 39.7 years Oregon 40.4 years United States 38.9 years
+
+## Men and women
+
+Group ZIP 97128 Oregon U.S.
+
+Men and boys 38.0 39.5 37.8
+
+Women and girls 42.7 41.3 40.0
+
+## Where ZIP 97128 falls among Oregon ZIP codes
+
+Each bar counts Oregon ZIP codes. The purple bar is where ZIP 97128 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 211 Oregon ZIP codes with 1,000 or more residents, those with a higher share of vacant homes kept for seasonal use tend to have a higher median age (correlation 0.64). ZIP 97128's share of vacant homes kept for seasonal use is 10.4%. Going by that alone, you would expect its median age to be about 40.2 years. It is 40.4 years, close to what you would expect.
+
+↑ Median age (29.2 years to 63.1 years) Share of vacant homes kept for seasonal use (0.0% to 95.0%) → Each dot is one of the Oregon ZIP codes. The purple dot is ZIP 97128. Two things moving together does not mean one causes the other.
+
+## ZIP 97128's statistical twins
+
+We compared ZIP 97128 with 276 other Oregon ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 97478.
+
+ZIP code Residents Median age
+
+ZIP 97128 38,664 40.4 years
+
+ZIP 97478 39,373 39.7 years
+
+ZIP 97116 29,800 35.0 years
+
+ZIP 97404 34,244 41.4 years
+
+ZIP 97355 34,292 41.2 years
+
+ZIP 97527 37,330 47.2 years
+
+## Highest and lowest in Yamhill County
+
+ZIP code Median age
+
+ZIP 97148 48.0 years
+
+ZIP 97347 43.3 years
+
+ZIP 97378 42.7 years
+
+ZIP 97396 42.7 years
+
+ZIP 97115 42.3 years
+
+ZIP 97128 40.4 years
+
+ZIP 97101 38.7 years
+
+ZIP 97114 38.2 years
+
+ZIP 97132 36.9 years
+
+ZIP 97127 35.8 years
+
+11 ZIP codes in Yamhill County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-age/97128](https://www.aptologia.com/us/studies/median-age/97128)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

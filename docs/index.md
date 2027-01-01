@@ -8001,3 +8001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Median Age in ZIP Code 53189 (Waukesha, WI): 43.1 years](median-age-53189.md) — source: <https://www.aptologia.com/us/studies/median-age/53189>
 - [Median Age in ZIP Code 53207 (Milwaukee, WI): 37.8 years](median-age-53207.md) — source: <https://www.aptologia.com/us/studies/median-age/53207>
 - [Median Age in ZIP Code 53208 (Milwaukee, WI): 33.0 years](median-age-53208.md) — source: <https://www.aptologia.com/us/studies/median-age/53208>
+- [Median Age in ZIP Code 53221 (Milwaukee, WI): 38.8 years](median-age-53221.md) — source: <https://www.aptologia.com/us/studies/median-age/53221>
+- [Median Age in ZIP Code 53405 (Racine, WI): 36.9 years](median-age-53405.md) — source: <https://www.aptologia.com/us/studies/median-age/53405>
+- [Median Age in ZIP Code 53406 (Racine, WI): 44.8 years](median-age-53406.md) — source: <https://www.aptologia.com/us/studies/median-age/53406>
+- [Median Age in ZIP Code 53704 (Madison, WI): 35.4 years](median-age-53704.md) — source: <https://www.aptologia.com/us/studies/median-age/53704>
+- [Median Age in ZIP Code 53705 (Madison, WI): 34.6 years](median-age-53705.md) — source: <https://www.aptologia.com/us/studies/median-age/53705>
+- [Median Age in ZIP Code 53711 (Madison, WI): 38.0 years](median-age-53711.md) — source: <https://www.aptologia.com/us/studies/median-age/53711>
+- [Median Age in ZIP Code 53719 (Madison, WI): 34.0 years](median-age-53719.md) — source: <https://www.aptologia.com/us/studies/median-age/53719>
+- [Median Age in ZIP Code 54016 (Hudson, WI): 42.0 years](median-age-54016.md) — source: <https://www.aptologia.com/us/studies/median-age/54016>
+- [Median Age in ZIP Code 54022 (River Falls, WI): 34.4 years](median-age-54022.md) — source: <https://www.aptologia.com/us/studies/median-age/54022>
+- [Median Age in ZIP Code 54115 (De Pere, WI): 37.1 years](median-age-54115.md) — source: <https://www.aptologia.com/us/studies/median-age/54115>
+- [Median Age in ZIP Code 54130 (Kaukauna, WI): 39.5 years](median-age-54130.md) — source: <https://www.aptologia.com/us/studies/median-age/54130>
+- [Median Age in ZIP Code 54311 (Green Bay, WI): 38.3 years](median-age-54311.md) — source: <https://www.aptologia.com/us/studies/median-age/54311>
+- [Median Age in ZIP Code 54751 (Menomonie, WI): 31.0 years](median-age-54751.md) — source: <https://www.aptologia.com/us/studies/median-age/54751>
+- [Median Age in ZIP Code 54911 (Appleton, WI): 36.7 years](median-age-54911.md) — source: <https://www.aptologia.com/us/studies/median-age/54911>
+- [Median Age in ZIP Code 54913 (Appleton, WI): 39.6 years](median-age-54913.md) — source: <https://www.aptologia.com/us/studies/median-age/54913>
+- [Median Age in ZIP Code 54952 (Menasha, WI): 38.6 years](median-age-54952.md) — source: <https://www.aptologia.com/us/studies/median-age/54952>
+- [Median Age in ZIP Code 54956 (Neenah, WI): 39.0 years](median-age-54956.md) — source: <https://www.aptologia.com/us/studies/median-age/54956>
+- [Median Age in ZIP Code 55021 (Faribault, MN): 40.8 years](median-age-55021.md) — source: <https://www.aptologia.com/us/studies/median-age/55021>
+- [Median Age in ZIP Code 55024 (Farmington, MN): 36.1 years](median-age-55024.md) — source: <https://www.aptologia.com/us/studies/median-age/55024>
+- [Median Age in ZIP Code 55025 (Forest Lake, MN): 39.8 years](median-age-55025.md) — source: <https://www.aptologia.com/us/studies/median-age/55025>
+- [Median Age in ZIP Code 55106 (Saint Paul, MN): 31.7 years](median-age-55106.md) — source: <https://www.aptologia.com/us/studies/median-age/55106>
+- [Median Age in ZIP Code 55109 (Saint Paul, MN): 38.1 years](median-age-55109.md) — source: <https://www.aptologia.com/us/studies/median-age/55109>
+- [Median Age in ZIP Code 55110 (Saint Paul, MN): 43.9 years](median-age-55110.md) — source: <https://www.aptologia.com/us/studies/median-age/55110>
+- [Median Age in ZIP Code 55112 (Saint Paul, MN): 37.6 years](median-age-55112.md) — source: <https://www.aptologia.com/us/studies/median-age/55112>
+- [Median Age in ZIP Code 55122 (Saint Paul, MN): 39.1 years](median-age-55122.md) — source: <https://www.aptologia.com/us/studies/median-age/55122>
+- [Median Age in ZIP Code 55123 (Saint Paul, MN): 40.7 years](median-age-55123.md) — source: <https://www.aptologia.com/us/studies/median-age/55123>
+- [Median Age in ZIP Code 55124 (Saint Paul, MN): 39.0 years](median-age-55124.md) — source: <https://www.aptologia.com/us/studies/median-age/55124>
+- [Median Age in ZIP Code 55303 (Anoka, MN): 39.2 years](median-age-55303.md) — source: <https://www.aptologia.com/us/studies/median-age/55303>
+- [Median Age in ZIP Code 55311 (Maple Grove, MN): 41.2 years](median-age-55311.md) — source: <https://www.aptologia.com/us/studies/median-age/55311>
+- [Median Age in ZIP Code 55313 (Buffalo, MN): 40.0 years](median-age-55313.md) — source: <https://www.aptologia.com/us/studies/median-age/55313>
+- [Median Age in ZIP Code 55343 (Hopkins, MN): 38.3 years](median-age-55343.md) — source: <https://www.aptologia.com/us/studies/median-age/55343>
+- [Median Age in ZIP Code 55372 (Prior Lake, MN): 40.5 years](median-age-55372.md) — source: <https://www.aptologia.com/us/studies/median-age/55372>
+- [Median Age in ZIP Code 55408 (Minneapolis, MN): 30.9 years](median-age-55408.md) — source: <https://www.aptologia.com/us/studies/median-age/55408>
+- [Median Age in ZIP Code 55434 (Minneapolis, MN): 36.2 years](median-age-55434.md) — source: <https://www.aptologia.com/us/studies/median-age/55434>
+- [Median Age in ZIP Code 55912 (Austin, MN): 37.4 years](median-age-55912.md) — source: <https://www.aptologia.com/us/studies/median-age/55912>
+- [Median Age in ZIP Code 57003 (Baltic, SD): 33.2 years](median-age-57003.md) — source: <https://www.aptologia.com/us/studies/median-age/57003>
+- [Median Age in ZIP Code 57025 (Elk Point, SD): 39.5 years](median-age-57025.md) — source: <https://www.aptologia.com/us/studies/median-age/57025>
+- [Median Age in ZIP Code 57038 (Jefferson, SD): 43.2 years](median-age-57038.md) — source: <https://www.aptologia.com/us/studies/median-age/57038>
+- [Median Age in ZIP Code 57058 (Salem, SD): 42.7 years](median-age-57058.md) — source: <https://www.aptologia.com/us/studies/median-age/57058>
+- [Median Age in ZIP Code 57069 (Vermillion, SD): 23.9 years](median-age-57069.md) — source: <https://www.aptologia.com/us/studies/median-age/57069>
+- [Median Age in ZIP Code 57107 (Sioux Falls, SD): 31.8 years](median-age-57107.md) — source: <https://www.aptologia.com/us/studies/median-age/57107>
+- [Median Age in ZIP Code 57201 (Watertown, SD): 39.6 years](median-age-57201.md) — source: <https://www.aptologia.com/us/studies/median-age/57201>
+- [Median Age in ZIP Code 57212 (Arlington, SD): 46.8 years](median-age-57212.md) — source: <https://www.aptologia.com/us/studies/median-age/57212>
+- [Median Age in ZIP Code 57252 (Milbank, SD): 45.6 years](median-age-57252.md) — source: <https://www.aptologia.com/us/studies/median-age/57252>
+- [Median Age in ZIP Code 57301 (Mitchell, SD): 39.7 years](median-age-57301.md) — source: <https://www.aptologia.com/us/studies/median-age/57301>
+- [Median Age in ZIP Code 57366 (Parkston, SD): 40.8 years](median-age-57366.md) — source: <https://www.aptologia.com/us/studies/median-age/57366>
+- [Median Age in ZIP Code 57380 (Wagner, SD): 32.3 years](median-age-57380.md) — source: <https://www.aptologia.com/us/studies/median-age/57380>
+- [Median Age in ZIP Code 57442 (Gettysburg, SD): 51.6 years](median-age-57442.md) — source: <https://www.aptologia.com/us/studies/median-age/57442>
+- [Median Age in ZIP Code 57532 (Fort Pierre, SD): 43.1 years](median-age-57532.md) — source: <https://www.aptologia.com/us/studies/median-age/57532>
+- [Median Age in ZIP Code 57555 (Mission, SD): 29.1 years](median-age-57555.md) — source: <https://www.aptologia.com/us/studies/median-age/57555>
+- [Median Age in ZIP Code 57570 (Rosebud, SD): 25.8 years](median-age-57570.md) — source: <https://www.aptologia.com/us/studies/median-age/57570>
+- [Median Age in ZIP Code 57701 (Rapid City, SD): 37.9 years](median-age-57701.md) — source: <https://www.aptologia.com/us/studies/median-age/57701>
+- [Median Age in ZIP Code 57703 (Rapid City, SD): 38.4 years](median-age-57703.md) — source: <https://www.aptologia.com/us/studies/median-age/57703>
+- [Median Age in ZIP Code 57718 (Black Hawk, SD): 42.6 years](median-age-57718.md) — source: <https://www.aptologia.com/us/studies/median-age/57718>
+- [Median Age in ZIP Code 57730 (Custer, SD): 57.9 years](median-age-57730.md) — source: <https://www.aptologia.com/us/studies/median-age/57730>
+- [Median Age in ZIP Code 57785 (Sturgis, SD): 41.2 years](median-age-57785.md) — source: <https://www.aptologia.com/us/studies/median-age/57785>
+- [Median Age in ZIP Code 58027 (Enderlin, ND): 51.2 years](median-age-58027.md) — source: <https://www.aptologia.com/us/studies/median-age/58027>
+- [Median Age in ZIP Code 58041 (Hankinson, ND): 48.4 years](median-age-58041.md) — source: <https://www.aptologia.com/us/studies/median-age/58041>
+- [Median Age in ZIP Code 58047 (Horace, ND): 35.1 years](median-age-58047.md) — source: <https://www.aptologia.com/us/studies/median-age/58047>
+- [Median Age in ZIP Code 58051 (Kindred, ND): 36.6 years](median-age-58051.md) — source: <https://www.aptologia.com/us/studies/median-age/58051>
+- [Median Age in ZIP Code 58054 (Lisbon, ND): 40.0 years](median-age-58054.md) — source: <https://www.aptologia.com/us/studies/median-age/58054>
+- [Median Age in ZIP Code 58059 (Mapleton, ND): 32.7 years](median-age-58059.md) — source: <https://www.aptologia.com/us/studies/median-age/58059>
+- [Median Age in ZIP Code 58072 (Valley City, ND): 41.5 years](median-age-58072.md) — source: <https://www.aptologia.com/us/studies/median-age/58072>
+- [Median Age in ZIP Code 58105 (Fargo, ND): 19.3 years](median-age-58105.md) — source: <https://www.aptologia.com/us/studies/median-age/58105>
+- [Median Age in ZIP Code 58202 (Grand Forks, ND): 19.3 years](median-age-58202.md) — source: <https://www.aptologia.com/us/studies/median-age/58202>
+- [Median Age in ZIP Code 58203 (Grand Forks, ND): 29.0 years](median-age-58203.md) — source: <https://www.aptologia.com/us/studies/median-age/58203>
+- [Median Age in ZIP Code 58204 (Grand Forks Afb, ND): 22.2 years](median-age-58204.md) — source: <https://www.aptologia.com/us/studies/median-age/58204>
+- [Median Age in ZIP Code 58251 (Larimore, ND): 46.4 years](median-age-58251.md) — source: <https://www.aptologia.com/us/studies/median-age/58251>
+- [Median Age in ZIP Code 58267 (Northwood, ND): 34.9 years](median-age-58267.md) — source: <https://www.aptologia.com/us/studies/median-age/58267>
+- [Median Age in ZIP Code 58270 (Park River, ND): 48.4 years](median-age-58270.md) — source: <https://www.aptologia.com/us/studies/median-age/58270>
+- [Median Age in ZIP Code 58282 (Walhalla, ND): 42.9 years](median-age-58282.md) — source: <https://www.aptologia.com/us/studies/median-age/58282>
+- [Median Age in ZIP Code 58316 (Belcourt, ND): 26.2 years](median-age-58316.md) — source: <https://www.aptologia.com/us/studies/median-age/58316>
+- [Median Age in ZIP Code 58368 (Rugby, ND): 40.8 years](median-age-58368.md) — source: <https://www.aptologia.com/us/studies/median-age/58368>
+- [Median Age in ZIP Code 58401 (Jamestown, ND): 43.5 years](median-age-58401.md) — source: <https://www.aptologia.com/us/studies/median-age/58401>
+- [Median Age in ZIP Code 58425 (Cooperstown, ND): 49.4 years](median-age-58425.md) — source: <https://www.aptologia.com/us/studies/median-age/58425>
+- [Median Age in ZIP Code 58433 (Edgeley, ND): 52.4 years](median-age-58433.md) — source: <https://www.aptologia.com/us/studies/median-age/58433>
+- [Median Age in ZIP Code 58436 (Ellendale, ND): 34.7 years](median-age-58436.md) — source: <https://www.aptologia.com/us/studies/median-age/58436>
+- [Median Age in ZIP Code 58523 (Beulah, ND): 38.8 years](median-age-58523.md) — source: <https://www.aptologia.com/us/studies/median-age/58523>
+- [Median Age in ZIP Code 58552 (Linton, ND): 56.7 years](median-age-58552.md) — source: <https://www.aptologia.com/us/studies/median-age/58552>
+- [Median Age in ZIP Code 58577 (Washburn, ND): 36.8 years](median-age-58577.md) — source: <https://www.aptologia.com/us/studies/median-age/58577>
+- [Median Age in ZIP Code 58601 (Dickinson, ND): 34.2 years](median-age-58601.md) — source: <https://www.aptologia.com/us/studies/median-age/58601>
+- [Median Age in ZIP Code 58622 (Belfield, ND): 39.0 years](median-age-58622.md) — source: <https://www.aptologia.com/us/studies/median-age/58622>
+- [Median Age in ZIP Code 58763 (New Town, ND): 35.4 years](median-age-58763.md) — source: <https://www.aptologia.com/us/studies/median-age/58763>
+- [Median Age in ZIP Code 58770 (Parshall, ND): 41.4 years](median-age-58770.md) — source: <https://www.aptologia.com/us/studies/median-age/58770>
+- [Median Age in ZIP Code 58790 (Velva, ND): 35.8 years](median-age-58790.md) — source: <https://www.aptologia.com/us/studies/median-age/58790>
+- [Median Age in ZIP Code 58801 (Williston, ND): 31.4 years](median-age-58801.md) — source: <https://www.aptologia.com/us/studies/median-age/58801>
+- [Median Age in ZIP Code 58852 (Tioga, ND): 32.8 years](median-age-58852.md) — source: <https://www.aptologia.com/us/studies/median-age/58852>
+- [Median Age in ZIP Code 59011 (Big Timber, MT): 47.2 years](median-age-59011.md) — source: <https://www.aptologia.com/us/studies/median-age/59011>
+- [Median Age in ZIP Code 59019 (Columbus, MT): 45.7 years](median-age-59019.md) — source: <https://www.aptologia.com/us/studies/median-age/59019>
+- [Median Age in ZIP Code 59034 (Hardin, MT): 37.8 years](median-age-59034.md) — source: <https://www.aptologia.com/us/studies/median-age/59034>
+- [Median Age in ZIP Code 59043 (Lame Deer, MT): 22.0 years](median-age-59043.md) — source: <https://www.aptologia.com/us/studies/median-age/59043>
+- [Median Age in ZIP Code 59079 (Shepherd, MT): 45.9 years](median-age-59079.md) — source: <https://www.aptologia.com/us/studies/median-age/59079>
+- [Median Age in ZIP Code 59102 (Billings, MT): 42.0 years](median-age-59102.md) — source: <https://www.aptologia.com/us/studies/median-age/59102>
+- [Median Age in ZIP Code 59106 (Billings, MT): 39.0 years](median-age-59106.md) — source: <https://www.aptologia.com/us/studies/median-age/59106>
+- [Median Age in ZIP Code 59230 (Glasgow, MT): 44.8 years](median-age-59230.md) — source: <https://www.aptologia.com/us/studies/median-age/59230>
+- [Median Age in ZIP Code 59255 (Poplar, MT): 25.4 years](median-age-59255.md) — source: <https://www.aptologia.com/us/studies/median-age/59255>
+- [Median Age in ZIP Code 59327 (Forsyth, MT): 38.8 years](median-age-59327.md) — source: <https://www.aptologia.com/us/studies/median-age/59327>
+- [Median Age in ZIP Code 59330 (Glendive, MT): 41.8 years](median-age-59330.md) — source: <https://www.aptologia.com/us/studies/median-age/59330>
+- [Median Age in ZIP Code 59401 (Great Falls, MT): 37.1 years](median-age-59401.md) — source: <https://www.aptologia.com/us/studies/median-age/59401>
+- [Median Age in ZIP Code 59405 (Great Falls, MT): 35.1 years](median-age-59405.md) — source: <https://www.aptologia.com/us/studies/median-age/59405>
+- [Median Age in ZIP Code 59425 (Conrad, MT): 40.6 years](median-age-59425.md) — source: <https://www.aptologia.com/us/studies/median-age/59425>
+- [Median Age in ZIP Code 59523 (Chinook, MT): 40.3 years](median-age-59523.md) — source: <https://www.aptologia.com/us/studies/median-age/59523>
+- [Median Age in ZIP Code 59602 (Helena, MT): 41.0 years](median-age-59602.md) — source: <https://www.aptologia.com/us/studies/median-age/59602>
+- [Median Age in ZIP Code 59634 (Clancy, MT): 41.5 years](median-age-59634.md) — source: <https://www.aptologia.com/us/studies/median-age/59634>
+- [Median Age in ZIP Code 59635 (East Helena, MT): 42.5 years](median-age-59635.md) — source: <https://www.aptologia.com/us/studies/median-age/59635>
+- [Median Age in ZIP Code 59711 (Anaconda, MT): 50.0 years](median-age-59711.md) — source: <https://www.aptologia.com/us/studies/median-age/59711>
+- [Median Age in ZIP Code 59730 (Gallatin Gateway, MT): 36.9 years](median-age-59730.md) — source: <https://www.aptologia.com/us/studies/median-age/59730>
+- [Median Age in ZIP Code 59804 (Missoula, MT): 45.9 years](median-age-59804.md) — source: <https://www.aptologia.com/us/studies/median-age/59804>
+- [Median Age in ZIP Code 59825 (Clinton, MT): 43.7 years](median-age-59825.md) — source: <https://www.aptologia.com/us/studies/median-age/59825>
+- [Median Age in ZIP Code 59828 (Corvallis, MT): 48.7 years](median-age-59828.md) — source: <https://www.aptologia.com/us/studies/median-age/59828>
+- [Median Age in ZIP Code 59833 (Florence, MT): 51.3 years](median-age-59833.md) — source: <https://www.aptologia.com/us/studies/median-age/59833>
+- [Median Age in ZIP Code 59864 (Ronan, MT): 38.8 years](median-age-59864.md) — source: <https://www.aptologia.com/us/studies/median-age/59864>
+- [Median Age in ZIP Code 59912 (Columbia Falls, MT): 39.6 years](median-age-59912.md) — source: <https://www.aptologia.com/us/studies/median-age/59912>
+- [Median Age in ZIP Code 59917 (Eureka, MT): 53.2 years](median-age-59917.md) — source: <https://www.aptologia.com/us/studies/median-age/59917>
+- [Median Age in ZIP Code 59922 (Lakeside, MT): 51.3 years](median-age-59922.md) — source: <https://www.aptologia.com/us/studies/median-age/59922>
+- [Median Age in ZIP Code 60004 (Arlington Heights, IL): 41.8 years](median-age-60004.md) — source: <https://www.aptologia.com/us/studies/median-age/60004>
+- [Median Age in ZIP Code 60010 (Barrington, IL): 45.7 years](median-age-60010.md) — source: <https://www.aptologia.com/us/studies/median-age/60010>
+- [Median Age in ZIP Code 60016 (Des Plaines, IL): 40.9 years](median-age-60016.md) — source: <https://www.aptologia.com/us/studies/median-age/60016>
+- [Median Age in ZIP Code 60056 (Mount Prospect, IL): 41.1 years](median-age-60056.md) — source: <https://www.aptologia.com/us/studies/median-age/60056>
+- [Median Age in ZIP Code 60062 (Northbrook, IL): 49.5 years](median-age-60062.md) — source: <https://www.aptologia.com/us/studies/median-age/60062>
+- [Median Age in ZIP Code 60073 (Round Lake, IL): 34.0 years](median-age-60073.md) — source: <https://www.aptologia.com/us/studies/median-age/60073>
+- [Median Age in ZIP Code 60107 (Streamwood, IL): 40.2 years](median-age-60107.md) — source: <https://www.aptologia.com/us/studies/median-age/60107>
+- [Median Age in ZIP Code 60115 (Dekalb, IL): 26.4 years](median-age-60115.md) — source: <https://www.aptologia.com/us/studies/median-age/60115>
+- [Median Age in ZIP Code 60120 (Elgin, IL): 34.5 years](median-age-60120.md) — source: <https://www.aptologia.com/us/studies/median-age/60120>
+- [Median Age in ZIP Code 60201 (Evanston, IL): 35.1 years](median-age-60201.md) — source: <https://www.aptologia.com/us/studies/median-age/60201>
+- [Median Age in ZIP Code 60402 (Berwyn, IL): 37.7 years](median-age-60402.md) — source: <https://www.aptologia.com/us/studies/median-age/60402>
+- [Median Age in ZIP Code 60411 (Chicago Heights, IL): 35.5 years](median-age-60411.md) — source: <https://www.aptologia.com/us/studies/median-age/60411>
+- [Median Age in ZIP Code 60440 (Bolingbrook, IL): 37.1 years](median-age-60440.md) — source: <https://www.aptologia.com/us/studies/median-age/60440>
+- [Median Age in ZIP Code 60462 (Orland Park, IL): 42.9 years](median-age-60462.md) — source: <https://www.aptologia.com/us/studies/median-age/60462>
+- [Median Age in ZIP Code 60506 (Aurora, IL): 36.0 years](median-age-60506.md) — source: <https://www.aptologia.com/us/studies/median-age/60506>
+- [Median Age in ZIP Code 60540 (Naperville, IL): 41.5 years](median-age-60540.md) — source: <https://www.aptologia.com/us/studies/median-age/60540>
+- [Median Age in ZIP Code 60543 (Oswego, IL): 39.0 years](median-age-60543.md) — source: <https://www.aptologia.com/us/studies/median-age/60543>
+- [Median Age in ZIP Code 60564 (Naperville, IL): 41.0 years](median-age-60564.md) — source: <https://www.aptologia.com/us/studies/median-age/60564>
+- [Median Age in ZIP Code 60608 (Chicago, IL): 34.5 years](median-age-60608.md) — source: <https://www.aptologia.com/us/studies/median-age/60608>
+- [Median Age in ZIP Code 60609 (Chicago, IL): 36.2 years](median-age-60609.md) — source: <https://www.aptologia.com/us/studies/median-age/60609>
+- [Median Age in ZIP Code 60615 (Chicago, IL): 34.8 years](median-age-60615.md) — source: <https://www.aptologia.com/us/studies/median-age/60615>
+- [Median Age in ZIP Code 60617 (Chicago, IL): 40.2 years](median-age-60617.md) — source: <https://www.aptologia.com/us/studies/median-age/60617>
+- [Median Age in ZIP Code 60618 (Chicago, IL): 35.9 years](median-age-60618.md) — source: <https://www.aptologia.com/us/studies/median-age/60618>
+- [Median Age in ZIP Code 60622 (Chicago, IL): 32.7 years](median-age-60622.md) — source: <https://www.aptologia.com/us/studies/median-age/60622>
+- [Median Age in ZIP Code 60626 (Chicago, IL): 35.9 years](median-age-60626.md) — source: <https://www.aptologia.com/us/studies/median-age/60626>
+- [Median Age in ZIP Code 60632 (Chicago, IL): 35.5 years](median-age-60632.md) — source: <https://www.aptologia.com/us/studies/median-age/60632>
+- [Median Age in ZIP Code 60637 (Chicago, IL): 31.4 years](median-age-60637.md) — source: <https://www.aptologia.com/us/studies/median-age/60637>
+- [Median Age in ZIP Code 60638 (Chicago, IL): 38.2 years](median-age-60638.md) — source: <https://www.aptologia.com/us/studies/median-age/60638>
+- [Median Age in ZIP Code 60641 (Chicago, IL): 37.0 years](median-age-60641.md) — source: <https://www.aptologia.com/us/studies/median-age/60641>
+- [Median Age in ZIP Code 60644 (Chicago, IL): 37.0 years](median-age-60644.md) — source: <https://www.aptologia.com/us/studies/median-age/60644>
+- [Median Age in ZIP Code 60645 (Chicago, IL): 37.8 years](median-age-60645.md) — source: <https://www.aptologia.com/us/studies/median-age/60645>
+- [Median Age in ZIP Code 60649 (Chicago, IL): 41.2 years](median-age-60649.md) — source: <https://www.aptologia.com/us/studies/median-age/60649>
+- [Median Age in ZIP Code 60651 (Chicago, IL): 35.5 years](median-age-60651.md) — source: <https://www.aptologia.com/us/studies/median-age/60651>
+- [Median Age in ZIP Code 62704 (Springfield, IL): 40.2 years](median-age-62704.md) — source: <https://www.aptologia.com/us/studies/median-age/62704>
+- [Median Age in ZIP Code 63021 (Ballwin, MO): 40.7 years](median-age-63021.md) — source: <https://www.aptologia.com/us/studies/median-age/63021>
+- [Median Age in ZIP Code 63028 (Festus, MO): 38.8 years](median-age-63028.md) — source: <https://www.aptologia.com/us/studies/median-age/63028>
+- [Median Age in ZIP Code 63114 (Saint Louis, MO): 37.5 years](median-age-63114.md) — source: <https://www.aptologia.com/us/studies/median-age/63114>
+- [Median Age in ZIP Code 63122 (Saint Louis, MO): 42.3 years](median-age-63122.md) — source: <https://www.aptologia.com/us/studies/median-age/63122>
+- [Median Age in ZIP Code 63123 (Saint Louis, MO): 40.9 years](median-age-63123.md) — source: <https://www.aptologia.com/us/studies/median-age/63123>
+- [Median Age in ZIP Code 63128 (Saint Louis, MO): 47.9 years](median-age-63128.md) — source: <https://www.aptologia.com/us/studies/median-age/63128>
+- [Median Age in ZIP Code 63640 (Farmington, MO): 39.2 years](median-age-63640.md) — source: <https://www.aptologia.com/us/studies/median-age/63640>
+- [Median Age in ZIP Code 63701 (Cape Girardeau, MO): 34.6 years](median-age-63701.md) — source: <https://www.aptologia.com/us/studies/median-age/63701>
+- [Median Age in ZIP Code 63755 (Jackson, MO): 37.5 years](median-age-63755.md) — source: <https://www.aptologia.com/us/studies/median-age/63755>
+- [Median Age in ZIP Code 63901 (Poplar Bluff, MO): 38.1 years](median-age-63901.md) — source: <https://www.aptologia.com/us/studies/median-age/63901>
+- [Median Age in ZIP Code 64030 (Grandview, MO): 34.7 years](median-age-64030.md) — source: <https://www.aptologia.com/us/studies/median-age/64030>
+- [Median Age in ZIP Code 64138 (Kansas City, MO): 40.1 years](median-age-64138.md) — source: <https://www.aptologia.com/us/studies/median-age/64138>
+- [Median Age in ZIP Code 64155 (Kansas City, MO): 36.0 years](median-age-64155.md) — source: <https://www.aptologia.com/us/studies/median-age/64155>
+- [Median Age in ZIP Code 64850 (Neosho, MO): 36.0 years](median-age-64850.md) — source: <https://www.aptologia.com/us/studies/median-age/64850>
+- [Median Age in ZIP Code 65251 (Fulton, MO): 36.8 years](median-age-65251.md) — source: <https://www.aptologia.com/us/studies/median-age/65251>
+- [Median Age in ZIP Code 65301 (Sedalia, MO): 37.3 years](median-age-65301.md) — source: <https://www.aptologia.com/us/studies/median-age/65301>
+- [Median Age in ZIP Code 65714 (Nixa, MO): 39.4 years](median-age-65714.md) — source: <https://www.aptologia.com/us/studies/median-age/65714>
+- [Median Age in ZIP Code 65721 (Ozark, MO): 37.8 years](median-age-65721.md) — source: <https://www.aptologia.com/us/studies/median-age/65721>
+- [Median Age in ZIP Code 65775 (West Plains, MO): 39.4 years](median-age-65775.md) — source: <https://www.aptologia.com/us/studies/median-age/65775>
+- [Median Age in ZIP Code 65802 (Springfield, MO): 33.2 years](median-age-65802.md) — source: <https://www.aptologia.com/us/studies/median-age/65802>
+- [Median Age in ZIP Code 65803 (Springfield, MO): 36.1 years](median-age-65803.md) — source: <https://www.aptologia.com/us/studies/median-age/65803>
+- [Median Age in ZIP Code 66002 (Atchison, KS): 31.2 years](median-age-66002.md) — source: <https://www.aptologia.com/us/studies/median-age/66002>
+- [Median Age in ZIP Code 66044 (Lawrence, KS): 24.4 years](median-age-66044.md) — source: <https://www.aptologia.com/us/studies/median-age/66044>
+- [Median Age in ZIP Code 66048 (Leavenworth, KS): 40.2 years](median-age-66048.md) — source: <https://www.aptologia.com/us/studies/median-age/66048>
+- [Median Age in ZIP Code 66049 (Lawrence, KS): 38.0 years](median-age-66049.md) — source: <https://www.aptologia.com/us/studies/median-age/66049>
+- [Median Age in ZIP Code 66062 (Olathe, KS): 37.4 years](median-age-66062.md) — source: <https://www.aptologia.com/us/studies/median-age/66062>
+- [Median Age in ZIP Code 66067 (Ottawa, KS): 37.6 years](median-age-66067.md) — source: <https://www.aptologia.com/us/studies/median-age/66067>
+- [Median Age in ZIP Code 66207 (Overland Park, KS): 42.4 years](median-age-66207.md) — source: <https://www.aptologia.com/us/studies/median-age/66207>
+- [Median Age in ZIP Code 66210 (Overland Park, KS): 36.9 years](median-age-66210.md) — source: <https://www.aptologia.com/us/studies/median-age/66210>
+- [Median Age in ZIP Code 66221 (Overland Park, KS): 39.6 years](median-age-66221.md) — source: <https://www.aptologia.com/us/studies/median-age/66221>
+- [Median Age in ZIP Code 66226 (Shawnee, KS): 34.9 years](median-age-66226.md) — source: <https://www.aptologia.com/us/studies/median-age/66226>
+- [Median Age in ZIP Code 66604 (Topeka, KS): 37.3 years](median-age-66604.md) — source: <https://www.aptologia.com/us/studies/median-age/66604>
+- [Median Age in ZIP Code 67002 (Andover, KS): 37.2 years](median-age-67002.md) — source: <https://www.aptologia.com/us/studies/median-age/67002>
+- [Median Age in ZIP Code 67042 (El Dorado, KS): 38.4 years](median-age-67042.md) — source: <https://www.aptologia.com/us/studies/median-age/67042>
+- [Median Age in ZIP Code 67114 (Newton, KS): 40.3 years](median-age-67114.md) — source: <https://www.aptologia.com/us/studies/median-age/67114>
+- [Median Age in ZIP Code 67204 (Wichita, KS): 41.1 years](median-age-67204.md) — source: <https://www.aptologia.com/us/studies/median-age/67204>
+- [Median Age in ZIP Code 67209 (Wichita, KS): 38.4 years](median-age-67209.md) — source: <https://www.aptologia.com/us/studies/median-age/67209>
+- [Median Age in ZIP Code 67216 (Wichita, KS): 33.6 years](median-age-67216.md) — source: <https://www.aptologia.com/us/studies/median-age/67216>
+- [Median Age in ZIP Code 67235 (Wichita, KS): 38.6 years](median-age-67235.md) — source: <https://www.aptologia.com/us/studies/median-age/67235>
+- [Median Age in ZIP Code 67601 (Hays, KS): 32.4 years](median-age-67601.md) — source: <https://www.aptologia.com/us/studies/median-age/67601>
+- [Median Age in ZIP Code 67801 (Dodge City, KS): 31.4 years](median-age-67801.md) — source: <https://www.aptologia.com/us/studies/median-age/67801>
+- [Median Age in ZIP Code 68007 (Bennington, NE): 34.5 years](median-age-68007.md) — source: <https://www.aptologia.com/us/studies/median-age/68007>
+- [Median Age in ZIP Code 68048 (Plattsmouth, NE): 42.4 years](median-age-68048.md) — source: <https://www.aptologia.com/us/studies/median-age/68048>
+- [Median Age in ZIP Code 68066 (Wahoo, NE): 35.9 years](median-age-68066.md) — source: <https://www.aptologia.com/us/studies/median-age/68066>
+- [Median Age in ZIP Code 68102 (Omaha, NE): 33.0 years](median-age-68102.md) — source: <https://www.aptologia.com/us/studies/median-age/68102>
+- [Median Age in ZIP Code 68106 (Omaha, NE): 34.2 years](median-age-68106.md) — source: <https://www.aptologia.com/us/studies/median-age/68106>
+- [Median Age in ZIP Code 68107 (Omaha, NE): 29.1 years](median-age-68107.md) — source: <https://www.aptologia.com/us/studies/median-age/68107>
+- [Median Age in ZIP Code 68118 (Omaha, NE): 42.5 years](median-age-68118.md) — source: <https://www.aptologia.com/us/studies/median-age/68118>
+- [Median Age in ZIP Code 68122 (Omaha, NE): 33.0 years](median-age-68122.md) — source: <https://www.aptologia.com/us/studies/median-age/68122>
+- [Median Age in ZIP Code 68124 (Omaha, NE): 36.9 years](median-age-68124.md) — source: <https://www.aptologia.com/us/studies/median-age/68124>
+- [Median Age in ZIP Code 68134 (Omaha, NE): 34.7 years](median-age-68134.md) — source: <https://www.aptologia.com/us/studies/median-age/68134>
+- [Median Age in ZIP Code 68135 (Omaha, NE): 37.6 years](median-age-68135.md) — source: <https://www.aptologia.com/us/studies/median-age/68135>
+- [Median Age in ZIP Code 68147 (Bellevue, NE): 34.4 years](median-age-68147.md) — source: <https://www.aptologia.com/us/studies/median-age/68147>
+- [Median Age in ZIP Code 68164 (Omaha, NE): 37.1 years](median-age-68164.md) — source: <https://www.aptologia.com/us/studies/median-age/68164>
+- [Median Age in ZIP Code 68310 (Beatrice, NE): 42.5 years](median-age-68310.md) — source: <https://www.aptologia.com/us/studies/median-age/68310>
+- [Median Age in ZIP Code 68410 (Nebraska City, NE): 39.6 years](median-age-68410.md) — source: <https://www.aptologia.com/us/studies/median-age/68410>
+- [Median Age in ZIP Code 68434 (Seward, NE): 36.2 years](median-age-68434.md) — source: <https://www.aptologia.com/us/studies/median-age/68434>
+- [Median Age in ZIP Code 68507 (Lincoln, NE): 38.5 years](median-age-68507.md) — source: <https://www.aptologia.com/us/studies/median-age/68507>
+- [Median Age in ZIP Code 68526 (Lincoln, NE): 40.9 years](median-age-68526.md) — source: <https://www.aptologia.com/us/studies/median-age/68526>
+- [Median Age in ZIP Code 68528 (Lincoln, NE): 28.4 years](median-age-68528.md) — source: <https://www.aptologia.com/us/studies/median-age/68528>
+- [Median Age in ZIP Code 68701 (Norfolk, NE): 37.6 years](median-age-68701.md) — source: <https://www.aptologia.com/us/studies/median-age/68701>
+- [Median Age in ZIP Code 68847 (Kearney, NE): 37.1 years](median-age-68847.md) — source: <https://www.aptologia.com/us/studies/median-age/68847>
+- [Median Age in ZIP Code 69101 (North Platte, NE): 42.4 years](median-age-69101.md) — source: <https://www.aptologia.com/us/studies/median-age/69101>
+- [Median Age in ZIP Code 69337 (Chadron, NE): 31.8 years](median-age-69337.md) — source: <https://www.aptologia.com/us/studies/median-age/69337>
+- [Median Age in ZIP Code 70001 (Metairie, LA): 40.8 years](median-age-70001.md) — source: <https://www.aptologia.com/us/studies/median-age/70001>
+- [Median Age in ZIP Code 70003 (Metairie, LA): 43.4 years](median-age-70003.md) — source: <https://www.aptologia.com/us/studies/median-age/70003>
+- [Median Age in ZIP Code 70056 (Gretna, LA): 35.2 years](median-age-70056.md) — source: <https://www.aptologia.com/us/studies/median-age/70056>
+- [Median Age in ZIP Code 70068 (La Place, LA): 38.0 years](median-age-70068.md) — source: <https://www.aptologia.com/us/studies/median-age/70068>
+- [Median Age in ZIP Code 70072 (Marrero, LA): 40.6 years](median-age-70072.md) — source: <https://www.aptologia.com/us/studies/median-age/70072>
+- [Median Age in ZIP Code 70094 (Westwego, LA): 37.7 years](median-age-70094.md) — source: <https://www.aptologia.com/us/studies/median-age/70094>
+- [Median Age in ZIP Code 70114 (New Orleans, LA): 40.8 years](median-age-70114.md) — source: <https://www.aptologia.com/us/studies/median-age/70114>
+- [Median Age in ZIP Code 70117 (New Orleans, LA): 39.6 years](median-age-70117.md) — source: <https://www.aptologia.com/us/studies/median-age/70117>
+- [Median Age in ZIP Code 70126 (New Orleans, LA): 38.4 years](median-age-70126.md) — source: <https://www.aptologia.com/us/studies/median-age/70126>
+- [Median Age in ZIP Code 70363 (Houma, LA): 34.8 years](median-age-70363.md) — source: <https://www.aptologia.com/us/studies/median-age/70363>
+- [Median Age in ZIP Code 70364 (Houma, LA): 36.7 years](median-age-70364.md) — source: <https://www.aptologia.com/us/studies/median-age/70364>
+- [Median Age in ZIP Code 70403 (Hammond, LA): 36.1 years](median-age-70403.md) — source: <https://www.aptologia.com/us/studies/median-age/70403>
+- [Median Age in ZIP Code 70454 (Ponchatoula, LA): 38.3 years](median-age-70454.md) — source: <https://www.aptologia.com/us/studies/median-age/70454>
+- [Median Age in ZIP Code 70458 (Slidell, LA): 39.7 years](median-age-70458.md) — source: <https://www.aptologia.com/us/studies/median-age/70458>
+- [Median Age in ZIP Code 70461 (Slidell, LA): 38.0 years](median-age-70461.md) — source: <https://www.aptologia.com/us/studies/median-age/70461>
+- [Median Age in ZIP Code 70471 (Mandeville, LA): 43.2 years](median-age-70471.md) — source: <https://www.aptologia.com/us/studies/median-age/70471>
+- [Median Age in ZIP Code 70517 (Breaux Bridge, LA): 38.3 years](median-age-70517.md) — source: <https://www.aptologia.com/us/studies/median-age/70517>
+- [Median Age in ZIP Code 70570 (Opelousas, LA): 38.6 years](median-age-70570.md) — source: <https://www.aptologia.com/us/studies/median-age/70570>
+- [Median Age in ZIP Code 70592 (Youngsville, LA): 34.5 years](median-age-70592.md) — source: <https://www.aptologia.com/us/studies/median-age/70592>
+- [Median Age in ZIP Code 70611 (Lake Charles, LA): 41.5 years](median-age-70611.md) — source: <https://www.aptologia.com/us/studies/median-age/70611>
+- [Median Age in ZIP Code 70634 (Deridder, LA): 38.2 years](median-age-70634.md) — source: <https://www.aptologia.com/us/studies/median-age/70634>
+- [Median Age in ZIP Code 70785 (Walker, LA): 36.8 years](median-age-70785.md) — source: <https://www.aptologia.com/us/studies/median-age/70785>
+- [Median Age in ZIP Code 70791 (Zachary, LA): 39.5 years](median-age-70791.md) — source: <https://www.aptologia.com/us/studies/median-age/70791>
+- [Median Age in ZIP Code 70806 (Baton Rouge, LA): 34.4 years](median-age-70806.md) — source: <https://www.aptologia.com/us/studies/median-age/70806>
+- [Median Age in ZIP Code 70808 (Baton Rouge, LA): 31.5 years](median-age-70808.md) — source: <https://www.aptologia.com/us/studies/median-age/70808>
+- [Median Age in ZIP Code 70817 (Baton Rouge, LA): 40.0 years](median-age-70817.md) — source: <https://www.aptologia.com/us/studies/median-age/70817>
+- [Median Age in ZIP Code 71118 (Shreveport, LA): 37.1 years](median-age-71118.md) — source: <https://www.aptologia.com/us/studies/median-age/71118>
+- [Median Age in ZIP Code 71202 (Monroe, LA): 35.1 years](median-age-71202.md) — source: <https://www.aptologia.com/us/studies/median-age/71202>
+- [Median Age in ZIP Code 71292 (West Monroe, LA): 39.2 years](median-age-71292.md) — source: <https://www.aptologia.com/us/studies/median-age/71292>
+- [Median Age in ZIP Code 71601 (Pine Bluff, AR): 34.5 years](median-age-71601.md) — source: <https://www.aptologia.com/us/studies/median-age/71601>
+- [Median Age in ZIP Code 71854 (Texarkana, AR): 39.4 years](median-age-71854.md) — source: <https://www.aptologia.com/us/studies/median-age/71854>
+- [Median Age in ZIP Code 71913 (Hot Springs National Park, AR): 43.2 years](median-age-71913.md) — source: <https://www.aptologia.com/us/studies/median-age/71913>
+- [Median Age in ZIP Code 71923 (Arkadelphia, AR): 30.9 years](median-age-71923.md) — source: <https://www.aptologia.com/us/studies/median-age/71923>
+- [Median Age in ZIP Code 72012 (Beebe, AR): 40.5 years](median-age-72012.md) — source: <https://www.aptologia.com/us/studies/median-age/72012>
+- [Median Age in ZIP Code 72019 (Benton, AR): 39.6 years](median-age-72019.md) — source: <https://www.aptologia.com/us/studies/median-age/72019>
+- [Median Age in ZIP Code 72058 (Greenbrier, AR): 35.9 years](median-age-72058.md) — source: <https://www.aptologia.com/us/studies/median-age/72058>
+- [Median Age in ZIP Code 72116 (North Little Rock, AR): 40.9 years](median-age-72116.md) — source: <https://www.aptologia.com/us/studies/median-age/72116>
+- [Median Age in ZIP Code 72117 (North Little Rock, AR): 36.9 years](median-age-72117.md) — source: <https://www.aptologia.com/us/studies/median-age/72117>
+- [Median Age in ZIP Code 72118 (North Little Rock, AR): 37.0 years](median-age-72118.md) — source: <https://www.aptologia.com/us/studies/median-age/72118>
+- [Median Age in ZIP Code 72204 (Little Rock, AR): 36.9 years](median-age-72204.md) — source: <https://www.aptologia.com/us/studies/median-age/72204>
+- [Median Age in ZIP Code 72206 (Little Rock, AR): 40.5 years](median-age-72206.md) — source: <https://www.aptologia.com/us/studies/median-age/72206>
+- [Median Age in ZIP Code 72211 (Little Rock, AR): 35.4 years](median-age-72211.md) — source: <https://www.aptologia.com/us/studies/median-age/72211>
+- [Median Age in ZIP Code 72212 (Little Rock, AR): 37.8 years](median-age-72212.md) — source: <https://www.aptologia.com/us/studies/median-age/72212>
+- [Median Age in ZIP Code 72364 (Marion, AR): 36.5 years](median-age-72364.md) — source: <https://www.aptologia.com/us/studies/median-age/72364>
+- [Median Age in ZIP Code 72401 (Jonesboro, AR): 33.6 years](median-age-72401.md) — source: <https://www.aptologia.com/us/studies/median-age/72401>
+- [Median Age in ZIP Code 72501 (Batesville, AR): 38.0 years](median-age-72501.md) — source: <https://www.aptologia.com/us/studies/median-age/72501>
+- [Median Age in ZIP Code 72543 (Heber Springs, AR): 47.7 years](median-age-72543.md) — source: <https://www.aptologia.com/us/studies/median-age/72543>
+- [Median Age in ZIP Code 72704 (Fayetteville, AR): 33.9 years](median-age-72704.md) — source: <https://www.aptologia.com/us/studies/median-age/72704>
+- [Median Age in ZIP Code 72712 (Bentonville, AR): 35.6 years](median-age-72712.md) — source: <https://www.aptologia.com/us/studies/median-age/72712>
+- [Median Age in ZIP Code 72713 (Bentonville, AR): 30.1 years](median-age-72713.md) — source: <https://www.aptologia.com/us/studies/median-age/72713>
+- [Median Age in ZIP Code 72715 (Bella Vista, AR): 57.6 years](median-age-72715.md) — source: <https://www.aptologia.com/us/studies/median-age/72715>
+- [Median Age in ZIP Code 72719 (Centerton, AR): 32.0 years](median-age-72719.md) — source: <https://www.aptologia.com/us/studies/median-age/72719>
+- [Median Age in ZIP Code 72756 (Rogers, AR): 38.5 years](median-age-72756.md) — source: <https://www.aptologia.com/us/studies/median-age/72756>
+- [Median Age in ZIP Code 72758 (Rogers, AR): 33.7 years](median-age-72758.md) — source: <https://www.aptologia.com/us/studies/median-age/72758>
+- [Median Age in ZIP Code 72802 (Russellville, AR): 40.0 years](median-age-72802.md) — source: <https://www.aptologia.com/us/studies/median-age/72802>
+- [Median Age in ZIP Code 72903 (Fort Smith, AR): 38.3 years](median-age-72903.md) — source: <https://www.aptologia.com/us/studies/median-age/72903>
+- [Median Age in ZIP Code 73003 (Edmond, OK): 38.2 years](median-age-73003.md) — source: <https://www.aptologia.com/us/studies/median-age/73003>
+- [Median Age in ZIP Code 73020 (Choctaw, OK): 41.1 years](median-age-73020.md) — source: <https://www.aptologia.com/us/studies/median-age/73020>
+- [Median Age in ZIP Code 73036 (El Reno, OK): 35.4 years](median-age-73036.md) — source: <https://www.aptologia.com/us/studies/median-age/73036>
+- [Median Age in ZIP Code 73072 (Norman, OK): 30.2 years](median-age-73072.md) — source: <https://www.aptologia.com/us/studies/median-age/73072>
+- [Median Age in ZIP Code 73107 (Oklahoma City, OK): 34.1 years](median-age-73107.md) — source: <https://www.aptologia.com/us/studies/median-age/73107>
+- [Median Age in ZIP Code 73112 (Oklahoma City, OK): 36.4 years](median-age-73112.md) — source: <https://www.aptologia.com/us/studies/median-age/73112>
+- [Median Age in ZIP Code 73115 (Oklahoma City, OK): 34.8 years](median-age-73115.md) — source: <https://www.aptologia.com/us/studies/median-age/73115>
+- [Median Age in ZIP Code 73142 (Oklahoma City, OK): 35.1 years](median-age-73142.md) — source: <https://www.aptologia.com/us/studies/median-age/73142>
+- [Median Age in ZIP Code 73159 (Oklahoma City, OK): 34.0 years](median-age-73159.md) — source: <https://www.aptologia.com/us/studies/median-age/73159>
+- [Median Age in ZIP Code 73162 (Oklahoma City, OK): 42.5 years](median-age-73162.md) — source: <https://www.aptologia.com/us/studies/median-age/73162>
+- [Median Age in ZIP Code 73170 (Oklahoma City, OK): 40.4 years](median-age-73170.md) — source: <https://www.aptologia.com/us/studies/median-age/73170>
+- [Median Age in ZIP Code 73501 (Lawton, OK): 37.5 years](median-age-73501.md) — source: <https://www.aptologia.com/us/studies/median-age/73501>
+- [Median Age in ZIP Code 73507 (Lawton, OK): 39.1 years](median-age-73507.md) — source: <https://www.aptologia.com/us/studies/median-age/73507>
+- [Median Age in ZIP Code 73703 (Enid, OK): 37.0 years](median-age-73703.md) — source: <https://www.aptologia.com/us/studies/median-age/73703>
+- [Median Age in ZIP Code 74006 (Bartlesville, OK): 38.8 years](median-age-74006.md) — source: <https://www.aptologia.com/us/studies/median-age/74006>
+- [Median Age in ZIP Code 74021 (Collinsville, OK): 37.2 years](median-age-74021.md) — source: <https://www.aptologia.com/us/studies/median-age/74021>
+- [Median Age in ZIP Code 74055 (Owasso, OK): 37.2 years](median-age-74055.md) — source: <https://www.aptologia.com/us/studies/median-age/74055>
+- [Median Age in ZIP Code 74135 (Tulsa, OK): 40.9 years](median-age-74135.md) — source: <https://www.aptologia.com/us/studies/median-age/74135>
+- [Median Age in ZIP Code 74403 (Muskogee, OK): 36.0 years](median-age-74403.md) — source: <https://www.aptologia.com/us/studies/median-age/74403>
+- [Median Age in ZIP Code 74804 (Shawnee, OK): 35.6 years](median-age-74804.md) — source: <https://www.aptologia.com/us/studies/median-age/74804>
+- [Median Age in ZIP Code 75002 (Allen, TX): 39.5 years](median-age-75002.md) — source: <https://www.aptologia.com/us/studies/median-age/75002>
+- [Median Age in ZIP Code 75035 (Frisco, TX): 38.7 years](median-age-75035.md) — source: <https://www.aptologia.com/us/studies/median-age/75035>
+- [Median Age in ZIP Code 75052 (Grand Prairie, TX): 35.5 years](median-age-75052.md) — source: <https://www.aptologia.com/us/studies/median-age/75052>
+- [Median Age in ZIP Code 75071 (Mckinney, TX): 37.5 years](median-age-75071.md) — source: <https://www.aptologia.com/us/studies/median-age/75071>
+- [Median Age in ZIP Code 75243 (Dallas, TX): 33.7 years](median-age-75243.md) — source: <https://www.aptologia.com/us/studies/median-age/75243>
+- [Median Age in ZIP Code 76028 (Burleson, TX): 37.4 years](median-age-76028.md) — source: <https://www.aptologia.com/us/studies/median-age/76028>
+- [Median Age in ZIP Code 76063 (Mansfield, TX): 36.7 years](median-age-76063.md) — source: <https://www.aptologia.com/us/studies/median-age/76063>
+- [Median Age in ZIP Code 76137 (Fort Worth, TX): 34.9 years](median-age-76137.md) — source: <https://www.aptologia.com/us/studies/median-age/76137>
+- [Median Age in ZIP Code 76179 (Fort Worth, TX): 34.4 years](median-age-76179.md) — source: <https://www.aptologia.com/us/studies/median-age/76179>
+- [Median Age in ZIP Code 77083 (Houston, TX): 36.2 years](median-age-77083.md) — source: <https://www.aptologia.com/us/studies/median-age/77083>
+- [Median Age in ZIP Code 77084 (Houston, TX): 34.1 years](median-age-77084.md) — source: <https://www.aptologia.com/us/studies/median-age/77084>
+- [Median Age in ZIP Code 77407 (Richmond, TX): 34.0 years](median-age-77407.md) — source: <https://www.aptologia.com/us/studies/median-age/77407>
+- [Median Age in ZIP Code 77433 (Cypress, TX): 34.4 years](median-age-77433.md) — source: <https://www.aptologia.com/us/studies/median-age/77433>
+- [Median Age in ZIP Code 77450 (Katy, TX): 38.4 years](median-age-77450.md) — source: <https://www.aptologia.com/us/studies/median-age/77450>
+- [Median Age in ZIP Code 77521 (Baytown, TX): 32.9 years](median-age-77521.md) — source: <https://www.aptologia.com/us/studies/median-age/77521>
+- [Median Age in ZIP Code 77573 (League City, TX): 37.8 years](median-age-77573.md) — source: <https://www.aptologia.com/us/studies/median-age/77573>
+- [Median Age in ZIP Code 77584 (Pearland, TX): 37.6 years](median-age-77584.md) — source: <https://www.aptologia.com/us/studies/median-age/77584>
+- [Median Age in ZIP Code 78109 (Converse, TX): 31.7 years](median-age-78109.md) — source: <https://www.aptologia.com/us/studies/median-age/78109>
+- [Median Age in ZIP Code 78130 (New Braunfels, TX): 36.1 years](median-age-78130.md) — source: <https://www.aptologia.com/us/studies/median-age/78130>
+- [Median Age in ZIP Code 78251 (San Antonio, TX): 33.2 years](median-age-78251.md) — source: <https://www.aptologia.com/us/studies/median-age/78251>
+- [Median Age in ZIP Code 78504 (Mcallen, TX): 32.5 years](median-age-78504.md) — source: <https://www.aptologia.com/us/studies/median-age/78504>
+- [Median Age in ZIP Code 78542 (Edinburg, TX): 27.7 years](median-age-78542.md) — source: <https://www.aptologia.com/us/studies/median-age/78542>
+- [Median Age in ZIP Code 78577 (Pharr, TX): 29.7 years](median-age-78577.md) — source: <https://www.aptologia.com/us/studies/median-age/78577>
+- [Median Age in ZIP Code 78640 (Kyle, TX): 33.4 years](median-age-78640.md) — source: <https://www.aptologia.com/us/studies/median-age/78640>
+- [Median Age in ZIP Code 78664 (Round Rock, TX): 35.1 years](median-age-78664.md) — source: <https://www.aptologia.com/us/studies/median-age/78664>
+- [Median Age in ZIP Code 80004 (Arvada, CO): 43.2 years](median-age-80004.md) — source: <https://www.aptologia.com/us/studies/median-age/80004>
+- [Median Age in ZIP Code 80011 (Aurora, CO): 32.0 years](median-age-80011.md) — source: <https://www.aptologia.com/us/studies/median-age/80011>
+- [Median Age in ZIP Code 80020 (Broomfield, CO): 37.7 years](median-age-80020.md) — source: <https://www.aptologia.com/us/studies/median-age/80020>
+- [Median Age in ZIP Code 80022 (Commerce City, CO): 35.1 years](median-age-80022.md) — source: <https://www.aptologia.com/us/studies/median-age/80022>
+- [Median Age in ZIP Code 80031 (Westminster, CO): 39.5 years](median-age-80031.md) — source: <https://www.aptologia.com/us/studies/median-age/80031>
+- [Median Age in ZIP Code 80111 (Englewood, CO): 42.7 years](median-age-80111.md) — source: <https://www.aptologia.com/us/studies/median-age/80111>
+- [Median Age in ZIP Code 80112 (Englewood, CO): 36.0 years](median-age-80112.md) — source: <https://www.aptologia.com/us/studies/median-age/80112>
+- [Median Age in ZIP Code 80134 (Parker, CO): 37.5 years](median-age-80134.md) — source: <https://www.aptologia.com/us/studies/median-age/80134>
+- [Median Age in ZIP Code 80138 (Parker, CO): 40.2 years](median-age-80138.md) — source: <https://www.aptologia.com/us/studies/median-age/80138>
+- [Median Age in ZIP Code 80226 (Denver, CO): 37.8 years](median-age-80226.md) — source: <https://www.aptologia.com/us/studies/median-age/80226>
+- [Median Age in ZIP Code 80241 (Thornton, CO): 35.9 years](median-age-80241.md) — source: <https://www.aptologia.com/us/studies/median-age/80241>
+- [Median Age in ZIP Code 80249 (Denver, CO): 32.9 years](median-age-80249.md) — source: <https://www.aptologia.com/us/studies/median-age/80249>
+- [Median Age in ZIP Code 80260 (Denver, CO): 32.4 years](median-age-80260.md) — source: <https://www.aptologia.com/us/studies/median-age/80260>
+- [Median Age in ZIP Code 80524 (Fort Collins, CO): 35.9 years](median-age-80524.md) — source: <https://www.aptologia.com/us/studies/median-age/80524>
+- [Median Age in ZIP Code 80526 (Fort Collins, CO): 34.1 years](median-age-80526.md) — source: <https://www.aptologia.com/us/studies/median-age/80526>
+- [Median Age in ZIP Code 80537 (Loveland, CO): 41.1 years](median-age-80537.md) — source: <https://www.aptologia.com/us/studies/median-age/80537>
+- [Median Age in ZIP Code 80538 (Loveland, CO): 42.9 years](median-age-80538.md) — source: <https://www.aptologia.com/us/studies/median-age/80538>
+- [Median Age in ZIP Code 80550 (Windsor, CO): 38.0 years](median-age-80550.md) — source: <https://www.aptologia.com/us/studies/median-age/80550>
+- [Median Age in ZIP Code 80634 (Greeley, CO): 38.5 years](median-age-80634.md) — source: <https://www.aptologia.com/us/studies/median-age/80634>
+- [Median Age in ZIP Code 80917 (Colorado Springs, CO): 34.8 years](median-age-80917.md) — source: <https://www.aptologia.com/us/studies/median-age/80917>
+- [Median Age in ZIP Code 80918 (Colorado Springs, CO): 35.3 years](median-age-80918.md) — source: <https://www.aptologia.com/us/studies/median-age/80918>
+- [Median Age in ZIP Code 80920 (Colorado Springs, CO): 37.2 years](median-age-80920.md) — source: <https://www.aptologia.com/us/studies/median-age/80920>
+- [Median Age in ZIP Code 80922 (Colorado Springs, CO): 34.0 years](median-age-80922.md) — source: <https://www.aptologia.com/us/studies/median-age/80922>
+- [Median Age in ZIP Code 81005 (Pueblo, CO): 43.3 years](median-age-81005.md) — source: <https://www.aptologia.com/us/studies/median-age/81005>
+- [Median Age in ZIP Code 81212 (Canon City, CO): 44.4 years](median-age-81212.md) — source: <https://www.aptologia.com/us/studies/median-age/81212>
+- [Median Age in ZIP Code 82054 (Carpenter, WY): 30.6 years](median-age-82054.md) — source: <https://www.aptologia.com/us/studies/median-age/82054>
+- [Median Age in ZIP Code 82070 (Laramie, WY): 30.4 years](median-age-82070.md) — source: <https://www.aptologia.com/us/studies/median-age/82070>
+- [Median Age in ZIP Code 82412 (Byron, WY): 33.8 years](median-age-82412.md) — source: <https://www.aptologia.com/us/studies/median-age/82412>
+- [Median Age in ZIP Code 82431 (Lovell, WY): 41.8 years](median-age-82431.md) — source: <https://www.aptologia.com/us/studies/median-age/82431>
+- [Median Age in ZIP Code 82442 (Ten Sleep, WY): 56.5 years](median-age-82442.md) — source: <https://www.aptologia.com/us/studies/median-age/82442>
+- [Median Age in ZIP Code 82443 (Thermopolis, WY): 42.7 years](median-age-82443.md) — source: <https://www.aptologia.com/us/studies/median-age/82443>
+- [Median Age in ZIP Code 82501 (Riverton, WY): 37.8 years](median-age-82501.md) — source: <https://www.aptologia.com/us/studies/median-age/82501>
+- [Median Age in ZIP Code 82513 (Dubois, WY): 60.6 years](median-age-82513.md) — source: <https://www.aptologia.com/us/studies/median-age/82513>
+- [Median Age in ZIP Code 82523 (Pavillion, WY): 45.5 years](median-age-82523.md) — source: <https://www.aptologia.com/us/studies/median-age/82523>
+- [Median Age in ZIP Code 82636 (Evansville, WY): 38.6 years](median-age-82636.md) — source: <https://www.aptologia.com/us/studies/median-age/82636>
+- [Median Age in ZIP Code 82637 (Glenrock, WY): 43.3 years](median-age-82637.md) — source: <https://www.aptologia.com/us/studies/median-age/82637>
+- [Median Age in ZIP Code 82721 (Moorcroft, WY): 39.0 years](median-age-82721.md) — source: <https://www.aptologia.com/us/studies/median-age/82721>
+- [Median Age in ZIP Code 82727 (Rozet, WY): 40.4 years](median-age-82727.md) — source: <https://www.aptologia.com/us/studies/median-age/82727>
+- [Median Age in ZIP Code 82729 (Sundance, WY): 57.3 years](median-age-82729.md) — source: <https://www.aptologia.com/us/studies/median-age/82729>
+- [Median Age in ZIP Code 82732 (Wright, WY): 50.1 years](median-age-82732.md) — source: <https://www.aptologia.com/us/studies/median-age/82732>
+- [Median Age in ZIP Code 82832 (Banner, WY): 42.8 years](median-age-82832.md) — source: <https://www.aptologia.com/us/studies/median-age/82832>
+- [Median Age in ZIP Code 82933 (Fort Bridger, WY): 31.4 years](median-age-82933.md) — source: <https://www.aptologia.com/us/studies/median-age/82933>
+- [Median Age in ZIP Code 82935 (Green River, WY): 38.1 years](median-age-82935.md) — source: <https://www.aptologia.com/us/studies/median-age/82935>
+- [Median Age in ZIP Code 82937 (Lyman, WY): 36.9 years](median-age-82937.md) — source: <https://www.aptologia.com/us/studies/median-age/82937>
+- [Median Age in ZIP Code 82941 (Pinedale, WY): 37.7 years](median-age-82941.md) — source: <https://www.aptologia.com/us/studies/median-age/82941>
+- [Median Age in ZIP Code 83013 (Moran, WY): 33.5 years](median-age-83013.md) — source: <https://www.aptologia.com/us/studies/median-age/83013>
+- [Median Age in ZIP Code 83122 (Grover, WY): 35.3 years](median-age-83122.md) — source: <https://www.aptologia.com/us/studies/median-age/83122>
+- [Median Age in ZIP Code 83127 (Thayne, WY): 51.4 years](median-age-83127.md) — source: <https://www.aptologia.com/us/studies/median-age/83127>
+- [Median Age in ZIP Code 83202 (Pocatello, ID): 35.5 years](median-age-83202.md) — source: <https://www.aptologia.com/us/studies/median-age/83202>
+- [Median Age in ZIP Code 83211 (American Falls, ID): 33.4 years](median-age-83211.md) — source: <https://www.aptologia.com/us/studies/median-age/83211>
+- [Median Age in ZIP Code 83333 (Hailey, ID): 43.0 years](median-age-83333.md) — source: <https://www.aptologia.com/us/studies/median-age/83333>
+- [Median Age in ZIP Code 83338 (Jerome, ID): 33.7 years](median-age-83338.md) — source: <https://www.aptologia.com/us/studies/median-age/83338>
+- [Median Age in ZIP Code 83350 (Rupert, ID): 35.2 years](median-age-83350.md) — source: <https://www.aptologia.com/us/studies/median-age/83350>
+- [Median Age in ZIP Code 83406 (Idaho Falls, ID): 35.6 years](median-age-83406.md) — source: <https://www.aptologia.com/us/studies/median-age/83406>
+- [Median Age in ZIP Code 83445 (Saint Anthony, ID): 34.2 years](median-age-83445.md) — source: <https://www.aptologia.com/us/studies/median-age/83445>
+- [Median Age in ZIP Code 83455 (Victor, ID): 39.5 years](median-age-83455.md) — source: <https://www.aptologia.com/us/studies/median-age/83455>
+- [Median Age in ZIP Code 83544 (Orofino, ID): 47.7 years](median-age-83544.md) — source: <https://www.aptologia.com/us/studies/median-age/83544>
+- [Median Age in ZIP Code 83607 (Caldwell, ID): 35.4 years](median-age-83607.md) — source: <https://www.aptologia.com/us/studies/median-age/83607>
+- [Median Age in ZIP Code 83616 (Eagle, ID): 46.5 years](median-age-83616.md) — source: <https://www.aptologia.com/us/studies/median-age/83616>
+- [Median Age in ZIP Code 83619 (Fruitland, ID): 38.3 years](median-age-83619.md) — source: <https://www.aptologia.com/us/studies/median-age/83619>
+- [Median Age in ZIP Code 83628 (Homedale, ID): 35.5 years](median-age-83628.md) — source: <https://www.aptologia.com/us/studies/median-age/83628>
+- [Median Age in ZIP Code 83642 (Meridian, ID): 37.9 years](median-age-83642.md) — source: <https://www.aptologia.com/us/studies/median-age/83642>
+- [Median Age in ZIP Code 83646 (Meridian, ID): 37.4 years](median-age-83646.md) — source: <https://www.aptologia.com/us/studies/median-age/83646>
+- [Median Age in ZIP Code 83647 (Mountain Home, ID): 34.9 years](median-age-83647.md) — source: <https://www.aptologia.com/us/studies/median-age/83647>
+- [Median Age in ZIP Code 83672 (Weiser, ID): 43.5 years](median-age-83672.md) — source: <https://www.aptologia.com/us/studies/median-age/83672>
+- [Median Age in ZIP Code 83686 (Nampa, ID): 35.1 years](median-age-83686.md) — source: <https://www.aptologia.com/us/studies/median-age/83686>
+- [Median Age in ZIP Code 83704 (Boise, ID): 38.6 years](median-age-83704.md) — source: <https://www.aptologia.com/us/studies/median-age/83704>
+- [Median Age in ZIP Code 83709 (Boise, ID): 36.9 years](median-age-83709.md) — source: <https://www.aptologia.com/us/studies/median-age/83709>
+- [Median Age in ZIP Code 83713 (Boise, ID): 39.9 years](median-age-83713.md) — source: <https://www.aptologia.com/us/studies/median-age/83713>
+- [Median Age in ZIP Code 83805 (Bonners Ferry, ID): 42.1 years](median-age-83805.md) — source: <https://www.aptologia.com/us/studies/median-age/83805>
+- [Median Age in ZIP Code 83815 (Coeur d'Alene, ID): 40.1 years](median-age-83815.md) — source: <https://www.aptologia.com/us/studies/median-age/83815>
+- [Median Age in ZIP Code 83864 (Sandpoint, ID): 46.8 years](median-age-83864.md) — source: <https://www.aptologia.com/us/studies/median-age/83864>
+- [Median Age in ZIP Code 84020 (Draper, UT): 34.3 years](median-age-84020.md) — source: <https://www.aptologia.com/us/studies/median-age/84020>
+- [Median Age in ZIP Code 84043 (Lehi, UT): 26.9 years](median-age-84043.md) — source: <https://www.aptologia.com/us/studies/median-age/84043>
+- [Median Age in ZIP Code 84044 (Magna, UT): 33.4 years](median-age-84044.md) — source: <https://www.aptologia.com/us/studies/median-age/84044>
+- [Median Age in ZIP Code 84062 (Pleasant Grove, UT): 27.8 years](median-age-84062.md) — source: <https://www.aptologia.com/us/studies/median-age/84062>
+- [Median Age in ZIP Code 84065 (Riverton, UT): 34.3 years](median-age-84065.md) — source: <https://www.aptologia.com/us/studies/median-age/84065>
+- [Median Age in ZIP Code 84067 (Roy, UT): 33.0 years](median-age-84067.md) — source: <https://www.aptologia.com/us/studies/median-age/84067>
+- [Median Age in ZIP Code 84070 (Sandy, UT): 32.3 years](median-age-84070.md) — source: <https://www.aptologia.com/us/studies/median-age/84070>
+- [Median Age in ZIP Code 84074 (Tooele, UT): 32.4 years](median-age-84074.md) — source: <https://www.aptologia.com/us/studies/median-age/84074>
+- [Median Age in ZIP Code 84075 (Syracuse, UT): 28.8 years](median-age-84075.md) — source: <https://www.aptologia.com/us/studies/median-age/84075>
+- [Median Age in ZIP Code 84078 (Vernal, UT): 32.4 years](median-age-84078.md) — source: <https://www.aptologia.com/us/studies/median-age/84078>
+- [Median Age in ZIP Code 84087 (Woods Cross, UT): 35.0 years](median-age-84087.md) — source: <https://www.aptologia.com/us/studies/median-age/84087>
+- [Median Age in ZIP Code 84093 (Sandy, UT): 40.8 years](median-age-84093.md) — source: <https://www.aptologia.com/us/studies/median-age/84093>
+- [Median Age in ZIP Code 84097 (Orem, UT): 29.3 years](median-age-84097.md) — source: <https://www.aptologia.com/us/studies/median-age/84097>
+- [Median Age in ZIP Code 84102 (Salt Lake City, UT): 29.4 years](median-age-84102.md) — source: <https://www.aptologia.com/us/studies/median-age/84102>
+- [Median Age in ZIP Code 84104 (Salt Lake City, UT): 33.6 years](median-age-84104.md) — source: <https://www.aptologia.com/us/studies/median-age/84104>
+- [Median Age in ZIP Code 84105 (Salt Lake City, UT): 35.0 years](median-age-84105.md) — source: <https://www.aptologia.com/us/studies/median-age/84105>
+- [Median Age in ZIP Code 84115 (Salt Lake City, UT): 33.0 years](median-age-84115.md) — source: <https://www.aptologia.com/us/studies/median-age/84115>
+- [Median Age in ZIP Code 84121 (Salt Lake City, UT): 41.1 years](median-age-84121.md) — source: <https://www.aptologia.com/us/studies/median-age/84121>
+- [Median Age in ZIP Code 84123 (Salt Lake City, UT): 34.7 years](median-age-84123.md) — source: <https://www.aptologia.com/us/studies/median-age/84123>
+- [Median Age in ZIP Code 84321 (Logan, UT): 23.9 years](median-age-84321.md) — source: <https://www.aptologia.com/us/studies/median-age/84321>
+- [Median Age in ZIP Code 84335 (Smithfield, UT): 28.7 years](median-age-84335.md) — source: <https://www.aptologia.com/us/studies/median-age/84335>
+- [Median Age in ZIP Code 84414 (Ogden, UT): 33.3 years](median-age-84414.md) — source: <https://www.aptologia.com/us/studies/median-age/84414>
+- [Median Age in ZIP Code 84601 (Provo, UT): 25.9 years](median-age-84601.md) — source: <https://www.aptologia.com/us/studies/median-age/84601>
+- [Median Age in ZIP Code 84660 (Spanish Fork, UT): 28.3 years](median-age-84660.md) — source: <https://www.aptologia.com/us/studies/median-age/84660>
+- [Median Age in ZIP Code 85015 (Phoenix, AZ): 32.2 years](median-age-85015.md) — source: <https://www.aptologia.com/us/studies/median-age/85015>
+- [Median Age in ZIP Code 85027 (Phoenix, AZ): 36.4 years](median-age-85027.md) — source: <https://www.aptologia.com/us/studies/median-age/85027>
+- [Median Age in ZIP Code 85029 (Phoenix, AZ): 35.5 years](median-age-85029.md) — source: <https://www.aptologia.com/us/studies/median-age/85029>
+- [Median Age in ZIP Code 85032 (Phoenix, AZ): 38.0 years](median-age-85032.md) — source: <https://www.aptologia.com/us/studies/median-age/85032>
+- [Median Age in ZIP Code 85033 (Phoenix, AZ): 29.0 years](median-age-85033.md) — source: <https://www.aptologia.com/us/studies/median-age/85033>
+- [Median Age in ZIP Code 85041 (Phoenix, AZ): 33.6 years](median-age-85041.md) — source: <https://www.aptologia.com/us/studies/median-age/85041>
+- [Median Age in ZIP Code 85086 (Phoenix, AZ): 45.5 years](median-age-85086.md) — source: <https://www.aptologia.com/us/studies/median-age/85086>
+- [Median Age in ZIP Code 85142 (Queen Creek, AZ): 35.5 years](median-age-85142.md) — source: <https://www.aptologia.com/us/studies/median-age/85142>
+- [Median Age in ZIP Code 85143 (San Tan Valley, AZ): 37.4 years](median-age-85143.md) — source: <https://www.aptologia.com/us/studies/median-age/85143>
+- [Median Age in ZIP Code 85202 (Mesa, AZ): 33.7 years](median-age-85202.md) — source: <https://www.aptologia.com/us/studies/median-age/85202>
+- [Median Age in ZIP Code 85210 (Mesa, AZ): 32.1 years](median-age-85210.md) — source: <https://www.aptologia.com/us/studies/median-age/85210>
+- [Median Age in ZIP Code 85212 (Mesa, AZ): 34.1 years](median-age-85212.md) — source: <https://www.aptologia.com/us/studies/median-age/85212>
+- [Median Age in ZIP Code 85225 (Chandler, AZ): 35.0 years](median-age-85225.md) — source: <https://www.aptologia.com/us/studies/median-age/85225>
+- [Median Age in ZIP Code 85234 (Gilbert, AZ): 36.1 years](median-age-85234.md) — source: <https://www.aptologia.com/us/studies/median-age/85234>
+- [Median Age in ZIP Code 85281 (Tempe, AZ): 25.4 years](median-age-85281.md) — source: <https://www.aptologia.com/us/studies/median-age/85281>
+- [Median Age in ZIP Code 85283 (Tempe, AZ): 35.4 years](median-age-85283.md) — source: <https://www.aptologia.com/us/studies/median-age/85283>
+- [Median Age in ZIP Code 85302 (Glendale, AZ): 37.0 years](median-age-85302.md) — source: <https://www.aptologia.com/us/studies/median-age/85302>
+- [Median Age in ZIP Code 85308 (Glendale, AZ): 41.7 years](median-age-85308.md) — source: <https://www.aptologia.com/us/studies/median-age/85308>
+- [Median Age in ZIP Code 85353 (Tolleson, AZ): 29.0 years](median-age-85353.md) — source: <https://www.aptologia.com/us/studies/median-age/85353>
+- [Median Age in ZIP Code 85365 (Yuma, AZ): 35.6 years](median-age-85365.md) — source: <https://www.aptologia.com/us/studies/median-age/85365>
+- [Median Age in ZIP Code 85396 (Buckeye, AZ): 40.5 years](median-age-85396.md) — source: <https://www.aptologia.com/us/studies/median-age/85396>
+- [Median Age in ZIP Code 85711 (Tucson, AZ): 38.6 years](median-age-85711.md) — source: <https://www.aptologia.com/us/studies/median-age/85711>
+- [Median Age in ZIP Code 85730 (Tucson, AZ): 37.0 years](median-age-85730.md) — source: <https://www.aptologia.com/us/studies/median-age/85730>
+- [Median Age in ZIP Code 87031 (Los Lunas, NM): 38.0 years](median-age-87031.md) — source: <https://www.aptologia.com/us/studies/median-age/87031>
+- [Median Age in ZIP Code 87047 (Sandia Park, NM): 51.3 years](median-age-87047.md) — source: <https://www.aptologia.com/us/studies/median-age/87047>
+- [Median Age in ZIP Code 87059 (Tijeras, NM): 47.1 years](median-age-87059.md) — source: <https://www.aptologia.com/us/studies/median-age/87059>
+- [Median Age in ZIP Code 87106 (Albuquerque, NM): 32.0 years](median-age-87106.md) — source: <https://www.aptologia.com/us/studies/median-age/87106>
+- [Median Age in ZIP Code 87109 (Albuquerque, NM): 42.8 years](median-age-87109.md) — source: <https://www.aptologia.com/us/studies/median-age/87109>
+- [Median Age in ZIP Code 87120 (Albuquerque, NM): 40.2 years](median-age-87120.md) — source: <https://www.aptologia.com/us/studies/median-age/87120>
+- [Median Age in ZIP Code 87144 (Rio Rancho, NM): 38.3 years](median-age-87144.md) — source: <https://www.aptologia.com/us/studies/median-age/87144>
+- [Median Age in ZIP Code 87327 (Zuni, NM): 35.5 years](median-age-87327.md) — source: <https://www.aptologia.com/us/studies/median-age/87327>
+- [Median Age in ZIP Code 87375 (Yatahey, NM): 38.3 years](median-age-87375.md) — source: <https://www.aptologia.com/us/studies/median-age/87375>
+- [Median Age in ZIP Code 87401 (Farmington, NM): 37.8 years](median-age-87401.md) — source: <https://www.aptologia.com/us/studies/median-age/87401>
+- [Median Age in ZIP Code 87402 (Farmington, NM): 39.9 years](median-age-87402.md) — source: <https://www.aptologia.com/us/studies/median-age/87402>
+- [Median Age in ZIP Code 87410 (Aztec, NM): 41.8 years](median-age-87410.md) — source: <https://www.aptologia.com/us/studies/median-age/87410>
+- [Median Age in ZIP Code 87413 (Bloomfield, NM): 32.7 years](median-age-87413.md) — source: <https://www.aptologia.com/us/studies/median-age/87413>
+- [Median Age in ZIP Code 87557 (Ranchos De Taos, NM): 39.3 years](median-age-87557.md) — source: <https://www.aptologia.com/us/studies/median-age/87557>
+- [Median Age in ZIP Code 87701 (Las Vegas, NM): 45.7 years](median-age-87701.md) — source: <https://www.aptologia.com/us/studies/median-age/87701>
+- [Median Age in ZIP Code 87740 (Raton, NM): 45.7 years](median-age-87740.md) — source: <https://www.aptologia.com/us/studies/median-age/87740>
+- [Median Age in ZIP Code 88001 (Las Cruces, NM): 28.8 years](median-age-88001.md) — source: <https://www.aptologia.com/us/studies/median-age/88001>
+- [Median Age in ZIP Code 88011 (Las Cruces, NM): 41.1 years](median-age-88011.md) — source: <https://www.aptologia.com/us/studies/median-age/88011>
+- [Median Age in ZIP Code 88061 (Silver City, NM): 49.5 years](median-age-88061.md) — source: <https://www.aptologia.com/us/studies/median-age/88061>
+- [Median Age in ZIP Code 88081 (Chaparral, NM): 32.4 years](median-age-88081.md) — source: <https://www.aptologia.com/us/studies/median-age/88081>
+- [Median Age in ZIP Code 88130 (Portales, NM): 30.0 years](median-age-88130.md) — source: <https://www.aptologia.com/us/studies/median-age/88130>
+- [Median Age in ZIP Code 88203 (Roswell, NM): 37.6 years](median-age-88203.md) — source: <https://www.aptologia.com/us/studies/median-age/88203>
+- [Median Age in ZIP Code 88240 (Hobbs, NM): 31.2 years](median-age-88240.md) — source: <https://www.aptologia.com/us/studies/median-age/88240>
+- [Median Age in ZIP Code 88401 (Tucumcari, NM): 47.8 years](median-age-88401.md) — source: <https://www.aptologia.com/us/studies/median-age/88401>
+- [Median Age in ZIP Code 89030 (North Las Vegas, NV): 30.4 years](median-age-89030.md) — source: <https://www.aptologia.com/us/studies/median-age/89030>
+- [Median Age in ZIP Code 89074 (Henderson, NV): 40.5 years](median-age-89074.md) — source: <https://www.aptologia.com/us/studies/median-age/89074>
+- [Median Age in ZIP Code 89104 (Las Vegas, NV): 38.6 years](median-age-89104.md) — source: <https://www.aptologia.com/us/studies/median-age/89104>
+- [Median Age in ZIP Code 89115 (Las Vegas, NV): 28.7 years](median-age-89115.md) — source: <https://www.aptologia.com/us/studies/median-age/89115>
+- [Median Age in ZIP Code 89117 (Las Vegas, NV): 41.1 years](median-age-89117.md) — source: <https://www.aptologia.com/us/studies/median-age/89117>
+- [Median Age in ZIP Code 89120 (Las Vegas, NV): 40.0 years](median-age-89120.md) — source: <https://www.aptologia.com/us/studies/median-age/89120>
+- [Median Age in ZIP Code 89122 (Las Vegas, NV): 37.8 years](median-age-89122.md) — source: <https://www.aptologia.com/us/studies/median-age/89122>
+- [Median Age in ZIP Code 89128 (Las Vegas, NV): 39.5 years](median-age-89128.md) — source: <https://www.aptologia.com/us/studies/median-age/89128>
+- [Median Age in ZIP Code 89130 (Las Vegas, NV): 41.0 years](median-age-89130.md) — source: <https://www.aptologia.com/us/studies/median-age/89130>
+- [Median Age in ZIP Code 89131 (Las Vegas, NV): 42.0 years](median-age-89131.md) — source: <https://www.aptologia.com/us/studies/median-age/89131>
+- [Median Age in ZIP Code 89142 (Las Vegas, NV): 33.2 years](median-age-89142.md) — source: <https://www.aptologia.com/us/studies/median-age/89142>
+- [Median Age in ZIP Code 89143 (Las Vegas, NV): 33.0 years](median-age-89143.md) — source: <https://www.aptologia.com/us/studies/median-age/89143>
+- [Median Age in ZIP Code 89145 (Las Vegas, NV): 41.9 years](median-age-89145.md) — source: <https://www.aptologia.com/us/studies/median-age/89145>
+- [Median Age in ZIP Code 89169 (Las Vegas, NV): 38.2 years](median-age-89169.md) — source: <https://www.aptologia.com/us/studies/median-age/89169>
+- [Median Age in ZIP Code 89403 (Dayton, NV): 46.7 years](median-age-89403.md) — source: <https://www.aptologia.com/us/studies/median-age/89403>
+- [Median Age in ZIP Code 89431 (Sparks, NV): 35.6 years](median-age-89431.md) — source: <https://www.aptologia.com/us/studies/median-age/89431>
+- [Median Age in ZIP Code 89434 (Sparks, NV): 37.8 years](median-age-89434.md) — source: <https://www.aptologia.com/us/studies/median-age/89434>
+- [Median Age in ZIP Code 89506 (Reno, NV): 35.7 years](median-age-89506.md) — source: <https://www.aptologia.com/us/studies/median-age/89506>
+- [Median Age in ZIP Code 89509 (Reno, NV): 41.4 years](median-age-89509.md) — source: <https://www.aptologia.com/us/studies/median-age/89509>
+- [Median Age in ZIP Code 89511 (Reno, NV): 46.0 years](median-age-89511.md) — source: <https://www.aptologia.com/us/studies/median-age/89511>
+- [Median Age in ZIP Code 89701 (Carson City, NV): 41.3 years](median-age-89701.md) — source: <https://www.aptologia.com/us/studies/median-age/89701>
+- [Median Age in ZIP Code 90011 (Los Angeles, CA): 31.5 years](median-age-90011.md) — source: <https://www.aptologia.com/us/studies/median-age/90011>
+- [Median Age in ZIP Code 90044 (Los Angeles, CA): 31.7 years](median-age-90044.md) — source: <https://www.aptologia.com/us/studies/median-age/90044>
+- [Median Age in ZIP Code 90201 (Bell Gardens, CA): 32.6 years](median-age-90201.md) — source: <https://www.aptologia.com/us/studies/median-age/90201>
+- [Median Age in ZIP Code 91706 (Baldwin Park, CA): 38.2 years](median-age-91706.md) — source: <https://www.aptologia.com/us/studies/median-age/91706>
+- [Median Age in ZIP Code 91709 (Chino Hills, CA): 40.6 years](median-age-91709.md) — source: <https://www.aptologia.com/us/studies/median-age/91709>
+- [Median Age in ZIP Code 91730 (Rancho Cucamonga, CA): 36.3 years](median-age-91730.md) — source: <https://www.aptologia.com/us/studies/median-age/91730>
+- [Median Age in ZIP Code 91744 (La Puente, CA): 37.6 years](median-age-91744.md) — source: <https://www.aptologia.com/us/studies/median-age/91744>
+- [Median Age in ZIP Code 91910 (Chula Vista, CA): 38.0 years](median-age-91910.md) — source: <https://www.aptologia.com/us/studies/median-age/91910>
+- [Median Age in ZIP Code 91911 (Chula Vista, CA): 36.9 years](median-age-91911.md) — source: <https://www.aptologia.com/us/studies/median-age/91911>
+- [Median Age in ZIP Code 92021 (El Cajon, CA): 36.3 years](median-age-92021.md) — source: <https://www.aptologia.com/us/studies/median-age/92021>
+- [Median Age in ZIP Code 92201 (Indio, CA): 37.5 years](median-age-92201.md) — source: <https://www.aptologia.com/us/studies/median-age/92201>
+- [Median Age in ZIP Code 92407 (San Bernardino, CA): 30.4 years](median-age-92407.md) — source: <https://www.aptologia.com/us/studies/median-age/92407>
+- [Median Age in ZIP Code 92563 (Murrieta, CA): 35.7 years](median-age-92563.md) — source: <https://www.aptologia.com/us/studies/median-age/92563>
+- [Median Age in ZIP Code 92592 (Temecula, CA): 37.6 years](median-age-92592.md) — source: <https://www.aptologia.com/us/studies/median-age/92592>
+- [Median Age in ZIP Code 92683 (Westminster, CA): 43.2 years](median-age-92683.md) — source: <https://www.aptologia.com/us/studies/median-age/92683>
+- [Median Age in ZIP Code 92882 (Corona, CA): 37.2 years](median-age-92882.md) — source: <https://www.aptologia.com/us/studies/median-age/92882>
+- [Median Age in ZIP Code 93033 (Oxnard, CA): 31.9 years](median-age-93033.md) — source: <https://www.aptologia.com/us/studies/median-age/93033>
+- [Median Age in ZIP Code 93230 (Hanford, CA): 33.4 years](median-age-93230.md) — source: <https://www.aptologia.com/us/studies/median-age/93230>
+- [Median Age in ZIP Code 93536 (Lancaster, CA): 36.8 years](median-age-93536.md) — source: <https://www.aptologia.com/us/studies/median-age/93536>
+- [Median Age in ZIP Code 93722 (Fresno, CA): 32.3 years](median-age-93722.md) — source: <https://www.aptologia.com/us/studies/median-age/93722>
+- [Median Age in ZIP Code 94110 (San Francisco, CA): 39.3 years](median-age-94110.md) — source: <https://www.aptologia.com/us/studies/median-age/94110>
+- [Median Age in ZIP Code 94536 (Fremont, CA): 38.9 years](median-age-94536.md) — source: <https://www.aptologia.com/us/studies/median-age/94536>
+- [Median Age in ZIP Code 94541 (Hayward, CA): 38.2 years](median-age-94541.md) — source: <https://www.aptologia.com/us/studies/median-age/94541>
+- [Median Age in ZIP Code 95020 (Gilroy, CA): 37.6 years](median-age-95020.md) — source: <https://www.aptologia.com/us/studies/median-age/95020>
+- [Median Age in ZIP Code 95035 (Milpitas, CA): 36.8 years](median-age-95035.md) — source: <https://www.aptologia.com/us/studies/median-age/95035>
+- [Median Age in ZIP Code 96703 (Anahola, HI): 39.6 years](median-age-96703.md) — source: <https://www.aptologia.com/us/studies/median-age/96703>
+- [Median Age in ZIP Code 96708 (Haiku, HI): 41.6 years](median-age-96708.md) — source: <https://www.aptologia.com/us/studies/median-age/96708>
+- [Median Age in ZIP Code 96714 (Hanalei, HI): 41.2 years](median-age-96714.md) — source: <https://www.aptologia.com/us/studies/median-age/96714>
+- [Median Age in ZIP Code 96716 (Hanapepe, HI): 39.9 years](median-age-96716.md) — source: <https://www.aptologia.com/us/studies/median-age/96716>
+- [Median Age in ZIP Code 96717 (Hauula, HI): 34.6 years](median-age-96717.md) — source: <https://www.aptologia.com/us/studies/median-age/96717>
+- [Median Age in ZIP Code 96729 (Hoolehua, HI): 39.2 years](median-age-96729.md) — source: <https://www.aptologia.com/us/studies/median-age/96729>
+- [Median Age in ZIP Code 96730 (Kaaawa, HI): 41.0 years](median-age-96730.md) — source: <https://www.aptologia.com/us/studies/median-age/96730>
+- [Median Age in ZIP Code 96738 (Waikoloa, HI): 40.3 years](median-age-96738.md) — source: <https://www.aptologia.com/us/studies/median-age/96738>
+- [Median Age in ZIP Code 96743 (Kamuela, HI): 48.6 years](median-age-96743.md) — source: <https://www.aptologia.com/us/studies/median-age/96743>
+- [Median Age in ZIP Code 96744 (Kaneohe, HI): 43.8 years](median-age-96744.md) — source: <https://www.aptologia.com/us/studies/median-age/96744>
+- [Median Age in ZIP Code 96755 (Kapaau, HI): 45.5 years](median-age-96755.md) — source: <https://www.aptologia.com/us/studies/median-age/96755>
+- [Median Age in ZIP Code 96757 (Kualapuu, HI): 29.1 years](median-age-96757.md) — source: <https://www.aptologia.com/us/studies/median-age/96757>
+- [Median Age in ZIP Code 96763 (Lanai City, HI): 42.7 years](median-age-96763.md) — source: <https://www.aptologia.com/us/studies/median-age/96763>
+- [Median Age in ZIP Code 96766 (Lihue, HI): 40.2 years](median-age-96766.md) — source: <https://www.aptologia.com/us/studies/median-age/96766>
+- [Median Age in ZIP Code 96768 (Makawao, HI): 43.6 years](median-age-96768.md) — source: <https://www.aptologia.com/us/studies/median-age/96768>
+- [Median Age in ZIP Code 96771 (Mountain View, HI): 39.4 years](median-age-96771.md) — source: <https://www.aptologia.com/us/studies/median-age/96771>
+- [Median Age in ZIP Code 96774 (Ookala, HI): 38.3 years](median-age-96774.md) — source: <https://www.aptologia.com/us/studies/median-age/96774>
+- [Median Age in ZIP Code 96776 (Paauilo, HI): 39.3 years](median-age-96776.md) — source: <https://www.aptologia.com/us/studies/median-age/96776>
+- [Median Age in ZIP Code 96778 (Pahoa, HI): 47.5 years](median-age-96778.md) — source: <https://www.aptologia.com/us/studies/median-age/96778>
+- [Median Age in ZIP Code 96783 (Pepeekeo, HI): 33.8 years](median-age-96783.md) — source: <https://www.aptologia.com/us/studies/median-age/96783>
+- [Median Age in ZIP Code 96791 (Waialua, HI): 47.5 years](median-age-96791.md) — source: <https://www.aptologia.com/us/studies/median-age/96791>
+- [Median Age in ZIP Code 96795 (Waimanalo, HI): 39.4 years](median-age-96795.md) — source: <https://www.aptologia.com/us/studies/median-age/96795>
+- [Median Age in ZIP Code 96813 (Honolulu, HI): 42.8 years](median-age-96813.md) — source: <https://www.aptologia.com/us/studies/median-age/96813>
+- [Median Age in ZIP Code 96814 (Honolulu, HI): 44.2 years](median-age-96814.md) — source: <https://www.aptologia.com/us/studies/median-age/96814>
+- [Median Age in ZIP Code 96815 (Honolulu, HI): 49.4 years](median-age-96815.md) — source: <https://www.aptologia.com/us/studies/median-age/96815>
+- [Median Age in ZIP Code 96818 (Honolulu, HI): 33.9 years](median-age-96818.md) — source: <https://www.aptologia.com/us/studies/median-age/96818>
+- [Median Age in ZIP Code 96819 (Honolulu, HI): 40.1 years](median-age-96819.md) — source: <https://www.aptologia.com/us/studies/median-age/96819>
+- [Median Age in ZIP Code 96821 (Honolulu, HI): 50.7 years](median-age-96821.md) — source: <https://www.aptologia.com/us/studies/median-age/96821>
+- [Median Age in ZIP Code 96822 (Honolulu, HI): 42.8 years](median-age-96822.md) — source: <https://www.aptologia.com/us/studies/median-age/96822>
+- [Median Age in ZIP Code 96857 (Schofield Barracks, HI): 22.2 years](median-age-96857.md) — source: <https://www.aptologia.com/us/studies/median-age/96857>
+- [Median Age in ZIP Code 97005 (Beaverton, OR): 37.2 years](median-age-97005.md) — source: <https://www.aptologia.com/us/studies/median-age/97005>
+- [Median Age in ZIP Code 97007 (Beaverton, OR): 41.2 years](median-age-97007.md) — source: <https://www.aptologia.com/us/studies/median-age/97007>
+- [Median Age in ZIP Code 97013 (Canby, OR): 43.3 years](median-age-97013.md) — source: <https://www.aptologia.com/us/studies/median-age/97013>
+- [Median Age in ZIP Code 97015 (Clackamas, OR): 38.3 years](median-age-97015.md) — source: <https://www.aptologia.com/us/studies/median-age/97015>
+- [Median Age in ZIP Code 97035 (Lake Oswego, OR): 44.6 years](median-age-97035.md) — source: <https://www.aptologia.com/us/studies/median-age/97035>
+- [Median Age in ZIP Code 97045 (Oregon City, OR): 40.3 years](median-age-97045.md) — source: <https://www.aptologia.com/us/studies/median-age/97045>
+- [Median Age in ZIP Code 97068 (West Linn, OR): 43.7 years](median-age-97068.md) — source: <https://www.aptologia.com/us/studies/median-age/97068>
+- [Median Age in ZIP Code 97080 (Gresham, OR): 38.9 years](median-age-97080.md) — source: <https://www.aptologia.com/us/studies/median-age/97080>
+- [Median Age in ZIP Code 97124 (Hillsboro, OR): 34.7 years](median-age-97124.md) — source: <https://www.aptologia.com/us/studies/median-age/97124>
+- [Median Age in ZIP Code 97128 (Mcminnville, OR): 40.4 years](median-age-97128.md) — source: <https://www.aptologia.com/us/studies/median-age/97128>
+- [Median Age in ZIP Code 97132 (Newberg, OR): 36.9 years](median-age-97132.md) — source: <https://www.aptologia.com/us/studies/median-age/97132>
+- [Median Age in ZIP Code 97140 (Sherwood, OR): 37.6 years](median-age-97140.md) — source: <https://www.aptologia.com/us/studies/median-age/97140>
+- [Median Age in ZIP Code 97202 (Portland, OR): 37.8 years](median-age-97202.md) — source: <https://www.aptologia.com/us/studies/median-age/97202>
+- [Median Age in ZIP Code 97220 (Portland, OR): 41.1 years](median-age-97220.md) — source: <https://www.aptologia.com/us/studies/median-age/97220>
+- [Median Age in ZIP Code 97229 (Portland, OR): 38.4 years](median-age-97229.md) — source: <https://www.aptologia.com/us/studies/median-age/97229>
+- [Median Age in ZIP Code 97230 (Portland, OR): 38.7 years](median-age-97230.md) — source: <https://www.aptologia.com/us/studies/median-age/97230>
+- [Median Age in ZIP Code 97233 (Portland, OR): 38.0 years](median-age-97233.md) — source: <https://www.aptologia.com/us/studies/median-age/97233>
+- [Median Age in ZIP Code 97236 (Portland, OR): 37.7 years](median-age-97236.md) — source: <https://www.aptologia.com/us/studies/median-age/97236>
+- [Median Age in ZIP Code 97302 (Salem, OR): 41.2 years](median-age-97302.md) — source: <https://www.aptologia.com/us/studies/median-age/97302>
+- [Median Age in ZIP Code 97303 (Salem, OR): 37.6 years](median-age-97303.md) — source: <https://www.aptologia.com/us/studies/median-age/97303>
+- [Median Age in ZIP Code 97304 (Salem, OR): 39.0 years](median-age-97304.md) — source: <https://www.aptologia.com/us/studies/median-age/97304>
+- [Median Age in ZIP Code 97306 (Salem, OR): 38.5 years](median-age-97306.md) — source: <https://www.aptologia.com/us/studies/median-age/97306>
+- [Median Age in ZIP Code 97317 (Salem, OR): 40.2 years](median-age-97317.md) — source: <https://www.aptologia.com/us/studies/median-age/97317>
+- [Median Age in ZIP Code 97404 (Eugene, OR): 41.4 years](median-age-97404.md) — source: <https://www.aptologia.com/us/studies/median-age/97404>
+- [Median Age in ZIP Code 97477 (Springfield, OR): 39.1 years](median-age-97477.md) — source: <https://www.aptologia.com/us/studies/median-age/97477>
+- [Median Age in ZIP Code 97478 (Springfield, OR): 39.7 years](median-age-97478.md) — source: <https://www.aptologia.com/us/studies/median-age/97478>
+- [Median Age in ZIP Code 97504 (Medford, OR): 41.0 years](median-age-97504.md) — source: <https://www.aptologia.com/us/studies/median-age/97504>
+- [Median Age in ZIP Code 97702 (Bend, OR): 42.8 years](median-age-97702.md) — source: <https://www.aptologia.com/us/studies/median-age/97702>
+- [Median Age in ZIP Code 97703 (Bend, OR): 46.0 years](median-age-97703.md) — source: <https://www.aptologia.com/us/studies/median-age/97703>
+- [Median Age in ZIP Code 97754 (Prineville, OR): 44.1 years](median-age-97754.md) — source: <https://www.aptologia.com/us/studies/median-age/97754>
+- [Median Age in ZIP Code 97756 (Redmond, OR): 38.7 years](median-age-97756.md) — source: <https://www.aptologia.com/us/studies/median-age/97756>
+- [Median Age in ZIP Code 98001 (Auburn, WA): 39.2 years](median-age-98001.md) — source: <https://www.aptologia.com/us/studies/median-age/98001>
+- [Median Age in ZIP Code 98003 (Federal Way, WA): 35.7 years](median-age-98003.md) — source: <https://www.aptologia.com/us/studies/median-age/98003>
+- [Median Age in ZIP Code 98032 (Kent, WA): 32.9 years](median-age-98032.md) — source: <https://www.aptologia.com/us/studies/median-age/98032>
+- [Median Age in ZIP Code 98042 (Kent, WA): 39.0 years](median-age-98042.md) — source: <https://www.aptologia.com/us/studies/median-age/98042>
+- [Median Age in ZIP Code 98058 (Renton, WA): 38.2 years](median-age-98058.md) — source: <https://www.aptologia.com/us/studies/median-age/98058>
+- [Median Age in ZIP Code 98092 (Auburn, WA): 36.5 years](median-age-98092.md) — source: <https://www.aptologia.com/us/studies/median-age/98092>
+- [Median Age in ZIP Code 98115 (Seattle, WA): 37.5 years](median-age-98115.md) — source: <https://www.aptologia.com/us/studies/median-age/98115>
+- [Median Age in ZIP Code 98122 (Seattle, WA): 32.4 years](median-age-98122.md) — source: <https://www.aptologia.com/us/studies/median-age/98122>
+- [Median Age in ZIP Code 98125 (Seattle, WA): 37.3 years](median-age-98125.md) — source: <https://www.aptologia.com/us/studies/median-age/98125>
+- [Median Age in ZIP Code 98133 (Seattle, WA): 39.7 years](median-age-98133.md) — source: <https://www.aptologia.com/us/studies/median-age/98133>
+- [Median Age in ZIP Code 98168 (Seattle, WA): 38.0 years](median-age-98168.md) — source: <https://www.aptologia.com/us/studies/median-age/98168>
+- [Median Age in ZIP Code 98203 (Everett, WA): 40.6 years](median-age-98203.md) — source: <https://www.aptologia.com/us/studies/median-age/98203>
+- [Median Age in ZIP Code 98208 (Everett, WA): 37.4 years](median-age-98208.md) — source: <https://www.aptologia.com/us/studies/median-age/98208>
+- [Median Age in ZIP Code 98226 (Bellingham, WA): 41.1 years](median-age-98226.md) — source: <https://www.aptologia.com/us/studies/median-age/98226>
+- [Median Age in ZIP Code 98277 (Oak Harbor, WA): 34.9 years](median-age-98277.md) — source: <https://www.aptologia.com/us/studies/median-age/98277>
+- [Median Age in ZIP Code 98444 (Tacoma, WA): 33.6 years](median-age-98444.md) — source: <https://www.aptologia.com/us/studies/median-age/98444>
+- [Median Age in ZIP Code 98513 (Olympia, WA): 38.2 years](median-age-98513.md) — source: <https://www.aptologia.com/us/studies/median-age/98513>
+- [Median Age in ZIP Code 98801 (Wenatchee, WA): 37.0 years](median-age-98801.md) — source: <https://www.aptologia.com/us/studies/median-age/98801>
+- [Median Age in ZIP Code 98837 (Moses Lake, WA): 34.4 years](median-age-98837.md) — source: <https://www.aptologia.com/us/studies/median-age/98837>
+- [Median Age in ZIP Code 98902 (Yakima, WA): 34.0 years](median-age-98902.md) — source: <https://www.aptologia.com/us/studies/median-age/98902>
+- [Median Age in ZIP Code 98926 (Ellensburg, WA): 30.2 years](median-age-98926.md) — source: <https://www.aptologia.com/us/studies/median-age/98926>
+- [Median Age in ZIP Code 99205 (Spokane, WA): 37.0 years](median-age-99205.md) — source: <https://www.aptologia.com/us/studies/median-age/99205>
+- [Median Age in ZIP Code 99301 (Pasco, WA): 30.6 years](median-age-99301.md) — source: <https://www.aptologia.com/us/studies/median-age/99301>
+- [Median Age in ZIP Code 99501 (Anchorage, AK): 38.2 years](median-age-99501.md) — source: <https://www.aptologia.com/us/studies/median-age/99501>
+- [Median Age in ZIP Code 99505 (Jber, AK): 21.5 years](median-age-99505.md) — source: <https://www.aptologia.com/us/studies/median-age/99505>
+- [Median Age in ZIP Code 99515 (Anchorage, AK): 37.3 years](median-age-99515.md) — source: <https://www.aptologia.com/us/studies/median-age/99515>
+- [Median Age in ZIP Code 99517 (Anchorage, AK): 39.7 years](median-age-99517.md) — source: <https://www.aptologia.com/us/studies/median-age/99517>
+- [Median Age in ZIP Code 99574 (Cordova, AK): 37.9 years](median-age-99574.md) — source: <https://www.aptologia.com/us/studies/median-age/99574>
+- [Median Age in ZIP Code 99577 (Eagle River, AK): 33.8 years](median-age-99577.md) — source: <https://www.aptologia.com/us/studies/median-age/99577>
+- [Median Age in ZIP Code 99604 (Hooper Bay, AK): 27.8 years](median-age-99604.md) — source: <https://www.aptologia.com/us/studies/median-age/99604>
+- [Median Age in ZIP Code 99620 (Kotlik, AK): 18.0 years](median-age-99620.md) — source: <https://www.aptologia.com/us/studies/median-age/99620>
+- [Median Age in ZIP Code 99621 (Kwethluk, AK): 24.1 years](median-age-99621.md) — source: <https://www.aptologia.com/us/studies/median-age/99621>
+- [Median Age in ZIP Code 99652 (Big Lake, AK): 40.2 years](median-age-99652.md) — source: <https://www.aptologia.com/us/studies/median-age/99652>
+- [Median Age in ZIP Code 99658 (Saint Marys, AK): 26.6 years](median-age-99658.md) — source: <https://www.aptologia.com/us/studies/median-age/99658>
+- [Median Age in ZIP Code 99664 (Seward, AK): 42.0 years](median-age-99664.md) — source: <https://www.aptologia.com/us/studies/median-age/99664>
+- [Median Age in ZIP Code 99678 (Togiak, AK): 27.6 years](median-age-99678.md) — source: <https://www.aptologia.com/us/studies/median-age/99678>
+- [Median Age in ZIP Code 99685 (Unalaska, AK): 39.7 years](median-age-99685.md) — source: <https://www.aptologia.com/us/studies/median-age/99685>
+- [Median Age in ZIP Code 99701 (Fairbanks, AK): 33.5 years](median-age-99701.md) — source: <https://www.aptologia.com/us/studies/median-age/99701>
+- [Median Age in ZIP Code 99705 (North Pole, AK): 33.6 years](median-age-99705.md) — source: <https://www.aptologia.com/us/studies/median-age/99705>
+- [Median Age in ZIP Code 99709 (Fairbanks, AK): 37.2 years](median-age-99709.md) — source: <https://www.aptologia.com/us/studies/median-age/99709>
+- [Median Age in ZIP Code 99714 (Salcha, AK): 52.9 years](median-age-99714.md) — source: <https://www.aptologia.com/us/studies/median-age/99714>
+- [Median Age in ZIP Code 99737 (Delta Junction, AK): 37.4 years](median-age-99737.md) — source: <https://www.aptologia.com/us/studies/median-age/99737>
+- [Median Age in ZIP Code 99752 (Kotzebue, AK): 31.2 years](median-age-99752.md) — source: <https://www.aptologia.com/us/studies/median-age/99752>
+- [Median Age in ZIP Code 99760 (Nenana, AK): 44.0 years](median-age-99760.md) — source: <https://www.aptologia.com/us/studies/median-age/99760>
+- [Median Age in ZIP Code 99762 (Nome, AK): 31.3 years](median-age-99762.md) — source: <https://www.aptologia.com/us/studies/median-age/99762>
+- [Median Age in ZIP Code 99921 (Craig, AK): 49.3 years](median-age-99921.md) — source: <https://www.aptologia.com/us/studies/median-age/99921>
+- [Median Age in ZIP Code 99929 (Wrangell, AK): 48.1 years](median-age-99929.md) — source: <https://www.aptologia.com/us/studies/median-age/99929>
+- [Median Age in Aberdeen, ID: 28.2 years](median-age-aberdeen-id.md) — source: <https://www.aptologia.com/us/studies/median-age/aberdeen-id>
+- [Median Age in Aberdeen, IN: 56.1 years](median-age-aberdeen-in.md) — source: <https://www.aptologia.com/us/studies/median-age/aberdeen-in>
+- [Median Age in Abilene, KS: 44.0 years](median-age-abilene-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/abilene-ks>
+- [Median Age in Acadia Parish, LA: 37.1 years](median-age-acadia-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/acadia-parish-la>
+- [Median Age in Accomack County, VA: 47.6 years](median-age-accomack-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/accomack-county-va>
+- [Median Age in Ada County, ID: 38.4 years](median-age-ada-county-id.md) — source: <https://www.aptologia.com/us/studies/median-age/ada-county-id>
+- [Median Age in Adair County, IA: 42.4 years](median-age-adair-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/adair-county-ia>
+- [Median Age in Adair County, MO: 30.2 years](median-age-adair-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/adair-county-mo>
+- [Median Age in Adams County, IL: 41.4 years](median-age-adams-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/adams-county-il>
+- [Median Age in Adams County, NE: 38.7 years](median-age-adams-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/adams-county-ne>
+- [Median Age in Adams County, WI: 55.7 years](median-age-adams-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/adams-county-wi>
+- [Median Age in Ahuimanu, HI: 40.2 years](median-age-ahuimanu-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/ahuimanu-hi>
+- [Median Age in Aiea, HI: 45.0 years](median-age-aiea-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/aiea-hi>
+- [Median Age in Aiken County, SC: 42.0 years](median-age-aiken-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/aiken-county-sc>
+- [Median Age in Alachua County, FL: 32.3 years](median-age-alachua-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/alachua-county-fl>
+- [Median Age in Alafaya, FL: 37.1 years](median-age-alafaya-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/alafaya-fl>
+- [Median Age in Alameda County, CA: 39.0 years](median-age-alameda-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/alameda-county-ca>
+- [Median Age in Alamogordo, NM: 37.1 years](median-age-alamogordo-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/alamogordo-nm>
+- [Median Age in Alamosa County, CO: 33.2 years](median-age-alamosa-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/alamosa-county-co>
+- [Median Age in Albany, GA: 34.9 years](median-age-albany-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/albany-ga>
+- [Median Age in Albany, OR: 37.7 years](median-age-albany-or.md) — source: <https://www.aptologia.com/us/studies/median-age/albany-or>
+- [Median Age in Albemarle County, VA: 39.7 years](median-age-albemarle-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/albemarle-county-va>
+- [Median Age in Albion, MI: 25.8 years](median-age-albion-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/albion-mi>
+- [Median Age in Alcoa, TN: 35.6 years](median-age-alcoa-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/alcoa-tn>
+- [Median Age in Alderson, WV: 53.3 years](median-age-alderson-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/alderson-wv>
+- [Median Age in Aleutians East Borough, AK: 40.8 years](median-age-aleutians-east-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/aleutians-east-borough-ak>
+- [Median Age in Alexander County, IL: 48.0 years](median-age-alexander-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/alexander-county-il>
+- [Median Age in Alexandria city, VA: 37.7 years](median-age-alexandria-city-va.md) — source: <https://www.aptologia.com/us/studies/median-age/alexandria-city-va>
+- [Median Age in Alexandria, KY: 37.9 years](median-age-alexandria-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/alexandria-ky>
+- [Median Age in Alexandria, LA: 37.6 years](median-age-alexandria-la.md) — source: <https://www.aptologia.com/us/studies/median-age/alexandria-la>
+- [Median Age in Alexandria, TN: 31.2 years](median-age-alexandria-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/alexandria-tn>
+- [Median Age in Alger County, MI: 49.1 years](median-age-alger-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/alger-county-mi>
+- [Median Age in Allamakee County, IA: 43.1 years](median-age-allamakee-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/allamakee-county-ia>
+- [Median Age in Allegan County, MI: 41.0 years](median-age-allegan-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/allegan-county-mi>
+- [Median Age in Allegany County, MD: 41.2 years](median-age-allegany-county-md.md) — source: <https://www.aptologia.com/us/studies/median-age/allegany-county-md>
+- [Median Age in Alleghany County, NC: 52.6 years](median-age-alleghany-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/alleghany-county-nc>
+- [Median Age in Alleghany County, VA: 48.3 years](median-age-alleghany-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/alleghany-county-va>
+- [Median Age in Allegheny County, PA: 40.6 years](median-age-allegheny-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/allegheny-county-pa>
+- [Median Age in Allen County, IN: 36.2 years](median-age-allen-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/allen-county-in>
+- [Median Age in Allen County, KS: 41.2 years](median-age-allen-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/allen-county-ks>
+- [Median Age in Allen County, OH: 39.7 years](median-age-allen-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/allen-county-oh>
+- [Median Age in Allen Park, MI: 43.1 years](median-age-allen-park-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/allen-park-mi>
+- [Median Age in Allendale, MI: 21.5 years](median-age-allendale-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/allendale-mi>
+- [Median Age in Allison Park, PA: 42.2 years](median-age-allison-park-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/allison-park-pa>
+- [Median Age in Allyn, WA: 58.4 years](median-age-allyn-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/allyn-wa>
+- [Median Age in Alma, AR: 27.2 years](median-age-alma-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/alma-ar>
+- [Median Age in Aloha, OR: 37.2 years](median-age-aloha-or.md) — source: <https://www.aptologia.com/us/studies/median-age/aloha-or>
+- [Median Age in Altoona, IA: 36.1 years](median-age-altoona-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/altoona-ia>
+- [Median Age in Altus, OK: 33.7 years](median-age-altus-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/altus-ok>
+- [Median Age in Amador County, CA: 49.7 years](median-age-amador-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/amador-county-ca>
+- [Median Age in Amelia County, VA: 44.7 years](median-age-amelia-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/amelia-county-va>
+- [Median Age in Ames, IA: 23.3 years](median-age-ames-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/ames-ia>
+- [Median Age in Amory, MS: 42.6 years](median-age-amory-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/amory-ms>
+- [Median Age in Anchorage Municipality, AK: 35.2 years](median-age-anchorage-municipality-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/anchorage-municipality-ak>
+- [Median Age in Anderson County, KY: 41.7 years](median-age-anderson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/anderson-county-ky>
+- [Median Age in Anderson County, SC: 40.6 years](median-age-anderson-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/anderson-county-sc>
+- [Median Age in Anderson County, TX: 39.7 years](median-age-anderson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/anderson-county-tx>
+- [Median Age in Anderson, SC: 32.7 years](median-age-anderson-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/anderson-sc>
+- [Median Age in Andover, KS: 35.9 years](median-age-andover-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/andover-ks>
+- [Median Age in Andrew County, MO: 42.5 years](median-age-andrew-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/andrew-county-mo>
+- [Median Age in Andrews AFB, MD: 24.4 years](median-age-andrews-afb-md.md) — source: <https://www.aptologia.com/us/studies/median-age/andrews-afb-md>
+- [Median Age in Ansonia, CT: 40.1 years](median-age-ansonia-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/ansonia-ct>
+- [Median Age in Antelope County, NE: 42.4 years](median-age-antelope-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/antelope-county-ne>
+- [Median Age in Antrim, NH: 46.3 years](median-age-antrim-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/antrim-nh>
+- [Median Age in Appanoose County, IA: 43.5 years](median-age-appanoose-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/appanoose-county-ia>
+- [Median Age in Appleton, WI: 37.5 years](median-age-appleton-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/appleton-wi>
+- [Median Age in Archer County, TX: 42.8 years](median-age-archer-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/archer-county-tx>
+- [Median Age in Ardmore, PA: 38.4 years](median-age-ardmore-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/ardmore-pa>
+- [Median Age in Arenac County, MI: 50.2 years](median-age-arenac-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/arenac-county-mi>
+- [Median Age in Arkwright, SC: 26.8 years](median-age-arkwright-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/arkwright-sc>
+- [Median Age in Arlington, VA: 35.5 years](median-age-arlington-va.md) — source: <https://www.aptologia.com/us/studies/median-age/arlington-va>
+- [Median Age in Armstrong County, PA: 47.2 years](median-age-armstrong-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/armstrong-county-pa>
+- [Median Age in Arnold, MD: 37.9 years](median-age-arnold-md.md) — source: <https://www.aptologia.com/us/studies/median-age/arnold-md>
+- [Median Age in Arroyo Seco, NM: 60.1 years](median-age-arroyo-seco-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/arroyo-seco-nm>
+- [Median Age in Ashburn, VA: 41.6 years](median-age-ashburn-va.md) — source: <https://www.aptologia.com/us/studies/median-age/ashburn-va>
+- [Median Age in Asheboro, NC: 37.3 years](median-age-asheboro-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/asheboro-nc>
+- [Median Age in Ashland County, WI: 43.1 years](median-age-ashland-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/ashland-county-wi>
+- [Median Age in Ashland, NH: 32.9 years](median-age-ashland-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/ashland-nh>
+- [Median Age in Ashland, OR: 47.7 years](median-age-ashland-or.md) — source: <https://www.aptologia.com/us/studies/median-age/ashland-or>
+- [Median Age in Ashtabula County, OH: 43.0 years](median-age-ashtabula-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/ashtabula-county-oh>
+- [Median Age in Asotin County, WA: 46.2 years](median-age-asotin-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/asotin-county-wa>
+- [Median Age in Aspen Hill, MD: 37.9 years](median-age-aspen-hill-md.md) — source: <https://www.aptologia.com/us/studies/median-age/aspen-hill-md>
+- [Median Age in Assumption Parish, LA: 42.8 years](median-age-assumption-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/assumption-parish-la>
+- [Median Age in Atchison County, KS: 36.1 years](median-age-atchison-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/atchison-county-ks>
+- [Median Age in Atchison, KS: 29.1 years](median-age-atchison-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/atchison-ks>
+- [Median Age in Athens, WV: 21.1 years](median-age-athens-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/athens-wv>
+- [Median Age in Atkinson County, GA: 35.9 years](median-age-atkinson-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/atkinson-county-ga>
+- [Median Age in Atlantic City, NJ: 38.0 years](median-age-atlantic-city-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/atlantic-city-nj>
+- [Median Age in Atoka County, OK: 40.6 years](median-age-atoka-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/atoka-county-ok>
+- [Median Age in Attala County, MS: 39.4 years](median-age-attala-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/attala-county-ms>
+- [Median Age in Au Gres, MI: 58.6 years](median-age-au-gres-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/au-gres-mi>
+- [Median Age in Auburn, NE: 39.7 years](median-age-auburn-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/auburn-ne>
+- [Median Age in Audrain County, MO: 40.2 years](median-age-audrain-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/audrain-county-mo>
+- [Median Age in Aurora, NE: 39.5 years](median-age-aurora-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/aurora-ne>
+- [Median Age in Aurora, SD: 29.0 years](median-age-aurora-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/aurora-sd>
+- [Median Age in Austin, AR: 30.5 years](median-age-austin-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/austin-ar>
+- [Median Age in Autauga County, AL: 39.0 years](median-age-autauga-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/autauga-county-al>
+- [Median Age in Avery County, NC: 47.1 years](median-age-avery-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/avery-county-nc>
+- [Median Age in Avondale, AZ: 33.4 years](median-age-avondale-az.md) — source: <https://www.aptologia.com/us/studies/median-age/avondale-az>
+- [Median Age in Aztec, NM: 37.2 years](median-age-aztec-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/aztec-nm>
+- [Median Age in Babbitt, MN: 54.4 years](median-age-babbitt-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/babbitt-mn>
+- [Median Age in Baca County, CO: 43.0 years](median-age-baca-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/baca-county-co>
+- [Median Age in Baden, MD: 54.2 years](median-age-baden-md.md) — source: <https://www.aptologia.com/us/studies/median-age/baden-md>
+- [Median Age in Badger, AK: 35.1 years](median-age-badger-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/badger-ak>
+- [Median Age in Bagdad, AZ: 24.0 years](median-age-bagdad-az.md) — source: <https://www.aptologia.com/us/studies/median-age/bagdad-az>
+- [Median Age in Bainbridge Island, WA: 49.0 years](median-age-bainbridge-island-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/bainbridge-island-wa>
+- [Median Age in Baker, LA: 33.5 years](median-age-baker-la.md) — source: <https://www.aptologia.com/us/studies/median-age/baker-la>
+- [Median Age in Baldwin County, AL: 43.9 years](median-age-baldwin-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/baldwin-county-al>
+- [Median Age in Baldwin County, GA: 36.5 years](median-age-baldwin-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/baldwin-county-ga>
+- [Median Age in Baltic, SD: 29.3 years](median-age-baltic-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/baltic-sd>
+- [Median Age in Bannock County, ID: 35.2 years](median-age-bannock-county-id.md) — source: <https://www.aptologia.com/us/studies/median-age/bannock-county-id>
+- [Median Age in Barber County, KS: 42.5 years](median-age-barber-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/barber-county-ks>
+- [Median Age in Barbour County, WV: 42.2 years](median-age-barbour-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/barbour-county-wv>
+- [Median Age in Bard College, NY: 19.7 years](median-age-bard-college-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/bard-college-ny>
+- [Median Age in Bardstown, KY: 38.1 years](median-age-bardstown-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/bardstown-ky>
+- [Median Age in Barnstable County, MA: 55.4 years](median-age-barnstable-county-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/barnstable-county-ma>
+- [Median Age in Barnstable Town, MA: 49.1 years](median-age-barnstable-town-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/barnstable-town-ma>
+- [Median Age in Barren County, KY: 39.8 years](median-age-barren-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/barren-county-ky>
+- [Median Age in Bartlesville, OK: 36.8 years](median-age-bartlesville-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/bartlesville-ok>
+- [Median Age in Bartlett, IL: 41.0 years](median-age-bartlett-il.md) — source: <https://www.aptologia.com/us/studies/median-age/bartlett-il>
+- [Median Age in Barton County, KS: 38.8 years](median-age-barton-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/barton-county-ks>
+- [Median Age in Bates County, MO: 41.4 years](median-age-bates-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/bates-county-mo>
+- [Median Age in Batesville, MS: 34.0 years](median-age-batesville-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/batesville-ms>
+- [Median Age in Bay City, MI: 40.7 years](median-age-bay-city-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/bay-city-mi>
+- [Median Age in Bay County, FL: 41.0 years](median-age-bay-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/bay-county-fl>
+- [Median Age in Bayfield County, WI: 54.6 years](median-age-bayfield-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/bayfield-county-wi>
+- [Median Age in Bayonne, NJ: 38.3 years](median-age-bayonne-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/bayonne-nj>
+- [Median Age in Bayou Country Club, LA: 57.6 years](median-age-bayou-country-club-la.md) — source: <https://www.aptologia.com/us/studies/median-age/bayou-country-club-la>
+- [Median Age in Bayou Vista, LA: 46.6 years](median-age-bayou-vista-la.md) — source: <https://www.aptologia.com/us/studies/median-age/bayou-vista-la>
+- [Median Age in Bear, DE: 37.9 years](median-age-bear-de.md) — source: <https://www.aptologia.com/us/studies/median-age/bear-de>
+- [Median Age in Beaufort, SC: 32.2 years](median-age-beaufort-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/beaufort-sc>
+- [Median Age in Beaver County, PA: 44.7 years](median-age-beaver-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/beaver-county-pa>
+- [Median Age in Beaver Dam, WI: 40.1 years](median-age-beaver-dam-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/beaver-dam-wi>
+- [Median Age in Beavercreek, OH: 40.5 years](median-age-beavercreek-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/beavercreek-oh>
+- [Median Age in Beckley, WV: 42.3 years](median-age-beckley-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/beckley-wv>
+- [Median Age in Bedford County, TN: 37.6 years](median-age-bedford-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/bedford-county-tn>
+- [Median Age in Bel Air South, MD: 38.5 years](median-age-bel-air-south-md.md) — source: <https://www.aptologia.com/us/studies/median-age/bel-air-south-md>
+- [Median Age in Bel Aire, KS: 35.5 years](median-age-bel-aire-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/bel-aire-ks>
+- [Median Age in Belcourt, ND: 32.5 years](median-age-belcourt-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/belcourt-nd>
+- [Median Age in Belgrade, MT: 33.3 years](median-age-belgrade-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/belgrade-mt>
+- [Median Age in Bell County, KY: 41.7 years](median-age-bell-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/bell-county-ky>
+- [Median Age in Bella Vista, AR: 51.3 years](median-age-bella-vista-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/bella-vista-ar>
+- [Median Age in Belleville, PA: 61.2 years](median-age-belleville-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/belleville-pa>
+- [Median Age in Bellevue, NE: 36.3 years](median-age-bellevue-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/bellevue-ne>
+- [Median Age in Bellevue, WI: 41.4 years](median-age-bellevue-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/bellevue-wi>
+- [Median Age in Bellingham, WA: 34.1 years](median-age-bellingham-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/bellingham-wa>
+- [Median Age in Belmont County, OH: 44.1 years](median-age-belmont-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/belmont-county-oh>
+- [Median Age in Belmont, NH: 41.7 years](median-age-belmont-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/belmont-nh>
+- [Median Age in Beloit, WI: 33.8 years](median-age-beloit-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/beloit-wi>
+- [Median Age in Belton, MO: 36.8 years](median-age-belton-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/belton-mo>
+- [Median Age in Belzoni, MS: 55.4 years](median-age-belzoni-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/belzoni-ms>
+- [Median Age in Benewah County, ID: 45.5 years](median-age-benewah-county-id.md) — source: <https://www.aptologia.com/us/studies/median-age/benewah-county-id>
+- [Median Age in Bennett County, SD: 27.4 years](median-age-bennett-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/bennett-county-sd>
+- [Median Age in Bennington, NE: 40.0 years](median-age-bennington-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/bennington-ne>
+- [Median Age in Benson County, ND: 32.6 years](median-age-benson-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/benson-county-nd>
+- [Median Age in Benton County, MN: 36.2 years](median-age-benton-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/benton-county-mn>
+- [Median Age in Benton County, OR: 34.5 years](median-age-benton-county-or.md) — source: <https://www.aptologia.com/us/studies/median-age/benton-county-or>
+- [Median Age in Benton County, WA: 36.3 years](median-age-benton-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/benton-county-wa>
+- [Median Age in Bentonville, AR: 32.5 years](median-age-bentonville-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/bentonville-ar>
+- [Median Age in Benzie County, MI: 50.8 years](median-age-benzie-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/benzie-county-mi>
+- [Median Age in Berea, SC: 36.7 years](median-age-berea-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/berea-sc>
+- [Median Age in Bergenfield, NJ: 40.7 years](median-age-bergenfield-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/bergenfield-nj>
+- [Median Age in Berkeley, CA: 33.2 years](median-age-berkeley-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/berkeley-ca>
+- [Median Age in Berkeley County, WV: 38.5 years](median-age-berkeley-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/berkeley-county-wv>
+- [Median Age in Berkeley, MO: 28.0 years](median-age-berkeley-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/berkeley-mo>
+- [Median Age in Berrien County, GA: 40.5 years](median-age-berrien-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/berrien-county-ga>
+- [Median Age in Berthoud, CO: 39.3 years](median-age-berthoud-co.md) — source: <https://www.aptologia.com/us/studies/median-age/berthoud-co>
+- [Median Age in Bertie County, NC: 46.6 years](median-age-bertie-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/bertie-county-nc>
+- [Median Age in Bethel, AK: 32.4 years](median-age-bethel-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/bethel-ak>
+- [Median Age in Bethel, CT: 41.8 years](median-age-bethel-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/bethel-ct>
+- [Median Age in Bethlehem, PA: 36.1 years](median-age-bethlehem-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/bethlehem-pa>
+- [Median Age in Biddeford, ME: 35.0 years](median-age-biddeford-me.md) — source: <https://www.aptologia.com/us/studies/median-age/biddeford-me>
+- [Median Age in Big Horn County, WY: 41.7 years](median-age-big-horn-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/big-horn-county-wy>
+- [Median Age in Bingham Farms, MI: 66.5 years](median-age-bingham-farms-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/bingham-farms-mi>
+- [Median Age in Bixby, OK: 36.4 years](median-age-bixby-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/bixby-ok>
+- [Median Age in Black Hawk County, IA: 35.7 years](median-age-black-hawk-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/black-hawk-county-ia>
+- [Median Age in Blackhawk, SD: 42.1 years](median-age-blackhawk-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/blackhawk-sd>
+- [Median Age in Blades, DE: 36.6 years](median-age-blades-de.md) — source: <https://www.aptologia.com/us/studies/median-age/blades-de>
+- [Median Age in Blair, NE: 37.4 years](median-age-blair-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/blair-ne>
+- [Median Age in Blanco County, TX: 51.5 years](median-age-blanco-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/blanco-county-tx>
+- [Median Age in Bland County, VA: 48.1 years](median-age-bland-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/bland-county-va>
+- [Median Age in Bleckley County, GA: 37.7 years](median-age-bleckley-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/bleckley-county-ga>
+- [Median Age in Bledsoe County, TN: 45.5 years](median-age-bledsoe-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/bledsoe-county-tn>
+- [Median Age in Bloomfield, KY: 50.3 years](median-age-bloomfield-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/bloomfield-ky>
+- [Median Age in Bloomington, IL: 36.2 years](median-age-bloomington-il.md) — source: <https://www.aptologia.com/us/studies/median-age/bloomington-il>
+- [Median Age in Blount County, AL: 41.3 years](median-age-blount-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/blount-county-al>
+- [Median Age in Blue Earth County, MN: 31.6 years](median-age-blue-earth-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/blue-earth-county-mn>
+- [Median Age in Blue Grass, IA: 48.3 years](median-age-blue-grass-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/blue-grass-ia>
+- [Median Age in Bluefield, WV: 45.0 years](median-age-bluefield-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/bluefield-wv>
+- [Median Age in Bluewell, WV: 67.5 years](median-age-bluewell-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/bluewell-wv>
+- [Median Age in Bluffdale, UT: 30.6 years](median-age-bluffdale-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/bluffdale-ut>
+- [Median Age in Blytheville, AR: 42.3 years](median-age-blytheville-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/blytheville-ar>
+- [Median Age in Bonneau Beach, SC: 62.7 years](median-age-bonneau-beach-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/bonneau-beach-sc>
+- [Median Age in Boone County, IA: 42.4 years](median-age-boone-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/boone-county-ia>
+- [Median Age in Boone County, MO: 32.7 years](median-age-boone-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/boone-county-mo>
+- [Median Age in Boone County, WV: 45.3 years](median-age-boone-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/boone-county-wv>
+- [Median Age in Bosque County, TX: 46.2 years](median-age-bosque-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/bosque-county-tx>
+- [Median Age in Bossier Parish, LA: 36.7 years](median-age-bossier-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/bossier-parish-la>
+- [Median Age in Bourbon County, KY: 41.8 years](median-age-bourbon-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/bourbon-county-ky>
+- [Median Age in Bouse, AZ: 75.0 years](median-age-bouse-az.md) — source: <https://www.aptologia.com/us/studies/median-age/bouse-az>
+- [Median Age in Bowie County, TX: 38.5 years](median-age-bowie-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/bowie-county-tx>
+- [Median Age in Bowling Green, KY: 28.7 years](median-age-bowling-green-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/bowling-green-ky>
+- [Median Age in Box Butte County, NE: 41.5 years](median-age-box-butte-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/box-butte-county-ne>
+- [Median Age in Boyce, LA: 26.7 years](median-age-boyce-la.md) — source: <https://www.aptologia.com/us/studies/median-age/boyce-la>
+- [Median Age in Bradford County, PA: 43.6 years](median-age-bradford-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/bradford-county-pa>
+- [Median Age in Brambleton, VA: 39.0 years](median-age-brambleton-va.md) — source: <https://www.aptologia.com/us/studies/median-age/brambleton-va>
+- [Median Age in Brandon, FL: 37.3 years](median-age-brandon-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/brandon-fl>
+- [Median Age in Branford Center, CT: 47.8 years](median-age-branford-center-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/branford-center-ct>
+- [Median Age in Bratenahl, OH: 60.5 years](median-age-bratenahl-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/bratenahl-oh>
+- [Median Age in Bremer County, IA: 39.0 years](median-age-bremer-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/bremer-county-ia>
+- [Median Age in Brent, FL: 25.6 years](median-age-brent-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/brent-fl>
+- [Median Age in Brentwood, TN: 44.9 years](median-age-brentwood-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/brentwood-tn>
+- [Median Age in Brewster, WA: 26.8 years](median-age-brewster-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/brewster-wa>
+- [Median Age in Bridgeton, NJ: 29.2 years](median-age-bridgeton-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/bridgeton-nj>
+- [Median Age in Bridgeville, DE: 62.6 years](median-age-bridgeville-de.md) — source: <https://www.aptologia.com/us/studies/median-age/bridgeville-de>
+- [Median Age in Bridgewater Town, MA: 37.6 years](median-age-bridgewater-town-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/bridgewater-town-ma>
+- [Median Age in Bristol, TN: 41.1 years](median-age-bristol-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/bristol-tn>
+- [Median Age in Broadwater County, MT: 45.9 years](median-age-broadwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/broadwater-county-mt>
+- [Median Age in Broken Bow, NE: 36.6 years](median-age-broken-bow-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/broken-bow-ne>
+- [Median Age in Bronx County, NY: 36.0 years](median-age-bronx-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/bronx-county-ny>
+- [Median Age in Brookfield Center, OH: 57.3 years](median-age-brookfield-center-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/brookfield-center-oh>
+- [Median Age in Brookhaven, WV: 37.1 years](median-age-brookhaven-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/brookhaven-wv>
+- [Median Age in Brookland, AR: 27.3 years](median-age-brookland-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/brookland-ar>
+- [Median Age in Brookline, MA: 35.2 years](median-age-brookline-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/brookline-ma>
+- [Median Age in Brooklyn Center, MN: 33.5 years](median-age-brooklyn-center-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/brooklyn-center-mn>
+- [Median Age in Brooklyn Park, MN: 35.2 years](median-age-brooklyn-park-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/brooklyn-park-mn>
+- [Median Age in Brookside, DE: 36.1 years](median-age-brookside-de.md) — source: <https://www.aptologia.com/us/studies/median-age/brookside-de>
+- [Median Age in Broomfield County, CO: 38.6 years](median-age-broomfield-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/broomfield-county-co>
+- [Median Age in Brown County, IN: 51.0 years](median-age-brown-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/brown-county-in>
+- [Median Age in Brunswick County, NC: 56.4 years](median-age-brunswick-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/brunswick-county-nc>
+- [Median Age in Bryan County, OK: 37.0 years](median-age-bryan-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/bryan-county-ok>
+- [Median Age in Bryant, AR: 35.8 years](median-age-bryant-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/bryant-ar>
+- [Median Age in Buchanan County, IA: 40.3 years](median-age-buchanan-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/buchanan-county-ia>
+- [Median Age in Buckeystown, MD: 58.8 years](median-age-buckeystown-md.md) — source: <https://www.aptologia.com/us/studies/median-age/buckeystown-md>
+- [Median Age in Bucks County, PA: 44.2 years](median-age-bucks-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/bucks-county-pa>
+- [Median Age in Bucksport, ME: 53.6 years](median-age-bucksport-me.md) — source: <https://www.aptologia.com/us/studies/median-age/bucksport-me>
+- [Median Age in Buffalo County, NE: 35.1 years](median-age-buffalo-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/buffalo-county-ne>
+- [Median Age in Buffalo County, SD: 22.8 years](median-age-buffalo-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/buffalo-county-sd>
+- [Median Age in Buffalo County, WI: 46.5 years](median-age-buffalo-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/buffalo-county-wi>
+- [Median Age in Buies Creek, NC: 22.3 years](median-age-buies-creek-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/buies-creek-nc>
+- [Median Age in Bulloch County, GA: 30.5 years](median-age-bulloch-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/bulloch-county-ga>
+- [Median Age in Buncombe County, NC: 42.6 years](median-age-buncombe-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/buncombe-county-nc>
+- [Median Age in Burien, WA: 40.4 years](median-age-burien-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/burien-wa>
+- [Median Age in Burke County, NC: 44.9 years](median-age-burke-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/burke-county-nc>
+- [Median Age in Burke County, ND: 39.7 years](median-age-burke-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/burke-county-nd>
+- [Median Age in Burleson County, TX: 44.1 years](median-age-burleson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/burleson-county-tx>
+- [Median Age in Burlington County, NJ: 41.7 years](median-age-burlington-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/burlington-county-nj>
+- [Median Age in Burlington, IA: 42.5 years](median-age-burlington-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/burlington-ia>
+- [Median Age in Burlington, KY: 37.7 years](median-age-burlington-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/burlington-ky>
+- [Median Age in Burlington, NC: 40.1 years](median-age-burlington-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/burlington-nc>
+- [Median Age in Burlington, ND: 31.1 years](median-age-burlington-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/burlington-nd>
+- [Median Age in Burlington, VT: 26.8 years](median-age-burlington-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/burlington-vt>
+- [Median Age in Burnett County, WI: 56.0 years](median-age-burnett-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/burnett-county-wi>
+- [Median Age in Burnsville, MN: 36.7 years](median-age-burnsville-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/burnsville-mn>
+- [Median Age in Burnt Store Marina, FL: 72.8 years](median-age-burnt-store-marina-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/burnt-store-marina-fl>
+- [Median Age in Burr Ridge, IL: 56.9 years](median-age-burr-ridge-il.md) — source: <https://www.aptologia.com/us/studies/median-age/burr-ridge-il>
+- [Median Age in Burt County, NE: 44.3 years](median-age-burt-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/burt-county-ne>
+- [Median Age in Butler County, AL: 42.7 years](median-age-butler-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/butler-county-al>
+- [Median Age in Butler County, IA: 43.7 years](median-age-butler-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/butler-county-ia>
+- [Median Age in Butte County, SD: 40.2 years](median-age-butte-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/butte-county-sd>
+- [Median Age in Byers, CO: 29.8 years](median-age-byers-co.md) — source: <https://www.aptologia.com/us/studies/median-age/byers-co>
+- [Median Age in Caddo County, OK: 37.8 years](median-age-caddo-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/caddo-county-ok>
+- [Median Age in Caldwell Parish, LA: 40.4 years](median-age-caldwell-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/caldwell-parish-la>
+- [Median Age in Calhoun City, MS: 47.7 years](median-age-calhoun-city-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/calhoun-city-ms>
+- [Median Age in Calhoun County, IA: 42.8 years](median-age-calhoun-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/calhoun-county-ia>
+- [Median Age in Calhoun County, IL: 48.8 years](median-age-calhoun-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/calhoun-county-il>
+- [Median Age in Calhoun County, WV: 48.6 years](median-age-calhoun-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/calhoun-county-wv>
+- [Median Age in California Polytechnic State University, CA: 19.2 years](median-age-california-polytechnic-state-university-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/california-polytechnic-state-university-ca>
+- [Median Age in Calloway County, KY: 35.9 years](median-age-calloway-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/calloway-county-ky>
+- [Median Age in Calumet City, IL: 38.6 years](median-age-calumet-city-il.md) — source: <https://www.aptologia.com/us/studies/median-age/calumet-city-il>
+- [Median Age in Calvert County, MD: 40.8 years](median-age-calvert-county-md.md) — source: <https://www.aptologia.com/us/studies/median-age/calvert-county-md>
+- [Median Age in Calverton, NY: 61.0 years](median-age-calverton-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/calverton-ny>
+- [Median Age in Cambridge, MA: 30.4 years](median-age-cambridge-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/cambridge-ma>
+- [Median Age in Camden, AR: 39.2 years](median-age-camden-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/camden-ar>
+- [Median Age in Camden County, GA: 34.7 years](median-age-camden-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/camden-county-ga>
+- [Median Age in Camden County, NC: 40.8 years](median-age-camden-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/camden-county-nc>
+- [Median Age in Camden, DE: 36.5 years](median-age-camden-de.md) — source: <https://www.aptologia.com/us/studies/median-age/camden-de>
+- [Median Age in Camden, ME: 52.4 years](median-age-camden-me.md) — source: <https://www.aptologia.com/us/studies/median-age/camden-me>
+- [Median Age in Camden, NJ: 33.3 years](median-age-camden-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/camden-nj>
+- [Median Age in Cameron County, PA: 53.0 years](median-age-cameron-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/cameron-county-pa>
+- [Median Age in Cameron County, TX: 32.7 years](median-age-cameron-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/cameron-county-tx>
+- [Median Age in Camp Pendleton Mainside, CA: 21.6 years](median-age-camp-pendleton-mainside-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/camp-pendleton-mainside-ca>
+- [Median Age in Camp Pendleton South, CA: 23.1 years](median-age-camp-pendleton-south-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/camp-pendleton-south-ca>
+- [Median Age in Campbell County, SD: 50.9 years](median-age-campbell-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/campbell-county-sd>
+- [Median Age in Campbellsville, KY: 37.2 years](median-age-campbellsville-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/campbellsville-ky>
+- [Median Age in Canadian County, OK: 36.3 years](median-age-canadian-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/canadian-county-ok>
+- [Median Age in Canadian Lakes, MI: 63.0 years](median-age-canadian-lakes-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/canadian-lakes-mi>
+- [Median Age in Candler County, GA: 40.4 years](median-age-candler-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/candler-county-ga>
+- [Median Age in Candlewood Lake, OH: 62.4 years](median-age-candlewood-lake-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/candlewood-lake-oh>
+- [Median Age in Cando, ND: 40.8 years](median-age-cando-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/cando-nd>
+- [Median Age in Cañon City, CO: 46.2 years](median-age-canon-city-co.md) — source: <https://www.aptologia.com/us/studies/median-age/canon-city-co>
+- [Median Age in Canton, GA: 34.5 years](median-age-canton-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/canton-ga>
+- [Median Age in Canton, OH: 35.2 years](median-age-canton-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/canton-oh>
+- [Median Age in Cape Coral, FL: 48.6 years](median-age-cape-coral-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/cape-coral-fl>
+- [Median Age in Cape Girardeau County, MO: 37.1 years](median-age-cape-girardeau-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/cape-girardeau-county-mo>
+- [Median Age in Carbon County, WY: 40.6 years](median-age-carbon-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/carbon-county-wy>
+- [Median Age in Carbondale, IL: 24.6 years](median-age-carbondale-il.md) — source: <https://www.aptologia.com/us/studies/median-age/carbondale-il>
+- [Median Age in Caribou, ME: 51.3 years](median-age-caribou-me.md) — source: <https://www.aptologia.com/us/studies/median-age/caribou-me>
+- [Median Age in Carlsbad, NM: 36.7 years](median-age-carlsbad-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/carlsbad-nm>
+- [Median Age in Carmel-by-the-Sea, CA: 68.5 years](median-age-carmel-by-the-sea-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/carmel-by-the-sea-ca>
+- [Median Age in Carmel, IN: 40.6 years](median-age-carmel-in.md) — source: <https://www.aptologia.com/us/studies/median-age/carmel-in>
+- [Median Age in Carney, MD: 39.8 years](median-age-carney-md.md) — source: <https://www.aptologia.com/us/studies/median-age/carney-md>
+- [Median Age in Caroline County, MD: 39.9 years](median-age-caroline-county-md.md) — source: <https://www.aptologia.com/us/studies/median-age/caroline-county-md>
+- [Median Age in Carrboro, NC: 33.4 years](median-age-carrboro-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/carrboro-nc>
+- [Median Age in Carroll County, GA: 35.4 years](median-age-carroll-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/carroll-county-ga>
+- [Median Age in Carroll County, IA: 41.1 years](median-age-carroll-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/carroll-county-ia>
+- [Median Age in Carroll County, IL: 45.4 years](median-age-carroll-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/carroll-county-il>
+- [Median Age in Carroll County, MO: 43.6 years](median-age-carroll-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/carroll-county-mo>
+- [Median Age in Carroll County, TN: 41.3 years](median-age-carroll-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/carroll-county-tn>
+- [Median Age in Carroll County, VA: 49.4 years](median-age-carroll-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/carroll-county-va>
+- [Median Age in Carson City, NV: 42.4 years](median-age-carson-city-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/carson-city-nv>
+- [Median Age in Carson County, TX: 41.0 years](median-age-carson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/carson-county-tx>
+- [Median Age in Carter County, MT: 56.9 years](median-age-carter-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/carter-county-mt>
+- [Median Age in Carter County, OK: 38.3 years](median-age-carter-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/carter-county-ok>
+- [Median Age in Cary, NC: 40.2 years](median-age-cary-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/cary-nc>
+- [Median Age in Cass County, MI: 45.5 years](median-age-cass-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/cass-county-mi>
+- [Median Age in Cass County, MO: 40.4 years](median-age-cass-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/cass-county-mo>
+- [Median Age in Castle Pines, CO: 43.6 years](median-age-castle-pines-co.md) — source: <https://www.aptologia.com/us/studies/median-age/castle-pines-co>
+- [Median Age in Castro County, TX: 34.5 years](median-age-castro-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/castro-county-tx>
+- [Median Age in Caswell County, NC: 46.7 years](median-age-caswell-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/caswell-county-nc>
+- [Median Age in Catalina Foothills, AZ: 55.3 years](median-age-catalina-foothills-az.md) — source: <https://www.aptologia.com/us/studies/median-age/catalina-foothills-az>
+- [Median Age in Catlettsburg, KY: 49.6 years](median-age-catlettsburg-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/catlettsburg-ky>
+- [Median Age in Cayuga County, NY: 43.8 years](median-age-cayuga-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/cayuga-county-ny>
+- [Median Age in Cedar City, UT: 26.8 years](median-age-cedar-city-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/cedar-city-ut>
+- [Median Age in Cedar Park, TX: 37.7 years](median-age-cedar-park-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/cedar-park-tx>
+- [Median Age in Chalco, NE: 34.4 years](median-age-chalco-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/chalco-ne>
+- [Median Age in Chalmette, LA: 35.2 years](median-age-chalmette-la.md) — source: <https://www.aptologia.com/us/studies/median-age/chalmette-la>
+- [Median Age in Chamblee, GA: 33.6 years](median-age-chamblee-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/chamblee-ga>
+- [Median Age in Champaign County, IL: 30.7 years](median-age-champaign-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/champaign-county-il>
+- [Median Age in Champaign County, OH: 41.7 years](median-age-champaign-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/champaign-county-oh>
+- [Median Age in Champlin, MN: 41.6 years](median-age-champlin-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/champlin-mn>
+- [Median Age in Chandler, AZ: 37.5 years](median-age-chandler-az.md) — source: <https://www.aptologia.com/us/studies/median-age/chandler-az>
+- [Median Age in Chaparral, NM: 31.6 years](median-age-chaparral-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/chaparral-nm>
+- [Median Age in Charlotte, NC: 34.5 years](median-age-charlotte-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/charlotte-nc>
+- [Median Age in Charlottesville city, VA: 33.1 years](median-age-charlottesville-city-va.md) — source: <https://www.aptologia.com/us/studies/median-age/charlottesville-city-va>
+- [Median Age in Charlottesville, VA: 33.1 years](median-age-charlottesville-va.md) — source: <https://www.aptologia.com/us/studies/median-age/charlottesville-va>
+- [Median Age in Chase County, KS: 45.5 years](median-age-chase-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/chase-county-ks>
+- [Median Age in Chatham County, NC: 47.6 years](median-age-chatham-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/chatham-county-nc>
+- [Median Age in Chatmoss, VA: 62.2 years](median-age-chatmoss-va.md) — source: <https://www.aptologia.com/us/studies/median-age/chatmoss-va>
+- [Median Age in Chattooga County, GA: 41.1 years](median-age-chattooga-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/chattooga-county-ga>
+- [Median Age in Chautauqua County, KS: 45.2 years](median-age-chautauqua-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/chautauqua-county-ks>
+- [Median Age in Chautauqua County, NY: 42.9 years](median-age-chautauqua-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/chautauqua-county-ny>
+- [Median Age in Cheat Lake, WV: 40.6 years](median-age-cheat-lake-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/cheat-lake-wv>
+- [Median Age in Cheektowaga, NY: 39.4 years](median-age-cheektowaga-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/cheektowaga-ny>
+- [Median Age in Chelsea, MA: 34.4 years](median-age-chelsea-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/chelsea-ma>
+- [Median Age in Chemung County, NY: 42.0 years](median-age-chemung-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/chemung-county-ny>
+- [Median Age in Cheney, WA: 24.4 years](median-age-cheney-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/cheney-wa>
+- [Median Age in Chepachet, RI: 55.9 years](median-age-chepachet-ri.md) — source: <https://www.aptologia.com/us/studies/median-age/chepachet-ri>
+- [Median Age in Cherry County, NE: 41.4 years](median-age-cherry-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/cherry-county-ne>
+- [Median Age in Cherryvale, SC: 25.6 years](median-age-cherryvale-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/cherryvale-sc>
+- [Median Age in Cherryville, PA: 57.5 years](median-age-cherryville-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/cherryville-pa>
+- [Median Age in Chesapeake, VA: 37.9 years](median-age-chesapeake-va.md) — source: <https://www.aptologia.com/us/studies/median-age/chesapeake-va>
+- [Median Age in Chester County, SC: 42.4 years](median-age-chester-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/chester-county-sc>
+- [Median Age in Chester County, TN: 37.6 years](median-age-chester-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/chester-county-tn>
+- [Median Age in Chester, VA: 38.7 years](median-age-chester-va.md) — source: <https://www.aptologia.com/us/studies/median-age/chester-va>
+- [Median Age in Chesterfield County, SC: 42.0 years](median-age-chesterfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/chesterfield-county-sc>
+- [Median Age in Chesterfield County, VA: 39.0 years](median-age-chesterfield-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/chesterfield-county-va>
+- [Median Age in Chesterfield, MO: 47.2 years](median-age-chesterfield-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/chesterfield-mo>
+- [Median Age in Cheyenne County, CO: 42.9 years](median-age-cheyenne-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/cheyenne-county-co>
+- [Median Age in Cheyenne, WY: 38.9 years](median-age-cheyenne-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/cheyenne-wy>
+- [Median Age in Childress County, TX: 35.9 years](median-age-childress-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/childress-county-tx>
+- [Median Age in Chittenden County, VT: 37.3 years](median-age-chittenden-county-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/chittenden-county-vt>
+- [Median Age in Choteau, MT: 49.3 years](median-age-choteau-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/choteau-mt>
+- [Median Age in Chouteau County, MT: 43.0 years](median-age-chouteau-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/chouteau-county-mt>
+- [Median Age in Christian County, IL: 43.2 years](median-age-christian-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/christian-county-il>
+- [Median Age in Christian County, KY: 28.8 years](median-age-christian-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/christian-county-ky>
+- [Median Age in Christiansburg, VA: 39.2 years](median-age-christiansburg-va.md) — source: <https://www.aptologia.com/us/studies/median-age/christiansburg-va>
+- [Median Age in Churchill County, NV: 40.4 years](median-age-churchill-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/churchill-county-nv>
+- [Median Age in Cibola County, NM: 40.0 years](median-age-cibola-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/cibola-county-nm>
+- [Median Age in Cimarron County, OK: 46.6 years](median-age-cimarron-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/cimarron-county-ok>
+- [Median Age in Claiborne, LA: 36.2 years](median-age-claiborne-la.md) — source: <https://www.aptologia.com/us/studies/median-age/claiborne-la>
+- [Median Age in Claremont, NH: 42.6 years](median-age-claremont-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/claremont-nh>
+- [Median Age in Claremore, OK: 35.3 years](median-age-claremore-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/claremore-ok>
+- [Median Age in Clarendon County, SC: 45.9 years](median-age-clarendon-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/clarendon-county-sc>
+- [Median Age in Clark County, AR: 32.0 years](median-age-clark-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/clark-county-ar>
+- [Median Age in Clark County, IL: 42.6 years](median-age-clark-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/clark-county-il>
+- [Median Age in Clark County, NV: 38.5 years](median-age-clark-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/clark-county-nv>
+- [Median Age in Clark County, OH: 41.2 years](median-age-clark-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/clark-county-oh>
+- [Median Age in Clarke County, AL: 42.8 years](median-age-clarke-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/clarke-county-al>
+- [Median Age in Clarke County, GA: 29.6 years](median-age-clarke-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/clarke-county-ga>
+- [Median Age in Clarksville, AR: 36.0 years](median-age-clarksville-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/clarksville-ar>
+- [Median Age in Clay County, AL: 44.7 years](median-age-clay-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/clay-county-al>
+- [Median Age in Clay County, AR: 42.7 years](median-age-clay-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/clay-county-ar>
+- [Median Age in Clay County, GA: 45.3 years](median-age-clay-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/clay-county-ga>
+- [Median Age in Clay County, NC: 55.0 years](median-age-clay-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/clay-county-nc>
+- [Median Age in Clay County, TX: 47.5 years](median-age-clay-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/clay-county-tx>
+- [Median Age in Clayton County, GA: 33.7 years](median-age-clayton-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/clayton-county-ga>
+- [Median Age in Clayton County, IA: 46.4 years](median-age-clayton-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/clayton-county-ia>
+- [Median Age in Clayton, DE: 37.1 years](median-age-clayton-de.md) — source: <https://www.aptologia.com/us/studies/median-age/clayton-de>
